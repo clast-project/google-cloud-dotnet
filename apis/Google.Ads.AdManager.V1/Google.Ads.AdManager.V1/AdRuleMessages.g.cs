@@ -34,55 +34,56 @@ namespace Google.Ads.AdManager.V1 {
             "cy9hZG1hbmFnZXIvdjEvdGFyZ2V0aW5nLnByb3RvGh9nb29nbGUvYXBpL2Zp",
             "ZWxkX2JlaGF2aW9yLnByb3RvGhlnb29nbGUvYXBpL3Jlc291cmNlLnByb3Rv",
             "Gh5nb29nbGUvcHJvdG9idWYvZHVyYXRpb24ucHJvdG8aH2dvb2dsZS9wcm90",
-            "b2J1Zi90aW1lc3RhbXAucHJvdG8iiQkKBkFkUnVsZRIRCgRuYW1lGAEgASgJ",
-            "QgPgQQgSHgoMZGlzcGxheV9uYW1lGAIgASgJQgPgQQJIAIgBARIaCghwcmlv",
-            "cml0eRgDIAEoBUID4EEBSAGIAQESOAoKc3RhcnRfdGltZRgNIAEoCzIaLmdv",
-            "b2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCA+BBAkgCiAEBEjYKCGVuZF90aW1l",
-            "GA4gASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEID4EEBSAOIAQES",
-            "JAoSZW5kX3RpbWVfdW5saW1pdGVkGA8gASgIQgPgQQFIBIgBARJQCgZzdGF0",
-            "dXMYBCABKA4yNi5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5BZFJ1bGVTdGF0",
-            "dXNFbnVtLkFkUnVsZVN0YXR1c0ID4EEDSAWIAQESfAoWZnJlcXVlbmN5X2Nh",
-            "cF9iZWhhdmlvchgFIAEoDjJSLmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkFk",
-            "UnVsZUZyZXF1ZW5jeUNhcEJlaGF2aW9yRW51bS5BZFJ1bGVGcmVxdWVuY3lD",
-            "YXBCZWhhdmlvckID4EEBSAaIAQESOgoobWF4X2ltcHJlc3Npb25zX3Blcl9s",
-            "aW5lX2l0ZW1fcGVyX3N0cmVhbRgGIAEoBUID4EEBSAeIAQESNwolbWF4X2lt",
-            "cHJlc3Npb25zX3Blcl9saW5lX2l0ZW1fcGVyX3BvZBgHIAEoBUID4EEBSAiI",
-            "AQESPgoHcHJlcm9sbBgIIAEoCzIjLmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYx",
-            "LkFkUnVsZVNsb3RCA+BBAkgJiAEBEjoKCG1pZHJvbGxzGAkgAygLMiMuZ29v",
-            "Z2xlLmFkcy5hZG1hbmFnZXIudjEuQWRSdWxlU2xvdEID4EECEj8KCHBvc3Ry",
-            "b2xsGAogASgLMiMuZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuQWRSdWxlU2xv",
-            "dEID4EECSAqIAQESPwoJdGFyZ2V0aW5nGAsgASgLMiIuZ29vZ2xlLmFkcy5h",
-            "ZG1hbmFnZXIudjEuVGFyZ2V0aW5nQgPgQQJIC4gBATpg6kFdCh9hZG1hbmFn",
-            "ZXIuZ29vZ2xlYXBpcy5jb20vQWRSdWxlEiluZXR3b3Jrcy97bmV0d29ya19j",
-            "b2RlfS9hZFJ1bGVzL3thZF9ydWxlfSoHYWRSdWxlczIGYWRSdWxlQg8KDV9k",
-            "aXNwbGF5X25hbWVCCwoJX3ByaW9yaXR5Qg0KC19zdGFydF90aW1lQgsKCV9l",
-            "bmRfdGltZUIVChNfZW5kX3RpbWVfdW5saW1pdGVkQgkKB19zdGF0dXNCGQoX",
-            "X2ZyZXF1ZW5jeV9jYXBfYmVoYXZpb3JCKwopX21heF9pbXByZXNzaW9uc19w",
-            "ZXJfbGluZV9pdGVtX3Blcl9zdHJlYW1CKAomX21heF9pbXByZXNzaW9uc19w",
-            "ZXJfbGluZV9pdGVtX3Blcl9wb2RCCgoIX3ByZXJvbGxCCwoJX3Bvc3Ryb2xs",
-            "QgwKCl90YXJnZXRpbmciogYKCkFkUnVsZVNsb3QSYwoNc2xvdF9iZWhhdmlv",
-            "chgBIAEoDjJCLmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkFkUnVsZVNsb3RC",
-            "ZWhhdmlvckVudW0uQWRSdWxlU2xvdEJlaGF2aW9yQgPgQQFIAIgBARJCChVt",
-            "YXhfdmlkZW9fYWRfZHVyYXRpb24YBCABKAsyGS5nb29nbGUucHJvdG9idWYu",
-            "RHVyYXRpb25CA+BBAUgBiAEBEooBChx2aWRlb19taWRyb2xsX2ZyZXF1ZW5j",
-            "eV90eXBlGAUgASgOMlouZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuQWRSdWxl",
-            "U2xvdE1pZHJvbGxGcmVxdWVuY3lUeXBlRW51bS5BZFJ1bGVTbG90TWlkcm9s",
-            "bEZyZXF1ZW5jeVR5cGVCA+BBAUgCiAEBEikKF3ZpZGVvX21pZHJvbGxfZnJl",
-            "cXVlbmN5GAYgASgJQgPgQQFIA4gBARJYCgZidW1wZXIYByABKA4yPi5nb29n",
-            "bGUuYWRzLmFkbWFuYWdlci52MS5BZFJ1bGVTbG90QnVtcGVyRW51bS5BZFJ1",
-            "bGVTbG90QnVtcGVyQgPgQQFIBIgBARJAChNtYXhfYnVtcGVyX2R1cmF0aW9u",
-            "GAggASgLMhkuZ29vZ2xlLnByb3RvYnVmLkR1cmF0aW9uQgPgQQFIBYgBARI9",
-            "ChBtYXhfcG9kX2R1cmF0aW9uGAkgASgLMhkuZ29vZ2xlLnByb3RvYnVmLkR1",
-            "cmF0aW9uQgPgQQFIBogBARIiChBwb2RfbWF4X2FkX2NvdW50GAogASgFQgPg",
-            "QQFIB4gBAUIQCg5fc2xvdF9iZWhhdmlvckIYChZfbWF4X3ZpZGVvX2FkX2R1",
-            "cmF0aW9uQh8KHV92aWRlb19taWRyb2xsX2ZyZXF1ZW5jeV90eXBlQhoKGF92",
-            "aWRlb19taWRyb2xsX2ZyZXF1ZW5jeUIJCgdfYnVtcGVyQhYKFF9tYXhfYnVt",
-            "cGVyX2R1cmF0aW9uQhMKEV9tYXhfcG9kX2R1cmF0aW9uQhMKEV9wb2RfbWF4",
-            "X2FkX2NvdW50QscBChtjb20uZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjFCE0Fk",
-            "UnVsZU1lc3NhZ2VzUHJvdG9QAVpAZ29vZ2xlLmdvbGFuZy5vcmcvZ2VucHJv",
-            "dG8vZ29vZ2xlYXBpcy9hZHMvYWRtYW5hZ2VyL3YxO2FkbWFuYWdlcqoCF0dv",
-            "b2dsZS5BZHMuQWRNYW5hZ2VyLlYxygIXR29vZ2xlXEFkc1xBZE1hbmFnZXJc",
-            "VjHqAhpHb29nbGU6OkFkczo6QWRNYW5hZ2VyOjpWMWIGcHJvdG8z"));
+            "b2J1Zi90aW1lc3RhbXAucHJvdG8ilwkKBkFkUnVsZRISCgRuYW1lGAEgASgJ",
+            "QgTiQQEIEh8KDGRpc3BsYXlfbmFtZRgCIAEoCUIE4kEBAkgAiAEBEhsKCHBy",
+            "aW9yaXR5GAMgASgFQgTiQQEBSAGIAQESOQoKc3RhcnRfdGltZRgNIAEoCzIa",
+            "Lmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCBOJBAQJIAogBARI3CghlbmRf",
+            "dGltZRgOIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCBOJBAQFI",
+            "A4gBARIlChJlbmRfdGltZV91bmxpbWl0ZWQYDyABKAhCBOJBAQFIBIgBARJR",
+            "CgZzdGF0dXMYBCABKA4yNi5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5BZFJ1",
+            "bGVTdGF0dXNFbnVtLkFkUnVsZVN0YXR1c0IE4kEBA0gFiAEBEn0KFmZyZXF1",
+            "ZW5jeV9jYXBfYmVoYXZpb3IYBSABKA4yUi5nb29nbGUuYWRzLmFkbWFuYWdl",
+            "ci52MS5BZFJ1bGVGcmVxdWVuY3lDYXBCZWhhdmlvckVudW0uQWRSdWxlRnJl",
+            "cXVlbmN5Q2FwQmVoYXZpb3JCBOJBAQFIBogBARI7CihtYXhfaW1wcmVzc2lv",
+            "bnNfcGVyX2xpbmVfaXRlbV9wZXJfc3RyZWFtGAYgASgFQgTiQQEBSAeIAQES",
+            "OAolbWF4X2ltcHJlc3Npb25zX3Blcl9saW5lX2l0ZW1fcGVyX3BvZBgHIAEo",
+            "BUIE4kEBAUgIiAEBEj8KB3ByZXJvbGwYCCABKAsyIy5nb29nbGUuYWRzLmFk",
+            "bWFuYWdlci52MS5BZFJ1bGVTbG90QgTiQQECSAmIAQESOwoIbWlkcm9sbHMY",
+            "CSADKAsyIy5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5BZFJ1bGVTbG90QgTi",
+            "QQECEkAKCHBvc3Ryb2xsGAogASgLMiMuZ29vZ2xlLmFkcy5hZG1hbmFnZXIu",
+            "djEuQWRSdWxlU2xvdEIE4kEBAkgKiAEBEkAKCXRhcmdldGluZxgLIAEoCzIi",
+            "Lmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLlRhcmdldGluZ0IE4kEBAkgLiAEB",
+            "OmDqQV0KH2FkbWFuYWdlci5nb29nbGVhcGlzLmNvbS9BZFJ1bGUSKW5ldHdv",
+            "cmtzL3tuZXR3b3JrX2NvZGV9L2FkUnVsZXMve2FkX3J1bGV9KgdhZFJ1bGVz",
+            "MgZhZFJ1bGVCDwoNX2Rpc3BsYXlfbmFtZUILCglfcHJpb3JpdHlCDQoLX3N0",
+            "YXJ0X3RpbWVCCwoJX2VuZF90aW1lQhUKE19lbmRfdGltZV91bmxpbWl0ZWRC",
+            "CQoHX3N0YXR1c0IZChdfZnJlcXVlbmN5X2NhcF9iZWhhdmlvckIrCilfbWF4",
+            "X2ltcHJlc3Npb25zX3Blcl9saW5lX2l0ZW1fcGVyX3N0cmVhbUIoCiZfbWF4",
+            "X2ltcHJlc3Npb25zX3Blcl9saW5lX2l0ZW1fcGVyX3BvZEIKCghfcHJlcm9s",
+            "bEILCglfcG9zdHJvbGxCDAoKX3RhcmdldGluZyKqBgoKQWRSdWxlU2xvdBJk",
+            "Cg1zbG90X2JlaGF2aW9yGAEgASgOMkIuZ29vZ2xlLmFkcy5hZG1hbmFnZXIu",
+            "djEuQWRSdWxlU2xvdEJlaGF2aW9yRW51bS5BZFJ1bGVTbG90QmVoYXZpb3JC",
+            "BOJBAQFIAIgBARJDChVtYXhfdmlkZW9fYWRfZHVyYXRpb24YBCABKAsyGS5n",
+            "b29nbGUucHJvdG9idWYuRHVyYXRpb25CBOJBAQFIAYgBARKLAQocdmlkZW9f",
+            "bWlkcm9sbF9mcmVxdWVuY3lfdHlwZRgFIAEoDjJaLmdvb2dsZS5hZHMuYWRt",
+            "YW5hZ2VyLnYxLkFkUnVsZVNsb3RNaWRyb2xsRnJlcXVlbmN5VHlwZUVudW0u",
+            "QWRSdWxlU2xvdE1pZHJvbGxGcmVxdWVuY3lUeXBlQgTiQQEBSAKIAQESKgoX",
+            "dmlkZW9fbWlkcm9sbF9mcmVxdWVuY3kYBiABKAlCBOJBAQFIA4gBARJZCgZi",
+            "dW1wZXIYByABKA4yPi5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5BZFJ1bGVT",
+            "bG90QnVtcGVyRW51bS5BZFJ1bGVTbG90QnVtcGVyQgTiQQEBSASIAQESQQoT",
+            "bWF4X2J1bXBlcl9kdXJhdGlvbhgIIAEoCzIZLmdvb2dsZS5wcm90b2J1Zi5E",
+            "dXJhdGlvbkIE4kEBAUgFiAEBEj4KEG1heF9wb2RfZHVyYXRpb24YCSABKAsy",
+            "GS5nb29nbGUucHJvdG9idWYuRHVyYXRpb25CBOJBAQFIBogBARIjChBwb2Rf",
+            "bWF4X2FkX2NvdW50GAogASgFQgTiQQEBSAeIAQFCEAoOX3Nsb3RfYmVoYXZp",
+            "b3JCGAoWX21heF92aWRlb19hZF9kdXJhdGlvbkIfCh1fdmlkZW9fbWlkcm9s",
+            "bF9mcmVxdWVuY3lfdHlwZUIaChhfdmlkZW9fbWlkcm9sbF9mcmVxdWVuY3lC",
+            "CQoHX2J1bXBlckIWChRfbWF4X2J1bXBlcl9kdXJhdGlvbkITChFfbWF4X3Bv",
+            "ZF9kdXJhdGlvbkITChFfcG9kX21heF9hZF9jb3VudELHAQobY29tLmdvb2ds",
+            "ZS5hZHMuYWRtYW5hZ2VyLnYxQhNBZFJ1bGVNZXNzYWdlc1Byb3RvUAFaQGdv",
+            "b2dsZS5nb2xhbmcub3JnL2dlbnByb3RvL2dvb2dsZWFwaXMvYWRzL2FkbWFu",
+            "YWdlci92MTthZG1hbmFnZXKqAhdHb29nbGUuQWRzLkFkTWFuYWdlci5WMcoC",
+            "F0dvb2dsZVxBZHNcQWRNYW5hZ2VyXFYx6gIaR29vZ2xlOjpBZHM6OkFkTWFu",
+            "YWdlcjo6VjFiBnByb3RvMw=="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Ads.AdManager.V1.AdRuleEnumsReflection.Descriptor, global::Google.Ads.AdManager.V1.AdRuleSlotBehaviorEnumReflection.Descriptor, global::Google.Ads.AdManager.V1.AdRuleSlotBumperEnumReflection.Descriptor, global::Google.Ads.AdManager.V1.AdRuleSlotMidrollFrequencyTypeEnumReflection.Descriptor, global::Google.Ads.AdManager.V1.TargetingReflection.Descriptor, global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.DurationReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.TimestampReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
@@ -263,9 +264,9 @@ namespace Google.Ads.AdManager.V1 {
     /// <summary>
     /// Optional. This end time of the AdRule. This attribute is required
     /// unless
-    /// [end_time_unlimited][google.ads.admanager.v1.AdRule.end_time_unlimited] is
+    /// [endTimeUnlimited][google.ads.admanager.v1.AdRule.end_time_unlimited] is
     /// set to true. If specified, it must be after the
-    /// [start_time][google.ads.admanager.v1.AdRule.start_time].
+    /// [startTime][google.ads.admanager.v1.AdRule.start_time].
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -314,7 +315,8 @@ namespace Google.Ads.AdManager.V1 {
     private global::Google.Ads.AdManager.V1.AdRuleStatusEnum.Types.AdRuleStatus status_;
     /// <summary>
     /// Output only. The AdRuleStatus of the AdRule. This attribute is read-only
-    /// and defaults to [AdRuleStatus.INACTIVE][].
+    /// and defaults to
+    /// [AdRuleStatusEnum.AdRuleStatus.INACTIVE][google.ads.admanager.v1.AdRuleStatusEnum.AdRuleStatus.INACTIVE].
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -345,7 +347,8 @@ namespace Google.Ads.AdManager.V1 {
     private global::Google.Ads.AdManager.V1.AdRuleFrequencyCapBehaviorEnum.Types.AdRuleFrequencyCapBehavior frequencyCapBehavior_;
     /// <summary>
     /// Optional. The FrequencyCapBehavior of the AdRule. This attribute is
-    /// optional and defaults to [FrequencyCapBehavior.DEFER][].
+    /// optional and defaults to
+    /// [AdRuleFrequencyCapBehaviorEnum.AdRuleFrequencyCapBehavior.DEFER][google.ads.admanager.v1.AdRuleFrequencyCapBehaviorEnum.AdRuleFrequencyCapBehavior.DEFER].
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -1045,7 +1048,8 @@ namespace Google.Ads.AdManager.V1 {
     private global::Google.Ads.AdManager.V1.AdRuleSlotBehaviorEnum.Types.AdRuleSlotBehavior slotBehavior_;
     /// <summary>
     /// Optional. The AdRuleSlotBehavior for video ads for this slot. This
-    /// attribute is optional and defaults to [AdRuleSlotBehavior.DEFER][].
+    /// attribute is optional and defaults to
+    /// [AdRuleSlotBehaviorEnum.AdRuleSlotBehavior.DEFER][google.ads.admanager.v1.AdRuleSlotBehaviorEnum.AdRuleSlotBehavior.DEFER].
     /// Indicates whether video ads are allowed for this slot, or if the decision
     /// is deferred to alower-priority ad rule.
     /// </summary>
@@ -1095,7 +1099,8 @@ namespace Google.Ads.AdManager.V1 {
     /// <summary>
     /// Optional. The frequency type for video ads in this ad rule slot. This
     /// attribute is required for mid-rolls, but if this is not a mid-roll, the
-    /// value is set to [AdRuleSlotMidrollFrequencyType.NONE][].
+    /// value is set to
+    /// [AdRuleSlotMidrollFrequencyTypeEnum.AdRuleSlotMidrollFrequencyType.NONE][google.ads.admanager.v1.AdRuleSlotMidrollFrequencyTypeEnum.AdRuleSlotMidrollFrequencyType.NONE].
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -1127,12 +1132,12 @@ namespace Google.Ads.AdManager.V1 {
     /// <summary>
     /// Optional. The mid-roll frequency of this ad rule slot for video ads. This
     /// attribute is required for mid-rolls, but if MidrollFrequencyType is set to
-    /// [AdRuleSlotMidrollFrequencyType.NONE][], this value should be ignored. For
-    /// example, if this slot has a frequency type of
-    /// [AdRuleSlotMidrollFrequencyType.EVERY_N_SECONDS][] and
-    /// # videoMidrollFrequency = "60", this would mean "play a mid-roll every 60
-    ///
-    /// seconds."
+    /// [AdRuleSlotMidrollFrequencyTypeEnum.AdRuleSlotMidrollFrequencyType.NONE][google.ads.admanager.v1.AdRuleSlotMidrollFrequencyTypeEnum.AdRuleSlotMidrollFrequencyType.NONE],
+    /// this value should be ignored. For example, if this slot has a frequency
+    /// type of
+    /// [AdRuleSlotMidrollFrequencyTypeEnum.AdRuleSlotMidrollFrequencyType.EVERY_N_SECONDS][google.ads.admanager.v1.AdRuleSlotMidrollFrequencyTypeEnum.AdRuleSlotMidrollFrequencyType.EVERY_N_SECONDS]
+    /// and #videoMidrollFrequency = "60", this would mean "play a mid-roll every
+    /// 60 seconds."
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -1162,7 +1167,8 @@ namespace Google.Ads.AdManager.V1 {
     private global::Google.Ads.AdManager.V1.AdRuleSlotBumperEnum.Types.AdRuleSlotBumper bumper_;
     /// <summary>
     /// Optional. The AdRuleSlotBumper for this slot. This attribute is optional
-    /// and defaults to [AdRuleSlotBumper.NONE][].
+    /// and defaults to
+    /// [AdRuleSlotBumperEnum.AdRuleSlotBumper.NONE][google.ads.admanager.v1.AdRuleSlotBumperEnum.AdRuleSlotBumper.NONE].
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]

@@ -1,14 +1,14 @@
 {
-    "imageTag": "v2026-09-18",
+    "imageTag": "v2026-11-17",
     "libraries": [
         {
             "id": "Google.Ads.AdManager.V1",
-            "currentVersion": "1.0.0-beta12",
+            "currentVersion": "1.0.0-beta15",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-09-17T18:33:06.050226832Z",
-            "lastGeneratedCommit": "859b02b6d321713606f908497ee4c9ecb3185a8e",
-            "lastReleasedCommit": "859b02b6d321713606f908497ee4c9ecb3185a8e",
+            "releaseTimestamp": "2026-11-17T19:44:17.701939906Z",
+            "lastGeneratedCommit": "5adfa535e19786ded0e87ab1c4cf2bece46741bc",
+            "lastReleasedCommit": "5adfa535e19786ded0e87ab1c4cf2bece46741bc",
             "apiPaths": [
                 "google/ads/admanager/v1"
             ],
@@ -153,32 +153,17 @@
         },
         {
             "id": "Google.Apps.Script.Type",
-            "currentVersion": "2.4.0",
+            "currentVersion": "2.5.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2025-11-03T18:31:53.080303086Z",
-            "lastGeneratedCommit": "9415ba048aa587b1b2df2b96fc00aa009c831597",
-            "lastReleasedCommit": "9415ba048aa587b1b2df2b96fc00aa009c831597",
+            "releaseTimestamp": "2026-12-03T03:06:20.983647736Z",
+            "lastGeneratedCommit": "c32bc6b4be2cb07ef3e06c57f2b44e2451a9b7c7",
+            "lastReleasedCommit": "c32bc6b4be2cb07ef3e06c57f2b44e2451a9b7c7",
             "apiPaths": [
                 "google/apps/script/type"
             ],
             "sourcePaths": [
                 "apis/Google.Apps.Script.Type/Google.Apps.Script.Type"
-            ]
-        },
-        {
-            "id": "Google.Area120.Tables.V1Alpha1",
-            "currentVersion": "2.0.0-alpha19",
-            "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2025-11-03T18:32:18.335419856Z",
-            "lastGeneratedCommit": "61f2993fa1c33ec2b46d0db3d10f4eed677f1632",
-            "lastReleasedCommit": "61f2993fa1c33ec2b46d0db3d10f4eed677f1632",
-            "apiPaths": [
-                "google/area120/tables/v1alpha1"
-            ],
-            "sourcePaths": [
-                "apis/Google.Area120.Tables.V1Alpha1/Google.Area120.Tables.V1Alpha1"
             ]
         },
         {
@@ -213,12 +198,12 @@
         },
         {
             "id": "Google.Cloud.AlloyDb.V1",
-            "currentVersion": "1.15.0",
+            "currentVersion": "1.16.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-06-15T14:12:01.860779090Z",
-            "lastGeneratedCommit": "08f4bdd37d79f29c7b6a7082c1c73ef78de4b898",
-            "lastReleasedCommit": "08f4bdd37d79f29c7b6a7082c1c73ef78de4b898",
+            "releaseTimestamp": "2026-10-12T19:06:35.115983737Z",
+            "lastGeneratedCommit": "bb5b791bc013ef90cea669954f172f6da2590c57",
+            "lastReleasedCommit": "bb5b791bc013ef90cea669954f172f6da2590c57",
             "apiPaths": [
                 "google/cloud/alloydb/v1"
             ],
@@ -228,12 +213,12 @@
         },
         {
             "id": "Google.Cloud.AlloyDb.V1Alpha",
-            "currentVersion": "1.0.0-alpha18",
+            "currentVersion": "1.0.0-alpha19",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-09-11T18:26:52.779315455Z",
-            "lastGeneratedCommit": "2da94cf0b29c2d16707915d07f47714fc46d1423",
-            "lastReleasedCommit": "2da94cf0b29c2d16707915d07f47714fc46d1423",
+            "releaseTimestamp": "2026-10-08T23:42:26.028448958Z",
+            "lastGeneratedCommit": "4a7d936503d5a4725780a63f45ee0167bfddb23c",
+            "lastReleasedCommit": "4a7d936503d5a4725780a63f45ee0167bfddb23c",
             "apiPaths": [
                 "google/cloud/alloydb/v1alpha"
             ],
@@ -243,12 +228,12 @@
         },
         {
             "id": "Google.Cloud.AlloyDb.V1Beta",
-            "currentVersion": "1.0.0-beta18",
+            "currentVersion": "1.0.0-beta19",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-09-11T18:29:00.286216900Z",
-            "lastGeneratedCommit": "da1f35d9096888cca86cb2c59fab46c9ea08b39e",
-            "lastReleasedCommit": "da1f35d9096888cca86cb2c59fab46c9ea08b39e",
+            "releaseTimestamp": "2026-10-08T23:44:11.654256929Z",
+            "lastGeneratedCommit": "180d93c4b1dbeec2e615c003dd3c19ef992e5e85",
+            "lastReleasedCommit": "180d93c4b1dbeec2e615c003dd3c19ef992e5e85",
             "apiPaths": [
                 "google/cloud/alloydb/v1beta"
             ],
@@ -273,12 +258,12 @@
         },
         {
             "id": "Google.Cloud.AIPlatform.V1Beta1",
-            "currentVersion": "1.0.0-beta85",
+            "currentVersion": "1.0.0-beta88",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-08-24T19:13:13.387150833Z",
-            "lastGeneratedCommit": "b2389f434f3fe2dac20405c37402eab8b9eb6d58",
-            "lastReleasedCommit": "b2389f434f3fe2dac20405c37402eab8b9eb6d58",
+            "releaseTimestamp": "2026-11-02T19:07:55.805622497Z",
+            "lastGeneratedCommit": "9c0bfc06db6841da058b88c7054153ac22fc2465",
+            "lastReleasedCommit": "4a5e0c5f4116f213ba5495c72c72fb2f1e6ad984",
             "apiPaths": [
                 "google/cloud/aiplatform/v1beta1"
             ],
@@ -288,12 +273,12 @@
         },
         {
             "id": "Google.Cloud.AIPlatform.V1",
-            "currentVersion": "3.77.0",
+            "currentVersion": "3.80.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-08-31T19:06:54.986281224Z",
-            "lastGeneratedCommit": "ff81d8ae1204205e1e09c59b4f3767155f883d24",
-            "lastReleasedCommit": "ff81d8ae1204205e1e09c59b4f3767155f883d24",
+            "releaseTimestamp": "2026-12-07T19:12:15.803481237Z",
+            "lastGeneratedCommit": "0e66c1130c431fd5a28e8d2e7f2dee012b1e76b6",
+            "lastReleasedCommit": "0e66c1130c431fd5a28e8d2e7f2dee012b1e76b6",
             "apiPaths": [
                 "google/cloud/aiplatform/v1"
             ],
@@ -303,12 +288,12 @@
         },
         {
             "id": "Google.Cloud.ApiHub.V1",
-            "currentVersion": "1.2.0",
+            "currentVersion": "1.3.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2025-11-03T18:45:24.766538249Z",
-            "lastGeneratedCommit": "4d3b3a5470a3514b71cedd0119d14d3b7d17db7e",
-            "lastReleasedCommit": "4d3b3a5470a3514b71cedd0119d14d3b7d17db7e",
+            "releaseTimestamp": "2026-12-03T03:09:19.003939202Z",
+            "lastGeneratedCommit": "0b7370eb7343b2d55212f420624b832955c09594",
+            "lastReleasedCommit": "0b7370eb7343b2d55212f420624b832955c09594",
             "apiPaths": [
                 "google/cloud/apihub/v1"
             ],
@@ -378,12 +363,12 @@
         },
         {
             "id": "Google.Cloud.AppHub.V1",
-            "currentVersion": "1.2.0",
+            "currentVersion": "1.4.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2025-11-03T18:52:13.069926695Z",
-            "lastGeneratedCommit": "d90d23fa13599f525245fe446086f83cf8863ca4",
-            "lastReleasedCommit": "3021374c68bbc640c1f75bfffcadbd5c279811ee",
+            "releaseTimestamp": "2026-11-17T19:45:42.415082170Z",
+            "lastGeneratedCommit": "7b073a020e7f2d5e71a1e1da7b6d91584bc840a9",
+            "lastReleasedCommit": "7b073a020e7f2d5e71a1e1da7b6d91584bc840a9",
             "apiPaths": [
                 "google/cloud/apphub/v1"
             ],
@@ -483,12 +468,12 @@
         },
         {
             "id": "Google.Cloud.BackupDR.V1",
-            "currentVersion": "2.9.0",
+            "currentVersion": "2.11.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-03-30T14:06:48.450487447Z",
-            "lastGeneratedCommit": "3e4ab771a856b7fd2a837321f5ba484487e831f9",
-            "lastReleasedCommit": "f08361198f035b92694eb265b1ba9e66ef1dd0dc",
+            "releaseTimestamp": "2026-11-09T19:13:11.754267516Z",
+            "lastGeneratedCommit": "b67fb7a71212f4a4b6073636e7bd2027dadb92e1",
+            "lastReleasedCommit": "b67fb7a71212f4a4b6073636e7bd2027dadb92e1",
             "apiPaths": [
                 "google/cloud/backupdr/v1"
             ],
@@ -513,12 +498,12 @@
         },
         {
             "id": "Google.Cloud.Batch.V1",
-            "currentVersion": "2.16.0",
+            "currentVersion": "2.18.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-08-31T19:09:45.293369363Z",
-            "lastGeneratedCommit": "8468dce73cf4a39a12c5576a5801e9f4d708a8c3",
-            "lastReleasedCommit": "8468dce73cf4a39a12c5576a5801e9f4d708a8c3",
+            "releaseTimestamp": "2026-12-07T19:14:04.281626246Z",
+            "lastGeneratedCommit": "7c52d7541980387692191a550850bc2fd9654b90",
+            "lastReleasedCommit": "7c52d7541980387692191a550850bc2fd9654b90",
             "apiPaths": [
                 "google/cloud/batch/v1"
             ],
@@ -528,77 +513,17 @@
         },
         {
             "id": "Google.Cloud.Batch.V1Alpha",
-            "currentVersion": "1.0.0-alpha35",
+            "currentVersion": "1.0.0-alpha36",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-07-14T18:54:10.912836761Z",
-            "lastGeneratedCommit": "c56ab401102f3bf8a97c35774b9866cea53962a0",
-            "lastReleasedCommit": "70b366e4a2bf0bb6cc484aab44912cfbad4f916f",
+            "releaseTimestamp": "2026-11-09T19:14:54.478347258Z",
+            "lastGeneratedCommit": "0d0982bd9844aacc37a4e87c1cd43bbdb601884d",
+            "lastReleasedCommit": "0d0982bd9844aacc37a4e87c1cd43bbdb601884d",
             "apiPaths": [
                 "google/cloud/batch/v1alpha"
             ],
             "sourcePaths": [
                 "apis/Google.Cloud.Batch.V1Alpha/Google.Cloud.Batch.V1Alpha"
-            ]
-        },
-        {
-            "id": "Google.Cloud.BeyondCorp.AppConnections.V1",
-            "currentVersion": "1.5.0",
-            "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2025-11-03T19:03:41.862029290Z",
-            "lastGeneratedCommit": "3021374c68bbc640c1f75bfffcadbd5c279811ee",
-            "lastReleasedCommit": "3021374c68bbc640c1f75bfffcadbd5c279811ee",
-            "apiPaths": [
-                "google/cloud/beyondcorp/appconnections/v1"
-            ],
-            "sourcePaths": [
-                "apis/Google.Cloud.BeyondCorp.AppConnections.V1/Google.Cloud.BeyondCorp.AppConnections.V1"
-            ]
-        },
-        {
-            "id": "Google.Cloud.BeyondCorp.AppConnectors.V1",
-            "currentVersion": "1.4.0",
-            "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2025-11-03T19:04:17.106393046Z",
-            "lastGeneratedCommit": "3021374c68bbc640c1f75bfffcadbd5c279811ee",
-            "lastReleasedCommit": "3021374c68bbc640c1f75bfffcadbd5c279811ee",
-            "apiPaths": [
-                "google/cloud/beyondcorp/appconnectors/v1"
-            ],
-            "sourcePaths": [
-                "apis/Google.Cloud.BeyondCorp.AppConnectors.V1/Google.Cloud.BeyondCorp.AppConnectors.V1"
-            ]
-        },
-        {
-            "id": "Google.Cloud.BeyondCorp.AppGateways.V1",
-            "currentVersion": "1.4.0",
-            "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2025-11-03T19:05:58.762838663Z",
-            "lastGeneratedCommit": "3021374c68bbc640c1f75bfffcadbd5c279811ee",
-            "lastReleasedCommit": "3021374c68bbc640c1f75bfffcadbd5c279811ee",
-            "apiPaths": [
-                "google/cloud/beyondcorp/appgateways/v1"
-            ],
-            "sourcePaths": [
-                "apis/Google.Cloud.BeyondCorp.AppGateways.V1/Google.Cloud.BeyondCorp.AppGateways.V1"
-            ]
-        },
-        {
-            "id": "Google.Cloud.BeyondCorp.ClientGateways.V1",
-            "currentVersion": "1.4.0",
-            "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2025-11-03T19:07:03.730766874Z",
-            "lastGeneratedCommit": "3021374c68bbc640c1f75bfffcadbd5c279811ee",
-            "lastReleasedCommit": "3021374c68bbc640c1f75bfffcadbd5c279811ee",
-            "apiPaths": [
-                "google/cloud/beyondcorp/clientgateways/v1"
-            ],
-            "sourcePaths": [
-                "apis/Google.Cloud.BeyondCorp.ClientGateways.V1/Google.Cloud.BeyondCorp.ClientGateways.V1"
             ]
         },
         {
@@ -752,7 +677,7 @@
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseTimestamp": "2026-08-17T19:17:51.965735900Z",
-            "lastGeneratedCommit": "707695738fc80e7d3ed8fb08253158ad052527ae",
+            "lastGeneratedCommit": "28769825ec5fa31815f172b0de490a84e74cb97a",
             "lastReleasedCommit": "707695738fc80e7d3ed8fb08253158ad052527ae",
             "apiPaths": [
                 "google/cloud/bigquery/storage/v1"
@@ -763,12 +688,12 @@
         },
         {
             "id": "Google.Cloud.Bigtable.Admin.V2",
-            "currentVersion": "3.36.0",
+            "currentVersion": "4.1.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-09-28T20:03:18.733443896Z",
-            "lastGeneratedCommit": "0f932b887c0fd71b65f6012f62f4d0b5635abba9",
-            "lastReleasedCommit": "0f932b887c0fd71b65f6012f62f4d0b5635abba9",
+            "releaseTimestamp": "2026-12-07T19:18:15.837434557Z",
+            "lastGeneratedCommit": "65ecaeeac5d2431ba9e7996cb39ee80b7a0848b8",
+            "lastReleasedCommit": "65ecaeeac5d2431ba9e7996cb39ee80b7a0848b8",
             "apiPaths": [
                 "google/bigtable/admin/v2"
             ],
@@ -788,12 +713,12 @@
         },
         {
             "id": "Google.Cloud.Bigtable.V2",
-            "currentVersion": "3.32.0",
+            "currentVersion": "3.33.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-09-28T20:04:25.571418754Z",
-            "lastGeneratedCommit": "665784f816da130b27edb566694b2441d0cfddf2",
-            "lastReleasedCommit": "665784f816da130b27edb566694b2441d0cfddf2",
+            "releaseTimestamp": "2026-10-05T19:11:02.335064950Z",
+            "lastGeneratedCommit": "b29d17037e889281b718bfffdeea534aed00d36f",
+            "lastReleasedCommit": "b29d17037e889281b718bfffdeea534aed00d36f",
             "apiPaths": [
                 "google/bigtable/v2"
             ],
@@ -878,12 +803,12 @@
         },
         {
             "id": "Google.Cloud.CertificateManager.V1",
-            "currentVersion": "2.9.0",
+            "currentVersion": "2.10.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2025-11-05T08:55:18.053919038Z",
-            "lastGeneratedCommit": "3021374c68bbc640c1f75bfffcadbd5c279811ee",
-            "lastReleasedCommit": "3021374c68bbc640c1f75bfffcadbd5c279811ee",
+            "releaseTimestamp": "2026-10-19T19:06:24.770086919Z",
+            "lastGeneratedCommit": "bd95290f101ce9e036658b6911a86ad9954e7ffc",
+            "lastReleasedCommit": "bd95290f101ce9e036658b6911a86ad9954e7ffc",
             "apiPaths": [
                 "google/cloud/certificatemanager/v1"
             ],
@@ -908,12 +833,12 @@
         },
         {
             "id": "Google.Cloud.CloudBuild.V1",
-            "currentVersion": "2.20.0",
+            "currentVersion": "2.24.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-08-17T19:24:32.925146942Z",
-            "lastGeneratedCommit": "f76fc6dcdd744681c9d3e2fc30b0fc813118c295",
-            "lastReleasedCommit": "f76fc6dcdd744681c9d3e2fc30b0fc813118c295",
+            "releaseTimestamp": "2026-12-07T19:20:21.827560454Z",
+            "lastGeneratedCommit": "8f60d7781bea4ed71eac768811dc11e19f9bc6dd",
+            "lastReleasedCommit": "8f60d7781bea4ed71eac768811dc11e19f9bc6dd",
             "apiPaths": [
                 "google/devtools/cloudbuild/v1"
             ],
@@ -1017,7 +942,7 @@
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseTimestamp": "2025-11-05T09:03:50.893497976Z",
-            "lastGeneratedCommit": "888ae95dd6125f754650d55410b8c117b618a268",
+            "lastGeneratedCommit": "c0a32199e3d7505f7d21e4eb2925ad7a62a45852",
             "lastReleasedCommit": "888ae95dd6125f754650d55410b8c117b618a268",
             "apiPaths": [
                 "google/cloud/commerce/consumer/procurement/v1"
@@ -1043,12 +968,12 @@
         },
         {
             "id": "Google.Cloud.Compute.V1",
-            "currentVersion": "3.32.0",
-            "generationAutomationLevel": "AUTOMATION_LEVEL_BLOCKED",
+            "currentVersion": "4.3.0",
+            "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-09-11T18:33:15.653177226Z",
-            "lastGeneratedCommit": "31daafc7af507fab68f0317a5b15a382ba2c3fda",
-            "lastReleasedCommit": "31daafc7af507fab68f0317a5b15a382ba2c3fda",
+            "releaseTimestamp": "2026-11-17T19:48:00.432602287Z",
+            "lastGeneratedCommit": "56eddd2a45213efec86ad4a36246923b0b7a1a58",
+            "lastReleasedCommit": "855217a6b3054992d6d0cb58370312bda024af04",
             "apiPaths": [
                 "google/cloud/compute/v1"
             ],
@@ -1118,12 +1043,12 @@
         },
         {
             "id": "Google.Cloud.ContactCenterInsights.V1",
-            "currentVersion": "2.20.0",
+            "currentVersion": "2.21.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2025-11-05T09:13:19.665615023Z",
-            "lastGeneratedCommit": "888ae95dd6125f754650d55410b8c117b618a268",
-            "lastReleasedCommit": "888ae95dd6125f754650d55410b8c117b618a268",
+            "releaseTimestamp": "2026-10-15T21:12:09.253870195Z",
+            "lastGeneratedCommit": "29173528455f670aaf289bc2eaef57ef34b481ed",
+            "lastReleasedCommit": "29173528455f670aaf289bc2eaef57ef34b481ed",
             "apiPaths": [
                 "google/cloud/contactcenterinsights/v1"
             ],
@@ -1148,12 +1073,12 @@
         },
         {
             "id": "Google.Cloud.DataCatalog.Lineage.V1",
-            "currentVersion": "1.6.0",
+            "currentVersion": "1.7.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-05-11T16:32:25.386738945Z",
-            "lastGeneratedCommit": "efc9e8f560a5f1b9b08b62823bfa7955c656cb74",
-            "lastReleasedCommit": "6810d0e5d1a01de57a8a56a13204adbe90f91026",
+            "releaseTimestamp": "2026-12-03T03:16:25.885928573Z",
+            "lastGeneratedCommit": "1b846c0dcb736c29865031195cf9538133c80ee5",
+            "lastReleasedCommit": "1b846c0dcb736c29865031195cf9538133c80ee5",
             "apiPaths": [
                 "google/cloud/datacatalog/lineage/v1"
             ],
@@ -1208,12 +1133,12 @@
         },
         {
             "id": "Google.Cloud.Dataform.V1Beta1",
-            "currentVersion": "1.0.0-beta15",
+            "currentVersion": "1.0.0-beta18",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-09-28T20:07:24.091018257Z",
-            "lastGeneratedCommit": "8c92fe144fb1facb45e0d937070b0c861f2c15bc",
-            "lastReleasedCommit": "8c92fe144fb1facb45e0d937070b0c861f2c15bc",
+            "releaseTimestamp": "2026-12-03T03:18:45.237804060Z",
+            "lastGeneratedCommit": "c6b8e344a369245d44272f3c2e9506ce3940449d",
+            "lastReleasedCommit": "c6b8e344a369245d44272f3c2e9506ce3940449d",
             "apiPaths": [
                 "google/cloud/dataform/v1beta1"
             ],
@@ -1223,12 +1148,12 @@
         },
         {
             "id": "Google.Cloud.Dataplex.V1",
-            "currentVersion": "3.15.0",
+            "currentVersion": "3.16.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-05-29T23:54:48.411936982Z",
-            "lastGeneratedCommit": "1742af79e7621f80e7843109769b23e30ebfb501",
-            "lastReleasedCommit": "1742af79e7621f80e7843109769b23e30ebfb501",
+            "releaseTimestamp": "2026-11-09T19:19:08.944580269Z",
+            "lastGeneratedCommit": "4a64ca0afcc2b7765b6ed90e27905b86a53f2e8f",
+            "lastReleasedCommit": "4a64ca0afcc2b7765b6ed90e27905b86a53f2e8f",
             "apiPaths": [
                 "google/cloud/dataplex/v1"
             ],
@@ -1238,12 +1163,12 @@
         },
         {
             "id": "Google.Cloud.Dataproc.V1",
-            "currentVersion": "5.28.0",
+            "currentVersion": "5.31.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-07-06T19:05:34.131346327Z",
-            "lastGeneratedCommit": "282495b746d2bac264127e859850d9ffff0f0824",
-            "lastReleasedCommit": "282495b746d2bac264127e859850d9ffff0f0824",
+            "releaseTimestamp": "2026-12-07T19:23:19.753242244Z",
+            "lastGeneratedCommit": "e25193c64e10c926977329187caca0d61ec4ee39",
+            "lastReleasedCommit": "e25193c64e10c926977329187caca0d61ec4ee39",
             "apiPaths": [
                 "google/cloud/dataproc/v1"
             ],
@@ -1268,10 +1193,10 @@
         },
         {
             "id": "Google.Cloud.Datastore.V1",
-            "currentVersion": "5.2.0",
+            "currentVersion": "5.4.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-06-29T21:26:58.419292670Z",
+            "releaseTimestamp": "2026-11-02T19:19:08.200298784Z",
             "lastGeneratedCommit": "fdd6a6e4ef12853400539139d014d96e34253166",
             "lastReleasedCommit": "fdd6a6e4ef12853400539139d014d96e34253166",
             "apiPaths": [
@@ -1283,12 +1208,12 @@
         },
         {
             "id": "Google.Cloud.Datastream.V1",
-            "currentVersion": "2.12.0",
+            "currentVersion": "2.13.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2025-11-05T16:39:53.389193833Z",
-            "lastGeneratedCommit": "888ae95dd6125f754650d55410b8c117b618a268",
-            "lastReleasedCommit": "888ae95dd6125f754650d55410b8c117b618a268",
+            "releaseTimestamp": "2026-10-15T21:14:58.989236490Z",
+            "lastGeneratedCommit": "c09740bb4638f2223fc90d62726976e5d1521257",
+            "lastReleasedCommit": "c09740bb4638f2223fc90d62726976e5d1521257",
             "apiPaths": [
                 "google/cloud/datastream/v1"
             ],
@@ -1338,12 +1263,12 @@
         },
         {
             "id": "Google.Cloud.DeveloperConnect.V1",
-            "currentVersion": "1.0.0-beta04",
+            "currentVersion": "1.0.0-beta05",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-02-23T14:06:52.176725799Z",
-            "lastGeneratedCommit": "7ed997c15ea081c509db910b4ea06c9a79cf009e",
-            "lastReleasedCommit": "7ed997c15ea081c509db910b4ea06c9a79cf009e",
+            "releaseTimestamp": "2026-11-02T19:33:44.690017201Z",
+            "lastGeneratedCommit": "4fabd6e4b356307d319b55a86a3f200e9c52b594",
+            "lastReleasedCommit": "4fabd6e4b356307d319b55a86a3f200e9c52b594",
             "apiPaths": [
                 "google/cloud/developerconnect/v1"
             ],
@@ -1353,12 +1278,12 @@
         },
         {
             "id": "Google.Cloud.Dialogflow.Cx.V3",
-            "currentVersion": "3.1.0",
+            "currentVersion": "3.2.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-03-30T14:12:16.979267538Z",
-            "lastGeneratedCommit": "a105b43efee048ad40e743150d81c0a9654894bd",
-            "lastReleasedCommit": "59d5f2b46924714af627ac29ea6de78641a00835",
+            "releaseTimestamp": "2026-10-05T19:13:17.916066878Z",
+            "lastGeneratedCommit": "69be5285cf7a92749a0b91c2a758e0d839d71d61",
+            "lastReleasedCommit": "69be5285cf7a92749a0b91c2a758e0d839d71d61",
             "apiPaths": [
                 "google/cloud/dialogflow/cx/v3"
             ],
@@ -1368,12 +1293,12 @@
         },
         {
             "id": "Google.Cloud.Dialogflow.V2",
-            "currentVersion": "4.32.0",
+            "currentVersion": "4.34.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-09-28T20:09:19.147761168Z",
-            "lastGeneratedCommit": "cdf35e780ff0aee72dc4cd557faca254d46ee11f",
-            "lastReleasedCommit": "cdf35e780ff0aee72dc4cd557faca254d46ee11f",
+            "releaseTimestamp": "2026-10-21T18:49:01.552050587Z",
+            "lastGeneratedCommit": "ba591f1d7fdedc610639425448756cd8a64adc0f",
+            "lastReleasedCommit": "ba591f1d7fdedc610639425448756cd8a64adc0f",
             "apiPaths": [
                 "google/cloud/dialogflow/v2"
             ],
@@ -1383,12 +1308,12 @@
         },
         {
             "id": "Google.Cloud.Dialogflow.V2Beta1",
-            "currentVersion": "1.0.0-beta32",
+            "currentVersion": "1.0.0-beta33",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-07-14T18:56:41.014012004Z",
-            "lastGeneratedCommit": "8a77a6371e9bb382a59745d1f11f6b0ee879e796",
-            "lastReleasedCommit": "8a77a6371e9bb382a59745d1f11f6b0ee879e796",
+            "releaseTimestamp": "2026-10-05T19:17:57.181473450Z",
+            "lastGeneratedCommit": "0394833bee92e202125b97078d76b1950883f354",
+            "lastReleasedCommit": "0394833bee92e202125b97078d76b1950883f354",
             "apiPaths": [
                 "google/cloud/dialogflow/v2beta1"
             ],
@@ -1398,12 +1323,12 @@
         },
         {
             "id": "Google.Cloud.DiscoveryEngine.V1",
-            "currentVersion": "1.16.0",
+            "currentVersion": "1.19.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-09-14T19:08:06.024764725Z",
-            "lastGeneratedCommit": "d3e4b45d316b4fb8ad120d04882cd7b1065fc333",
-            "lastReleasedCommit": "d3e4b45d316b4fb8ad120d04882cd7b1065fc333",
+            "releaseTimestamp": "2026-11-17T19:54:03.444610636Z",
+            "lastGeneratedCommit": "0b8cd308f11dda6e1adb1a6df69e82e3227dc361",
+            "lastReleasedCommit": "0b8cd308f11dda6e1adb1a6df69e82e3227dc361",
             "apiPaths": [
                 "google/cloud/discoveryengine/v1"
             ],
@@ -1413,12 +1338,12 @@
         },
         {
             "id": "Google.Cloud.DiscoveryEngine.V1Beta",
-            "currentVersion": "1.0.0-beta25",
+            "currentVersion": "1.0.0-beta26",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-08-24T19:21:20.470508564Z",
-            "lastGeneratedCommit": "48278f6994db4fc8fe9a7afc4c856cfe38bca8a8",
-            "lastReleasedCommit": "48278f6994db4fc8fe9a7afc4c856cfe38bca8a8",
+            "releaseTimestamp": "2026-11-17T19:55:46.242777207Z",
+            "lastGeneratedCommit": "0b8cd308f11dda6e1adb1a6df69e82e3227dc361",
+            "lastReleasedCommit": "0b8cd308f11dda6e1adb1a6df69e82e3227dc361",
             "apiPaths": [
                 "google/cloud/discoveryengine/v1beta"
             ],
@@ -1458,12 +1383,12 @@
         },
         {
             "id": "Google.Cloud.DocumentAI.V1Beta3",
-            "currentVersion": "2.0.0-beta30",
+            "currentVersion": "2.0.0-beta31",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-03-16T14:16:14.640598282Z",
-            "lastGeneratedCommit": "bce678dfbe53750c5af209ea5cfbc246de68a666",
-            "lastReleasedCommit": "bce678dfbe53750c5af209ea5cfbc246de68a666",
+            "releaseTimestamp": "2026-11-02T19:36:33.246084850Z",
+            "lastGeneratedCommit": "9cb56f0d09e034ef1cf66818a976deee67216190",
+            "lastReleasedCommit": "9cb56f0d09e034ef1cf66818a976deee67216190",
             "apiPaths": [
                 "google/cloud/documentai/v1beta3"
             ],
@@ -1668,12 +1593,12 @@
         },
         {
             "id": "Google.Cloud.GSuiteAddOns.V1",
-            "currentVersion": "2.5.0",
+            "currentVersion": "2.6.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2025-11-05T17:06:09.896031902Z",
-            "lastGeneratedCommit": "36533b09a6b383f3c30d13c3c26092154ecf5388",
-            "lastReleasedCommit": "36533b09a6b383f3c30d13c3c26092154ecf5388",
+            "releaseTimestamp": "2026-12-03T03:21:33.317872616Z",
+            "lastGeneratedCommit": "4e991001965897fd1074393ed1658a1349f0230e",
+            "lastReleasedCommit": "4e991001965897fd1074393ed1658a1349f0230e",
             "apiPaths": [
                 "google/cloud/gsuiteaddons/v1"
             ],
@@ -1773,12 +1698,12 @@
         },
         {
             "id": "Google.Cloud.Iam.Admin.V1",
-            "currentVersion": "2.5.0",
+            "currentVersion": "2.6.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2025-11-05T21:35:42.089462334Z",
-            "lastGeneratedCommit": "c1c2f3e01e494b6fa004ff543cec2a8d84120717",
-            "lastReleasedCommit": "c1c2f3e01e494b6fa004ff543cec2a8d84120717",
+            "releaseTimestamp": "2026-11-02T19:38:56.823236752Z",
+            "lastGeneratedCommit": "3d42ca0ca56658a8ddae0571ebbe99faf044a440",
+            "lastReleasedCommit": "3d42ca0ca56658a8ddae0571ebbe99faf044a440",
             "apiPaths": [
                 "google/iam/admin/v1"
             ],
@@ -1878,12 +1803,12 @@
         },
         {
             "id": "Google.Cloud.Kms.V1",
-            "currentVersion": "3.27.0",
+            "currentVersion": "3.28.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-09-11T18:38:26.824359240Z",
-            "lastGeneratedCommit": "5130f5873bbe326111bbb2503fd700fe4bd9e234",
-            "lastReleasedCommit": "5130f5873bbe326111bbb2503fd700fe4bd9e234",
+            "releaseTimestamp": "2026-11-17T19:57:33.225010883Z",
+            "lastGeneratedCommit": "809cfa0ec66a384e8fd63bd32a50015767335148",
+            "lastReleasedCommit": "809cfa0ec66a384e8fd63bd32a50015767335148",
             "apiPaths": [
                 "google/cloud/kms/v1"
             ],
@@ -1953,10 +1878,10 @@
         },
         {
             "id": "Google.Cloud.Logging.Log4Net",
-            "currentVersion": "5.0.0",
+            "currentVersion": "5.1.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-05-18T14:15:18.845575896Z",
+            "releaseTimestamp": "2026-12-03T03:23:43.203541840Z",
             "sourcePaths": [
                 "apis/Google.Cloud.Logging.Log4Net/Google.Cloud.Logging.Log4Net"
             ]
@@ -1973,10 +1898,10 @@
         },
         {
             "id": "Google.Cloud.Logging.NLog",
-            "currentVersion": "6.1.0",
+            "currentVersion": "6.2.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-05-04T18:34:42.406587929Z",
+            "releaseTimestamp": "2026-12-03T03:26:12.158329343Z",
             "sourcePaths": [
                 "apis/Google.Cloud.Logging.NLog/Google.Cloud.Logging.NLog"
             ]
@@ -2088,12 +2013,12 @@
         },
         {
             "id": "Google.Cloud.Memorystore.V1",
-            "currentVersion": "1.0.0",
+            "currentVersion": "1.3.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-08-10T22:46:46.775701272Z",
-            "lastGeneratedCommit": "69d78666e1c3b7c3b4f9d229550754c148638f98",
-            "lastReleasedCommit": "69d78666e1c3b7c3b4f9d229550754c148638f98",
+            "releaseTimestamp": "2026-11-09T19:23:19.736497612Z",
+            "lastGeneratedCommit": "eef26aec30227ec265b3150fa79bab3df4e3a38b",
+            "lastReleasedCommit": "eef26aec30227ec265b3150fa79bab3df4e3a38b",
             "apiPaths": [
                 "google/cloud/memorystore/v1"
             ],
@@ -2103,12 +2028,12 @@
         },
         {
             "id": "Google.Cloud.Memorystore.V1Beta",
-            "currentVersion": "1.0.0-beta06",
+            "currentVersion": "1.0.0-beta09",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-07-20T19:18:46.291193989Z",
-            "lastGeneratedCommit": "669938a4e2d8d460b32e8cb81ab56725a0b400ed",
-            "lastReleasedCommit": "669938a4e2d8d460b32e8cb81ab56725a0b400ed",
+            "releaseTimestamp": "2026-11-09T19:23:45.655279936Z",
+            "lastGeneratedCommit": "dcd4ef2f4046da9658750166f99ed9d27e656cdd",
+            "lastReleasedCommit": "dcd4ef2f4046da9658750166f99ed9d27e656cdd",
             "apiPaths": [
                 "google/cloud/memorystore/v1beta"
             ],
@@ -2193,12 +2118,12 @@
         },
         {
             "id": "Google.Cloud.NetApp.V1",
-            "currentVersion": "1.16.0",
+            "currentVersion": "1.17.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-05-04T18:40:16.342787702Z",
-            "lastGeneratedCommit": "4ad1b6750926701f94ae8a88525395fd17b42cfe",
-            "lastReleasedCommit": "4ad1b6750926701f94ae8a88525395fd17b42cfe",
+            "releaseTimestamp": "2026-10-08T23:54:08.895861588Z",
+            "lastGeneratedCommit": "c61717323f306c7eb5da0f31c4a42f1c997f0cb2",
+            "lastReleasedCommit": "c61717323f306c7eb5da0f31c4a42f1c997f0cb2",
             "apiPaths": [
                 "google/cloud/netapp/v1"
             ],
@@ -2208,12 +2133,12 @@
         },
         {
             "id": "Google.Cloud.NetworkConnectivity.V1",
-            "currentVersion": "2.14.0",
+            "currentVersion": "2.15.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-01-26T14:10:54.053721846Z",
-            "lastGeneratedCommit": "2bc8a1bed3f793b50c71efb6ebd0b31086e0113d",
-            "lastReleasedCommit": "cb268fbea71671755aa2df8db5ced13084fabf6a",
+            "releaseTimestamp": "2026-12-03T03:29:07.466139576Z",
+            "lastGeneratedCommit": "65bcd738c83622c2a0bb7dc3b8efa8a62b1f957a",
+            "lastReleasedCommit": "65bcd738c83622c2a0bb7dc3b8efa8a62b1f957a",
             "apiPaths": [
                 "google/cloud/networkconnectivity/v1"
             ],
@@ -2238,12 +2163,12 @@
         },
         {
             "id": "Google.Cloud.NetworkManagement.V1",
-            "currentVersion": "2.21.0",
+            "currentVersion": "2.22.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-06-29T21:45:36.373315988Z",
-            "lastGeneratedCommit": "ea8c3969523e1dffd335ea5edfae985dc8597f4f",
-            "lastReleasedCommit": "ea8c3969523e1dffd335ea5edfae985dc8597f4f",
+            "releaseTimestamp": "2026-11-02T19:41:12.321115032Z",
+            "lastGeneratedCommit": "d2a411b0465372eb293942a4e276dcb5927cad11",
+            "lastReleasedCommit": "5f0c6fd8acedfe7379f4293d47861fa79d4819d6",
             "apiPaths": [
                 "google/cloud/networkmanagement/v1"
             ],
@@ -2343,12 +2268,12 @@
         },
         {
             "id": "Google.Cloud.OracleDatabase.V1",
-            "currentVersion": "1.8.0",
+            "currentVersion": "1.10.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-08-17T19:27:55.820583823Z",
-            "lastGeneratedCommit": "f4895f8d76c9268c67a60763249f180da52343fa",
-            "lastReleasedCommit": "f4895f8d76c9268c67a60763249f180da52343fa",
+            "releaseTimestamp": "2026-11-17T19:59:25.740123089Z",
+            "lastGeneratedCommit": "522718bbfa021898d68b0def02253df9cd6a86c1",
+            "lastReleasedCommit": "522718bbfa021898d68b0def02253df9cd6a86c1",
             "apiPaths": [
                 "google/cloud/oracledatabase/v1"
             ],
@@ -2437,7 +2362,7 @@
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseTimestamp": "2025-11-03T16:55:05.859075439Z",
-            "lastGeneratedCommit": "6e4f2a51f70f16e8102c59e93e930f0df0a0f768",
+            "lastGeneratedCommit": "28769825ec5fa31815f172b0de490a84e74cb97a",
             "lastReleasedCommit": "6e4f2a51f70f16e8102c59e93e930f0df0a0f768",
             "apiPaths": [
                 "google/cloud/oslogin/common"
@@ -2474,36 +2399,6 @@
             ],
             "sourcePaths": [
                 "apis/Google.Cloud.OsLogin.V1Beta/Google.Cloud.OsLogin.V1Beta"
-            ]
-        },
-        {
-            "id": "Google.Cloud.Parallelstore.V1",
-            "currentVersion": "1.3.0",
-            "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2025-12-03T09:03:52.135281082Z",
-            "lastGeneratedCommit": "d90d23fa13599f525245fe446086f83cf8863ca4",
-            "lastReleasedCommit": "02f73f5309229c62662217036d5ea533577b31b4",
-            "apiPaths": [
-                "google/cloud/parallelstore/v1"
-            ],
-            "sourcePaths": [
-                "apis/Google.Cloud.Parallelstore.V1/Google.Cloud.Parallelstore.V1"
-            ]
-        },
-        {
-            "id": "Google.Cloud.Parallelstore.V1Beta",
-            "currentVersion": "1.0.0-beta09",
-            "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2025-11-06T08:50:17.428320767Z",
-            "lastGeneratedCommit": "4d2bfee25b0740d5b996dcd079ff5a562f8848b1",
-            "lastReleasedCommit": "1de7d6fbed8f10ea52bd7c557f68e9410a265212",
-            "apiPaths": [
-                "google/cloud/parallelstore/v1beta"
-            ],
-            "sourcePaths": [
-                "apis/Google.Cloud.Parallelstore.V1Beta/Google.Cloud.Parallelstore.V1Beta"
             ]
         },
         {
@@ -2628,32 +2523,17 @@
         },
         {
             "id": "Google.Cloud.PubSub.V1",
-            "currentVersion": "3.38.0",
+            "currentVersion": "3.40.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-09-11T18:41:32.004423976Z",
-            "lastGeneratedCommit": "667c11bc3cbb1dac66c4375beba1999458100e39",
-            "lastReleasedCommit": "667c11bc3cbb1dac66c4375beba1999458100e39",
+            "releaseTimestamp": "2026-11-17T20:00:48.680732302Z",
+            "lastGeneratedCommit": "a7c1c00d3b80a0f8e6be3b1f36f1e57da057c372",
+            "lastReleasedCommit": "a7c1c00d3b80a0f8e6be3b1f36f1e57da057c372",
             "apiPaths": [
                 "google/pubsub/v1"
             ],
             "sourcePaths": [
                 "apis/Google.Cloud.PubSub.V1/Google.Cloud.PubSub.V1"
-            ]
-        },
-        {
-            "id": "Google.Cloud.RapidMigrationAssessment.V1",
-            "currentVersion": "1.3.0",
-            "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2025-11-06T09:24:13.695425456Z",
-            "lastGeneratedCommit": "d90d23fa13599f525245fe446086f83cf8863ca4",
-            "lastReleasedCommit": "0a0dffc19bed400afdeec0f67b1726b6b23173fb",
-            "apiPaths": [
-                "google/cloud/rapidmigrationassessment/v1"
-            ],
-            "sourcePaths": [
-                "apis/Google.Cloud.RapidMigrationAssessment.V1/Google.Cloud.RapidMigrationAssessment.V1"
             ]
         },
         {
@@ -2692,7 +2572,7 @@
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseTimestamp": "2025-11-06T09:26:52.029466295Z",
-            "lastGeneratedCommit": "0a0dffc19bed400afdeec0f67b1726b6b23173fb",
+            "lastGeneratedCommit": "28769825ec5fa31815f172b0de490a84e74cb97a",
             "lastReleasedCommit": "0a0dffc19bed400afdeec0f67b1726b6b23173fb",
             "apiPaths": [
                 "google/cloud/recommendationengine/v1beta1"
@@ -2718,12 +2598,12 @@
         },
         {
             "id": "Google.Cloud.Redis.Cluster.V1",
-            "currentVersion": "1.8.0",
+            "currentVersion": "1.11.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-07-20T19:21:06.913469432Z",
-            "lastGeneratedCommit": "9d6942ad413c2dabec4d211150d406cc46113b69",
-            "lastReleasedCommit": "9d6942ad413c2dabec4d211150d406cc46113b69",
+            "releaseTimestamp": "2026-10-27T17:45:12.394569777Z",
+            "lastGeneratedCommit": "0bd08a8b716fcee8d9aff021277f34f252fee5a9",
+            "lastReleasedCommit": "0bd08a8b716fcee8d9aff021277f34f252fee5a9",
             "apiPaths": [
                 "google/cloud/redis/cluster/v1"
             ],
@@ -2793,12 +2673,12 @@
         },
         {
             "id": "Google.Cloud.Run.V2",
-            "currentVersion": "2.19.0",
+            "currentVersion": "2.21.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-01-19T14:19:12.228945854Z",
-            "lastGeneratedCommit": "c063f49852ce7fc08c722c87f3a6f676209985a2",
-            "lastReleasedCommit": "a79ccb6aba44d1285d11840033956a0bced351a2",
+            "releaseTimestamp": "2026-11-17T20:15:23.819265531Z",
+            "lastGeneratedCommit": "bf54c1031efddde9cdfee0f89254315d0116a5f9",
+            "lastReleasedCommit": "bf54c1031efddde9cdfee0f89254315d0116a5f9",
             "apiPaths": [
                 "google/cloud/run/v2"
             ],
@@ -2823,12 +2703,12 @@
         },
         {
             "id": "Google.Cloud.SecretManager.V1",
-            "currentVersion": "2.8.0",
+            "currentVersion": "3.1.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-07-13T19:21:48.846920538Z",
-            "lastGeneratedCommit": "fc645e542596b58c68b1663bed726eeb7aab7bff",
-            "lastReleasedCommit": "fc645e542596b58c68b1663bed726eeb7aab7bff",
+            "releaseTimestamp": "2026-12-03T03:30:59.549021662Z",
+            "lastGeneratedCommit": "7de5950fcc1fb16a41656dd466c26df7498bd72b",
+            "lastReleasedCommit": "7de5950fcc1fb16a41656dd466c26df7498bd72b",
             "apiPaths": [
                 "google/cloud/secretmanager/v1"
             ],
@@ -2928,12 +2808,12 @@
         },
         {
             "id": "Google.Cloud.SecurityCenter.V1",
-            "currentVersion": "3.27.0",
+            "currentVersion": "3.28.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-07-14T18:59:25.522248700Z",
-            "lastGeneratedCommit": "3614450147d75067801a8da2ae59abb55b82cc30",
-            "lastReleasedCommit": "3614450147d75067801a8da2ae59abb55b82cc30",
+            "releaseTimestamp": "2026-10-09T00:10:12.842334308Z",
+            "lastGeneratedCommit": "6553725b30f5bdad83dbc42c8c7ee3cada14b82e",
+            "lastReleasedCommit": "6553725b30f5bdad83dbc42c8c7ee3cada14b82e",
             "apiPaths": [
                 "google/cloud/securitycenter/v1"
             ],
@@ -2958,12 +2838,12 @@
         },
         {
             "id": "Google.Cloud.SecurityCenter.V2",
-            "currentVersion": "1.5.0",
+            "currentVersion": "1.6.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-07-14T19:00:01.990550391Z",
-            "lastGeneratedCommit": "d41800ab483bc51a002d49f501dca2f19727c878",
-            "lastReleasedCommit": "d41800ab483bc51a002d49f501dca2f19727c878",
+            "releaseTimestamp": "2026-10-09T00:12:07.125628101Z",
+            "lastGeneratedCommit": "af24678ed3a1d6dcc8d96458347a192e83f9d57c",
+            "lastReleasedCommit": "af24678ed3a1d6dcc8d96458347a192e83f9d57c",
             "apiPaths": [
                 "google/cloud/securitycenter/v2"
             ],
@@ -3142,7 +3022,7 @@
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseTimestamp": "2026-08-24T20:04:22.010459506Z",
-            "lastGeneratedCommit": "4bbbca6b4e74d9c3e599c07ebafc405098ee3036",
+            "lastGeneratedCommit": "9fccd59571a6e436c9d36d3803b4006b02554561",
             "lastReleasedCommit": "4bbbca6b4e74d9c3e599c07ebafc405098ee3036",
             "apiPaths": [
                 "google/storage/control/v2"
@@ -3153,10 +3033,10 @@
         },
         {
             "id": "Google.Cloud.Storage.V1",
-            "currentVersion": "5.0.0",
+            "currentVersion": "5.1.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-09-21T19:09:34.496486184Z",
+            "releaseTimestamp": "2026-12-03T03:31:43.599628691Z",
             "lastGeneratedCommit": "7e795c44dae36500aeb8715536eedc3597c56e5e",
             "lastReleasedCommit": "7e795c44dae36500aeb8715536eedc3597c56e5e",
             "sourcePaths": [
@@ -3434,7 +3314,7 @@
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseTimestamp": "2025-11-06T17:02:23.809261122Z",
-            "lastGeneratedCommit": "0a0dffc19bed400afdeec0f67b1726b6b23173fb",
+            "lastGeneratedCommit": "ff625463db4983f3811d549fd4cd97e64180dc4e",
             "lastReleasedCommit": "0a0dffc19bed400afdeec0f67b1726b6b23173fb",
             "apiPaths": [
                 "google/cloud/video/transcoder/v1"
@@ -3754,7 +3634,7 @@
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseTimestamp": "2025-11-06T21:37:52.786711156Z",
-            "lastGeneratedCommit": "3fb120eb5c474ec18cddd88f8365e3c2c99289e5",
+            "lastGeneratedCommit": "28769825ec5fa31815f172b0de490a84e74cb97a",
             "lastReleasedCommit": "3fb120eb5c474ec18cddd88f8365e3c2c99289e5",
             "apiPaths": [
                 "google/maps/fleetengine/delivery/v1"
@@ -3769,7 +3649,7 @@
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseTimestamp": "2025-11-06T21:38:24.609323144Z",
-            "lastGeneratedCommit": "3fb120eb5c474ec18cddd88f8365e3c2c99289e5",
+            "lastGeneratedCommit": "28769825ec5fa31815f172b0de490a84e74cb97a",
             "lastReleasedCommit": "3fb120eb5c474ec18cddd88f8365e3c2c99289e5",
             "apiPaths": [
                 "google/maps/fleetengine/v1"
@@ -3810,12 +3690,12 @@
         },
         {
             "id": "Google.Maps.RouteOptimization.V1",
-            "currentVersion": "1.4.0",
+            "currentVersion": "1.5.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2025-11-06T21:41:25.618094424Z",
-            "lastGeneratedCommit": "d90d23fa13599f525245fe446086f83cf8863ca4",
-            "lastReleasedCommit": "4c5d582e991ca0b60299343b44ecabe80eae1a69",
+            "releaseTimestamp": "2026-11-09T19:28:52.209302704Z",
+            "lastGeneratedCommit": "57aa4dbce5d23b2115b2732b10dcb7ddc8e8698d",
+            "lastReleasedCommit": "57aa4dbce5d23b2115b2732b10dcb7ddc8e8698d",
             "apiPaths": [
                 "google/maps/routeoptimization/v1"
             ],
@@ -3854,171 +3734,6 @@
             ]
         },
         {
-            "id": "Google.Shopping.Merchant.Accounts.V1Beta",
-            "currentVersion": "1.0.0-beta11",
-            "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2025-11-17T14:09:34.194000052Z",
-            "lastGeneratedCommit": "d90d23fa13599f525245fe446086f83cf8863ca4",
-            "lastReleasedCommit": "04085e583e40730b26a15194cd73f50626c08110",
-            "apiPaths": [
-                "google/shopping/merchant/accounts/v1beta"
-            ],
-            "sourcePaths": [
-                "apis/Google.Shopping.Merchant.Accounts.V1Beta/Google.Shopping.Merchant.Accounts.V1Beta"
-            ]
-        },
-        {
-            "id": "Google.Shopping.Merchant.Conversions.V1Beta",
-            "currentVersion": "1.0.0-beta03",
-            "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2025-11-06T21:45:00.107351331Z",
-            "lastGeneratedCommit": "bab01b38ef7a0f3a756d38862d37e4380ff85753",
-            "lastReleasedCommit": "bab01b38ef7a0f3a756d38862d37e4380ff85753",
-            "apiPaths": [
-                "google/shopping/merchant/conversions/v1beta"
-            ],
-            "sourcePaths": [
-                "apis/Google.Shopping.Merchant.Conversions.V1Beta/Google.Shopping.Merchant.Conversions.V1Beta"
-            ]
-        },
-        {
-            "id": "Google.Shopping.Merchant.DataSources.V1Beta",
-            "currentVersion": "1.0.0-beta06",
-            "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2025-11-06T21:45:32.738726892Z",
-            "lastGeneratedCommit": "d90d23fa13599f525245fe446086f83cf8863ca4",
-            "lastReleasedCommit": "bab01b38ef7a0f3a756d38862d37e4380ff85753",
-            "apiPaths": [
-                "google/shopping/merchant/datasources/v1beta"
-            ],
-            "sourcePaths": [
-                "apis/Google.Shopping.Merchant.DataSources.V1Beta/Google.Shopping.Merchant.DataSources.V1Beta"
-            ]
-        },
-        {
-            "id": "Google.Shopping.Merchant.Inventories.V1Beta",
-            "currentVersion": "1.0.0-beta08",
-            "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2025-11-17T14:10:09.667015387Z",
-            "lastGeneratedCommit": "bff62c7778d391191f44ad7428d36957fe61d30a",
-            "lastReleasedCommit": "bff62c7778d391191f44ad7428d36957fe61d30a",
-            "apiPaths": [
-                "google/shopping/merchant/inventories/v1beta"
-            ],
-            "sourcePaths": [
-                "apis/Google.Shopping.Merchant.Inventories.V1Beta/Google.Shopping.Merchant.Inventories.V1Beta"
-            ]
-        },
-        {
-            "id": "Google.Shopping.Merchant.Lfp.V1Beta",
-            "currentVersion": "1.0.0-beta04",
-            "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2025-11-06T21:47:05.629432505Z",
-            "lastGeneratedCommit": "bab01b38ef7a0f3a756d38862d37e4380ff85753",
-            "lastReleasedCommit": "bab01b38ef7a0f3a756d38862d37e4380ff85753",
-            "apiPaths": [
-                "google/shopping/merchant/lfp/v1beta"
-            ],
-            "sourcePaths": [
-                "apis/Google.Shopping.Merchant.Lfp.V1Beta/Google.Shopping.Merchant.Lfp.V1Beta"
-            ]
-        },
-        {
-            "id": "Google.Shopping.Merchant.Notifications.V1Beta",
-            "currentVersion": "1.0.0-beta03",
-            "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2025-11-06T21:47:39.063620443Z",
-            "lastGeneratedCommit": "d90d23fa13599f525245fe446086f83cf8863ca4",
-            "lastReleasedCommit": "bab01b38ef7a0f3a756d38862d37e4380ff85753",
-            "apiPaths": [
-                "google/shopping/merchant/notifications/v1beta"
-            ],
-            "sourcePaths": [
-                "apis/Google.Shopping.Merchant.Notifications.V1Beta/Google.Shopping.Merchant.Notifications.V1Beta"
-            ]
-        },
-        {
-            "id": "Google.Shopping.Merchant.Products.V1Beta",
-            "currentVersion": "1.0.0-beta07",
-            "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2025-11-17T14:10:41.448059481Z",
-            "lastGeneratedCommit": "cde1a533be7af822956b19fda5a3b0c20a6dde0a",
-            "lastReleasedCommit": "cde1a533be7af822956b19fda5a3b0c20a6dde0a",
-            "apiPaths": [
-                "google/shopping/merchant/products/v1beta"
-            ],
-            "sourcePaths": [
-                "apis/Google.Shopping.Merchant.Products.V1Beta/Google.Shopping.Merchant.Products.V1Beta"
-            ]
-        },
-        {
-            "id": "Google.Shopping.Merchant.Promotions.V1Beta",
-            "currentVersion": "1.0.0-beta02",
-            "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2025-11-06T21:49:48.675655602Z",
-            "lastGeneratedCommit": "d90d23fa13599f525245fe446086f83cf8863ca4",
-            "lastReleasedCommit": "bab01b38ef7a0f3a756d38862d37e4380ff85753",
-            "apiPaths": [
-                "google/shopping/merchant/promotions/v1beta"
-            ],
-            "sourcePaths": [
-                "apis/Google.Shopping.Merchant.Promotions.V1Beta/Google.Shopping.Merchant.Promotions.V1Beta"
-            ]
-        },
-        {
-            "id": "Google.Shopping.Merchant.Quota.V1Beta",
-            "currentVersion": "1.0.0-beta04",
-            "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2025-11-06T21:50:22.461955241Z",
-            "lastGeneratedCommit": "3568ce2d811cc5062b3992f19b8bcc5846573659",
-            "lastReleasedCommit": "bab01b38ef7a0f3a756d38862d37e4380ff85753",
-            "apiPaths": [
-                "google/shopping/merchant/quota/v1beta"
-            ],
-            "sourcePaths": [
-                "apis/Google.Shopping.Merchant.Quota.V1Beta/Google.Shopping.Merchant.Quota.V1Beta"
-            ]
-        },
-        {
-            "id": "Google.Shopping.Merchant.Reports.V1Beta",
-            "currentVersion": "1.0.0-beta04",
-            "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2025-11-06T21:50:56.063135133Z",
-            "lastGeneratedCommit": "d90d23fa13599f525245fe446086f83cf8863ca4",
-            "lastReleasedCommit": "bab01b38ef7a0f3a756d38862d37e4380ff85753",
-            "apiPaths": [
-                "google/shopping/merchant/reports/v1beta"
-            ],
-            "sourcePaths": [
-                "apis/Google.Shopping.Merchant.Reports.V1Beta/Google.Shopping.Merchant.Reports.V1Beta"
-            ]
-        },
-        {
-            "id": "Google.Shopping.Merchant.Reviews.V1Beta",
-            "currentVersion": "1.0.0-beta04",
-            "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2025-11-06T21:51:29.040470835Z",
-            "lastGeneratedCommit": "d90d23fa13599f525245fe446086f83cf8863ca4",
-            "lastReleasedCommit": "4d8abb3f02f14d2906b2bb1f478e17afd95ec4fc",
-            "apiPaths": [
-                "google/shopping/merchant/reviews/v1beta"
-            ],
-            "sourcePaths": [
-                "apis/Google.Shopping.Merchant.Reviews.V1Beta/Google.Shopping.Merchant.Reviews.V1Beta"
-            ]
-        },
-        {
             "id": "Google.Shopping.Type",
             "currentVersion": "1.1.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
@@ -4035,12 +3750,12 @@
         },
         {
             "id": "Google.Cloud.Spanner",
-            "currentVersion": "5.13.0-beta11",
+            "currentVersion": "5.13.0-beta16",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-09-14T19:12:03.839589604Z",
-            "lastGeneratedCommit": "68f8f68867b0cfd4e6eacaced05494b85afbfcf0",
-            "lastReleasedCommit": "68f8f68867b0cfd4e6eacaced05494b85afbfcf0",
+            "releaseTimestamp": "2026-12-07T19:27:03.531082282Z",
+            "lastGeneratedCommit": "c48d13e0bfc44dba984d8accc002c05c9048b9e8",
+            "lastReleasedCommit": "c48d13e0bfc44dba984d8accc002c05c9048b9e8",
             "apiPaths": [
                 "google/spanner/admin/database/v1",
                 "google/spanner/admin/instance/v1",
@@ -4084,10 +3799,10 @@
         },
         {
             "id": "Google.Cloud.Firestore",
-            "currentVersion": "4.4.0",
+            "currentVersion": "4.7.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-08-07T17:09:30.015506973Z",
+            "releaseTimestamp": "2026-11-17T20:17:02.430133782Z",
             "lastGeneratedCommit": "954a825e3e4ceb076329a61ca6042f1fd6bc20b0",
             "lastReleasedCommit": "954a825e3e4ceb076329a61ca6042f1fd6bc20b0",
             "apiPaths": [
@@ -4160,12 +3875,12 @@
         },
         {
             "id": "Google.Cloud.Chronicle.V1",
-            "currentVersion": "1.1.0",
-            "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-09-11T18:58:54.670188835Z",
-            "lastGeneratedCommit": "c1f9e8530214e6e808959d5294b75a909c663591",
-            "lastReleasedCommit": "c1f9e8530214e6e808959d5294b75a909c663591",
+            "currentVersion": "1.2.0",
+            "generationAutomationLevel": "AUTOMATION_LEVEL_BLOCKED",
+            "releaseAutomationLevel": "AUTOMATION_LEVEL_BLOCKED",
+            "releaseTimestamp": "2026-11-02T19:45:10.947506576Z",
+            "lastGeneratedCommit": "d4dd5e80f3e941043abe09572495dde9601b9a4e",
+            "lastReleasedCommit": "d4dd5e80f3e941043abe09572495dde9601b9a4e",
             "apiPaths": [
                 "google/cloud/chronicle/v1"
             ],
@@ -4219,43 +3934,13 @@
             ]
         },
         {
-            "id": "Google.Shopping.Merchant.IssueResolution.V1Beta",
-            "currentVersion": "1.0.0-beta05",
-            "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2025-11-17T14:37:58.701459378Z",
-            "lastGeneratedCommit": "2150bc63d0a90edf5bacd601ef477b503eb5cf72",
-            "lastReleasedCommit": "2150bc63d0a90edf5bacd601ef477b503eb5cf72",
-            "apiPaths": [
-                "google/shopping/merchant/issueresolution/v1beta"
-            ],
-            "sourcePaths": [
-                "apis/Google.Shopping.Merchant.IssueResolution.V1Beta/Google.Shopping.Merchant.IssueResolution.V1Beta"
-            ]
-        },
-        {
-            "id": "Google.Shopping.Merchant.OrderTracking.V1Beta",
-            "currentVersion": "1.0.0-beta03",
-            "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2025-11-06T21:54:24.259840824Z",
-            "lastGeneratedCommit": "f1859b90227eb09ecd2fa85c96e89b60dbf688b5",
-            "lastReleasedCommit": "f1859b90227eb09ecd2fa85c96e89b60dbf688b5",
-            "apiPaths": [
-                "google/shopping/merchant/ordertracking/v1beta"
-            ],
-            "sourcePaths": [
-                "apis/Google.Shopping.Merchant.OrderTracking.V1Beta/Google.Shopping.Merchant.OrderTracking.V1Beta"
-            ]
-        },
-        {
             "id": "Google.Cloud.ModelArmor.V1",
-            "currentVersion": "1.0.0",
+            "currentVersion": "1.3.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-08-10T22:59:36.860334415Z",
-            "lastGeneratedCommit": "d7dea579a6d7099e4e795128eb0f51bccb94c5f6",
-            "lastReleasedCommit": "d7dea579a6d7099e4e795128eb0f51bccb94c5f6",
+            "releaseTimestamp": "2026-11-09T20:09:22.309501092Z",
+            "lastGeneratedCommit": "a8481533dfd3ced94709a9ff439729ae4c606854",
+            "lastReleasedCommit": "a8481533dfd3ced94709a9ff439729ae4c606854",
             "apiPaths": [
                 "google/cloud/modelarmor/v1"
             ],
@@ -4265,12 +3950,12 @@
         },
         {
             "id": "Google.Cloud.Dataform.V1",
-            "currentVersion": "1.2.0",
+            "currentVersion": "1.4.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-09-28T20:15:21.074915057Z",
-            "lastGeneratedCommit": "563e22e733b315aca418482f644c878997f328ea",
-            "lastReleasedCommit": "563e22e733b315aca418482f644c878997f328ea",
+            "releaseTimestamp": "2026-11-17T20:45:20.120233771Z",
+            "lastGeneratedCommit": "4fd96ccaf6dfa8f6d20645f7cb526570298ceaba",
+            "lastReleasedCommit": "4fd96ccaf6dfa8f6d20645f7cb526570298ceaba",
             "apiPaths": [
                 "google/cloud/dataform/v1"
             ],
@@ -4299,7 +3984,7 @@
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseTimestamp": "2026-05-04T19:30:37.635978388Z",
-            "lastGeneratedCommit": "16b4737e7b870914e0c384b87f0e50ed388aa225",
+            "lastGeneratedCommit": "693037d432a9e6a7a3bce6d15a509e4b5338ffa6",
             "lastReleasedCommit": "16b4737e7b870914e0c384b87f0e50ed388aa225",
             "apiPaths": [
                 "google/cloud/modelarmor/v1beta"
@@ -4382,12 +4067,12 @@
         },
         {
             "id": "Google.Cloud.GeminiDataAnalytics.V1Beta",
-            "currentVersion": "1.0.0-beta12",
+            "currentVersion": "1.0.0-beta14",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-09-28T20:16:57.644419328Z",
-            "lastGeneratedCommit": "7dcc863d5a76c79852721fd071fa5cc3e14e402b",
-            "lastReleasedCommit": "7dcc863d5a76c79852721fd071fa5cc3e14e402b",
+            "releaseTimestamp": "2026-11-09T20:12:12.181602241Z",
+            "lastGeneratedCommit": "f7c8ebcc7e698cffaa77c532fbca8bd501591577",
+            "lastReleasedCommit": "f7c8ebcc7e698cffaa77c532fbca8bd501591577",
             "apiPaths": [
                 "google/cloud/geminidataanalytics/v1beta"
             ],
@@ -4562,12 +4247,12 @@
         },
         {
             "id": "Google.Shopping.Merchant.Quota.V1",
-            "currentVersion": "1.2.0",
+            "currentVersion": "1.3.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2025-11-17T14:39:37.333397772Z",
-            "lastGeneratedCommit": "3568ce2d811cc5062b3992f19b8bcc5846573659",
-            "lastReleasedCommit": "3568ce2d811cc5062b3992f19b8bcc5846573659",
+            "releaseTimestamp": "2026-10-26T20:02:20.829427972Z",
+            "lastGeneratedCommit": "aaaa06bdd9ee05814038c23a12508c0285d2034a",
+            "lastReleasedCommit": "aaaa06bdd9ee05814038c23a12508c0285d2034a",
             "apiPaths": [
                 "google/shopping/merchant/quota/v1"
             ],
@@ -4607,12 +4292,12 @@
         },
         {
             "id": "Google.Shopping.Merchant.Products.V1",
-            "currentVersion": "1.7.0",
+            "currentVersion": "1.8.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-07-14T19:03:44.896387118Z",
-            "lastGeneratedCommit": "faa8119a1e24cb36ec46bdab5eafab5657aa9b3d",
-            "lastReleasedCommit": "faa8119a1e24cb36ec46bdab5eafab5657aa9b3d",
+            "releaseTimestamp": "2026-10-05T19:21:33.835160296Z",
+            "lastGeneratedCommit": "08ce6da2f60d4636af8566c61e4e4cce057af7d8",
+            "lastReleasedCommit": "08ce6da2f60d4636af8566c61e4e4cce057af7d8",
             "apiPaths": [
                 "google/shopping/merchant/products/v1"
             ],
@@ -4716,7 +4401,7 @@
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseTimestamp": "2026-08-10T23:05:55.486520156Z",
-            "lastGeneratedCommit": "d90d23fa13599f525245fe446086f83cf8863ca4",
+            "lastGeneratedCommit": "5ce024537af135bb2a0d3228072dd660047956aa",
             "lastReleasedCommit": "d90d23fa13599f525245fe446086f83cf8863ca4",
             "apiPaths": [
                 "google/cloud/gkerecommender/v1"
@@ -4727,22 +4412,22 @@
         },
         {
             "id": "Google.Cloud.VertexAI.Extensions",
-            "currentVersion": "1.0.0-beta08",
+            "currentVersion": "1.0.0-beta10",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-05-11T17:05:27.377391975Z",
+            "releaseTimestamp": "2026-10-21T19:25:21.581933452Z",
             "sourcePaths": [
                 "apis/Google.Cloud.VertexAI.Extensions/Google.Cloud.VertexAI.Extensions"
             ]
         },
         {
             "id": "Google.Ads.DataManager.V1",
-            "currentVersion": "1.0.0-beta11",
+            "currentVersion": "1.0.0-beta12",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-09-28T20:19:48.226584454Z",
-            "lastGeneratedCommit": "5b03e5ec0d34ee2c12b7c8431824fa062a7581f6",
-            "lastReleasedCommit": "5b03e5ec0d34ee2c12b7c8431824fa062a7581f6",
+            "releaseTimestamp": "2026-11-09T20:14:24.556509897Z",
+            "lastGeneratedCommit": "649b0b5ab2cc480e6646e65df9b0f05bf3cf78a0",
+            "lastReleasedCommit": "649b0b5ab2cc480e6646e65df9b0f05bf3cf78a0",
             "apiPaths": [
                 "google/ads/datamanager/v1"
             ],
@@ -4767,12 +4452,12 @@
         },
         {
             "id": "Google.Cloud.HypercomputeCluster.V1Beta",
-            "currentVersion": "1.0.0-beta01",
+            "currentVersion": "1.0.0-beta02",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2025-12-03T09:44:15.207294119Z",
-            "lastGeneratedCommit": "47e44e0ff4b6aeecd2f2661c14c55e62c42d5ed8",
-            "lastReleasedCommit": "c9c3b9404798a77c5cb886b960afcb777e7d2dd3",
+            "releaseTimestamp": "2026-11-09T20:14:54.944067583Z",
+            "lastGeneratedCommit": "4d40dcbbad29b0ad0927d748796c6bb207a277de",
+            "lastReleasedCommit": "4d40dcbbad29b0ad0927d748796c6bb207a277de",
             "apiPaths": [
                 "google/cloud/hypercomputecluster/v1beta"
             ],
@@ -4827,12 +4512,12 @@
         },
         {
             "id": "Google.Cloud.AuditManager.V1",
-            "currentVersion": "1.3.0",
+            "currentVersion": "1.5.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-09-11T19:01:49.517863436Z",
-            "lastGeneratedCommit": "9b3d652e6753a1a93361a0a2207a2c21e81eb51e",
-            "lastReleasedCommit": "9b3d652e6753a1a93361a0a2207a2c21e81eb51e",
+            "releaseTimestamp": "2026-12-03T04:12:32.895434936Z",
+            "lastGeneratedCommit": "4b6ea83bc2d87be6f3b8ce19f070b649bd7f4638",
+            "lastReleasedCommit": "4b6ea83bc2d87be6f3b8ce19f070b649bd7f4638",
             "apiPaths": [
                 "google/cloud/auditmanager/v1"
             ],
@@ -4842,12 +4527,12 @@
         },
         {
             "id": "Google.Cloud.Ces.V1",
-            "currentVersion": "1.0.0",
+            "currentVersion": "1.1.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-08-10T23:09:38.317921314Z",
-            "lastGeneratedCommit": "54d07548f6994a797fed79bbfd256c94e0afa143",
-            "lastReleasedCommit": "54d07548f6994a797fed79bbfd256c94e0afa143",
+            "releaseTimestamp": "2026-11-09T20:16:44.673938470Z",
+            "lastGeneratedCommit": "fb371f32cad34201edad925e8ef17f73207f8812",
+            "lastReleasedCommit": "fb371f32cad34201edad925e8ef17f73207f8812",
             "apiPaths": [
                 "google/cloud/ces/v1"
             ],
@@ -4872,12 +4557,12 @@
         },
         {
             "id": "Google.Cloud.VectorSearch.V1",
-            "currentVersion": "1.2.0",
+            "currentVersion": "1.3.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-09-21T19:22:12.533390424Z",
-            "lastGeneratedCommit": "633a102116a1a2cdbaf3c767a032d751029c4a13",
-            "lastReleasedCommit": "633a102116a1a2cdbaf3c767a032d751029c4a13",
+            "releaseTimestamp": "2026-11-09T20:17:08.856759182Z",
+            "lastGeneratedCommit": "d106d34b89b90887a7546d863a88de32d9f0c182",
+            "lastReleasedCommit": "d106d34b89b90887a7546d863a88de32d9f0c182",
             "apiPaths": [
                 "google/cloud/vectorsearch/v1"
             ],
@@ -4902,12 +4587,12 @@
         },
         {
             "id": "Google.Cloud.Ces.V1Beta",
-            "currentVersion": "1.0.0-beta09",
+            "currentVersion": "1.0.0-beta10",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-07-13T19:25:02.578359951Z",
-            "lastGeneratedCommit": "c39209b11027c8da8f4d959e35cc03ca4d655a8d",
-            "lastReleasedCommit": "c39209b11027c8da8f4d959e35cc03ca4d655a8d",
+            "releaseTimestamp": "2026-10-26T20:02:48.290013937Z",
+            "lastGeneratedCommit": "7ea340f0592f6599647ec19e26e67acda028fc1d",
+            "lastReleasedCommit": "7ea340f0592f6599647ec19e26e67acda028fc1d",
             "apiPaths": [
                 "google/cloud/ces/v1beta"
             ],
@@ -4981,7 +4666,7 @@
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseTimestamp": "2026-06-08T14:55:31.914956651Z",
-            "lastGeneratedCommit": "c044a9ce288f3024a6fa32c5c390c4ad73eded33",
+            "lastGeneratedCommit": "01d7173e303d89da226e7abf05b22b1244674195",
             "lastReleasedCommit": "dae2a496666e372c1ebf56ceb54fe7f467a2c10e",
             "apiPaths": [
                 "google/developers/knowledge/v1"
@@ -5007,12 +4692,12 @@
         },
         {
             "id": "Google.DevicesAndServices.Health.V4",
-            "currentVersion": "1.0.0-beta04",
+            "currentVersion": "1.0.0-beta05",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-09-28T20:20:19.092989560Z",
-            "lastGeneratedCommit": "bf87786e4716d542d5abfc13475142b5bcea15f2",
-            "lastReleasedCommit": "bf87786e4716d542d5abfc13475142b5bcea15f2",
+            "releaseTimestamp": "2026-12-03T04:13:02.500371801Z",
+            "lastGeneratedCommit": "57be71977e33b5f498d6b0b166bc848af491a1b1",
+            "lastReleasedCommit": "57be71977e33b5f498d6b0b166bc848af491a1b1",
             "apiPaths": [
                 "google/devicesandservices/health/v4"
             ],
@@ -5022,12 +4707,12 @@
         },
         {
             "id": "Google.Cloud.GeminiDataAnalytics.V1",
-            "currentVersion": "2.0.0",
+            "currentVersion": "2.2.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-09-28T20:21:36.572488309Z",
-            "lastGeneratedCommit": "e9ad9bb00924294aa44c0c5126577c976cfbcbfb",
-            "lastReleasedCommit": "e9ad9bb00924294aa44c0c5126577c976cfbcbfb",
+            "releaseTimestamp": "2026-11-17T20:46:20.801442445Z",
+            "lastGeneratedCommit": "7114d7ef233acb34eb66293dbb972104c6e48576",
+            "lastReleasedCommit": "7114d7ef233acb34eb66293dbb972104c6e48576",
             "apiPaths": [
                 "google/cloud/geminidataanalytics/v1"
             ],
@@ -5067,12 +4752,12 @@
         },
         {
             "id": "Google.Cloud.AgentRegistry.V1",
-            "currentVersion": "1.0.0",
+            "currentVersion": "1.1.0",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-08-10T23:13:46.386100614Z",
-            "lastGeneratedCommit": "054c87e45c4683ea5430ab609cbd4a445c4c4c71",
-            "lastReleasedCommit": "5403278d28f43d2071393d7ad306c5f1cdfd9d90",
+            "releaseTimestamp": "2026-12-03T04:13:45.067851583Z",
+            "lastGeneratedCommit": "6f8ddc394a90ea2c6a355afd2e9d21f56622df14",
+            "lastReleasedCommit": "6f8ddc394a90ea2c6a355afd2e9d21f56622df14",
             "apiPaths": [
                 "google/cloud/agentregistry/v1"
             ],
@@ -5112,12 +4797,12 @@
         },
         {
             "id": "Google.Cloud.CommerceProducer.V1Beta",
-            "currentVersion": "1.0.0-beta02",
+            "currentVersion": "1.0.0-beta03",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-08-07T17:44:19.999510353Z",
-            "lastGeneratedCommit": "e0c53fe374ef9fdff0f870d58e7e9a66457b7b29",
-            "lastReleasedCommit": "e0c53fe374ef9fdff0f870d58e7e9a66457b7b29",
+            "releaseTimestamp": "2026-10-05T19:22:02.893609086Z",
+            "lastGeneratedCommit": "357732b1f571f9a8790c2b186089020f55044885",
+            "lastReleasedCommit": "357732b1f571f9a8790c2b186089020f55044885",
             "apiPaths": [
                 "google/cloud/commerceproducer/v1beta"
             ],
@@ -5172,12 +4857,12 @@
         },
         {
             "id": "Google.Cloud.AppTopology.V1",
-            "currentVersion": "1.0.0-beta01",
+            "currentVersion": "1.0.0-beta02",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-08-31T19:55:40.663258546Z",
-            "lastGeneratedCommit": "4bdc50ed4dbf1c95a5baffeeb88038f5377143a5",
-            "lastReleasedCommit": "4bdc50ed4dbf1c95a5baffeeb88038f5377143a5",
+            "releaseTimestamp": "2026-10-09T00:43:26.637631060Z",
+            "lastGeneratedCommit": "462426382d347da63e69da7b02d908df2c26ecbe",
+            "lastReleasedCommit": "462426382d347da63e69da7b02d908df2c26ecbe",
             "apiPaths": [
                 "google/cloud/apptopology/v1"
             ],
@@ -5202,12 +4887,12 @@
         },
         {
             "id": "Google.Cloud.BackupDR.V1Beta",
-            "currentVersion": "1.0.0-beta01",
+            "currentVersion": "1.0.0-beta03",
             "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
             "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
-            "releaseTimestamp": "2026-09-21T19:22:43.223593892Z",
-            "lastGeneratedCommit": "c6aa609c98b26d7a6b76cac43fb22ff6b8fd98fe",
-            "lastReleasedCommit": "c6aa609c98b26d7a6b76cac43fb22ff6b8fd98fe",
+            "releaseTimestamp": "2026-11-09T20:17:34.062832688Z",
+            "lastGeneratedCommit": "b2ab2a7e260ef25004a51d522963f737c4be7be8",
+            "lastReleasedCommit": "b2ab2a7e260ef25004a51d522963f737c4be7be8",
             "apiPaths": [
                 "google/cloud/backupdr/v1beta"
             ],
@@ -5229,19 +4914,150 @@
             "sourcePaths": [
                 "apis/Google.Cloud.NetworkServices.V1Beta1/Google.Cloud.NetworkServices.V1Beta1"
             ]
+        },
+        {
+            "id": "Google.DevicesAndServices.Health.V4Beta",
+            "currentVersion": "1.0.0-beta04",
+            "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
+            "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
+            "releaseTimestamp": "2026-12-07T19:56:16.978327554Z",
+            "lastGeneratedCommit": "d0d0f784a4c1bf014f2f674729aa00296017c1e4",
+            "lastReleasedCommit": "d0d0f784a4c1bf014f2f674729aa00296017c1e4",
+            "apiPaths": [
+                "google/devicesandservices/health/v4beta"
+            ],
+            "sourcePaths": [
+                "apis/Google.DevicesAndServices.Health.V4Beta/Google.DevicesAndServices.Health.V4Beta"
+            ]
+        },
+        {
+            "id": "Google.Shopping.Merchant.Reviews.V1",
+            "currentVersion": "1.0.0-beta01",
+            "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
+            "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
+            "releaseTimestamp": "2026-10-27T17:48:05.410495657Z",
+            "lastGeneratedCommit": "e7513c828b8db536fa12fc5493d541f323aedf90",
+            "lastReleasedCommit": "e7513c828b8db536fa12fc5493d541f323aedf90",
+            "apiPaths": [
+                "google/shopping/merchant/reviews/v1"
+            ],
+            "sourcePaths": [
+                "apis/Google.Shopping.Merchant.Reviews.V1/Google.Shopping.Merchant.Reviews.V1"
+            ]
+        },
+        {
+            "id": "Google.Cloud.Observability.V1",
+            "currentVersion": "1.0.0-beta01",
+            "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
+            "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
+            "releaseTimestamp": "2026-10-27T17:48:29.964165640Z",
+            "lastGeneratedCommit": "9f84face29bd2b2333f1927a24512b9ff2d195bc",
+            "lastReleasedCommit": "9f84face29bd2b2333f1927a24512b9ff2d195bc",
+            "apiPaths": [
+                "google/cloud/observability/v1"
+            ],
+            "sourcePaths": [
+                "apis/Google.Cloud.Observability.V1/Google.Cloud.Observability.V1"
+            ]
+        },
+        {
+            "id": "Google.Cloud.DesignCenter.V1",
+            "currentVersion": "1.0.0-beta01",
+            "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
+            "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
+            "releaseTimestamp": "2026-10-27T17:48:56.202872538Z",
+            "lastGeneratedCommit": "fe631592a02195dc8e308f94aa5c38b289258541",
+            "lastReleasedCommit": "1e9cfa78c60620af3c66aba343d99a75a9f79057",
+            "apiPaths": [
+                "google/cloud/designcenter/v1"
+            ],
+            "sourcePaths": [
+                "apis/Google.Cloud.DesignCenter.V1/Google.Cloud.DesignCenter.V1"
+            ]
+        },
+        {
+            "id": "Google.Cloud.Sql.V1",
+            "nextVersion": "1.0.0-beta01",
+            "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
+            "releaseAutomationLevel": "AUTOMATION_LEVEL_BLOCKED",
+            "lastGeneratedCommit": "b7ee64375aa4341ae9906acad7f5e7b4a848d696",
+            "apiPaths": [
+                "google/cloud/sql/v1"
+            ],
+            "sourcePaths": [
+                "apis/Google.Cloud.Sql.V1/Google.Cloud.Sql.V1"
+            ]
+        },
+        {
+            "id": "Google.Cloud.Sql.V1Beta4",
+            "nextVersion": "1.0.0-beta01",
+            "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
+            "releaseAutomationLevel": "AUTOMATION_LEVEL_BLOCKED",
+            "lastGeneratedCommit": "1f1c7b0dcc54db44484594a766cc90d4bc4bfd70",
+            "apiPaths": [
+                "google/cloud/sql/v1beta4"
+            ],
+            "sourcePaths": [
+                "apis/Google.Cloud.Sql.V1Beta4/Google.Cloud.Sql.V1Beta4"
+            ]
+        },
+        {
+            "id": "Google.Cloud.SaasPlatform.SaasServiceMgmt.V1",
+            "currentVersion": "1.0.0-beta01",
+            "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
+            "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
+            "releaseTimestamp": "2026-11-09T20:18:56.163419335Z",
+            "lastGeneratedCommit": "3c0fb524083ae89e680689725a4c9c90de5f7ad2",
+            "lastReleasedCommit": "3c0fb524083ae89e680689725a4c9c90de5f7ad2",
+            "apiPaths": [
+                "google/cloud/saasplatform/saasservicemgmt/v1"
+            ],
+            "sourcePaths": [
+                "apis/Google.Cloud.SaasPlatform.SaasServiceMgmt.V1/Google.Cloud.SaasPlatform.SaasServiceMgmt.V1"
+            ]
+        },
+        {
+            "id": "Google.Cloud.AgentRegistryEndpoint.V1",
+            "currentVersion": "1.0.0-beta01",
+            "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
+            "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
+            "releaseTimestamp": "2026-12-07T19:56:52.688501982Z",
+            "lastGeneratedCommit": "26604a3cfc775faf324f6cf1f8dfee2ae29c9882",
+            "lastReleasedCommit": "26604a3cfc775faf324f6cf1f8dfee2ae29c9882",
+            "apiPaths": [
+                "google/cloud/agentregistryendpoint/v1"
+            ],
+            "sourcePaths": [
+                "apis/Google.Cloud.AgentRegistryEndpoint.V1/Google.Cloud.AgentRegistryEndpoint.V1"
+            ]
+        },
+        {
+            "id": "Google.Cloud.UniversalLedger.V1",
+            "currentVersion": "1.0.0-beta01",
+            "generationAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
+            "releaseAutomationLevel": "AUTOMATION_LEVEL_AUTOMATIC",
+            "releaseTimestamp": "2026-12-07T19:57:25.201877935Z",
+            "lastGeneratedCommit": "2ff54ed364f9ff4f83c6f8ff518d936514b349e2",
+            "lastReleasedCommit": "2ff54ed364f9ff4f83c6f8ff518d936514b349e2",
+            "apiPaths": [
+                "google/cloud/universalledger/v1"
+            ],
+            "sourcePaths": [
+                "apis/Google.Cloud.UniversalLedger.V1/Google.Cloud.UniversalLedger.V1"
+            ]
         }
     ],
     "ignoredApiPaths": [
-        "google/cloud/appoptimize/v1alpha",
         "google/cloud/configdelivery/v1alpha",
         "google/cloud/geminidataanalytics/v1alpha",
         "google/cloud/networksecurity/v1alpha1",
         "google/cloud/numberregistry/v1alpha",
+        "google/cloud/parallelstore/v1",
+        "google/cloud/parallelstore/v1beta",
+        "google/cloud/rapidmigrationassessment/v1",
         "google/cloud/redis/cluster/v1beta1",
         "google/cloud/securesourcemanager/v1",
         "google/cloud/securityposture/v1",
-        "google/cloud/sql/v1",
-        "google/cloud/sql/v1beta4",
         "google/cloud/telcoautomation/v1alpha1",
         "google/maps/weather/v1",
         "google/shopping/merchant/productstudio/v1alpha",

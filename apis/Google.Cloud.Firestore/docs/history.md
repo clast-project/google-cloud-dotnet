@@ -1,5 +1,23 @@
 # Version history
 
+## Version 4.7.0, released 2026-11-17
+
+### Bug fixes
+
+- Enforce maximum retry attempts on expired transactions
+
+## Version 4.6.0, released 2026-10-26
+
+### New features
+
+- Add x-goog-is-transaction routing header for Firestore RPCs
+
+## Version 4.5.0, released 2026-10-09
+
+### Bug fixes
+
+- Await transaction snapshot reads to preserve linked cancellation tokens
+
 ## Version 4.4.0, released 2026-08-07
 
 ### New features

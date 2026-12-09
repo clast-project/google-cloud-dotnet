@@ -1,5 +1,22 @@
 # Version history
 
+## Version 1.10.0, released 2026-11-17
+
+### New features
+
+- Add UpdateOdbDnsZone to update labels of an ODB DNS Zone
+- Add Workload Identity Connector, DatabaseConnection, ExecuteSql, FlexComponent, DbSystemComputePerformance and Update RPCs to the Oracle Database v1 API
+
+### Documentation improvements
+
+- Update field comments to note immutable and input-only fields on Oracle Database v1 resources and Update requests
+
+## Version 1.9.0, released 2026-10-27
+
+### New features
+
+- Add OdbDnsZone and CloudVmCluster `odb_dns_zone` for custom DNS domains
+
 ## Version 1.8.0, released 2026-08-17
 
 ### New features

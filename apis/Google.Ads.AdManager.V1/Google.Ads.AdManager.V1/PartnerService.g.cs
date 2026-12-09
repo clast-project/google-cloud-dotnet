@@ -30,47 +30,47 @@ namespace Google.Ads.AdManager.V1 {
             "bm90YXRpb25zLnByb3RvGhdnb29nbGUvYXBpL2NsaWVudC5wcm90bxofZ29v",
             "Z2xlL2FwaS9maWVsZF9iZWhhdmlvci5wcm90bxoZZ29vZ2xlL2FwaS9yZXNv",
             "dXJjZS5wcm90bxogZ29vZ2xlL3Byb3RvYnVmL2ZpZWxkX21hc2sucHJvdG8i",
-            "SwoRR2V0UGFydG5lclJlcXVlc3QSNgoEbmFtZRgBIAEoCUIo4EEC+kEiCiBh",
-            "ZG1hbmFnZXIuZ29vZ2xlYXBpcy5jb20vUGFydG5lciK/AQoTTGlzdFBhcnRu",
-            "ZXJzUmVxdWVzdBI4CgZwYXJlbnQYASABKAlCKOBBAvpBIgogYWRtYW5hZ2Vy",
-            "Lmdvb2dsZWFwaXMuY29tL05ldHdvcmsSFgoJcGFnZV9zaXplGAIgASgFQgPg",
-            "QQESFwoKcGFnZV90b2tlbhgDIAEoCUID4EEBEhMKBmZpbHRlchgEIAEoCUID",
-            "4EEBEhUKCG9yZGVyX2J5GAUgASgJQgPgQQESEQoEc2tpcBgGIAEoBUID4EEB",
-            "IncKFExpc3RQYXJ0bmVyc1Jlc3BvbnNlEjIKCHBhcnRuZXJzGAEgAygLMiAu",
-            "Z29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuUGFydG5lchIXCg9uZXh0X3BhZ2Vf",
-            "dG9rZW4YAiABKAkSEgoKdG90YWxfc2l6ZRgDIAEoBSKEAQoUVXBkYXRlUGFy",
-            "dG5lclJlcXVlc3QSNgoHcGFydG5lchgBIAEoCzIgLmdvb2dsZS5hZHMuYWRt",
-            "YW5hZ2VyLnYxLlBhcnRuZXJCA+BBAhI0Cgt1cGRhdGVfbWFzaxgCIAEoCzIa",
-            "Lmdvb2dsZS5wcm90b2J1Zi5GaWVsZE1hc2tCA+BBASKcAQoaQmF0Y2hVcGRh",
-            "dGVQYXJ0bmVyc1JlcXVlc3QSOAoGcGFyZW50GAEgASgJQijgQQL6QSIKIGFk",
-            "bWFuYWdlci5nb29nbGVhcGlzLmNvbS9OZXR3b3JrEkQKCHJlcXVlc3RzGAIg",
-            "AygLMi0uZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuVXBkYXRlUGFydG5lclJl",
-            "cXVlc3RCA+BBAiJRChtCYXRjaFVwZGF0ZVBhcnRuZXJzUmVzcG9uc2USMgoI",
-            "cGFydG5lcnMYASADKAsyIC5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5QYXJ0",
-            "bmVyMr0GCg5QYXJ0bmVyU2VydmljZRKLAQoKR2V0UGFydG5lchIqLmdvb2ds",
-            "ZS5hZHMuYWRtYW5hZ2VyLnYxLkdldFBhcnRuZXJSZXF1ZXN0GiAuZ29vZ2xl",
-            "LmFkcy5hZG1hbmFnZXIudjEuUGFydG5lciIv2kEEbmFtZYLT5JMCIhIgL3Yx",
-            "L3tuYW1lPW5ldHdvcmtzLyovcGFydG5lcnMvKn0SngEKDExpc3RQYXJ0bmVy",
-            "cxIsLmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkxpc3RQYXJ0bmVyc1JlcXVl",
-            "c3QaLS5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5MaXN0UGFydG5lcnNSZXNw",
-            "b25zZSIx2kEGcGFyZW50gtPkkwIiEiAvdjEve3BhcmVudD1uZXR3b3Jrcy8q",
-            "fS9wYXJ0bmVycxKxAQoNVXBkYXRlUGFydG5lchItLmdvb2dsZS5hZHMuYWRt",
-            "YW5hZ2VyLnYxLlVwZGF0ZVBhcnRuZXJSZXF1ZXN0GiAuZ29vZ2xlLmFkcy5h",
-            "ZG1hbmFnZXIudjEuUGFydG5lciJP2kETcGFydG5lcix1cGRhdGVfbWFza4LT",
-            "5JMCMzIoL3YxL3twYXJ0bmVyLm5hbWU9bmV0d29ya3MvKi9wYXJ0bmVycy8q",
-            "fToHcGFydG5lchLLAQoTQmF0Y2hVcGRhdGVQYXJ0bmVycxIzLmdvb2dsZS5h",
-            "ZHMuYWRtYW5hZ2VyLnYxLkJhdGNoVXBkYXRlUGFydG5lcnNSZXF1ZXN0GjQu",
-            "Z29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuQmF0Y2hVcGRhdGVQYXJ0bmVyc1Jl",
-            "c3BvbnNlIknaQQ9wYXJlbnQscmVxdWVzdHOC0+STAjEiLC92MS97cGFyZW50",
-            "PW5ldHdvcmtzLyp9L3BhcnRuZXJzOmJhdGNoVXBkYXRlOgEqGnrKQRhhZG1h",
-            "bmFnZXIuZ29vZ2xlYXBpcy5jb23SQVxodHRwczovL3d3dy5nb29nbGVhcGlz",
-            "LmNvbS9hdXRoL2FkbWFuYWdlcixodHRwczovL3d3dy5nb29nbGVhcGlzLmNv",
-            "bS9hdXRoL2FkbWFuYWdlci5yZWFkb25seULHAQobY29tLmdvb2dsZS5hZHMu",
-            "YWRtYW5hZ2VyLnYxQhNQYXJ0bmVyU2VydmljZVByb3RvUAFaQGdvb2dsZS5n",
-            "b2xhbmcub3JnL2dlbnByb3RvL2dvb2dsZWFwaXMvYWRzL2FkbWFuYWdlci92",
-            "MTthZG1hbmFnZXKqAhdHb29nbGUuQWRzLkFkTWFuYWdlci5WMcoCF0dvb2ds",
-            "ZVxBZHNcQWRNYW5hZ2VyXFYx6gIaR29vZ2xlOjpBZHM6OkFkTWFuYWdlcjo6",
-            "VjFiBnByb3RvMw=="));
+            "TAoRR2V0UGFydG5lclJlcXVlc3QSNwoEbmFtZRgBIAEoCUIp4kEBAvpBIgog",
+            "YWRtYW5hZ2VyLmdvb2dsZWFwaXMuY29tL1BhcnRuZXIixQEKE0xpc3RQYXJ0",
+            "bmVyc1JlcXVlc3QSOQoGcGFyZW50GAEgASgJQiniQQEC+kEiCiBhZG1hbmFn",
+            "ZXIuZ29vZ2xlYXBpcy5jb20vTmV0d29yaxIXCglwYWdlX3NpemUYAiABKAVC",
+            "BOJBAQESGAoKcGFnZV90b2tlbhgDIAEoCUIE4kEBARIUCgZmaWx0ZXIYBCAB",
+            "KAlCBOJBAQESFgoIb3JkZXJfYnkYBSABKAlCBOJBAQESEgoEc2tpcBgGIAEo",
+            "BUIE4kEBASJ3ChRMaXN0UGFydG5lcnNSZXNwb25zZRIyCghwYXJ0bmVycxgB",
+            "IAMoCzIgLmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLlBhcnRuZXISFwoPbmV4",
+            "dF9wYWdlX3Rva2VuGAIgASgJEhIKCnRvdGFsX3NpemUYAyABKAUihgEKFFVw",
+            "ZGF0ZVBhcnRuZXJSZXF1ZXN0EjcKB3BhcnRuZXIYASABKAsyIC5nb29nbGUu",
+            "YWRzLmFkbWFuYWdlci52MS5QYXJ0bmVyQgTiQQECEjUKC3VwZGF0ZV9tYXNr",
+            "GAIgASgLMhouZ29vZ2xlLnByb3RvYnVmLkZpZWxkTWFza0IE4kEBASKeAQoa",
+            "QmF0Y2hVcGRhdGVQYXJ0bmVyc1JlcXVlc3QSOQoGcGFyZW50GAEgASgJQini",
+            "QQEC+kEiCiBhZG1hbmFnZXIuZ29vZ2xlYXBpcy5jb20vTmV0d29yaxJFCghy",
+            "ZXF1ZXN0cxgCIAMoCzItLmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLlVwZGF0",
+            "ZVBhcnRuZXJSZXF1ZXN0QgTiQQECIlEKG0JhdGNoVXBkYXRlUGFydG5lcnNS",
+            "ZXNwb25zZRIyCghwYXJ0bmVycxgBIAMoCzIgLmdvb2dsZS5hZHMuYWRtYW5h",
+            "Z2VyLnYxLlBhcnRuZXIyvQYKDlBhcnRuZXJTZXJ2aWNlEosBCgpHZXRQYXJ0",
+            "bmVyEiouZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuR2V0UGFydG5lclJlcXVl",
+            "c3QaIC5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5QYXJ0bmVyIi/aQQRuYW1l",
+            "gtPkkwIiEiAvdjEve25hbWU9bmV0d29ya3MvKi9wYXJ0bmVycy8qfRKeAQoM",
+            "TGlzdFBhcnRuZXJzEiwuZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuTGlzdFBh",
+            "cnRuZXJzUmVxdWVzdBotLmdvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxLkxpc3RQ",
+            "YXJ0bmVyc1Jlc3BvbnNlIjHaQQZwYXJlbnSC0+STAiISIC92MS97cGFyZW50",
+            "PW5ldHdvcmtzLyp9L3BhcnRuZXJzErEBCg1VcGRhdGVQYXJ0bmVyEi0uZ29v",
+            "Z2xlLmFkcy5hZG1hbmFnZXIudjEuVXBkYXRlUGFydG5lclJlcXVlc3QaIC5n",
+            "b29nbGUuYWRzLmFkbWFuYWdlci52MS5QYXJ0bmVyIk/aQRNwYXJ0bmVyLHVw",
+            "ZGF0ZV9tYXNrgtPkkwIzMigvdjEve3BhcnRuZXIubmFtZT1uZXR3b3Jrcy8q",
+            "L3BhcnRuZXJzLyp9OgdwYXJ0bmVyEssBChNCYXRjaFVwZGF0ZVBhcnRuZXJz",
+            "EjMuZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuQmF0Y2hVcGRhdGVQYXJ0bmVy",
+            "c1JlcXVlc3QaNC5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5CYXRjaFVwZGF0",
+            "ZVBhcnRuZXJzUmVzcG9uc2UiSdpBD3BhcmVudCxyZXF1ZXN0c4LT5JMCMSIs",
+            "L3YxL3twYXJlbnQ9bmV0d29ya3MvKn0vcGFydG5lcnM6YmF0Y2hVcGRhdGU6",
+            "ASoaespBGGFkbWFuYWdlci5nb29nbGVhcGlzLmNvbdJBXGh0dHBzOi8vd3d3",
+            "Lmdvb2dsZWFwaXMuY29tL2F1dGgvYWRtYW5hZ2VyLGh0dHBzOi8vd3d3Lmdv",
+            "b2dsZWFwaXMuY29tL2F1dGgvYWRtYW5hZ2VyLnJlYWRvbmx5QscBChtjb20u",
+            "Z29vZ2xlLmFkcy5hZG1hbmFnZXIudjFCE1BhcnRuZXJTZXJ2aWNlUHJvdG9Q",
+            "AVpAZ29vZ2xlLmdvbGFuZy5vcmcvZ2VucHJvdG8vZ29vZ2xlYXBpcy9hZHMv",
+            "YWRtYW5hZ2VyL3YxO2FkbWFuYWdlcqoCF0dvb2dsZS5BZHMuQWRNYW5hZ2Vy",
+            "LlYxygIXR29vZ2xlXEFkc1xBZE1hbmFnZXJcVjHqAhpHb29nbGU6OkFkczo6",
+            "QWRNYW5hZ2VyOjpWMWIGcHJvdG8z"));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Ads.AdManager.V1.PartnerMessagesReflection.Descriptor, global::Google.Api.AnnotationsReflection.Descriptor, global::Google.Api.ClientReflection.Descriptor, global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.FieldMaskReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
@@ -87,7 +87,7 @@ namespace Google.Ads.AdManager.V1 {
   }
   #region Messages
   /// <summary>
-  /// Request object for [GetPartner][] method.
+  /// Request object for `GetPartner` method.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class GetPartnerRequest : pb::IMessage<GetPartnerRequest>
@@ -293,7 +293,7 @@ namespace Google.Ads.AdManager.V1 {
   }
 
   /// <summary>
-  /// Request object for [ListPartners][] method.
+  /// Request object for `ListPartners` method.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ListPartnersRequest : pb::IMessage<ListPartnersRequest>
@@ -350,7 +350,7 @@ namespace Google.Ads.AdManager.V1 {
     private string parent_ = "";
     /// <summary>
     /// Required. The parent, which owns this collection of
-    /// [Partner][google.ads.admanager.v1.Partner]s. Format:
+    /// [Partners][google.ads.admanager.v1.Partner]. Format:
     /// `networks/{network_code}`
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -366,9 +366,9 @@ namespace Google.Ads.AdManager.V1 {
     public const int PageSizeFieldNumber = 2;
     private int pageSize_;
     /// <summary>
-    /// Optional. The maximum number of [Partner][google.ads.admanager.v1.Partner]s
+    /// Optional. The maximum number of [Partners][google.ads.admanager.v1.Partner]
     /// to return. The service may return fewer than this value. If unspecified, at
-    /// most 50 [Partner][google.ads.admanager.v1.Partner]s will be returned. The
+    /// most 50 [Partners][google.ads.admanager.v1.Partner] will be returned. The
     /// maximum value is 1000; values greater than 1000 will be coerced to 1000.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -384,10 +384,10 @@ namespace Google.Ads.AdManager.V1 {
     public const int PageTokenFieldNumber = 3;
     private string pageToken_ = "";
     /// <summary>
-    /// Optional. A page token, received from a previous [ListPartners][] call.
+    /// Optional. A page token, received from a previous `ListPartners` call.
     /// Provide this to retrieve the subsequent page.
     ///
-    /// When paginating, all other parameters provided to [ListPartners][] must
+    /// When paginating, all other parameters provided to `ListPartners` must
     /// match the call that provided the page token.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -406,6 +406,14 @@ namespace Google.Ads.AdManager.V1 {
     /// Optional. Expression to filter the response.
     ///  See syntax details at
     ///  https://developers.google.com/ad-manager/api/beta/filters
+    ///
+    /// Syntax summary: double-quoted `"..."` (never `'...'`) strings and RFC 3339
+    /// timestamps, full resource names on reference fields (for example, `order =
+    /// "networks/123/orders/456"`, not `*Id` or bare IDs), prefix or suffix `*`
+    /// wildcards with `=` (`displayName = "foo*"`), `:` for substring or
+    /// repeated-field matching, unquoted enums and booleans, uppercase
+    /// `AND`/`OR`/`NOT`, and standalone `IN(field, SET(v1, v2))` (not `field IN
+    /// (...)`).
     ///
     /// **Filterable fields:**
     ///
@@ -722,9 +730,8 @@ namespace Google.Ads.AdManager.V1 {
   }
 
   /// <summary>
-  /// Response object for
-  /// [ListPartnersRequest][google.ads.admanager.v1.ListPartnersRequest] containing
-  /// matching [Partner][google.ads.admanager.v1.Partner] objects.
+  /// Response object for `ListPartnersRequest` containing matching
+  /// [Partner][google.ads.admanager.v1.Partner] objects.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class ListPartnersResponse : pb::IMessage<ListPartnersResponse>
@@ -1009,7 +1016,7 @@ namespace Google.Ads.AdManager.V1 {
   }
 
   /// <summary>
-  /// Request object for [UpdatePartner][] method.
+  /// Request object for `UpdatePartner` method.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class UpdatePartnerRequest : pb::IMessage<UpdatePartnerRequest>
@@ -1274,7 +1281,7 @@ namespace Google.Ads.AdManager.V1 {
   }
 
   /// <summary>
-  /// Request object for [BatchUpdatePartners][] method.
+  /// Request object for `BatchUpdatePartners` method.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class BatchUpdatePartnersRequest : pb::IMessage<BatchUpdatePartnersRequest>
@@ -1327,10 +1334,9 @@ namespace Google.Ads.AdManager.V1 {
     private string parent_ = "";
     /// <summary>
     /// Required. The parent resource where
-    /// [Partner][google.ads.admanager.v1.Partner]s will be updated. Format:
-    /// `networks/{network_code}` The parent field in the
-    /// [UpdatePartnerRequest][google.ads.admanager.v1.UpdatePartnerRequest] must
-    /// match this field.
+    /// [Partners][google.ads.admanager.v1.Partner] will be updated. Format:
+    /// `networks/{network_code}` The parent field in the `UpdatePartnerRequest`
+    /// must match this field.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -1512,7 +1518,7 @@ namespace Google.Ads.AdManager.V1 {
   }
 
   /// <summary>
-  /// Response object for [BatchUpdatePartners][] method.
+  /// Response object for `BatchUpdatePartners` method.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class BatchUpdatePartnersResponse : pb::IMessage<BatchUpdatePartnersResponse>

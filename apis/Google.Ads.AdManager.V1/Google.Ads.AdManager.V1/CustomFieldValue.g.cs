@@ -27,18 +27,18 @@ namespace Google.Ads.AdManager.V1 {
             "CjBnb29nbGUvYWRzL2FkbWFuYWdlci92MS9jdXN0b21fZmllbGRfdmFsdWUu",
             "cHJvdG8SF2dvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxGh9nb29nbGUvYXBpL2Zp",
             "ZWxkX2JlaGF2aW9yLnByb3RvGhlnb29nbGUvYXBpL3Jlc291cmNlLnByb3Rv",
-            "Ip4CChBDdXN0b21GaWVsZFZhbHVlEkIKDGN1c3RvbV9maWVsZBgBIAEoCUIs",
-            "4EEC+kEmCiRhZG1hbmFnZXIuZ29vZ2xlYXBpcy5jb20vQ3VzdG9tRmllbGQS",
-            "SAoFdmFsdWUYAiABKAsyLy5nb29nbGUuYWRzLmFkbWFuYWdlci52MS5DdXN0",
-            "b21GaWVsZFZhbHVlLlZhbHVlQgPgQQJIAIgBARpyCgVWYWx1ZRIYCg5kcm9w",
-            "ZG93bl92YWx1ZRgBIAEoA0gAEhYKDHN0cmluZ192YWx1ZRgCIAEoCUgAEhYK",
-            "DG51bWJlcl92YWx1ZRgDIAEoAUgAEhYKDHRvZ2dsZV92YWx1ZRgEIAEoCEgA",
-            "QgcKBXZhbHVlQggKBl92YWx1ZULJAQobY29tLmdvb2dsZS5hZHMuYWRtYW5h",
-            "Z2VyLnYxQhVDdXN0b21GaWVsZFZhbHVlUHJvdG9QAVpAZ29vZ2xlLmdvbGFu",
-            "Zy5vcmcvZ2VucHJvdG8vZ29vZ2xlYXBpcy9hZHMvYWRtYW5hZ2VyL3YxO2Fk",
-            "bWFuYWdlcqoCF0dvb2dsZS5BZHMuQWRNYW5hZ2VyLlYxygIXR29vZ2xlXEFk",
-            "c1xBZE1hbmFnZXJcVjHqAhpHb29nbGU6OkFkczo6QWRNYW5hZ2VyOjpWMWIG",
-            "cHJvdG8z"));
+            "IqACChBDdXN0b21GaWVsZFZhbHVlEkMKDGN1c3RvbV9maWVsZBgBIAEoCUIt",
+            "4kEBAvpBJgokYWRtYW5hZ2VyLmdvb2dsZWFwaXMuY29tL0N1c3RvbUZpZWxk",
+            "EkkKBXZhbHVlGAIgASgLMi8uZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjEuQ3Vz",
+            "dG9tRmllbGRWYWx1ZS5WYWx1ZUIE4kEBAkgAiAEBGnIKBVZhbHVlEhgKDmRy",
+            "b3Bkb3duX3ZhbHVlGAEgASgDSAASFgoMc3RyaW5nX3ZhbHVlGAIgASgJSAAS",
+            "FgoMbnVtYmVyX3ZhbHVlGAMgASgBSAASFgoMdG9nZ2xlX3ZhbHVlGAQgASgI",
+            "SABCBwoFdmFsdWVCCAoGX3ZhbHVlQskBChtjb20uZ29vZ2xlLmFkcy5hZG1h",
+            "bmFnZXIudjFCFUN1c3RvbUZpZWxkVmFsdWVQcm90b1ABWkBnb29nbGUuZ29s",
+            "YW5nLm9yZy9nZW5wcm90by9nb29nbGVhcGlzL2Fkcy9hZG1hbmFnZXIvdjE7",
+            "YWRtYW5hZ2VyqgIXR29vZ2xlLkFkcy5BZE1hbmFnZXIuVjHKAhdHb29nbGVc",
+            "QWRzXEFkTWFuYWdlclxWMeoCGkdvb2dsZTo6QWRzOjpBZE1hbmFnZXI6OlYx",
+            "YgZwcm90bzM="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
@@ -371,7 +371,9 @@ namespace Google.Ads.AdManager.V1 {
         /// <summary>Field number for the "dropdown_value" field.</summary>
         public const int DropdownValueFieldNumber = 1;
         /// <summary>
-        /// The custom_field_option_id, if the CustomFieldDataType is DROPDOWN.
+        /// The custom_field_option_id, if the
+        /// [CustomFieldDataType][google.ads.admanager.v1.CustomFieldDataTypeEnum.CustomFieldDataType]
+        /// is [DROPDOWN][CustomFieldDataTypeEnum.CustomFieldDataType.DROPDOWN].
         /// </summary>
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -400,7 +402,10 @@ namespace Google.Ads.AdManager.V1 {
         /// <summary>Field number for the "string_value" field.</summary>
         public const int StringValueFieldNumber = 2;
         /// <summary>
-        /// The value, if the CustomFieldDataType is STRING.
+        /// The value, if the
+        /// [CustomFieldDataType][google.ads.admanager.v1.CustomFieldDataTypeEnum.CustomFieldDataType]
+        /// is
+        /// [STRING][google.ads.admanager.v1.CustomFieldDataTypeEnum.CustomFieldDataType.STRING].
         /// </summary>
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -429,7 +434,10 @@ namespace Google.Ads.AdManager.V1 {
         /// <summary>Field number for the "number_value" field.</summary>
         public const int NumberValueFieldNumber = 3;
         /// <summary>
-        /// The value, if the CustomFieldDataType is NUMBER.
+        /// The value, if the
+        /// [CustomFieldDataType][google.ads.admanager.v1.CustomFieldDataTypeEnum.CustomFieldDataType]
+        /// is
+        /// [NUMBER][google.ads.admanager.v1.CustomFieldDataTypeEnum.CustomFieldDataType.NUMBER].
         /// </summary>
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -458,7 +466,10 @@ namespace Google.Ads.AdManager.V1 {
         /// <summary>Field number for the "toggle_value" field.</summary>
         public const int ToggleValueFieldNumber = 4;
         /// <summary>
-        /// The value, if the CustomFieldDataType is TOGGLE.
+        /// The value, if the
+        /// [CustomFieldDataType][google.ads.admanager.v1.CustomFieldDataTypeEnum.CustomFieldDataType]
+        /// is
+        /// [TOGGLE][google.ads.admanager.v1.CustomFieldDataTypeEnum.CustomFieldDataType.TOGGLE].
         /// </summary>
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]

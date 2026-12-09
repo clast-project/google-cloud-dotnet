@@ -40,6 +40,12 @@
                 "CreateCompilationResultAsync"
               ]
             },
+            "CreateCompilationResultLongRunning": {
+              "methods": [
+                "CreateCompilationResultLongRunning",
+                "CreateCompilationResultLongRunningAsync"
+              ]
+            },
             "CreateFolder": {
               "methods": [
                 "CreateFolder",
@@ -80,6 +86,12 @@
               "methods": [
                 "CreateWorkspace",
                 "CreateWorkspaceAsync"
+              ]
+            },
+            "CreateWorkspaceLongRunning": {
+              "methods": [
+                "CreateWorkspaceLongRunning",
+                "CreateWorkspaceLongRunningAsync"
               ]
             },
             "DeleteFolder": {

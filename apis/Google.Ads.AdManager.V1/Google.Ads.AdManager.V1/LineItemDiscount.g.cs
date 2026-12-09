@@ -27,15 +27,16 @@ namespace Google.Ads.AdManager.V1 {
             "CjBnb29nbGUvYWRzL2FkbWFuYWdlci92MS9saW5lX2l0ZW1fZGlzY291bnQu",
             "cHJvdG8SF2dvb2dsZS5hZHMuYWRtYW5hZ2VyLnYxGjBnb29nbGUvYWRzL2Fk",
             "bWFuYWdlci92MS9kaXNjb3VudF90eXBlX2VudW0ucHJvdG8aH2dvb2dsZS9h",
-            "cGkvZmllbGRfYmVoYXZpb3IucHJvdG8ipgEKEExpbmVJdGVtRGlzY291bnQS",
-            "VwoNZGlzY291bnRfdHlwZRgBIAEoDjI2Lmdvb2dsZS5hZHMuYWRtYW5hZ2Vy",
-            "LnYxLkRpc2NvdW50VHlwZUVudW0uRGlzY291bnRUeXBlQgPgQQFIAIgBARIa",
-            "CghkaXNjb3VudBgCIAEoAUID4EEBSAGIAQFCEAoOX2Rpc2NvdW50X3R5cGVC",
-            "CwoJX2Rpc2NvdW50QskBChtjb20uZ29vZ2xlLmFkcy5hZG1hbmFnZXIudjFC",
-            "FUxpbmVJdGVtRGlzY291bnRQcm90b1ABWkBnb29nbGUuZ29sYW5nLm9yZy9n",
-            "ZW5wcm90by9nb29nbGVhcGlzL2Fkcy9hZG1hbmFnZXIvdjE7YWRtYW5hZ2Vy",
-            "qgIXR29vZ2xlLkFkcy5BZE1hbmFnZXIuVjHKAhdHb29nbGVcQWRzXEFkTWFu",
-            "YWdlclxWMeoCGkdvb2dsZTo6QWRzOjpBZE1hbmFnZXI6OlYxYgZwcm90bzM="));
+            "cGkvZmllbGRfYmVoYXZpb3IucHJvdG8iqAEKEExpbmVJdGVtRGlzY291bnQS",
+            "WAoNZGlzY291bnRfdHlwZRgBIAEoDjI2Lmdvb2dsZS5hZHMuYWRtYW5hZ2Vy",
+            "LnYxLkRpc2NvdW50VHlwZUVudW0uRGlzY291bnRUeXBlQgTiQQEBSACIAQES",
+            "GwoIZGlzY291bnQYAiABKAFCBOJBAQFIAYgBAUIQCg5fZGlzY291bnRfdHlw",
+            "ZUILCglfZGlzY291bnRCyQEKG2NvbS5nb29nbGUuYWRzLmFkbWFuYWdlci52",
+            "MUIVTGluZUl0ZW1EaXNjb3VudFByb3RvUAFaQGdvb2dsZS5nb2xhbmcub3Jn",
+            "L2dlbnByb3RvL2dvb2dsZWFwaXMvYWRzL2FkbWFuYWdlci92MTthZG1hbmFn",
+            "ZXKqAhdHb29nbGUuQWRzLkFkTWFuYWdlci5WMcoCF0dvb2dsZVxBZHNcQWRN",
+            "YW5hZ2VyXFYx6gIaR29vZ2xlOjpBZHM6OkFkTWFuYWdlcjo6VjFiBnByb3Rv",
+            "Mw=="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Ads.AdManager.V1.DiscountTypeEnumReflection.Descriptor, global::Google.Api.FieldBehaviorReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
@@ -47,7 +48,7 @@ namespace Google.Ads.AdManager.V1 {
   }
   #region Messages
   /// <summary>
-  /// Discount information for a LineItem.
+  /// Discount information for a [LineItem][google.ads.admanager.v1.LineItem].
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
   public sealed partial class LineItemDiscount : pb::IMessage<LineItemDiscount>
@@ -103,9 +104,10 @@ namespace Google.Ads.AdManager.V1 {
 
     private global::Google.Ads.AdManager.V1.DiscountTypeEnum.Types.DiscountType discountType_;
     /// <summary>
-    /// Optional. The type of discount being applied to a LineItem, either
-    /// percentage based or absolute. This attribute is optional and defaults to
-    /// PERCENTAGE.
+    /// Optional. The type of discount being applied to a
+    /// [LineItem][google.ads.admanager.v1.LineItem], either percentage based or
+    /// absolute. This attribute is optional and defaults to
+    /// [PERCENTAGE][google.ads.admanager.v1.DiscountTypeEnum.DiscountType.PERCENTAGE].
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -136,8 +138,12 @@ namespace Google.Ads.AdManager.V1 {
     private double discount_;
     /// <summary>
     /// Optional. The number here is either a percentage or an absolute value
-    /// depending on the DiscountType. If the DiscountType is PERCENTAGE, then only
-    /// non-fractional values are supported.
+    /// depending on the
+    /// [DiscountType][google.ads.admanager.v1.DiscountTypeEnum.DiscountType]. If
+    /// the [DiscountType][google.ads.admanager.v1.DiscountTypeEnum.DiscountType]
+    /// is
+    /// [PERCENTAGE][google.ads.admanager.v1.DiscountTypeEnum.DiscountType.PERCENTAGE],
+    /// then only non-fractional values are supported.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]

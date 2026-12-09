@@ -1012,6 +1012,13 @@ namespace GoogleCSharpSnippets
                 ReportFormat = GenerateAuditScopeReportRequest.Types.AuditScopeReportFormat.Unspecified,
                 ComplianceFramework = "",
                 ValidateOnly = false,
+                ParameterOverrides =
+                {
+                    {
+                        "",
+                        new ParameterOverrides()
+                    },
+                },
             };
             // Make the request
             AuditScopeReport response = auditManagerClient.GenerateAuditScopeReport(request);
@@ -1032,6 +1039,13 @@ namespace GoogleCSharpSnippets
                 ReportFormat = GenerateAuditScopeReportRequest.Types.AuditScopeReportFormat.Unspecified,
                 ComplianceFramework = "",
                 ValidateOnly = false,
+                ParameterOverrides =
+                {
+                    {
+                        "",
+                        new ParameterOverrides()
+                    },
+                },
             };
             // Make the request
             AuditScopeReport response = await auditManagerClient.GenerateAuditScopeReportAsync(request);
@@ -1086,7 +1100,18 @@ namespace GoogleCSharpSnippets
                 GcsUri = "",
                 ReportFormat = GenerateAuditReportRequest.Types.AuditReportFormat.Unspecified,
                 ComplianceFramework = "",
+                ParameterOverrides =
+                {
+                    {
+                        "",
+                        new ParameterOverrides()
+                    },
+                },
                 ValidateOnly = false,
+                ReportExportFormats =
+                {
+                    ReportExportFormat.Unspecified,
+                },
             };
             // Make the request
             Operation<AuditReport, OperationMetadata> response = auditManagerClient.GenerateAuditReport(request);
@@ -1123,7 +1148,18 @@ namespace GoogleCSharpSnippets
                 GcsUri = "",
                 ReportFormat = GenerateAuditReportRequest.Types.AuditReportFormat.Unspecified,
                 ComplianceFramework = "",
+                ParameterOverrides =
+                {
+                    {
+                        "",
+                        new ParameterOverrides()
+                    },
+                },
                 ValidateOnly = false,
+                ReportExportFormats =
+                {
+                    ReportExportFormat.Unspecified,
+                },
             };
             // Make the request
             Operation<AuditReport, OperationMetadata> response = await auditManagerClient.GenerateAuditReportAsync(request);

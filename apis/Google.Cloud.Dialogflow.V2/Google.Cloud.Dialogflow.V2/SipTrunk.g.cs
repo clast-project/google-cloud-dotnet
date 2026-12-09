@@ -28,79 +28,113 @@ namespace Google.Cloud.Dialogflow.V2 {
             "Gmdvb2dsZS5jbG91ZC5kaWFsb2dmbG93LnYyGhxnb29nbGUvYXBpL2Fubm90",
             "YXRpb25zLnByb3RvGhdnb29nbGUvYXBpL2NsaWVudC5wcm90bxofZ29vZ2xl",
             "L2FwaS9maWVsZF9iZWhhdmlvci5wcm90bxoZZ29vZ2xlL2FwaS9yZXNvdXJj",
-            "ZS5wcm90bxobZ29vZ2xlL3Byb3RvYnVmL2VtcHR5LnByb3RvGiBnb29nbGUv",
-            "cHJvdG9idWYvZmllbGRfbWFzay5wcm90bxofZ29vZ2xlL3Byb3RvYnVmL3Rp",
-            "bWVzdGFtcC5wcm90byKRAQoVQ3JlYXRlU2lwVHJ1bmtSZXF1ZXN0EjoKBnBh",
-            "cmVudBgBIAEoCUIq4EEC+kEkEiJkaWFsb2dmbG93Lmdvb2dsZWFwaXMuY29t",
-            "L1NpcFRydW5rEjwKCXNpcF90cnVuaxgCIAEoCzIkLmdvb2dsZS5jbG91ZC5k",
-            "aWFsb2dmbG93LnYyLlNpcFRydW5rQgPgQQIiUQoVRGVsZXRlU2lwVHJ1bmtS",
-            "ZXF1ZXN0EjgKBG5hbWUYASABKAlCKuBBAvpBJAoiZGlhbG9nZmxvdy5nb29n",
-            "bGVhcGlzLmNvbS9TaXBUcnVuayKDAQoUTGlzdFNpcFRydW5rc1JlcXVlc3QS",
-            "OgoGcGFyZW50GAEgASgJQirgQQL6QSQSImRpYWxvZ2Zsb3cuZ29vZ2xlYXBp",
-            "cy5jb20vU2lwVHJ1bmsSFgoJcGFnZV9zaXplGAIgASgFQgPgQQESFwoKcGFn",
-            "ZV90b2tlbhgDIAEoCUID4EEBImoKFUxpc3RTaXBUcnVua3NSZXNwb25zZRI4",
-            "CgpzaXBfdHJ1bmtzGAEgAygLMiQuZ29vZ2xlLmNsb3VkLmRpYWxvZ2Zsb3cu",
-            "djIuU2lwVHJ1bmsSFwoPbmV4dF9wYWdlX3Rva2VuGAIgASgJIk4KEkdldFNp",
-            "cFRydW5rUmVxdWVzdBI4CgRuYW1lGAEgASgJQirgQQL6QSQKImRpYWxvZ2Zs",
-            "b3cuZ29vZ2xlYXBpcy5jb20vU2lwVHJ1bmsiiwEKFVVwZGF0ZVNpcFRydW5r",
-            "UmVxdWVzdBI8CglzaXBfdHJ1bmsYASABKAsyJC5nb29nbGUuY2xvdWQuZGlh",
-            "bG9nZmxvdy52Mi5TaXBUcnVua0ID4EECEjQKC3VwZGF0ZV9tYXNrGAIgASgL",
-            "MhouZ29vZ2xlLnByb3RvYnVmLkZpZWxkTWFza0ID4EEBIpYCCghTaXBUcnVu",
-            "axIRCgRuYW1lGAEgASgJQgPgQQgSHgoRZXhwZWN0ZWRfaG9zdG5hbWUYAiAD",
-            "KAlCA+BBAhJACgtjb25uZWN0aW9ucxgDIAMoCzImLmdvb2dsZS5jbG91ZC5k",
-            "aWFsb2dmbG93LnYyLkNvbm5lY3Rpb25CA+BBAxIZCgxkaXNwbGF5X25hbWUY",
-            "BCABKAlCA+BBATp66kF3CiJkaWFsb2dmbG93Lmdvb2dsZWFwaXMuY29tL1Np",
-            "cFRydW5rEjxwcm9qZWN0cy97cHJvamVjdH0vbG9jYXRpb25zL3tsb2NhdGlv",
-            "bn0vc2lwVHJ1bmtzL3tzaXB0cnVua30qCXNpcFRydW5rczIIc2lwVHJ1bmsi",
-            "8QYKCkNvbm5lY3Rpb24SGgoNY29ubmVjdGlvbl9pZBgBIAEoCUID4EEDEkAK",
-            "BXN0YXRlGAIgASgOMiwuZ29vZ2xlLmNsb3VkLmRpYWxvZ2Zsb3cudjIuQ29u",
-            "bmVjdGlvbi5TdGF0ZUID4EEDEjkKC3VwZGF0ZV90aW1lGAMgASgLMhouZ29v",
-            "Z2xlLnByb3RvYnVmLlRpbWVzdGFtcEID4EEDSACIAQESVAoNZXJyb3JfZGV0",
-            "YWlscxgEIAEoCzIzLmdvb2dsZS5jbG91ZC5kaWFsb2dmbG93LnYyLkNvbm5l",
-            "Y3Rpb24uRXJyb3JEZXRhaWxzQgPgQQNIAYgBARqwAQoMRXJyb3JEZXRhaWxz",
-            "ElwKEWNlcnRpZmljYXRlX3N0YXRlGAEgASgOMjcuZ29vZ2xlLmNsb3VkLmRp",
-            "YWxvZ2Zsb3cudjIuQ29ubmVjdGlvbi5DZXJ0aWZpY2F0ZVN0YXRlQgPgQQNI",
-            "AIgBARIaCg1lcnJvcl9tZXNzYWdlGAIgASgJSAGIAQFCFAoSX2NlcnRpZmlj",
-            "YXRlX3N0YXRlQhAKDl9lcnJvcl9tZXNzYWdlImkKBVN0YXRlEhUKEVNUQVRF",
-            "X1VOU1BFQ0lGSUVEEAASDQoJQ09OTkVDVEVEEAESEAoMRElTQ09OTkVDVEVE",
-            "EAISGQoVQVVUSEVOVElDQVRJT05fRkFJTEVEEAMSDQoJS0VFUEFMSVZFEAQi",
-            "swIKEENlcnRpZmljYXRlU3RhdGUSIQodQ0VSVElGSUNBVEVfU1RBVEVfVU5T",
-            "UEVDSUZJRUQQABIVChFDRVJUSUZJQ0FURV9WQUxJRBABEhcKE0NFUlRJRklD",
-            "QVRFX0lOVkFMSUQQAhIXChNDRVJUSUZJQ0FURV9FWFBJUkVEEAMSIgoeQ0VS",
-            "VElGSUNBVEVfSE9TVE5BTUVfTk9UX0ZPVU5EEAQSHwobQ0VSVElGSUNBVEVf",
-            "VU5BVVRIRU5USUNBVEVEEAUSJQohQ0VSVElGSUNBVEVfVFJVU1RfU1RPUkVf",
-            "Tk9UX0ZPVU5EEAYSJwojQ0VSVElGSUNBVEVfSE9TVE5BTUVfSU5WQUxJRF9G",
-            "T1JNQVQQBxIeChpDRVJUSUZJQ0FURV9RVU9UQV9FWENFRURFRBAIQg4KDF91",
-            "cGRhdGVfdGltZUIQCg5fZXJyb3JfZGV0YWlsczKNCAoJU2lwVHJ1bmtzEr4B",
-            "Cg5DcmVhdGVTaXBUcnVuaxIxLmdvb2dsZS5jbG91ZC5kaWFsb2dmbG93LnYy",
-            "LkNyZWF0ZVNpcFRydW5rUmVxdWVzdBokLmdvb2dsZS5jbG91ZC5kaWFsb2dm",
-            "bG93LnYyLlNpcFRydW5rIlPaQRBwYXJlbnQsc2lwX3RydW5rgtPkkwI6Ii0v",
-            "djIve3BhcmVudD1wcm9qZWN0cy8qL2xvY2F0aW9ucy8qfS9zaXBUcnVua3M6",
-            "CXNpcF90cnVuaxKZAQoORGVsZXRlU2lwVHJ1bmsSMS5nb29nbGUuY2xvdWQu",
-            "ZGlhbG9nZmxvdy52Mi5EZWxldGVTaXBUcnVua1JlcXVlc3QaFi5nb29nbGUu",
-            "cHJvdG9idWYuRW1wdHkiPNpBBG5hbWWC0+STAi8qLS92Mi97bmFtZT1wcm9q",
-            "ZWN0cy8qL2xvY2F0aW9ucy8qL3NpcFRydW5rcy8qfRK0AQoNTGlzdFNpcFRy",
-            "dW5rcxIwLmdvb2dsZS5jbG91ZC5kaWFsb2dmbG93LnYyLkxpc3RTaXBUcnVu",
-            "a3NSZXF1ZXN0GjEuZ29vZ2xlLmNsb3VkLmRpYWxvZ2Zsb3cudjIuTGlzdFNp",
-            "cFRydW5rc1Jlc3BvbnNlIj7aQQZwYXJlbnSC0+STAi8SLS92Mi97cGFyZW50",
-            "PXByb2plY3RzLyovbG9jYXRpb25zLyp9L3NpcFRydW5rcxKhAQoLR2V0U2lw",
-            "VHJ1bmsSLi5nb29nbGUuY2xvdWQuZGlhbG9nZmxvdy52Mi5HZXRTaXBUcnVu",
-            "a1JlcXVlc3QaJC5nb29nbGUuY2xvdWQuZGlhbG9nZmxvdy52Mi5TaXBUcnVu",
-            "ayI82kEEbmFtZYLT5JMCLxItL3YyL3tuYW1lPXByb2plY3RzLyovbG9jYXRp",
-            "b25zLyovc2lwVHJ1bmtzLyp9Es0BCg5VcGRhdGVTaXBUcnVuaxIxLmdvb2ds",
-            "ZS5jbG91ZC5kaWFsb2dmbG93LnYyLlVwZGF0ZVNpcFRydW5rUmVxdWVzdBok",
-            "Lmdvb2dsZS5jbG91ZC5kaWFsb2dmbG93LnYyLlNpcFRydW5rImLaQRVzaXBf",
-            "dHJ1bmssdXBkYXRlX21hc2uC0+STAkQyNy92Mi97c2lwX3RydW5rLm5hbWU9",
-            "cHJvamVjdHMvKi9sb2NhdGlvbnMvKi9zaXBUcnVua3MvKn06CXNpcF90cnVu",
-            "axp4ykEZZGlhbG9nZmxvdy5nb29nbGVhcGlzLmNvbdJBWWh0dHBzOi8vd3d3",
-            "Lmdvb2dsZWFwaXMuY29tL2F1dGgvY2xvdWQtcGxhdGZvcm0saHR0cHM6Ly93",
-            "d3cuZ29vZ2xlYXBpcy5jb20vYXV0aC9kaWFsb2dmbG93QpMBCh5jb20uZ29v",
-            "Z2xlLmNsb3VkLmRpYWxvZ2Zsb3cudjJCDVNpcFRydW5rUHJvdG9QAVo+Y2xv",
-            "dWQuZ29vZ2xlLmNvbS9nby9kaWFsb2dmbG93L2FwaXYyL2RpYWxvZ2Zsb3dw",
-            "YjtkaWFsb2dmbG93cGKiAgJERqoCGkdvb2dsZS5DbG91ZC5EaWFsb2dmbG93",
-            "LlYyYgZwcm90bzM="));
+            "ZS5wcm90bxoeZ29vZ2xlL3Byb3RvYnVmL2R1cmF0aW9uLnByb3RvGhtnb29n",
+            "bGUvcHJvdG9idWYvZW1wdHkucHJvdG8aIGdvb2dsZS9wcm90b2J1Zi9maWVs",
+            "ZF9tYXNrLnByb3RvGh9nb29nbGUvcHJvdG9idWYvdGltZXN0YW1wLnByb3Rv",
+            "IpMBChVDcmVhdGVTaXBUcnVua1JlcXVlc3QSOwoGcGFyZW50GAEgASgJQivi",
+            "QQEC+kEkEiJkaWFsb2dmbG93Lmdvb2dsZWFwaXMuY29tL1NpcFRydW5rEj0K",
+            "CXNpcF90cnVuaxgCIAEoCzIkLmdvb2dsZS5jbG91ZC5kaWFsb2dmbG93LnYy",
+            "LlNpcFRydW5rQgTiQQECIlIKFURlbGV0ZVNpcFRydW5rUmVxdWVzdBI5CgRu",
+            "YW1lGAEgASgJQiviQQEC+kEkCiJkaWFsb2dmbG93Lmdvb2dsZWFwaXMuY29t",
+            "L1NpcFRydW5rIoYBChRMaXN0U2lwVHJ1bmtzUmVxdWVzdBI7CgZwYXJlbnQY",
+            "ASABKAlCK+JBAQL6QSQSImRpYWxvZ2Zsb3cuZ29vZ2xlYXBpcy5jb20vU2lw",
+            "VHJ1bmsSFwoJcGFnZV9zaXplGAIgASgFQgTiQQEBEhgKCnBhZ2VfdG9rZW4Y",
+            "AyABKAlCBOJBAQEiagoVTGlzdFNpcFRydW5rc1Jlc3BvbnNlEjgKCnNpcF90",
+            "cnVua3MYASADKAsyJC5nb29nbGUuY2xvdWQuZGlhbG9nZmxvdy52Mi5TaXBU",
+            "cnVuaxIXCg9uZXh0X3BhZ2VfdG9rZW4YAiABKAkiTwoSR2V0U2lwVHJ1bmtS",
+            "ZXF1ZXN0EjkKBG5hbWUYASABKAlCK+JBAQL6QSQKImRpYWxvZ2Zsb3cuZ29v",
+            "Z2xlYXBpcy5jb20vU2lwVHJ1bmsijQEKFVVwZGF0ZVNpcFRydW5rUmVxdWVz",
+            "dBI9CglzaXBfdHJ1bmsYASABKAsyJC5nb29nbGUuY2xvdWQuZGlhbG9nZmxv",
+            "dy52Mi5TaXBUcnVua0IE4kEBAhI1Cgt1cGRhdGVfbWFzaxgCIAEoCzIaLmdv",
+            "b2dsZS5wcm90b2J1Zi5GaWVsZE1hc2tCBOJBAQEiiQQKCFNpcFRydW5rEhIK",
+            "BG5hbWUYASABKAlCBOJBAQgSHwoRZXhwZWN0ZWRfaG9zdG5hbWUYAiADKAlC",
+            "BOJBAQISQQoLY29ubmVjdGlvbnMYAyADKAsyJi5nb29nbGUuY2xvdWQuZGlh",
+            "bG9nZmxvdy52Mi5Db25uZWN0aW9uQgTiQQEDEhoKDGRpc3BsYXlfbmFtZRgE",
+            "IAEoCUIE4kEBARJFCg5wZWVyX2hvc3RuYW1lcxgIIAMoCzInLmdvb2dsZS5j",
+            "bG91ZC5kaWFsb2dmbG93LnYyLlNpcEhvc3RuYW1lQgTiQQECElwKFWdvb2ds",
+            "ZV9yb290X2NlcnRfZmlsZRgJIAEoDjI3Lmdvb2dsZS5jbG91ZC5kaWFsb2dm",
+            "bG93LnYyLlNpcFRydW5rLkdvb2dsZVJvb3RDZXJ0RmlsZUIE4kEBASJIChJH",
+            "b29nbGVSb290Q2VydEZpbGUSGQoVQ0VSVF9GSUxFX1VOU1BFQ0lGSUVEEAAS",
+            "FwoTRVhURVJOQUxfUFJJVkFURV9DQRAFOnrqQXcKImRpYWxvZ2Zsb3cuZ29v",
+            "Z2xlYXBpcy5jb20vU2lwVHJ1bmsSPHByb2plY3RzL3twcm9qZWN0fS9sb2Nh",
+            "dGlvbnMve2xvY2F0aW9ufS9zaXBUcnVua3Mve3NpcHRydW5rfSoJc2lwVHJ1",
+            "bmtzMghzaXBUcnVuayL2BgoKQ29ubmVjdGlvbhIbCg1jb25uZWN0aW9uX2lk",
+            "GAEgASgJQgTiQQEDEkEKBXN0YXRlGAIgASgOMiwuZ29vZ2xlLmNsb3VkLmRp",
+            "YWxvZ2Zsb3cudjIuQ29ubmVjdGlvbi5TdGF0ZUIE4kEBAxI6Cgt1cGRhdGVf",
+            "dGltZRgDIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCBOJBAQNI",
+            "AIgBARJVCg1lcnJvcl9kZXRhaWxzGAQgASgLMjMuZ29vZ2xlLmNsb3VkLmRp",
+            "YWxvZ2Zsb3cudjIuQ29ubmVjdGlvbi5FcnJvckRldGFpbHNCBOJBAQNIAYgB",
+            "ARqxAQoMRXJyb3JEZXRhaWxzEl0KEWNlcnRpZmljYXRlX3N0YXRlGAEgASgO",
+            "MjcuZ29vZ2xlLmNsb3VkLmRpYWxvZ2Zsb3cudjIuQ29ubmVjdGlvbi5DZXJ0",
+            "aWZpY2F0ZVN0YXRlQgTiQQEDSACIAQESGgoNZXJyb3JfbWVzc2FnZRgCIAEo",
+            "CUgBiAEBQhQKEl9jZXJ0aWZpY2F0ZV9zdGF0ZUIQCg5fZXJyb3JfbWVzc2Fn",
+            "ZSJpCgVTdGF0ZRIVChFTVEFURV9VTlNQRUNJRklFRBAAEg0KCUNPTk5FQ1RF",
+            "RBABEhAKDERJU0NPTk5FQ1RFRBACEhkKFUFVVEhFTlRJQ0FUSU9OX0ZBSUxF",
+            "RBADEg0KCUtFRVBBTElWRRAEIrMCChBDZXJ0aWZpY2F0ZVN0YXRlEiEKHUNF",
+            "UlRJRklDQVRFX1NUQVRFX1VOU1BFQ0lGSUVEEAASFQoRQ0VSVElGSUNBVEVf",
+            "VkFMSUQQARIXChNDRVJUSUZJQ0FURV9JTlZBTElEEAISFwoTQ0VSVElGSUNB",
+            "VEVfRVhQSVJFRBADEiIKHkNFUlRJRklDQVRFX0hPU1ROQU1FX05PVF9GT1VO",
+            "RBAEEh8KG0NFUlRJRklDQVRFX1VOQVVUSEVOVElDQVRFRBAFEiUKIUNFUlRJ",
+            "RklDQVRFX1RSVVNUX1NUT1JFX05PVF9GT1VORBAGEicKI0NFUlRJRklDQVRF",
+            "X0hPU1ROQU1FX0lOVkFMSURfRk9STUFUEAcSHgoaQ0VSVElGSUNBVEVfUVVP",
+            "VEFfRVhDRUVERUQQCEIOCgxfdXBkYXRlX3RpbWVCEAoOX2Vycm9yX2RldGFp",
+            "bHMioAcKC1NpcEhvc3RuYW1lEhsKDXBlZXJfaG9zdG5hbWUYASABKAlCBOJB",
+            "AQISHgoQZW5hYmxlZF9zaXBfcGluZxgCIAEoCEIE4kEBAxI2Cg1waW5nX2lu",
+            "dGVydmFsGAMgASgLMhkuZ29vZ2xlLnByb3RvYnVmLkR1cmF0aW9uQgTiQQED",
+            "EiEKE3BlZXJfc29ja2V0X2FkZHJlc3MYBCABKAlCBOJBAQMSRQoNcHJvYmVf",
+            "ZGV0YWlscxgFIAEoCzIoLmdvb2dsZS5jbG91ZC5kaWFsb2dmbG93LnYyLlBy",
+            "b2JlRGV0YWlsc0IE4kEBAxJXChBjb25uZWN0aW9uX3N0YXRlGAYgASgOMjcu",
+            "Z29vZ2xlLmNsb3VkLmRpYWxvZ2Zsb3cudjIuU2lwSG9zdG5hbWUuQ29ubmVj",
+            "dGlvblN0YXRlQgTiQQEDElkKDWVycm9yX2RldGFpbHMYByABKAsyPC5nb29n",
+            "bGUuY2xvdWQuZGlhbG9nZmxvdy52Mi5TaXBIb3N0bmFtZS5Ib3N0bmFtZUVy",
+            "cm9yRGV0YWlsc0IE4kEBAxqWAQoUSG9zdG5hbWVFcnJvckRldGFpbHMSYQoR",
+            "Y2VydGlmaWNhdGVfc3RhdGUYASABKA4yQC5nb29nbGUuY2xvdWQuZGlhbG9n",
+            "Zmxvdy52Mi5TaXBIb3N0bmFtZS5Ib3N0bmFtZUNlcnRpZmljYXRlU3RhdGVC",
+            "BOJBAQMSGwoNZXJyb3JfbWVzc2FnZRgCIAEoCUIE4kEBAyJ+Cg9Db25uZWN0",
+            "aW9uU3RhdGUSIAocQ09OTkVDVElPTl9TVEFURV9VTlNQRUNJRklFRBAAEg0K",
+            "CUNPTk5FQ1RFRBABEhAKDERJU0NPTk5FQ1RFRBACEhkKFUFVVEhFTlRJQ0FU",
+            "SU9OX0ZBSUxFRBADEg0KCUtFRVBBTElWRRAEIuQBChhIb3N0bmFtZUNlcnRp",
+            "ZmljYXRlU3RhdGUSKgomSE9TVE5BTUVfQ0VSVElGSUNBVEVfU1RBVEVfVU5T",
+            "UEVDSUZJRUQQABIJCgVWQUxJRBABEgsKB0lOVkFMSUQQAhILCgdFWFBJUkVE",
+            "EAMSFgoSSE9TVE5BTUVfTk9UX0ZPVU5EEAQSEwoPVU5BVVRIRU5USUNBVEVE",
+            "EAUSGQoVVFJVU1RfU1RPUkVfTk9UX0ZPVU5EEAYSGwoXSE9TVE5BTUVfSU5W",
+            "QUxJRF9GT1JNQVQQBxISCg5RVU9UQV9FWENFRURFRBAIIq8CCgxQcm9iZURl",
+            "dGFpbHMSOAoPb3B0aW9uc19sYXRlbmN5GAEgASgLMhkuZ29vZ2xlLnByb3Rv",
+            "YnVmLkR1cmF0aW9uQgTiQQEDElAKDHByb2JlX3N0YXR1cxgCIAEoDjI0Lmdv",
+            "b2dsZS5jbG91ZC5kaWFsb2dmbG93LnYyLlByb2JlRGV0YWlscy5Qcm9iZVN0",
+            "YXR1c0IE4kEBAxIzCglpbml0X3RpbWUYAyABKAsyGi5nb29nbGUucHJvdG9i",
+            "dWYuVGltZXN0YW1wQgTiQQEDIl4KC1Byb2JlU3RhdHVzEhwKGFBST0JFX1NU",
+            "QVRVU19VTlNQRUNJRklFRBAAEhgKFFBST0JFX1NUQVRVU19TVUNDRVNTEAES",
+            "FwoTUFJPQkVfU1RBVFVTX0ZBSUxFRBACMo0ICglTaXBUcnVua3MSvgEKDkNy",
+            "ZWF0ZVNpcFRydW5rEjEuZ29vZ2xlLmNsb3VkLmRpYWxvZ2Zsb3cudjIuQ3Jl",
+            "YXRlU2lwVHJ1bmtSZXF1ZXN0GiQuZ29vZ2xlLmNsb3VkLmRpYWxvZ2Zsb3cu",
+            "djIuU2lwVHJ1bmsiU9pBEHBhcmVudCxzaXBfdHJ1bmuC0+STAjoiLS92Mi97",
+            "cGFyZW50PXByb2plY3RzLyovbG9jYXRpb25zLyp9L3NpcFRydW5rczoJc2lw",
+            "X3RydW5rEpkBCg5EZWxldGVTaXBUcnVuaxIxLmdvb2dsZS5jbG91ZC5kaWFs",
+            "b2dmbG93LnYyLkRlbGV0ZVNpcFRydW5rUmVxdWVzdBoWLmdvb2dsZS5wcm90",
+            "b2J1Zi5FbXB0eSI82kEEbmFtZYLT5JMCLyotL3YyL3tuYW1lPXByb2plY3Rz",
+            "LyovbG9jYXRpb25zLyovc2lwVHJ1bmtzLyp9ErQBCg1MaXN0U2lwVHJ1bmtz",
+            "EjAuZ29vZ2xlLmNsb3VkLmRpYWxvZ2Zsb3cudjIuTGlzdFNpcFRydW5rc1Jl",
+            "cXVlc3QaMS5nb29nbGUuY2xvdWQuZGlhbG9nZmxvdy52Mi5MaXN0U2lwVHJ1",
+            "bmtzUmVzcG9uc2UiPtpBBnBhcmVudILT5JMCLxItL3YyL3twYXJlbnQ9cHJv",
+            "amVjdHMvKi9sb2NhdGlvbnMvKn0vc2lwVHJ1bmtzEqEBCgtHZXRTaXBUcnVu",
+            "axIuLmdvb2dsZS5jbG91ZC5kaWFsb2dmbG93LnYyLkdldFNpcFRydW5rUmVx",
+            "dWVzdBokLmdvb2dsZS5jbG91ZC5kaWFsb2dmbG93LnYyLlNpcFRydW5rIjza",
+            "QQRuYW1lgtPkkwIvEi0vdjIve25hbWU9cHJvamVjdHMvKi9sb2NhdGlvbnMv",
+            "Ki9zaXBUcnVua3MvKn0SzQEKDlVwZGF0ZVNpcFRydW5rEjEuZ29vZ2xlLmNs",
+            "b3VkLmRpYWxvZ2Zsb3cudjIuVXBkYXRlU2lwVHJ1bmtSZXF1ZXN0GiQuZ29v",
+            "Z2xlLmNsb3VkLmRpYWxvZ2Zsb3cudjIuU2lwVHJ1bmsiYtpBFXNpcF90cnVu",
+            "ayx1cGRhdGVfbWFza4LT5JMCRDI3L3YyL3tzaXBfdHJ1bmsubmFtZT1wcm9q",
+            "ZWN0cy8qL2xvY2F0aW9ucy8qL3NpcFRydW5rcy8qfToJc2lwX3RydW5rGnjK",
+            "QRlkaWFsb2dmbG93Lmdvb2dsZWFwaXMuY29t0kFZaHR0cHM6Ly93d3cuZ29v",
+            "Z2xlYXBpcy5jb20vYXV0aC9jbG91ZC1wbGF0Zm9ybSxodHRwczovL3d3dy5n",
+            "b29nbGVhcGlzLmNvbS9hdXRoL2RpYWxvZ2Zsb3dCkwEKHmNvbS5nb29nbGUu",
+            "Y2xvdWQuZGlhbG9nZmxvdy52MkINU2lwVHJ1bmtQcm90b1ABWj5jbG91ZC5n",
+            "b29nbGUuY29tL2dvL2RpYWxvZ2Zsb3cvYXBpdjIvZGlhbG9nZmxvd3BiO2Rp",
+            "YWxvZ2Zsb3dwYqICAkRGqgIaR29vZ2xlLkNsb3VkLkRpYWxvZ2Zsb3cuVjJi",
+            "BnByb3RvMw=="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
-          new pbr::FileDescriptor[] { global::Google.Api.AnnotationsReflection.Descriptor, global::Google.Api.ClientReflection.Descriptor, global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.EmptyReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.FieldMaskReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.TimestampReflection.Descriptor, },
+          new pbr::FileDescriptor[] { global::Google.Api.AnnotationsReflection.Descriptor, global::Google.Api.ClientReflection.Descriptor, global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.DurationReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.EmptyReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.FieldMaskReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.TimestampReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dialogflow.V2.CreateSipTrunkRequest), global::Google.Cloud.Dialogflow.V2.CreateSipTrunkRequest.Parser, new[]{ "Parent", "SipTrunk" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dialogflow.V2.DeleteSipTrunkRequest), global::Google.Cloud.Dialogflow.V2.DeleteSipTrunkRequest.Parser, new[]{ "Name" }, null, null, null, null),
@@ -108,8 +142,10 @@ namespace Google.Cloud.Dialogflow.V2 {
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dialogflow.V2.ListSipTrunksResponse), global::Google.Cloud.Dialogflow.V2.ListSipTrunksResponse.Parser, new[]{ "SipTrunks", "NextPageToken" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dialogflow.V2.GetSipTrunkRequest), global::Google.Cloud.Dialogflow.V2.GetSipTrunkRequest.Parser, new[]{ "Name" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dialogflow.V2.UpdateSipTrunkRequest), global::Google.Cloud.Dialogflow.V2.UpdateSipTrunkRequest.Parser, new[]{ "SipTrunk", "UpdateMask" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dialogflow.V2.SipTrunk), global::Google.Cloud.Dialogflow.V2.SipTrunk.Parser, new[]{ "Name", "ExpectedHostname", "Connections", "DisplayName" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dialogflow.V2.Connection), global::Google.Cloud.Dialogflow.V2.Connection.Parser, new[]{ "ConnectionId", "State", "UpdateTime", "ErrorDetails" }, new[]{ "UpdateTime", "ErrorDetails" }, new[]{ typeof(global::Google.Cloud.Dialogflow.V2.Connection.Types.State), typeof(global::Google.Cloud.Dialogflow.V2.Connection.Types.CertificateState) }, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dialogflow.V2.Connection.Types.ErrorDetails), global::Google.Cloud.Dialogflow.V2.Connection.Types.ErrorDetails.Parser, new[]{ "CertificateState", "ErrorMessage" }, new[]{ "CertificateState", "ErrorMessage" }, null, null, null)})
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dialogflow.V2.SipTrunk), global::Google.Cloud.Dialogflow.V2.SipTrunk.Parser, new[]{ "Name", "ExpectedHostname", "Connections", "DisplayName", "PeerHostnames", "GoogleRootCertFile" }, null, new[]{ typeof(global::Google.Cloud.Dialogflow.V2.SipTrunk.Types.GoogleRootCertFile) }, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dialogflow.V2.Connection), global::Google.Cloud.Dialogflow.V2.Connection.Parser, new[]{ "ConnectionId", "State", "UpdateTime", "ErrorDetails" }, new[]{ "UpdateTime", "ErrorDetails" }, new[]{ typeof(global::Google.Cloud.Dialogflow.V2.Connection.Types.State), typeof(global::Google.Cloud.Dialogflow.V2.Connection.Types.CertificateState) }, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dialogflow.V2.Connection.Types.ErrorDetails), global::Google.Cloud.Dialogflow.V2.Connection.Types.ErrorDetails.Parser, new[]{ "CertificateState", "ErrorMessage" }, new[]{ "CertificateState", "ErrorMessage" }, null, null, null)}),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dialogflow.V2.SipHostname), global::Google.Cloud.Dialogflow.V2.SipHostname.Parser, new[]{ "PeerHostname", "EnabledSipPing", "PingInterval", "PeerSocketAddress", "ProbeDetails", "ConnectionState", "ErrorDetails" }, null, new[]{ typeof(global::Google.Cloud.Dialogflow.V2.SipHostname.Types.ConnectionState), typeof(global::Google.Cloud.Dialogflow.V2.SipHostname.Types.HostnameCertificateState) }, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dialogflow.V2.SipHostname.Types.HostnameErrorDetails), global::Google.Cloud.Dialogflow.V2.SipHostname.Types.HostnameErrorDetails.Parser, new[]{ "CertificateState", "ErrorMessage" }, null, null, null, null)}),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dialogflow.V2.ProbeDetails), global::Google.Cloud.Dialogflow.V2.ProbeDetails.Parser, new[]{ "OptionsLatency", "ProbeStatus", "InitTime" }, null, new[]{ typeof(global::Google.Cloud.Dialogflow.V2.ProbeDetails.Types.ProbeStatus) }, null, null)
           }));
     }
     #endregion
@@ -1614,6 +1650,8 @@ namespace Google.Cloud.Dialogflow.V2 {
       expectedHostname_ = other.expectedHostname_.Clone();
       connections_ = other.connections_.Clone();
       displayName_ = other.displayName_;
+      peerHostnames_ = other.peerHostnames_.Clone();
+      googleRootCertFile_ = other.googleRootCertFile_;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -1684,6 +1722,35 @@ namespace Google.Cloud.Dialogflow.V2 {
       }
     }
 
+    /// <summary>Field number for the "peer_hostnames" field.</summary>
+    public const int PeerHostnamesFieldNumber = 8;
+    private static readonly pb::FieldCodec<global::Google.Cloud.Dialogflow.V2.SipHostname> _repeated_peerHostnames_codec
+        = pb::FieldCodec.ForMessage(66, global::Google.Cloud.Dialogflow.V2.SipHostname.Parser);
+    private readonly pbc::RepeatedField<global::Google.Cloud.Dialogflow.V2.SipHostname> peerHostnames_ = new pbc::RepeatedField<global::Google.Cloud.Dialogflow.V2.SipHostname>();
+    /// <summary>
+    /// Required. Peer hostnames of the SIP trunk.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<global::Google.Cloud.Dialogflow.V2.SipHostname> PeerHostnames {
+      get { return peerHostnames_; }
+    }
+
+    /// <summary>Field number for the "google_root_cert_file" field.</summary>
+    public const int GoogleRootCertFileFieldNumber = 9;
+    private global::Google.Cloud.Dialogflow.V2.SipTrunk.Types.GoogleRootCertFile googleRootCertFile_ = global::Google.Cloud.Dialogflow.V2.SipTrunk.Types.GoogleRootCertFile.CertFileUnspecified;
+    /// <summary>
+    /// Optional. The root certificate file to use for this SIP trunk.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.Dialogflow.V2.SipTrunk.Types.GoogleRootCertFile GoogleRootCertFile {
+      get { return googleRootCertFile_; }
+      set {
+        googleRootCertFile_ = value;
+      }
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -1703,6 +1770,8 @@ namespace Google.Cloud.Dialogflow.V2 {
       if(!expectedHostname_.Equals(other.expectedHostname_)) return false;
       if(!connections_.Equals(other.connections_)) return false;
       if (DisplayName != other.DisplayName) return false;
+      if(!peerHostnames_.Equals(other.peerHostnames_)) return false;
+      if (GoogleRootCertFile != other.GoogleRootCertFile) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -1714,6 +1783,8 @@ namespace Google.Cloud.Dialogflow.V2 {
       hash ^= expectedHostname_.GetHashCode();
       hash ^= connections_.GetHashCode();
       if (DisplayName.Length != 0) hash ^= DisplayName.GetHashCode();
+      hash ^= peerHostnames_.GetHashCode();
+      if (GoogleRootCertFile != global::Google.Cloud.Dialogflow.V2.SipTrunk.Types.GoogleRootCertFile.CertFileUnspecified) hash ^= GoogleRootCertFile.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -1742,6 +1813,11 @@ namespace Google.Cloud.Dialogflow.V2 {
         output.WriteRawTag(34);
         output.WriteString(DisplayName);
       }
+      peerHostnames_.WriteTo(output, _repeated_peerHostnames_codec);
+      if (GoogleRootCertFile != global::Google.Cloud.Dialogflow.V2.SipTrunk.Types.GoogleRootCertFile.CertFileUnspecified) {
+        output.WriteRawTag(72);
+        output.WriteEnum((int) GoogleRootCertFile);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -1762,6 +1838,11 @@ namespace Google.Cloud.Dialogflow.V2 {
         output.WriteRawTag(34);
         output.WriteString(DisplayName);
       }
+      peerHostnames_.WriteTo(ref output, _repeated_peerHostnames_codec);
+      if (GoogleRootCertFile != global::Google.Cloud.Dialogflow.V2.SipTrunk.Types.GoogleRootCertFile.CertFileUnspecified) {
+        output.WriteRawTag(72);
+        output.WriteEnum((int) GoogleRootCertFile);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -1779,6 +1860,10 @@ namespace Google.Cloud.Dialogflow.V2 {
       size += connections_.CalculateSize(_repeated_connections_codec);
       if (DisplayName.Length != 0) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(DisplayName);
+      }
+      size += peerHostnames_.CalculateSize(_repeated_peerHostnames_codec);
+      if (GoogleRootCertFile != global::Google.Cloud.Dialogflow.V2.SipTrunk.Types.GoogleRootCertFile.CertFileUnspecified) {
+        size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) GoogleRootCertFile);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -1799,6 +1884,10 @@ namespace Google.Cloud.Dialogflow.V2 {
       connections_.Add(other.connections_);
       if (other.DisplayName.Length != 0) {
         DisplayName = other.DisplayName;
+      }
+      peerHostnames_.Add(other.peerHostnames_);
+      if (other.GoogleRootCertFile != global::Google.Cloud.Dialogflow.V2.SipTrunk.Types.GoogleRootCertFile.CertFileUnspecified) {
+        GoogleRootCertFile = other.GoogleRootCertFile;
       }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
@@ -1833,6 +1922,14 @@ namespace Google.Cloud.Dialogflow.V2 {
           }
           case 34: {
             DisplayName = input.ReadString();
+            break;
+          }
+          case 66: {
+            peerHostnames_.AddEntriesFrom(input, _repeated_peerHostnames_codec);
+            break;
+          }
+          case 72: {
+            GoogleRootCertFile = (global::Google.Cloud.Dialogflow.V2.SipTrunk.Types.GoogleRootCertFile) input.ReadEnum();
             break;
           }
         }
@@ -1870,10 +1967,40 @@ namespace Google.Cloud.Dialogflow.V2 {
             DisplayName = input.ReadString();
             break;
           }
+          case 66: {
+            peerHostnames_.AddEntriesFrom(ref input, _repeated_peerHostnames_codec);
+            break;
+          }
+          case 72: {
+            GoogleRootCertFile = (global::Google.Cloud.Dialogflow.V2.SipTrunk.Types.GoogleRootCertFile) input.ReadEnum();
+            break;
+          }
         }
       }
     }
     #endif
+
+    #region Nested types
+    /// <summary>Container for nested types declared in the SipTrunk message type.</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static partial class Types {
+      /// <summary>
+      /// The type of Google root certificate file used for mTLS.
+      /// </summary>
+      public enum GoogleRootCertFile {
+        /// <summary>
+        /// Unspecified root certificate file.
+        /// </summary>
+        [pbr::OriginalName("CERT_FILE_UNSPECIFIED")] CertFileUnspecified = 0,
+        /// <summary>
+        /// Use external private CA.
+        /// </summary>
+        [pbr::OriginalName("EXTERNAL_PRIVATE_CA")] ExternalPrivateCa = 5,
+      }
+
+    }
+    #endregion
 
   }
 
@@ -2564,6 +2691,1126 @@ namespace Google.Cloud.Dialogflow.V2 {
         }
         #endif
 
+      }
+
+    }
+    #endregion
+
+  }
+
+  /// <summary>
+  /// Represents a peer hostname for SIP Trunk.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class SipHostname : pb::IMessage<SipHostname>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<SipHostname> _parser = new pb::MessageParser<SipHostname>(() => new SipHostname());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<SipHostname> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Dialogflow.V2.SipTrunkReflection.Descriptor.MessageTypes[8]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SipHostname() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SipHostname(SipHostname other) : this() {
+      peerHostname_ = other.peerHostname_;
+      enabledSipPing_ = other.enabledSipPing_;
+      pingInterval_ = other.pingInterval_ != null ? other.pingInterval_.Clone() : null;
+      peerSocketAddress_ = other.peerSocketAddress_;
+      probeDetails_ = other.probeDetails_ != null ? other.probeDetails_.Clone() : null;
+      connectionState_ = other.connectionState_;
+      errorDetails_ = other.errorDetails_ != null ? other.errorDetails_.Clone() : null;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SipHostname Clone() {
+      return new SipHostname(this);
+    }
+
+    /// <summary>Field number for the "peer_hostname" field.</summary>
+    public const int PeerHostnameFieldNumber = 1;
+    private string peerHostname_ = "";
+    /// <summary>
+    /// Required. Peer hostname name.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string PeerHostname {
+      get { return peerHostname_; }
+      set {
+        peerHostname_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "enabled_sip_ping" field.</summary>
+    public const int EnabledSipPingFieldNumber = 2;
+    private bool enabledSipPing_;
+    /// <summary>
+    /// Output only. Peer hostname enabled for SIP ping.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool EnabledSipPing {
+      get { return enabledSipPing_; }
+      set {
+        enabledSipPing_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "ping_interval" field.</summary>
+    public const int PingIntervalFieldNumber = 3;
+    private global::Google.Protobuf.WellKnownTypes.Duration pingInterval_;
+    /// <summary>
+    /// Output only. How often the sip ping should occur.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Protobuf.WellKnownTypes.Duration PingInterval {
+      get { return pingInterval_; }
+      set {
+        pingInterval_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "peer_socket_address" field.</summary>
+    public const int PeerSocketAddressFieldNumber = 4;
+    private string peerSocketAddress_ = "";
+    /// <summary>
+    /// Output only. The peer_socket address of the partner SBC pinged.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string PeerSocketAddress {
+      get { return peerSocketAddress_; }
+      set {
+        peerSocketAddress_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "probe_details" field.</summary>
+    public const int ProbeDetailsFieldNumber = 5;
+    private global::Google.Cloud.Dialogflow.V2.ProbeDetails probeDetails_;
+    /// <summary>
+    /// Output only. The details from the options probe.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.Dialogflow.V2.ProbeDetails ProbeDetails {
+      get { return probeDetails_; }
+      set {
+        probeDetails_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "connection_state" field.</summary>
+    public const int ConnectionStateFieldNumber = 6;
+    private global::Google.Cloud.Dialogflow.V2.SipHostname.Types.ConnectionState connectionState_ = global::Google.Cloud.Dialogflow.V2.SipHostname.Types.ConnectionState.Unspecified;
+    /// <summary>
+    /// Output only. State of the connection.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.Dialogflow.V2.SipHostname.Types.ConnectionState ConnectionState {
+      get { return connectionState_; }
+      set {
+        connectionState_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "error_details" field.</summary>
+    public const int ErrorDetailsFieldNumber = 7;
+    private global::Google.Cloud.Dialogflow.V2.SipHostname.Types.HostnameErrorDetails errorDetails_;
+    /// <summary>
+    /// Output only. The error details for the connection. Only populated when
+    /// authentication errors occur.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.Dialogflow.V2.SipHostname.Types.HostnameErrorDetails ErrorDetails {
+      get { return errorDetails_; }
+      set {
+        errorDetails_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as SipHostname);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(SipHostname other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (PeerHostname != other.PeerHostname) return false;
+      if (EnabledSipPing != other.EnabledSipPing) return false;
+      if (!object.Equals(PingInterval, other.PingInterval)) return false;
+      if (PeerSocketAddress != other.PeerSocketAddress) return false;
+      if (!object.Equals(ProbeDetails, other.ProbeDetails)) return false;
+      if (ConnectionState != other.ConnectionState) return false;
+      if (!object.Equals(ErrorDetails, other.ErrorDetails)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (PeerHostname.Length != 0) hash ^= PeerHostname.GetHashCode();
+      if (EnabledSipPing != false) hash ^= EnabledSipPing.GetHashCode();
+      if (pingInterval_ != null) hash ^= PingInterval.GetHashCode();
+      if (PeerSocketAddress.Length != 0) hash ^= PeerSocketAddress.GetHashCode();
+      if (probeDetails_ != null) hash ^= ProbeDetails.GetHashCode();
+      if (ConnectionState != global::Google.Cloud.Dialogflow.V2.SipHostname.Types.ConnectionState.Unspecified) hash ^= ConnectionState.GetHashCode();
+      if (errorDetails_ != null) hash ^= ErrorDetails.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (PeerHostname.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(PeerHostname);
+      }
+      if (EnabledSipPing != false) {
+        output.WriteRawTag(16);
+        output.WriteBool(EnabledSipPing);
+      }
+      if (pingInterval_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(PingInterval);
+      }
+      if (PeerSocketAddress.Length != 0) {
+        output.WriteRawTag(34);
+        output.WriteString(PeerSocketAddress);
+      }
+      if (probeDetails_ != null) {
+        output.WriteRawTag(42);
+        output.WriteMessage(ProbeDetails);
+      }
+      if (ConnectionState != global::Google.Cloud.Dialogflow.V2.SipHostname.Types.ConnectionState.Unspecified) {
+        output.WriteRawTag(48);
+        output.WriteEnum((int) ConnectionState);
+      }
+      if (errorDetails_ != null) {
+        output.WriteRawTag(58);
+        output.WriteMessage(ErrorDetails);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (PeerHostname.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(PeerHostname);
+      }
+      if (EnabledSipPing != false) {
+        output.WriteRawTag(16);
+        output.WriteBool(EnabledSipPing);
+      }
+      if (pingInterval_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(PingInterval);
+      }
+      if (PeerSocketAddress.Length != 0) {
+        output.WriteRawTag(34);
+        output.WriteString(PeerSocketAddress);
+      }
+      if (probeDetails_ != null) {
+        output.WriteRawTag(42);
+        output.WriteMessage(ProbeDetails);
+      }
+      if (ConnectionState != global::Google.Cloud.Dialogflow.V2.SipHostname.Types.ConnectionState.Unspecified) {
+        output.WriteRawTag(48);
+        output.WriteEnum((int) ConnectionState);
+      }
+      if (errorDetails_ != null) {
+        output.WriteRawTag(58);
+        output.WriteMessage(ErrorDetails);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (PeerHostname.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(PeerHostname);
+      }
+      if (EnabledSipPing != false) {
+        size += 1 + 1;
+      }
+      if (pingInterval_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(PingInterval);
+      }
+      if (PeerSocketAddress.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(PeerSocketAddress);
+      }
+      if (probeDetails_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(ProbeDetails);
+      }
+      if (ConnectionState != global::Google.Cloud.Dialogflow.V2.SipHostname.Types.ConnectionState.Unspecified) {
+        size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) ConnectionState);
+      }
+      if (errorDetails_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(ErrorDetails);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(SipHostname other) {
+      if (other == null) {
+        return;
+      }
+      if (other.PeerHostname.Length != 0) {
+        PeerHostname = other.PeerHostname;
+      }
+      if (other.EnabledSipPing != false) {
+        EnabledSipPing = other.EnabledSipPing;
+      }
+      if (other.pingInterval_ != null) {
+        if (pingInterval_ == null) {
+          PingInterval = new global::Google.Protobuf.WellKnownTypes.Duration();
+        }
+        PingInterval.MergeFrom(other.PingInterval);
+      }
+      if (other.PeerSocketAddress.Length != 0) {
+        PeerSocketAddress = other.PeerSocketAddress;
+      }
+      if (other.probeDetails_ != null) {
+        if (probeDetails_ == null) {
+          ProbeDetails = new global::Google.Cloud.Dialogflow.V2.ProbeDetails();
+        }
+        ProbeDetails.MergeFrom(other.ProbeDetails);
+      }
+      if (other.ConnectionState != global::Google.Cloud.Dialogflow.V2.SipHostname.Types.ConnectionState.Unspecified) {
+        ConnectionState = other.ConnectionState;
+      }
+      if (other.errorDetails_ != null) {
+        if (errorDetails_ == null) {
+          ErrorDetails = new global::Google.Cloud.Dialogflow.V2.SipHostname.Types.HostnameErrorDetails();
+        }
+        ErrorDetails.MergeFrom(other.ErrorDetails);
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            PeerHostname = input.ReadString();
+            break;
+          }
+          case 16: {
+            EnabledSipPing = input.ReadBool();
+            break;
+          }
+          case 26: {
+            if (pingInterval_ == null) {
+              PingInterval = new global::Google.Protobuf.WellKnownTypes.Duration();
+            }
+            input.ReadMessage(PingInterval);
+            break;
+          }
+          case 34: {
+            PeerSocketAddress = input.ReadString();
+            break;
+          }
+          case 42: {
+            if (probeDetails_ == null) {
+              ProbeDetails = new global::Google.Cloud.Dialogflow.V2.ProbeDetails();
+            }
+            input.ReadMessage(ProbeDetails);
+            break;
+          }
+          case 48: {
+            ConnectionState = (global::Google.Cloud.Dialogflow.V2.SipHostname.Types.ConnectionState) input.ReadEnum();
+            break;
+          }
+          case 58: {
+            if (errorDetails_ == null) {
+              ErrorDetails = new global::Google.Cloud.Dialogflow.V2.SipHostname.Types.HostnameErrorDetails();
+            }
+            input.ReadMessage(ErrorDetails);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            PeerHostname = input.ReadString();
+            break;
+          }
+          case 16: {
+            EnabledSipPing = input.ReadBool();
+            break;
+          }
+          case 26: {
+            if (pingInterval_ == null) {
+              PingInterval = new global::Google.Protobuf.WellKnownTypes.Duration();
+            }
+            input.ReadMessage(PingInterval);
+            break;
+          }
+          case 34: {
+            PeerSocketAddress = input.ReadString();
+            break;
+          }
+          case 42: {
+            if (probeDetails_ == null) {
+              ProbeDetails = new global::Google.Cloud.Dialogflow.V2.ProbeDetails();
+            }
+            input.ReadMessage(ProbeDetails);
+            break;
+          }
+          case 48: {
+            ConnectionState = (global::Google.Cloud.Dialogflow.V2.SipHostname.Types.ConnectionState) input.ReadEnum();
+            break;
+          }
+          case 58: {
+            if (errorDetails_ == null) {
+              ErrorDetails = new global::Google.Cloud.Dialogflow.V2.SipHostname.Types.HostnameErrorDetails();
+            }
+            input.ReadMessage(ErrorDetails);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+    #region Nested types
+    /// <summary>Container for nested types declared in the SipHostname message type.</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static partial class Types {
+      /// <summary>
+      /// The state of SBC hostname connection.
+      /// </summary>
+      public enum ConnectionState {
+        /// <summary>
+        /// SBC hostname connection state is Not specified.
+        /// </summary>
+        [pbr::OriginalName("CONNECTION_STATE_UNSPECIFIED")] Unspecified = 0,
+        /// <summary>
+        /// SBC hostname connection is connected.
+        /// </summary>
+        [pbr::OriginalName("CONNECTED")] Connected = 1,
+        /// <summary>
+        /// SBC hostname connection is disconnected.
+        /// </summary>
+        [pbr::OriginalName("DISCONNECTED")] Disconnected = 2,
+        /// <summary>
+        /// SBC hostname connection has authentication error.
+        /// </summary>
+        [pbr::OriginalName("AUTHENTICATION_FAILED")] AuthenticationFailed = 3,
+        /// <summary>
+        /// SBC hostname connection is keepalive.
+        /// </summary>
+        [pbr::OriginalName("KEEPALIVE")] Keepalive = 4,
+      }
+
+      /// <summary>
+      /// The state of Sip Trunk certificate authentication.
+      /// </summary>
+      public enum HostnameCertificateState {
+        /// <summary>
+        /// Certificate state is not specified.
+        /// </summary>
+        [pbr::OriginalName("HOSTNAME_CERTIFICATE_STATE_UNSPECIFIED")] Unspecified = 0,
+        /// <summary>
+        /// Certificate is valid.
+        /// </summary>
+        [pbr::OriginalName("VALID")] Valid = 1,
+        /// <summary>
+        /// Catch all for any error not specified.
+        /// </summary>
+        [pbr::OriginalName("INVALID")] Invalid = 2,
+        /// <summary>
+        /// Certificate leaf node has expired.
+        /// </summary>
+        [pbr::OriginalName("EXPIRED")] Expired = 3,
+        /// <summary>
+        /// There is no hostname defined to authenticate in SipTrunkingServer.
+        /// </summary>
+        [pbr::OriginalName("HOSTNAME_NOT_FOUND")] HostnameNotFound = 4,
+        /// <summary>
+        /// No path found from the leaf certificate to any root.
+        /// </summary>
+        [pbr::OriginalName("UNAUTHENTICATED")] Unauthenticated = 5,
+        /// <summary>
+        /// Trust store does not exist.
+        /// </summary>
+        [pbr::OriginalName("TRUST_STORE_NOT_FOUND")] TrustStoreNotFound = 6,
+        /// <summary>
+        /// Hostname has invalid format.
+        /// </summary>
+        [pbr::OriginalName("HOSTNAME_INVALID_FORMAT")] HostnameInvalidFormat = 7,
+        /// <summary>
+        /// Certificate has exhausted its quota.
+        /// </summary>
+        [pbr::OriginalName("QUOTA_EXCEEDED")] QuotaExceeded = 8,
+      }
+
+      /// <summary>
+      /// The error details of Sip Trunk hostnameconnection authentication.
+      /// </summary>
+      [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+      public sealed partial class HostnameErrorDetails : pb::IMessage<HostnameErrorDetails>
+      #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+          , pb::IBufferMessage
+      #endif
+      {
+        private static readonly pb::MessageParser<HostnameErrorDetails> _parser = new pb::MessageParser<HostnameErrorDetails>(() => new HostnameErrorDetails());
+        private pb::UnknownFieldSet _unknownFields;
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public static pb::MessageParser<HostnameErrorDetails> Parser { get { return _parser; } }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public static pbr::MessageDescriptor Descriptor {
+          get { return global::Google.Cloud.Dialogflow.V2.SipHostname.Descriptor.NestedTypes[0]; }
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        pbr::MessageDescriptor pb::IMessage.Descriptor {
+          get { return Descriptor; }
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public HostnameErrorDetails() {
+          OnConstruction();
+        }
+
+        partial void OnConstruction();
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public HostnameErrorDetails(HostnameErrorDetails other) : this() {
+          certificateState_ = other.certificateState_;
+          errorMessage_ = other.errorMessage_;
+          _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public HostnameErrorDetails Clone() {
+          return new HostnameErrorDetails(this);
+        }
+
+        /// <summary>Field number for the "certificate_state" field.</summary>
+        public const int CertificateStateFieldNumber = 1;
+        private global::Google.Cloud.Dialogflow.V2.SipHostname.Types.HostnameCertificateState certificateState_ = global::Google.Cloud.Dialogflow.V2.SipHostname.Types.HostnameCertificateState.Unspecified;
+        /// <summary>
+        /// Output only. The status of the certificate authentication.
+        /// </summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public global::Google.Cloud.Dialogflow.V2.SipHostname.Types.HostnameCertificateState CertificateState {
+          get { return certificateState_; }
+          set {
+            certificateState_ = value;
+          }
+        }
+
+        /// <summary>Field number for the "error_message" field.</summary>
+        public const int ErrorMessageFieldNumber = 2;
+        private string errorMessage_ = "";
+        /// <summary>
+        /// Output only. The error message provided from SIP trunking auth service
+        /// </summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public string ErrorMessage {
+          get { return errorMessage_; }
+          set {
+            errorMessage_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+          }
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public override bool Equals(object other) {
+          return Equals(other as HostnameErrorDetails);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public bool Equals(HostnameErrorDetails other) {
+          if (ReferenceEquals(other, null)) {
+            return false;
+          }
+          if (ReferenceEquals(other, this)) {
+            return true;
+          }
+          if (CertificateState != other.CertificateState) return false;
+          if (ErrorMessage != other.ErrorMessage) return false;
+          return Equals(_unknownFields, other._unknownFields);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public override int GetHashCode() {
+          int hash = 1;
+          if (CertificateState != global::Google.Cloud.Dialogflow.V2.SipHostname.Types.HostnameCertificateState.Unspecified) hash ^= CertificateState.GetHashCode();
+          if (ErrorMessage.Length != 0) hash ^= ErrorMessage.GetHashCode();
+          if (_unknownFields != null) {
+            hash ^= _unknownFields.GetHashCode();
+          }
+          return hash;
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public override string ToString() {
+          return pb::JsonFormatter.ToDiagnosticString(this);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public void WriteTo(pb::CodedOutputStream output) {
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+          output.WriteRawMessage(this);
+        #else
+          if (CertificateState != global::Google.Cloud.Dialogflow.V2.SipHostname.Types.HostnameCertificateState.Unspecified) {
+            output.WriteRawTag(8);
+            output.WriteEnum((int) CertificateState);
+          }
+          if (ErrorMessage.Length != 0) {
+            output.WriteRawTag(18);
+            output.WriteString(ErrorMessage);
+          }
+          if (_unknownFields != null) {
+            _unknownFields.WriteTo(output);
+          }
+        #endif
+        }
+
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+          if (CertificateState != global::Google.Cloud.Dialogflow.V2.SipHostname.Types.HostnameCertificateState.Unspecified) {
+            output.WriteRawTag(8);
+            output.WriteEnum((int) CertificateState);
+          }
+          if (ErrorMessage.Length != 0) {
+            output.WriteRawTag(18);
+            output.WriteString(ErrorMessage);
+          }
+          if (_unknownFields != null) {
+            _unknownFields.WriteTo(ref output);
+          }
+        }
+        #endif
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public int CalculateSize() {
+          int size = 0;
+          if (CertificateState != global::Google.Cloud.Dialogflow.V2.SipHostname.Types.HostnameCertificateState.Unspecified) {
+            size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) CertificateState);
+          }
+          if (ErrorMessage.Length != 0) {
+            size += 1 + pb::CodedOutputStream.ComputeStringSize(ErrorMessage);
+          }
+          if (_unknownFields != null) {
+            size += _unknownFields.CalculateSize();
+          }
+          return size;
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public void MergeFrom(HostnameErrorDetails other) {
+          if (other == null) {
+            return;
+          }
+          if (other.CertificateState != global::Google.Cloud.Dialogflow.V2.SipHostname.Types.HostnameCertificateState.Unspecified) {
+            CertificateState = other.CertificateState;
+          }
+          if (other.ErrorMessage.Length != 0) {
+            ErrorMessage = other.ErrorMessage;
+          }
+          _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public void MergeFrom(pb::CodedInputStream input) {
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+          input.ReadRawMessage(this);
+        #else
+          uint tag;
+          while ((tag = input.ReadTag()) != 0) {
+          if ((tag & 7) == 4) {
+            // Abort on any end group tag.
+            return;
+          }
+          switch(tag) {
+              default:
+                _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+                break;
+              case 8: {
+                CertificateState = (global::Google.Cloud.Dialogflow.V2.SipHostname.Types.HostnameCertificateState) input.ReadEnum();
+                break;
+              }
+              case 18: {
+                ErrorMessage = input.ReadString();
+                break;
+              }
+            }
+          }
+        #endif
+        }
+
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+          uint tag;
+          while ((tag = input.ReadTag()) != 0) {
+          if ((tag & 7) == 4) {
+            // Abort on any end group tag.
+            return;
+          }
+          switch(tag) {
+              default:
+                _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+                break;
+              case 8: {
+                CertificateState = (global::Google.Cloud.Dialogflow.V2.SipHostname.Types.HostnameCertificateState) input.ReadEnum();
+                break;
+              }
+              case 18: {
+                ErrorMessage = input.ReadString();
+                break;
+              }
+            }
+          }
+        }
+        #endif
+
+      }
+
+    }
+    #endregion
+
+  }
+
+  /// <summary>
+  /// The probe details of Sip Trunk peer hostname.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class ProbeDetails : pb::IMessage<ProbeDetails>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<ProbeDetails> _parser = new pb::MessageParser<ProbeDetails>(() => new ProbeDetails());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<ProbeDetails> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Dialogflow.V2.SipTrunkReflection.Descriptor.MessageTypes[9]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public ProbeDetails() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public ProbeDetails(ProbeDetails other) : this() {
+      optionsLatency_ = other.optionsLatency_ != null ? other.optionsLatency_.Clone() : null;
+      probeStatus_ = other.probeStatus_;
+      initTime_ = other.initTime_ != null ? other.initTime_.Clone() : null;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public ProbeDetails Clone() {
+      return new ProbeDetails(this);
+    }
+
+    /// <summary>Field number for the "options_latency" field.</summary>
+    public const int OptionsLatencyFieldNumber = 1;
+    private global::Google.Protobuf.WellKnownTypes.Duration optionsLatency_;
+    /// <summary>
+    /// Output only. Duration between OPTIONS send and OPTIONS 200 received.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Protobuf.WellKnownTypes.Duration OptionsLatency {
+      get { return optionsLatency_; }
+      set {
+        optionsLatency_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "probe_status" field.</summary>
+    public const int ProbeStatusFieldNumber = 2;
+    private global::Google.Cloud.Dialogflow.V2.ProbeDetails.Types.ProbeStatus probeStatus_ = global::Google.Cloud.Dialogflow.V2.ProbeDetails.Types.ProbeStatus.Unspecified;
+    /// <summary>
+    /// Output only. Result of the probe.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.Dialogflow.V2.ProbeDetails.Types.ProbeStatus ProbeStatus {
+      get { return probeStatus_; }
+      set {
+        probeStatus_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "init_time" field.</summary>
+    public const int InitTimeFieldNumber = 3;
+    private global::Google.Protobuf.WellKnownTypes.Timestamp initTime_;
+    /// <summary>
+    /// Output only. When the options probe was started.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Protobuf.WellKnownTypes.Timestamp InitTime {
+      get { return initTime_; }
+      set {
+        initTime_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as ProbeDetails);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(ProbeDetails other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (!object.Equals(OptionsLatency, other.OptionsLatency)) return false;
+      if (ProbeStatus != other.ProbeStatus) return false;
+      if (!object.Equals(InitTime, other.InitTime)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (optionsLatency_ != null) hash ^= OptionsLatency.GetHashCode();
+      if (ProbeStatus != global::Google.Cloud.Dialogflow.V2.ProbeDetails.Types.ProbeStatus.Unspecified) hash ^= ProbeStatus.GetHashCode();
+      if (initTime_ != null) hash ^= InitTime.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (optionsLatency_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(OptionsLatency);
+      }
+      if (ProbeStatus != global::Google.Cloud.Dialogflow.V2.ProbeDetails.Types.ProbeStatus.Unspecified) {
+        output.WriteRawTag(16);
+        output.WriteEnum((int) ProbeStatus);
+      }
+      if (initTime_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(InitTime);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (optionsLatency_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(OptionsLatency);
+      }
+      if (ProbeStatus != global::Google.Cloud.Dialogflow.V2.ProbeDetails.Types.ProbeStatus.Unspecified) {
+        output.WriteRawTag(16);
+        output.WriteEnum((int) ProbeStatus);
+      }
+      if (initTime_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(InitTime);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (optionsLatency_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(OptionsLatency);
+      }
+      if (ProbeStatus != global::Google.Cloud.Dialogflow.V2.ProbeDetails.Types.ProbeStatus.Unspecified) {
+        size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) ProbeStatus);
+      }
+      if (initTime_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(InitTime);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(ProbeDetails other) {
+      if (other == null) {
+        return;
+      }
+      if (other.optionsLatency_ != null) {
+        if (optionsLatency_ == null) {
+          OptionsLatency = new global::Google.Protobuf.WellKnownTypes.Duration();
+        }
+        OptionsLatency.MergeFrom(other.OptionsLatency);
+      }
+      if (other.ProbeStatus != global::Google.Cloud.Dialogflow.V2.ProbeDetails.Types.ProbeStatus.Unspecified) {
+        ProbeStatus = other.ProbeStatus;
+      }
+      if (other.initTime_ != null) {
+        if (initTime_ == null) {
+          InitTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+        }
+        InitTime.MergeFrom(other.InitTime);
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            if (optionsLatency_ == null) {
+              OptionsLatency = new global::Google.Protobuf.WellKnownTypes.Duration();
+            }
+            input.ReadMessage(OptionsLatency);
+            break;
+          }
+          case 16: {
+            ProbeStatus = (global::Google.Cloud.Dialogflow.V2.ProbeDetails.Types.ProbeStatus) input.ReadEnum();
+            break;
+          }
+          case 26: {
+            if (initTime_ == null) {
+              InitTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+            }
+            input.ReadMessage(InitTime);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (optionsLatency_ == null) {
+              OptionsLatency = new global::Google.Protobuf.WellKnownTypes.Duration();
+            }
+            input.ReadMessage(OptionsLatency);
+            break;
+          }
+          case 16: {
+            ProbeStatus = (global::Google.Cloud.Dialogflow.V2.ProbeDetails.Types.ProbeStatus) input.ReadEnum();
+            break;
+          }
+          case 26: {
+            if (initTime_ == null) {
+              InitTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+            }
+            input.ReadMessage(InitTime);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+    #region Nested types
+    /// <summary>Container for nested types declared in the ProbeDetails message type.</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static partial class Types {
+      /// <summary>
+      /// The status of InitiateSipOptionsPing to peer hostname.
+      /// </summary>
+      public enum ProbeStatus {
+        /// <summary>
+        /// Peer hostname ping state is not specified.
+        /// </summary>
+        [pbr::OriginalName("PROBE_STATUS_UNSPECIFIED")] Unspecified = 0,
+        /// <summary>
+        /// Peer hostname ping succeeded.
+        /// </summary>
+        [pbr::OriginalName("PROBE_STATUS_SUCCESS")] Success = 1,
+        /// <summary>
+        /// Peer hostname ping failed.
+        /// </summary>
+        [pbr::OriginalName("PROBE_STATUS_FAILED")] Failed = 2,
       }
 
     }

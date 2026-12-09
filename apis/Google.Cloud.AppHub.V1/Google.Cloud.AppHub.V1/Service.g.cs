@@ -28,46 +28,56 @@ namespace Google.Cloud.AppHub.V1 {
             "ZS5jbG91ZC5hcHBodWIudjEaH2dvb2dsZS9hcGkvZmllbGRfYmVoYXZpb3Iu",
             "cHJvdG8aG2dvb2dsZS9hcGkvZmllbGRfaW5mby5wcm90bxoZZ29vZ2xlL2Fw",
             "aS9yZXNvdXJjZS5wcm90bxonZ29vZ2xlL2Nsb3VkL2FwcGh1Yi92MS9hdHRy",
-            "aWJ1dGVzLnByb3RvGh9nb29nbGUvcHJvdG9idWYvdGltZXN0YW1wLnByb3Rv",
-            "IpsGCgdTZXJ2aWNlEhEKBG5hbWUYASABKAlCA+BBCBIZCgxkaXNwbGF5X25h",
-            "bWUYAiABKAlCA+BBARIYCgtkZXNjcmlwdGlvbhgDIAEoCUID4EEBEkgKEXNl",
-            "cnZpY2VfcmVmZXJlbmNlGAQgASgLMiguZ29vZ2xlLmNsb3VkLmFwcGh1Yi52",
-            "MS5TZXJ2aWNlUmVmZXJlbmNlQgPgQQMSSgoSc2VydmljZV9wcm9wZXJ0aWVz",
+            "aWJ1dGVzLnByb3RvGidnb29nbGUvY2xvdWQvYXBwaHViL3YxL3Byb3BlcnRp",
+            "ZXMucHJvdG8aH2dvb2dsZS9wcm90b2J1Zi90aW1lc3RhbXAucHJvdG8ipAYK",
+            "B1NlcnZpY2USEgoEbmFtZRgBIAEoCUIE4kEBCBIaCgxkaXNwbGF5X25hbWUY",
+            "AiABKAlCBOJBAQESGQoLZGVzY3JpcHRpb24YAyABKAlCBOJBAQESSQoRc2Vy",
+            "dmljZV9yZWZlcmVuY2UYBCABKAsyKC5nb29nbGUuY2xvdWQuYXBwaHViLnYx",
+            "LlNlcnZpY2VSZWZlcmVuY2VCBOJBAQMSSwoSc2VydmljZV9wcm9wZXJ0aWVz",
             "GAUgASgLMikuZ29vZ2xlLmNsb3VkLmFwcGh1Yi52MS5TZXJ2aWNlUHJvcGVy",
-            "dGllc0ID4EEDEjsKCmF0dHJpYnV0ZXMYBiABKAsyIi5nb29nbGUuY2xvdWQu",
-            "YXBwaHViLnYxLkF0dHJpYnV0ZXNCA+BBARJOChJkaXNjb3ZlcmVkX3NlcnZp",
-            "Y2UYByABKAlCMuBBAuBBBfpBKRInYXBwaHViLmdvb2dsZWFwaXMuY29tL0Rp",
-            "c2NvdmVyZWRTZXJ2aWNlEjQKC2NyZWF0ZV90aW1lGAggASgLMhouZ29vZ2xl",
-            "LnByb3RvYnVmLlRpbWVzdGFtcEID4EEDEjQKC3VwZGF0ZV90aW1lGAkgASgL",
-            "MhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEID4EEDEhgKA3VpZBgKIAEo",
-            "CUIL4EED4ozP1wgCCAESOQoFc3RhdGUYCyABKA4yJS5nb29nbGUuY2xvdWQu",
-            "YXBwaHViLnYxLlNlcnZpY2UuU3RhdGVCA+BBAyJUCgVTdGF0ZRIVChFTVEFU",
-            "RV9VTlNQRUNJRklFRBAAEgwKCENSRUFUSU5HEAESCgoGQUNUSVZFEAISDAoI",
-            "REVMRVRJTkcQAxIMCghERVRBQ0hFRBAEOo0B6kGJAQodYXBwaHViLmdvb2ds",
-            "ZWFwaXMuY29tL1NlcnZpY2USVXByb2plY3RzL3twcm9qZWN0fS9sb2NhdGlv",
-            "bnMve2xvY2F0aW9ufS9hcHBsaWNhdGlvbnMve2FwcGxpY2F0aW9ufS9zZXJ2",
-            "aWNlcy97c2VydmljZX0qCHNlcnZpY2VzMgdzZXJ2aWNlIiQKEFNlcnZpY2VS",
-            "ZWZlcmVuY2USEAoDdXJpGAEgASgJQgPgQQMiVwoRU2VydmljZVByb3BlcnRp",
-            "ZXMSGAoLZ2NwX3Byb2plY3QYASABKAlCA+BBAxIVCghsb2NhdGlvbhgCIAEo",
-            "CUID4EEDEhEKBHpvbmUYAyABKAlCA+BBAyLkAgoRRGlzY292ZXJlZFNlcnZp",
-            "Y2USEQoEbmFtZRgBIAEoCUID4EEIEkgKEXNlcnZpY2VfcmVmZXJlbmNlGAIg",
-            "ASgLMiguZ29vZ2xlLmNsb3VkLmFwcGh1Yi52MS5TZXJ2aWNlUmVmZXJlbmNl",
-            "QgPgQQMSSgoSc2VydmljZV9wcm9wZXJ0aWVzGAMgASgLMikuZ29vZ2xlLmNs",
-            "b3VkLmFwcGh1Yi52MS5TZXJ2aWNlUHJvcGVydGllc0ID4EEDOqUB6kGhAQon",
-            "YXBwaHViLmdvb2dsZWFwaXMuY29tL0Rpc2NvdmVyZWRTZXJ2aWNlEk9wcm9q",
-            "ZWN0cy97cHJvamVjdH0vbG9jYXRpb25zL3tsb2NhdGlvbn0vZGlzY292ZXJl",
-            "ZFNlcnZpY2VzL3tkaXNjb3ZlcmVkX3NlcnZpY2V9KhJkaXNjb3ZlcmVkU2Vy",
-            "dmljZXMyEWRpc2NvdmVyZWRTZXJ2aWNlQq4BChpjb20uZ29vZ2xlLmNsb3Vk",
-            "LmFwcGh1Yi52MUIMU2VydmljZVByb3RvUAFaMmNsb3VkLmdvb2dsZS5jb20v",
-            "Z28vYXBwaHViL2FwaXYxL2FwcGh1YnBiO2FwcGh1YnBiqgIWR29vZ2xlLkNs",
-            "b3VkLkFwcEh1Yi5WMcoCFkdvb2dsZVxDbG91ZFxBcHBIdWJcVjHqAhlHb29n",
-            "bGU6OkNsb3VkOjpBcHBIdWI6OlYxYgZwcm90bzM="));
+            "dGllc0IE4kEBAxI8CgphdHRyaWJ1dGVzGAYgASgLMiIuZ29vZ2xlLmNsb3Vk",
+            "LmFwcGh1Yi52MS5BdHRyaWJ1dGVzQgTiQQEBEk0KEmRpc2NvdmVyZWRfc2Vy",
+            "dmljZRgHIAEoCUIx4kECAgX6QSkSJ2FwcGh1Yi5nb29nbGVhcGlzLmNvbS9E",
+            "aXNjb3ZlcmVkU2VydmljZRI1CgtjcmVhdGVfdGltZRgIIAEoCzIaLmdvb2ds",
+            "ZS5wcm90b2J1Zi5UaW1lc3RhbXBCBOJBAQMSNQoLdXBkYXRlX3RpbWUYCSAB",
+            "KAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgTiQQEDEhkKA3VpZBgK",
+            "IAEoCUIM4kEBA+KMz9cIAggBEjoKBXN0YXRlGAsgASgOMiUuZ29vZ2xlLmNs",
+            "b3VkLmFwcGh1Yi52MS5TZXJ2aWNlLlN0YXRlQgTiQQEDIlQKBVN0YXRlEhUK",
+            "EVNUQVRFX1VOU1BFQ0lGSUVEEAASDAoIQ1JFQVRJTkcQARIKCgZBQ1RJVkUQ",
+            "AhIMCghERUxFVElORxADEgwKCERFVEFDSEVEEAQ6jQHqQYkBCh1hcHBodWIu",
+            "Z29vZ2xlYXBpcy5jb20vU2VydmljZRJVcHJvamVjdHMve3Byb2plY3R9L2xv",
+            "Y2F0aW9ucy97bG9jYXRpb259L2FwcGxpY2F0aW9ucy97YXBwbGljYXRpb259",
+            "L3NlcnZpY2VzL3tzZXJ2aWNlfSoIc2VydmljZXMyB3NlcnZpY2UiJQoQU2Vy",
+            "dmljZVJlZmVyZW5jZRIRCgN1cmkYASABKAlCBOJBAQMi6wMKEVNlcnZpY2VQ",
+            "cm9wZXJ0aWVzEhkKC2djcF9wcm9qZWN0GAEgASgJQgTiQQEDEhYKCGxvY2F0",
+            "aW9uGAIgASgJQgTiQQEDEhIKBHpvbmUYAyABKAlCBOJBAQMSRQoPZnVuY3Rp",
+            "b25hbF90eXBlGAQgASgLMiYuZ29vZ2xlLmNsb3VkLmFwcGh1Yi52MS5GdW5j",
+            "dGlvbmFsVHlwZUIE4kEBAxJJChFyZWdpc3RyYXRpb25fdHlwZRgFIAEoCzIo",
+            "Lmdvb2dsZS5jbG91ZC5hcHBodWIudjEuUmVnaXN0cmF0aW9uVHlwZUIE4kEB",
+            "AxJgChFleHRlbmRlZF9tZXRhZGF0YRgGIAMoCzI/Lmdvb2dsZS5jbG91ZC5h",
+            "cHBodWIudjEuU2VydmljZVByb3BlcnRpZXMuRXh0ZW5kZWRNZXRhZGF0YUVu",
+            "dHJ5QgTiQQEDEjgKCGlkZW50aXR5GAcgASgLMiAuZ29vZ2xlLmNsb3VkLmFw",
+            "cGh1Yi52MS5JZGVudGl0eUIE4kEBAxphChVFeHRlbmRlZE1ldGFkYXRhRW50",
+            "cnkSCwoDa2V5GAEgASgJEjcKBXZhbHVlGAIgASgLMiguZ29vZ2xlLmNsb3Vk",
+            "LmFwcGh1Yi52MS5FeHRlbmRlZE1ldGFkYXRhOgI4ASLnAgoRRGlzY292ZXJl",
+            "ZFNlcnZpY2USEgoEbmFtZRgBIAEoCUIE4kEBCBJJChFzZXJ2aWNlX3JlZmVy",
+            "ZW5jZRgCIAEoCzIoLmdvb2dsZS5jbG91ZC5hcHBodWIudjEuU2VydmljZVJl",
+            "ZmVyZW5jZUIE4kEBAxJLChJzZXJ2aWNlX3Byb3BlcnRpZXMYAyABKAsyKS5n",
+            "b29nbGUuY2xvdWQuYXBwaHViLnYxLlNlcnZpY2VQcm9wZXJ0aWVzQgTiQQED",
+            "OqUB6kGhAQonYXBwaHViLmdvb2dsZWFwaXMuY29tL0Rpc2NvdmVyZWRTZXJ2",
+            "aWNlEk9wcm9qZWN0cy97cHJvamVjdH0vbG9jYXRpb25zL3tsb2NhdGlvbn0v",
+            "ZGlzY292ZXJlZFNlcnZpY2VzL3tkaXNjb3ZlcmVkX3NlcnZpY2V9KhJkaXNj",
+            "b3ZlcmVkU2VydmljZXMyEWRpc2NvdmVyZWRTZXJ2aWNlQq4BChpjb20uZ29v",
+            "Z2xlLmNsb3VkLmFwcGh1Yi52MUIMU2VydmljZVByb3RvUAFaMmNsb3VkLmdv",
+            "b2dsZS5jb20vZ28vYXBwaHViL2FwaXYxL2FwcGh1YnBiO2FwcGh1YnBiqgIW",
+            "R29vZ2xlLkNsb3VkLkFwcEh1Yi5WMcoCFkdvb2dsZVxDbG91ZFxBcHBIdWJc",
+            "VjHqAhlHb29nbGU6OkNsb3VkOjpBcHBIdWI6OlYxYgZwcm90bzM="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
-          new pbr::FileDescriptor[] { global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.FieldInfoReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, global::Google.Cloud.AppHub.V1.AttributesReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.TimestampReflection.Descriptor, },
+          new pbr::FileDescriptor[] { global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.FieldInfoReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, global::Google.Cloud.AppHub.V1.AttributesReflection.Descriptor, global::Google.Cloud.AppHub.V1.PropertiesReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.TimestampReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.AppHub.V1.Service), global::Google.Cloud.AppHub.V1.Service.Parser, new[]{ "Name", "DisplayName", "Description", "ServiceReference", "ServiceProperties", "Attributes", "DiscoveredService", "CreateTime", "UpdateTime", "Uid", "State" }, null, new[]{ typeof(global::Google.Cloud.AppHub.V1.Service.Types.State) }, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.AppHub.V1.ServiceReference), global::Google.Cloud.AppHub.V1.ServiceReference.Parser, new[]{ "Uri" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.AppHub.V1.ServiceProperties), global::Google.Cloud.AppHub.V1.ServiceProperties.Parser, new[]{ "GcpProject", "Location", "Zone" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.AppHub.V1.ServiceProperties), global::Google.Cloud.AppHub.V1.ServiceProperties.Parser, new[]{ "GcpProject", "Location", "Zone", "FunctionalType", "RegistrationType", "ExtendedMetadata", "Identity" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { null, }),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.AppHub.V1.DiscoveredService), global::Google.Cloud.AppHub.V1.DiscoveredService.Parser, new[]{ "Name", "ServiceReference", "ServiceProperties" }, null, null, null, null)
           }));
     }
@@ -1012,6 +1022,10 @@ namespace Google.Cloud.AppHub.V1 {
       gcpProject_ = other.gcpProject_;
       location_ = other.location_;
       zone_ = other.zone_;
+      functionalType_ = other.functionalType_ != null ? other.functionalType_.Clone() : null;
+      registrationType_ = other.registrationType_ != null ? other.registrationType_.Clone() : null;
+      extendedMetadata_ = other.extendedMetadata_.Clone();
+      identity_ = other.identity_ != null ? other.identity_.Clone() : null;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -1069,6 +1083,68 @@ namespace Google.Cloud.AppHub.V1 {
       }
     }
 
+    /// <summary>Field number for the "functional_type" field.</summary>
+    public const int FunctionalTypeFieldNumber = 4;
+    private global::Google.Cloud.AppHub.V1.FunctionalType functionalType_;
+    /// <summary>
+    /// Output only. The type of the service.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.AppHub.V1.FunctionalType FunctionalType {
+      get { return functionalType_; }
+      set {
+        functionalType_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "registration_type" field.</summary>
+    public const int RegistrationTypeFieldNumber = 5;
+    private global::Google.Cloud.AppHub.V1.RegistrationType registrationType_;
+    /// <summary>
+    /// Output only. The registration type of the service.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.AppHub.V1.RegistrationType RegistrationType {
+      get { return registrationType_; }
+      set {
+        registrationType_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "extended_metadata" field.</summary>
+    public const int ExtendedMetadataFieldNumber = 6;
+    private static readonly pbc::MapField<string, global::Google.Cloud.AppHub.V1.ExtendedMetadata>.Codec _map_extendedMetadata_codec
+        = new pbc::MapField<string, global::Google.Cloud.AppHub.V1.ExtendedMetadata>.Codec(pb::FieldCodec.ForString(10, ""), pb::FieldCodec.ForMessage(18, global::Google.Cloud.AppHub.V1.ExtendedMetadata.Parser), 50);
+    private readonly pbc::MapField<string, global::Google.Cloud.AppHub.V1.ExtendedMetadata> extendedMetadata_ = new pbc::MapField<string, global::Google.Cloud.AppHub.V1.ExtendedMetadata>();
+    /// <summary>
+    /// Output only. Additional metadata specific to the resource type.
+    /// The key is a string that identifies the type of metadata and the value is
+    /// the metadata contents specific to that type.
+    /// Key format: `apphub.googleapis.com/{metadataType}`
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::MapField<string, global::Google.Cloud.AppHub.V1.ExtendedMetadata> ExtendedMetadata {
+      get { return extendedMetadata_; }
+    }
+
+    /// <summary>Field number for the "identity" field.</summary>
+    public const int IdentityFieldNumber = 7;
+    private global::Google.Cloud.AppHub.V1.Identity identity_;
+    /// <summary>
+    /// Output only. The identity associated with the service.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.AppHub.V1.Identity Identity {
+      get { return identity_; }
+      set {
+        identity_ = value;
+      }
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -1087,6 +1163,10 @@ namespace Google.Cloud.AppHub.V1 {
       if (GcpProject != other.GcpProject) return false;
       if (Location != other.Location) return false;
       if (Zone != other.Zone) return false;
+      if (!object.Equals(FunctionalType, other.FunctionalType)) return false;
+      if (!object.Equals(RegistrationType, other.RegistrationType)) return false;
+      if (!ExtendedMetadata.Equals(other.ExtendedMetadata)) return false;
+      if (!object.Equals(Identity, other.Identity)) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -1097,6 +1177,10 @@ namespace Google.Cloud.AppHub.V1 {
       if (GcpProject.Length != 0) hash ^= GcpProject.GetHashCode();
       if (Location.Length != 0) hash ^= Location.GetHashCode();
       if (Zone.Length != 0) hash ^= Zone.GetHashCode();
+      if (functionalType_ != null) hash ^= FunctionalType.GetHashCode();
+      if (registrationType_ != null) hash ^= RegistrationType.GetHashCode();
+      hash ^= ExtendedMetadata.GetHashCode();
+      if (identity_ != null) hash ^= Identity.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -1127,6 +1211,19 @@ namespace Google.Cloud.AppHub.V1 {
         output.WriteRawTag(26);
         output.WriteString(Zone);
       }
+      if (functionalType_ != null) {
+        output.WriteRawTag(34);
+        output.WriteMessage(FunctionalType);
+      }
+      if (registrationType_ != null) {
+        output.WriteRawTag(42);
+        output.WriteMessage(RegistrationType);
+      }
+      extendedMetadata_.WriteTo(output, _map_extendedMetadata_codec);
+      if (identity_ != null) {
+        output.WriteRawTag(58);
+        output.WriteMessage(Identity);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -1149,6 +1246,19 @@ namespace Google.Cloud.AppHub.V1 {
         output.WriteRawTag(26);
         output.WriteString(Zone);
       }
+      if (functionalType_ != null) {
+        output.WriteRawTag(34);
+        output.WriteMessage(FunctionalType);
+      }
+      if (registrationType_ != null) {
+        output.WriteRawTag(42);
+        output.WriteMessage(RegistrationType);
+      }
+      extendedMetadata_.WriteTo(ref output, _map_extendedMetadata_codec);
+      if (identity_ != null) {
+        output.WriteRawTag(58);
+        output.WriteMessage(Identity);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -1167,6 +1277,16 @@ namespace Google.Cloud.AppHub.V1 {
       }
       if (Zone.Length != 0) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(Zone);
+      }
+      if (functionalType_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(FunctionalType);
+      }
+      if (registrationType_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(RegistrationType);
+      }
+      size += extendedMetadata_.CalculateSize(_map_extendedMetadata_codec);
+      if (identity_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(Identity);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -1188,6 +1308,25 @@ namespace Google.Cloud.AppHub.V1 {
       }
       if (other.Zone.Length != 0) {
         Zone = other.Zone;
+      }
+      if (other.functionalType_ != null) {
+        if (functionalType_ == null) {
+          FunctionalType = new global::Google.Cloud.AppHub.V1.FunctionalType();
+        }
+        FunctionalType.MergeFrom(other.FunctionalType);
+      }
+      if (other.registrationType_ != null) {
+        if (registrationType_ == null) {
+          RegistrationType = new global::Google.Cloud.AppHub.V1.RegistrationType();
+        }
+        RegistrationType.MergeFrom(other.RegistrationType);
+      }
+      extendedMetadata_.MergeFrom(other.extendedMetadata_);
+      if (other.identity_ != null) {
+        if (identity_ == null) {
+          Identity = new global::Google.Cloud.AppHub.V1.Identity();
+        }
+        Identity.MergeFrom(other.Identity);
       }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
@@ -1220,6 +1359,31 @@ namespace Google.Cloud.AppHub.V1 {
             Zone = input.ReadString();
             break;
           }
+          case 34: {
+            if (functionalType_ == null) {
+              FunctionalType = new global::Google.Cloud.AppHub.V1.FunctionalType();
+            }
+            input.ReadMessage(FunctionalType);
+            break;
+          }
+          case 42: {
+            if (registrationType_ == null) {
+              RegistrationType = new global::Google.Cloud.AppHub.V1.RegistrationType();
+            }
+            input.ReadMessage(RegistrationType);
+            break;
+          }
+          case 50: {
+            extendedMetadata_.AddEntriesFrom(input, _map_extendedMetadata_codec);
+            break;
+          }
+          case 58: {
+            if (identity_ == null) {
+              Identity = new global::Google.Cloud.AppHub.V1.Identity();
+            }
+            input.ReadMessage(Identity);
+            break;
+          }
         }
       }
     #endif
@@ -1249,6 +1413,31 @@ namespace Google.Cloud.AppHub.V1 {
           }
           case 26: {
             Zone = input.ReadString();
+            break;
+          }
+          case 34: {
+            if (functionalType_ == null) {
+              FunctionalType = new global::Google.Cloud.AppHub.V1.FunctionalType();
+            }
+            input.ReadMessage(FunctionalType);
+            break;
+          }
+          case 42: {
+            if (registrationType_ == null) {
+              RegistrationType = new global::Google.Cloud.AppHub.V1.RegistrationType();
+            }
+            input.ReadMessage(RegistrationType);
+            break;
+          }
+          case 50: {
+            extendedMetadata_.AddEntriesFrom(ref input, _map_extendedMetadata_codec);
+            break;
+          }
+          case 58: {
+            if (identity_ == null) {
+              Identity = new global::Google.Cloud.AppHub.V1.Identity();
+            }
+            input.ReadMessage(Identity);
             break;
           }
         }

@@ -34,362 +34,391 @@ namespace Google.Cloud.Dataproc.V1 {
             "YnVmL2R1cmF0aW9uLnByb3RvGhtnb29nbGUvcHJvdG9idWYvZW1wdHkucHJv",
             "dG8aIGdvb2dsZS9wcm90b2J1Zi9maWVsZF9tYXNrLnByb3RvGh9nb29nbGUv",
             "cHJvdG9idWYvdGltZXN0YW1wLnByb3RvGh5nb29nbGUvcHJvdG9idWYvd3Jh",
-            "cHBlcnMucHJvdG8aGmdvb2dsZS90eXBlL2ludGVydmFsLnByb3RvIqIECgdD",
-            "bHVzdGVyEhcKCnByb2plY3RfaWQYASABKAlCA+BBAhIZCgxjbHVzdGVyX25h",
-            "bWUYAiABKAlCA+BBAhI8CgZjb25maWcYAyABKAsyJy5nb29nbGUuY2xvdWQu",
-            "ZGF0YXByb2MudjEuQ2x1c3RlckNvbmZpZ0ID4EEBElMKFnZpcnR1YWxfY2x1",
-            "c3Rlcl9jb25maWcYCiABKAsyLi5nb29nbGUuY2xvdWQuZGF0YXByb2MudjEu",
-            "VmlydHVhbENsdXN0ZXJDb25maWdCA+BBARJCCgZsYWJlbHMYCCADKAsyLS5n",
-            "b29nbGUuY2xvdWQuZGF0YXByb2MudjEuQ2x1c3Rlci5MYWJlbHNFbnRyeUID",
-            "4EEBEjwKBnN0YXR1cxgEIAEoCzInLmdvb2dsZS5jbG91ZC5kYXRhcHJvYy52",
-            "MS5DbHVzdGVyU3RhdHVzQgPgQQMSRAoOc3RhdHVzX2hpc3RvcnkYByADKAsy",
-            "Jy5nb29nbGUuY2xvdWQuZGF0YXByb2MudjEuQ2x1c3RlclN0YXR1c0ID4EED",
-            "EhkKDGNsdXN0ZXJfdXVpZBgGIAEoCUID4EEDEj4KB21ldHJpY3MYCSABKAsy",
-            "KC5nb29nbGUuY2xvdWQuZGF0YXByb2MudjEuQ2x1c3Rlck1ldHJpY3NCA+BB",
-            "AxotCgtMYWJlbHNFbnRyeRILCgNrZXkYASABKAkSDQoFdmFsdWUYAiABKAk6",
-            "AjgBIuQMCg1DbHVzdGVyQ29uZmlnEk4KDGNsdXN0ZXJfdHlwZRgbIAEoDjIz",
+            "cHBlcnMucHJvdG8aGmdvb2dsZS90eXBlL2ludGVydmFsLnByb3RvIqsECgdD",
+            "bHVzdGVyEhgKCnByb2plY3RfaWQYASABKAlCBOJBAQISGgoMY2x1c3Rlcl9u",
+            "YW1lGAIgASgJQgTiQQECEj0KBmNvbmZpZxgDIAEoCzInLmdvb2dsZS5jbG91",
+            "ZC5kYXRhcHJvYy52MS5DbHVzdGVyQ29uZmlnQgTiQQEBElQKFnZpcnR1YWxf",
+            "Y2x1c3Rlcl9jb25maWcYCiABKAsyLi5nb29nbGUuY2xvdWQuZGF0YXByb2Mu",
+            "djEuVmlydHVhbENsdXN0ZXJDb25maWdCBOJBAQESQwoGbGFiZWxzGAggAygL",
+            "Mi0uZ29vZ2xlLmNsb3VkLmRhdGFwcm9jLnYxLkNsdXN0ZXIuTGFiZWxzRW50",
+            "cnlCBOJBAQESPQoGc3RhdHVzGAQgASgLMicuZ29vZ2xlLmNsb3VkLmRhdGFw",
+            "cm9jLnYxLkNsdXN0ZXJTdGF0dXNCBOJBAQMSRQoOc3RhdHVzX2hpc3RvcnkY",
+            "ByADKAsyJy5nb29nbGUuY2xvdWQuZGF0YXByb2MudjEuQ2x1c3RlclN0YXR1",
+            "c0IE4kEBAxIaCgxjbHVzdGVyX3V1aWQYBiABKAlCBOJBAQMSPwoHbWV0cmlj",
+            "cxgJIAEoCzIoLmdvb2dsZS5jbG91ZC5kYXRhcHJvYy52MS5DbHVzdGVyTWV0",
+            "cmljc0IE4kEBAxotCgtMYWJlbHNFbnRyeRILCgNrZXkYASABKAkSDQoFdmFs",
+            "dWUYAiABKAk6AjgBIv4PCg1DbHVzdGVyQ29uZmlnEk8KDGNsdXN0ZXJfdHlw",
+            "ZRgbIAEoDjIzLmdvb2dsZS5jbG91ZC5kYXRhcHJvYy52MS5DbHVzdGVyQ29u",
+            "ZmlnLkNsdXN0ZXJUeXBlQgTiQQEBEk8KDGNsdXN0ZXJfdGllchgdIAEoDjIz",
             "Lmdvb2dsZS5jbG91ZC5kYXRhcHJvYy52MS5DbHVzdGVyQ29uZmlnLkNsdXN0",
-            "ZXJUeXBlQgPgQQESTgoMY2x1c3Rlcl90aWVyGB0gASgOMjMuZ29vZ2xlLmNs",
-            "b3VkLmRhdGFwcm9jLnYxLkNsdXN0ZXJDb25maWcuQ2x1c3RlclRpZXJCA+BB",
-            "ARJDCgZlbmdpbmUYHiABKA4yLi5nb29nbGUuY2xvdWQuZGF0YXByb2MudjEu",
-            "Q2x1c3RlckNvbmZpZy5FbmdpbmVCA+BBARIaCg1jb25maWdfYnVja2V0GAEg",
-            "ASgJQgPgQQESGAoLdGVtcF9idWNrZXQYAiABKAlCA+BBARJLChJnY2VfY2x1",
-            "c3Rlcl9jb25maWcYCCABKAsyKi5nb29nbGUuY2xvdWQuZGF0YXByb2MudjEu",
-            "R2NlQ2x1c3RlckNvbmZpZ0ID4EEBEkkKDW1hc3Rlcl9jb25maWcYCSABKAsy",
+            "ZXJUaWVyQgTiQQEBEkQKBmVuZ2luZRgeIAEoDjIuLmdvb2dsZS5jbG91ZC5k",
+            "YXRhcHJvYy52MS5DbHVzdGVyQ29uZmlnLkVuZ2luZUIE4kEBARIbCg1jb25m",
+            "aWdfYnVja2V0GAEgASgJQgTiQQEBEhkKC3RlbXBfYnVja2V0GAIgASgJQgTi",
+            "QQEBEkwKEmdjZV9jbHVzdGVyX2NvbmZpZxgIIAEoCzIqLmdvb2dsZS5jbG91",
+            "ZC5kYXRhcHJvYy52MS5HY2VDbHVzdGVyQ29uZmlnQgTiQQEBEkoKDW1hc3Rl",
+            "cl9jb25maWcYCSABKAsyLS5nb29nbGUuY2xvdWQuZGF0YXByb2MudjEuSW5z",
+            "dGFuY2VHcm91cENvbmZpZ0IE4kEBARJKCg13b3JrZXJfY29uZmlnGAogASgL",
+            "Mi0uZ29vZ2xlLmNsb3VkLmRhdGFwcm9jLnYxLkluc3RhbmNlR3JvdXBDb25m",
+            "aWdCBOJBAQESVAoXc2Vjb25kYXJ5X3dvcmtlcl9jb25maWcYDCABKAsyLS5n",
+            "b29nbGUuY2xvdWQuZGF0YXByb2MudjEuSW5zdGFuY2VHcm91cENvbmZpZ0IE",
+            "4kEBARJHCg9zb2Z0d2FyZV9jb25maWcYDSABKAsyKC5nb29nbGUuY2xvdWQu",
+            "ZGF0YXByb2MudjEuU29mdHdhcmVDb25maWdCBOJBAQESWAoWaW5pdGlhbGl6",
+            "YXRpb25fYWN0aW9ucxgLIAMoCzIyLmdvb2dsZS5jbG91ZC5kYXRhcHJvYy52",
+            "MS5Ob2RlSW5pdGlhbGl6YXRpb25BY3Rpb25CBOJBAQESSwoRZW5jcnlwdGlv",
+            "bl9jb25maWcYDyABKAsyKi5nb29nbGUuY2xvdWQuZGF0YXByb2MudjEuRW5j",
+            "cnlwdGlvbkNvbmZpZ0IE4kEBARJNChJhdXRvc2NhbGluZ19jb25maWcYEiAB",
+            "KAsyKy5nb29nbGUuY2xvdWQuZGF0YXByb2MudjEuQXV0b3NjYWxpbmdDb25m",
+            "aWdCBOJBAQESRwoPc2VjdXJpdHlfY29uZmlnGBAgASgLMiguZ29vZ2xlLmNs",
+            "b3VkLmRhdGFwcm9jLnYxLlNlY3VyaXR5Q29uZmlnQgTiQQEBEkkKEGxpZmVj",
+            "eWNsZV9jb25maWcYESABKAsyKS5nb29nbGUuY2xvdWQuZGF0YXByb2MudjEu",
+            "TGlmZWN5Y2xlQ29uZmlnQgTiQQEBEkcKD2VuZHBvaW50X2NvbmZpZxgTIAEo",
+            "CzIoLmdvb2dsZS5jbG91ZC5kYXRhcHJvYy52MS5FbmRwb2ludENvbmZpZ0IE",
+            "4kEBARJJChBtZXRhc3RvcmVfY29uZmlnGBQgASgLMikuZ29vZ2xlLmNsb3Vk",
+            "LmRhdGFwcm9jLnYxLk1ldGFzdG9yZUNvbmZpZ0IE4kEBARJUChZkYXRhcHJv",
+            "Y19tZXRyaWNfY29uZmlnGBcgASgLMi4uZ29vZ2xlLmNsb3VkLmRhdGFwcm9j",
+            "LnYxLkRhdGFwcm9jTWV0cmljQ29uZmlnQgTiQQEBElEKFWF1eGlsaWFyeV9u",
+            "b2RlX2dyb3VwcxgZIAMoCzIsLmdvb2dsZS5jbG91ZC5kYXRhcHJvYy52MS5B",
+            "dXhpbGlhcnlOb2RlR3JvdXBCBOJBAQESTQoRc2NoZWR1bGluZ19jb25maWcY",
+            "GiABKAsyKi5nb29nbGUuY2xvdWQuZGF0YXByb2MudjEuU2NoZWR1bGluZ0Nv",
+            "bmZpZ0IE4kEBAUgAElsKFm1hc3Rlcl9mbGV4aWJsZV9jb25maWcYHyABKAsy",
+            "NS5nb29nbGUuY2xvdWQuZGF0YXByb2MudjEuRmxleGlibGVJbnN0YW5jZUdy",
+            "b3VwQ29uZmlnQgTiQQEBElsKFndvcmtlcl9mbGV4aWJsZV9jb25maWcYICAB",
+            "KAsyNS5nb29nbGUuY2xvdWQuZGF0YXByb2MudjEuRmxleGlibGVJbnN0YW5j",
+            "ZUdyb3VwQ29uZmlnQgTiQQEBEmUKIHNlY29uZGFyeV93b3JrZXJfZmxleGli",
+            "bGVfY29uZmlnGCEgASgLMjUuZ29vZ2xlLmNsb3VkLmRhdGFwcm9jLnYxLkZs",
+            "ZXhpYmxlSW5zdGFuY2VHcm91cENvbmZpZ0IE4kEBASJaCgtDbHVzdGVyVHlw",
+            "ZRIcChhDTFVTVEVSX1RZUEVfVU5TUEVDSUZJRUQQABIMCghTVEFOREFSRBAB",
+            "Eg8KC1NJTkdMRV9OT0RFEAISDgoKWkVST19TQ0FMRRADImAKC0NsdXN0ZXJU",
+            "aWVyEhwKGENMVVNURVJfVElFUl9VTlNQRUNJRklFRBAAEhkKFUNMVVNURVJf",
+            "VElFUl9TVEFOREFSRBABEhgKFENMVVNURVJfVElFUl9QUkVNSVVNEAIiPAoG",
+            "RW5naW5lEhYKEkVOR0lORV9VTlNQRUNJRklFRBAAEgsKB0RFRkFVTFQQARIN",
+            "CglMSUdIVE5JTkcQAkIVChNwcm92aXNpb25pbmdfY29uZmlnIocCChRWaXJ0",
+            "dWFsQ2x1c3RlckNvbmZpZxIcCg5zdGFnaW5nX2J1Y2tldBgBIAEoCUIE4kEB",
+            "ARJcChlrdWJlcm5ldGVzX2NsdXN0ZXJfY29uZmlnGAYgASgLMjEuZ29vZ2xl",
+            "LmNsb3VkLmRhdGFwcm9jLnYxLkt1YmVybmV0ZXNDbHVzdGVyQ29uZmlnQgTi",
+            "QQECSAASWgoZYXV4aWxpYXJ5X3NlcnZpY2VzX2NvbmZpZxgHIAEoCzIxLmdv",
+            "b2dsZS5jbG91ZC5kYXRhcHJvYy52MS5BdXhpbGlhcnlTZXJ2aWNlc0NvbmZp",
+            "Z0IE4kEBAUIXChVpbmZyYXN0cnVjdHVyZV9jb25maWciwwEKF0F1eGlsaWFy",
+            "eVNlcnZpY2VzQ29uZmlnEkkKEG1ldGFzdG9yZV9jb25maWcYASABKAsyKS5n",
+            "b29nbGUuY2xvdWQuZGF0YXByb2MudjEuTWV0YXN0b3JlQ29uZmlnQgTiQQEB",
+            "El0KG3NwYXJrX2hpc3Rvcnlfc2VydmVyX2NvbmZpZxgCIAEoCzIyLmdvb2ds",
+            "ZS5jbG91ZC5kYXRhcHJvYy52MS5TcGFya0hpc3RvcnlTZXJ2ZXJDb25maWdC",
+            "BOJBAQEivAEKDkVuZHBvaW50Q29uZmlnElEKCmh0dHBfcG9ydHMYASADKAsy",
+            "Ny5nb29nbGUuY2xvdWQuZGF0YXByb2MudjEuRW5kcG9pbnRDb25maWcuSHR0",
+            "cFBvcnRzRW50cnlCBOJBAQMSJQoXZW5hYmxlX2h0dHBfcG9ydF9hY2Nlc3MY",
+            "AiABKAhCBOJBAQEaMAoOSHR0cFBvcnRzRW50cnkSCwoDa2V5GAEgASgJEg0K",
+            "BXZhbHVlGAIgASgJOgI4ASItChFBdXRvc2NhbGluZ0NvbmZpZxIYCgpwb2xp",
+            "Y3lfdXJpGAEgASgJQgTiQQEBInIKEEVuY3J5cHRpb25Db25maWcSIQoTZ2Nl",
+            "X3BkX2ttc19rZXlfbmFtZRgBIAEoCUIE4kEBARI7CgdrbXNfa2V5GAIgASgJ",
+            "QiriQQEB+kEjCiFjbG91ZGttcy5nb29nbGVhcGlzLmNvbS9DcnlwdG9LZXki",
+            "uAkKEEdjZUNsdXN0ZXJDb25maWcSFgoIem9uZV91cmkYASABKAlCBOJBAQES",
+            "SgoRbXVsdGlfem9uZV9jb25maWcYEyABKAsyKS5nb29nbGUuY2xvdWQuZGF0",
+            "YXByb2MudjEuTXVsdGlab25lQ29uZmlnQgTiQQEBEhkKC25ldHdvcmtfdXJp",
+            "GAIgASgJQgTiQQEBEhwKDnN1Ym5ldHdvcmtfdXJpGAYgASgJQgTiQQEBEiMK",
+            "EGludGVybmFsX2lwX29ubHkYByABKAhCBOJBAQFIAIgBARJsChpwcml2YXRl",
+            "X2lwdjZfZ29vZ2xlX2FjY2VzcxgMIAEoDjJCLmdvb2dsZS5jbG91ZC5kYXRh",
+            "cHJvYy52MS5HY2VDbHVzdGVyQ29uZmlnLlByaXZhdGVJcHY2R29vZ2xlQWNj",
+            "ZXNzQgTiQQEBEh0KD3NlcnZpY2VfYWNjb3VudBgIIAEoCUIE4kEBARIkChZz",
+            "ZXJ2aWNlX2FjY291bnRfc2NvcGVzGAMgAygJQgTiQQEBEgwKBHRhZ3MYBCAD",
+            "KAkSUAoIbWV0YWRhdGEYBSADKAsyOC5nb29nbGUuY2xvdWQuZGF0YXByb2Mu",
+            "djEuR2NlQ2x1c3RlckNvbmZpZy5NZXRhZGF0YUVudHJ5QgTiQQEBElEKFHJl",
+            "c2VydmF0aW9uX2FmZmluaXR5GAsgASgLMi0uZ29vZ2xlLmNsb3VkLmRhdGFw",
+            "cm9jLnYxLlJlc2VydmF0aW9uQWZmaW5pdHlCBOJBAQESTgoTbm9kZV9ncm91",
+            "cF9hZmZpbml0eRgNIAEoCzIrLmdvb2dsZS5jbG91ZC5kYXRhcHJvYy52MS5O",
+            "b2RlR3JvdXBBZmZpbml0eUIE4kEBARJYChhzaGllbGRlZF9pbnN0YW5jZV9j",
+            "b25maWcYDiABKAsyMC5nb29nbGUuY2xvdWQuZGF0YXByb2MudjEuU2hpZWxk",
+            "ZWRJbnN0YW5jZUNvbmZpZ0IE4kEBARJgChxjb25maWRlbnRpYWxfaW5zdGFu",
+            "Y2VfY29uZmlnGA8gASgLMjQuZ29vZ2xlLmNsb3VkLmRhdGFwcm9jLnYxLkNv",
+            "bmZpZGVudGlhbEluc3RhbmNlQ29uZmlnQgTiQQEBEmgKFXJlc291cmNlX21h",
+            "bmFnZXJfdGFncxgQIAMoCzJDLmdvb2dsZS5jbG91ZC5kYXRhcHJvYy52MS5H",
+            "Y2VDbHVzdGVyQ29uZmlnLlJlc291cmNlTWFuYWdlclRhZ3NFbnRyeUIE4kEB",
+            "ARovCg1NZXRhZGF0YUVudHJ5EgsKA2tleRgBIAEoCRINCgV2YWx1ZRgCIAEo",
+            "CToCOAEaOgoYUmVzb3VyY2VNYW5hZ2VyVGFnc0VudHJ5EgsKA2tleRgBIAEo",
+            "CRINCgV2YWx1ZRgCIAEoCToCOAEigwEKF1ByaXZhdGVJcHY2R29vZ2xlQWNj",
+            "ZXNzEioKJlBSSVZBVEVfSVBWNl9HT09HTEVfQUNDRVNTX1VOU1BFQ0lGSUVE",
+            "EAASGwoXSU5IRVJJVF9GUk9NX1NVQk5FVFdPUksQARIMCghPVVRCT1VORBAC",
+            "EhEKDUJJRElSRUNUSU9OQUwQA0ITChFfaW50ZXJuYWxfaXBfb25seSKaAQoP",
+            "TXVsdGlab25lQ29uZmlnElEKDHRhcmdldF9zaGFwZRgBIAEoDjI1Lmdvb2ds",
+            "ZS5jbG91ZC5kYXRhcHJvYy52MS5NdWx0aVpvbmVDb25maWcuVGFyZ2V0U2hh",
+            "cGVCBOJBAQEiNAoLVGFyZ2V0U2hhcGUSHAoYVEFSR0VUX1NIQVBFX1VOU1BF",
+            "Q0lGSUVEEAASBwoDQU5ZEAEiMQoRTm9kZUdyb3VwQWZmaW5pdHkSHAoObm9k",
+            "ZV9ncm91cF91cmkYASABKAlCBOJBAQIi1gEKFlNoaWVsZGVkSW5zdGFuY2VD",
+            "b25maWcSJQoSZW5hYmxlX3NlY3VyZV9ib290GAEgASgIQgTiQQEBSACIAQES",
+            "HgoLZW5hYmxlX3Z0cG0YAiABKAhCBOJBAQFIAYgBARIuChtlbmFibGVfaW50",
+            "ZWdyaXR5X21vbml0b3JpbmcYAyABKAhCBOJBAQFIAogBAUIVChNfZW5hYmxl",
+            "X3NlY3VyZV9ib290Qg4KDF9lbmFibGVfdnRwbUIeChxfZW5hYmxlX2ludGVn",
+            "cml0eV9tb25pdG9yaW5nIqkCChpDb25maWRlbnRpYWxJbnN0YW5jZUNvbmZp",
+            "ZxIrChtlbmFibGVfY29uZmlkZW50aWFsX2NvbXB1dGUYASABKAhCBhgB4kEB",
+            "ARJ3Chpjb25maWRlbnRpYWxfaW5zdGFuY2VfdHlwZRgCIAEoDjJNLmdvb2ds",
+            "ZS5jbG91ZC5kYXRhcHJvYy52MS5Db25maWRlbnRpYWxJbnN0YW5jZUNvbmZp",
+            "Zy5Db25maWRlbnRpYWxJbnN0YW5jZVR5cGVCBOJBAQEiZQoYQ29uZmlkZW50",
+            "aWFsSW5zdGFuY2VUeXBlEioKJkNPTkZJREVOVElBTF9JTlNUQU5DRV9UWVBF",
+            "X1VOU1BFQ0lGSUVEEAASBwoDU0VWEAESCwoHU0VWX1NOUBACEgcKA1REWBAD",
+            "IvkGChNJbnN0YW5jZUdyb3VwQ29uZmlnEhsKDW51bV9pbnN0YW5jZXMYASAB",
+            "KAVCBOJBAQESHAoOaW5zdGFuY2VfbmFtZXMYAiADKAlCBOJBAQMSTgoTaW5z",
+            "dGFuY2VfcmVmZXJlbmNlcxgLIAMoCzIrLmdvb2dsZS5jbG91ZC5kYXRhcHJv",
+            "Yy52MS5JbnN0YW5jZVJlZmVyZW5jZUIE4kEBAxIXCglpbWFnZV91cmkYAyAB",
+            "KAlCBOJBAQESHgoQbWFjaGluZV90eXBlX3VyaRgEIAEoCUIE4kEBARI/Cgtk",
+            "aXNrX2NvbmZpZxgFIAEoCzIkLmdvb2dsZS5jbG91ZC5kYXRhcHJvYy52MS5E",
+            "aXNrQ29uZmlnQgTiQQEBEhwKDmlzX3ByZWVtcHRpYmxlGAYgASgIQgTiQQED",
+            "EloKDnByZWVtcHRpYmlsaXR5GAogASgOMjwuZ29vZ2xlLmNsb3VkLmRhdGFw",
+            "cm9jLnYxLkluc3RhbmNlR3JvdXBDb25maWcuUHJlZW1wdGliaWxpdHlCBOJB",
+            "AQESUAoUbWFuYWdlZF9ncm91cF9jb25maWcYByABKAsyLC5nb29nbGUuY2xv",
+            "dWQuZGF0YXByb2MudjEuTWFuYWdlZEdyb3VwQ29uZmlnQgTiQQEDEkcKDGFj",
+            "Y2VsZXJhdG9ycxgIIAMoCzIrLmdvb2dsZS5jbG91ZC5kYXRhcHJvYy52MS5B",
+            "Y2NlbGVyYXRvckNvbmZpZ0IE4kEBARIeChBtaW5fY3B1X3BsYXRmb3JtGAkg",
+            "ASgJQgTiQQEBEh8KEW1pbl9udW1faW5zdGFuY2VzGAwgASgFQgTiQQEBEl4K",
+            "G2luc3RhbmNlX2ZsZXhpYmlsaXR5X3BvbGljeRgNIAEoCzIzLmdvb2dsZS5j",
+            "bG91ZC5kYXRhcHJvYy52MS5JbnN0YW5jZUZsZXhpYmlsaXR5UG9saWN5QgTi",
+            "QQEBEkUKDnN0YXJ0dXBfY29uZmlnGA4gASgLMicuZ29vZ2xlLmNsb3VkLmRh",
+            "dGFwcm9jLnYxLlN0YXJ0dXBDb25maWdCBOJBAQEiYAoOUHJlZW1wdGliaWxp",
+            "dHkSHgoaUFJFRU1QVElCSUxJVFlfVU5TUEVDSUZJRUQQABITCg9OT05fUFJF",
+            "RU1QVElCTEUQARIPCgtQUkVFTVBUSUJMRRACEggKBFNQT1QQAyJlCg1TdGFy",
+            "dHVwQ29uZmlnEjEKHnJlcXVpcmVkX3JlZ2lzdHJhdGlvbl9mcmFjdGlvbhgB",
+            "IAEoAUIE4kEBAUgAiAEBQiEKH19yZXF1aXJlZF9yZWdpc3RyYXRpb25fZnJh",
+            "Y3Rpb24ibQoRSW5zdGFuY2VSZWZlcmVuY2USFQoNaW5zdGFuY2VfbmFtZRgB",
+            "IAEoCRITCgtpbnN0YW5jZV9pZBgCIAEoCRISCgpwdWJsaWNfa2V5GAMgASgJ",
+            "EhgKEHB1YmxpY19lY2llc19rZXkYBCABKAkijwEKEk1hbmFnZWRHcm91cENv",
+            "bmZpZxIkChZpbnN0YW5jZV90ZW1wbGF0ZV9uYW1lGAEgASgJQgTiQQEDEikK",
+            "G2luc3RhbmNlX2dyb3VwX21hbmFnZXJfbmFtZRgCIAEoCUIE4kEBAxIoChpp",
+            "bnN0YW5jZV9ncm91cF9tYW5hZ2VyX3VyaRgDIAEoCUIE4kEBAyKwBgoZSW5z",
+            "dGFuY2VGbGV4aWJpbGl0eVBvbGljeRJuChZwcm92aXNpb25pbmdfbW9kZWxf",
+            "bWl4GAEgASgLMkguZ29vZ2xlLmNsb3VkLmRhdGFwcm9jLnYxLkluc3RhbmNl",
+            "RmxleGliaWxpdHlQb2xpY3kuUHJvdmlzaW9uaW5nTW9kZWxNaXhCBOJBAQES",
+            "bAoXaW5zdGFuY2Vfc2VsZWN0aW9uX2xpc3QYAiADKAsyRS5nb29nbGUuY2xv",
+            "dWQuZGF0YXByb2MudjEuSW5zdGFuY2VGbGV4aWJpbGl0eVBvbGljeS5JbnN0",
+            "YW5jZVNlbGVjdGlvbkIE4kEBARJ1ChppbnN0YW5jZV9zZWxlY3Rpb25fcmVz",
+            "dWx0cxgDIAMoCzJLLmdvb2dsZS5jbG91ZC5kYXRhcHJvYy52MS5JbnN0YW5j",
+            "ZUZsZXhpYmlsaXR5UG9saWN5Lkluc3RhbmNlU2VsZWN0aW9uUmVzdWx0QgTi",
+            "QQEDGr4BChRQcm92aXNpb25pbmdNb2RlbE1peBIpChZzdGFuZGFyZF9jYXBh",
+            "Y2l0eV9iYXNlGAEgASgFQgTiQQEBSACIAQESNwokc3RhbmRhcmRfY2FwYWNp",
+            "dHlfcGVyY2VudF9hYm92ZV9iYXNlGAIgASgFQgTiQQEBSAGIAQFCGQoXX3N0",
+            "YW5kYXJkX2NhcGFjaXR5X2Jhc2VCJwolX3N0YW5kYXJkX2NhcGFjaXR5X3Bl",
+            "cmNlbnRfYWJvdmVfYmFzZRqFAQoRSW5zdGFuY2VTZWxlY3Rpb24SGwoNbWFj",
+            "aGluZV90eXBlcxgBIAMoCUIE4kEBARISCgRyYW5rGAIgASgFQgTiQQEBEj8K",
+            "C2Rpc2tfY29uZmlnGAMgASgLMiQuZ29vZ2xlLmNsb3VkLmRhdGFwcm9jLnYx",
+            "LkRpc2tDb25maWdCBOJBAQEadQoXSW5zdGFuY2VTZWxlY3Rpb25SZXN1bHQS",
+            "HwoMbWFjaGluZV90eXBlGAEgASgJQgTiQQEDSACIAQESGwoIdm1fY291bnQY",
+            "AiABKAVCBOJBAQNIAYgBAUIPCg1fbWFjaGluZV90eXBlQgsKCV92bV9jb3Vu",
+            "dCKoAgobRmxleGlibGVJbnN0YW5jZUdyb3VwQ29uZmlnEhsKDW51bV9pbnN0",
+            "YW5jZXMYASABKAVCBOJBAQESGAoKY29yZV9jb3VudBgCIAEoBUIE4kEBARIf",
+            "ChFib290X2Rpc2tfc2l6ZV9nYhgDIAEoBUIE4kEBARJhCg5oYXJkd2FyZV9j",
+            "bGFzcxgEIAEoDjJDLmdvb2dsZS5jbG91ZC5kYXRhcHJvYy52MS5GbGV4aWJs",
+            "ZUluc3RhbmNlR3JvdXBDb25maWcuSGFyZHdhcmVDbGFzc0IE4kEBASJOCg1I",
+            "YXJkd2FyZUNsYXNzEh4KGkhBUkRXQVJFX0NMQVNTX1VOU1BFQ0lGSUVEEAAS",
+            "DAoIU1RBTkRBUkQQARIPCgtQRVJGT1JNQU5DRRACIkwKEUFjY2VsZXJhdG9y",
+            "Q29uZmlnEhwKFGFjY2VsZXJhdG9yX3R5cGVfdXJpGAEgASgJEhkKEWFjY2Vs",
+            "ZXJhdG9yX2NvdW50GAIgASgFIocDCgpEaXNrQ29uZmlnEhwKDmJvb3RfZGlz",
+            "a190eXBlGAMgASgJQgTiQQEBEh8KEWJvb3RfZGlza19zaXplX2diGAEgASgF",
+            "QgTiQQEBEhwKDm51bV9sb2NhbF9zc2RzGAIgASgFQgTiQQEBEiEKE2xvY2Fs",
+            "X3NzZF9pbnRlcmZhY2UYBCABKAlCBOJBAQESLQoaYm9vdF9kaXNrX3Byb3Zp",
+            "c2lvbmVkX2lvcHMYBSABKANCBOJBAQFIAIgBARIzCiBib290X2Rpc2tfcHJv",
+            "dmlzaW9uZWRfdGhyb3VnaHB1dBgGIAEoA0IE4kEBAUgBiAEBElEKFWF0dGFj",
+            "aGVkX2Rpc2tfY29uZmlncxgHIAMoCzIsLmdvb2dsZS5jbG91ZC5kYXRhcHJv",
+            "Yy52MS5BdHRhY2hlZERpc2tDb25maWdCBOJBAQFCHQobX2Jvb3RfZGlza19w",
+            "cm92aXNpb25lZF9pb3BzQiMKIV9ib290X2Rpc2tfcHJvdmlzaW9uZWRfdGhy",
+            "b3VnaHB1dCKDAwoSQXR0YWNoZWREaXNrQ29uZmlnEk4KCWRpc2tfdHlwZRgB",
+            "IAEoDjI1Lmdvb2dsZS5jbG91ZC5kYXRhcHJvYy52MS5BdHRhY2hlZERpc2tD",
+            "b25maWcuRGlza1R5cGVCBOJBAQESGgoMZGlza19zaXplX2diGAIgASgFQgTi",
+            "QQEBEiMKEHByb3Zpc2lvbmVkX2lvcHMYAyABKANCBOJBAQFIAIgBARIpChZw",
+            "cm92aXNpb25lZF90aHJvdWdocHV0GAQgASgDQgTiQQEBSAGIAQEigAEKCERp",
+            "c2tUeXBlEhkKFURJU0tfVFlQRV9VTlNQRUNJRklFRBAAEhYKEkhZUEVSRElT",
+            "S19CQUxBTkNFRBABEhUKEUhZUEVSRElTS19FWFRSRU1FEAISEAoMSFlQRVJE",
+            "SVNLX01MEAMSGAoUSFlQRVJESVNLX1RIUk9VR0hQVVQQBEITChFfcHJvdmlz",
+            "aW9uZWRfaW9wc0IZChdfcHJvdmlzaW9uZWRfdGhyb3VnaHB1dCJwChJBdXhp",
+            "bGlhcnlOb2RlR3JvdXASPQoKbm9kZV9ncm91cBgBIAEoCzIjLmdvb2dsZS5j",
+            "bG91ZC5kYXRhcHJvYy52MS5Ob2RlR3JvdXBCBOJBAQISGwoNbm9kZV9ncm91",
+            "cF9pZBgCIAEoCUIE4kEBASLAAwoJTm9kZUdyb3VwEgwKBG5hbWUYASABKAkS",
+            "PQoFcm9sZXMYAiADKA4yKC5nb29nbGUuY2xvdWQuZGF0YXByb2MudjEuTm9k",
+            "ZUdyb3VwLlJvbGVCBOJBAQISTgoRbm9kZV9ncm91cF9jb25maWcYAyABKAsy",
             "LS5nb29nbGUuY2xvdWQuZGF0YXByb2MudjEuSW5zdGFuY2VHcm91cENvbmZp",
-            "Z0ID4EEBEkkKDXdvcmtlcl9jb25maWcYCiABKAsyLS5nb29nbGUuY2xvdWQu",
-            "ZGF0YXByb2MudjEuSW5zdGFuY2VHcm91cENvbmZpZ0ID4EEBElMKF3NlY29u",
-            "ZGFyeV93b3JrZXJfY29uZmlnGAwgASgLMi0uZ29vZ2xlLmNsb3VkLmRhdGFw",
-            "cm9jLnYxLkluc3RhbmNlR3JvdXBDb25maWdCA+BBARJGCg9zb2Z0d2FyZV9j",
-            "b25maWcYDSABKAsyKC5nb29nbGUuY2xvdWQuZGF0YXByb2MudjEuU29mdHdh",
-            "cmVDb25maWdCA+BBARJXChZpbml0aWFsaXphdGlvbl9hY3Rpb25zGAsgAygL",
-            "MjIuZ29vZ2xlLmNsb3VkLmRhdGFwcm9jLnYxLk5vZGVJbml0aWFsaXphdGlv",
-            "bkFjdGlvbkID4EEBEkoKEWVuY3J5cHRpb25fY29uZmlnGA8gASgLMiouZ29v",
-            "Z2xlLmNsb3VkLmRhdGFwcm9jLnYxLkVuY3J5cHRpb25Db25maWdCA+BBARJM",
-            "ChJhdXRvc2NhbGluZ19jb25maWcYEiABKAsyKy5nb29nbGUuY2xvdWQuZGF0",
-            "YXByb2MudjEuQXV0b3NjYWxpbmdDb25maWdCA+BBARJGCg9zZWN1cml0eV9j",
-            "b25maWcYECABKAsyKC5nb29nbGUuY2xvdWQuZGF0YXByb2MudjEuU2VjdXJp",
-            "dHlDb25maWdCA+BBARJIChBsaWZlY3ljbGVfY29uZmlnGBEgASgLMikuZ29v",
-            "Z2xlLmNsb3VkLmRhdGFwcm9jLnYxLkxpZmVjeWNsZUNvbmZpZ0ID4EEBEkYK",
-            "D2VuZHBvaW50X2NvbmZpZxgTIAEoCzIoLmdvb2dsZS5jbG91ZC5kYXRhcHJv",
-            "Yy52MS5FbmRwb2ludENvbmZpZ0ID4EEBEkgKEG1ldGFzdG9yZV9jb25maWcY",
-            "FCABKAsyKS5nb29nbGUuY2xvdWQuZGF0YXByb2MudjEuTWV0YXN0b3JlQ29u",
-            "ZmlnQgPgQQESUwoWZGF0YXByb2NfbWV0cmljX2NvbmZpZxgXIAEoCzIuLmdv",
-            "b2dsZS5jbG91ZC5kYXRhcHJvYy52MS5EYXRhcHJvY01ldHJpY0NvbmZpZ0ID",
-            "4EEBElAKFWF1eGlsaWFyeV9ub2RlX2dyb3VwcxgZIAMoCzIsLmdvb2dsZS5j",
-            "bG91ZC5kYXRhcHJvYy52MS5BdXhpbGlhcnlOb2RlR3JvdXBCA+BBASJaCgtD",
-            "bHVzdGVyVHlwZRIcChhDTFVTVEVSX1RZUEVfVU5TUEVDSUZJRUQQABIMCghT",
-            "VEFOREFSRBABEg8KC1NJTkdMRV9OT0RFEAISDgoKWkVST19TQ0FMRRADImAK",
-            "C0NsdXN0ZXJUaWVyEhwKGENMVVNURVJfVElFUl9VTlNQRUNJRklFRBAAEhkK",
-            "FUNMVVNURVJfVElFUl9TVEFOREFSRBABEhgKFENMVVNURVJfVElFUl9QUkVN",
-            "SVVNEAIiPAoGRW5naW5lEhYKEkVOR0lORV9VTlNQRUNJRklFRBAAEgsKB0RF",
-            "RkFVTFQQARINCglMSUdIVE5JTkcQAiKEAgoUVmlydHVhbENsdXN0ZXJDb25m",
-            "aWcSGwoOc3RhZ2luZ19idWNrZXQYASABKAlCA+BBARJbChlrdWJlcm5ldGVz",
-            "X2NsdXN0ZXJfY29uZmlnGAYgASgLMjEuZ29vZ2xlLmNsb3VkLmRhdGFwcm9j",
-            "LnYxLkt1YmVybmV0ZXNDbHVzdGVyQ29uZmlnQgPgQQJIABJZChlhdXhpbGlh",
-            "cnlfc2VydmljZXNfY29uZmlnGAcgASgLMjEuZ29vZ2xlLmNsb3VkLmRhdGFw",
-            "cm9jLnYxLkF1eGlsaWFyeVNlcnZpY2VzQ29uZmlnQgPgQQFCFwoVaW5mcmFz",
-            "dHJ1Y3R1cmVfY29uZmlnIsEBChdBdXhpbGlhcnlTZXJ2aWNlc0NvbmZpZxJI",
-            "ChBtZXRhc3RvcmVfY29uZmlnGAEgASgLMikuZ29vZ2xlLmNsb3VkLmRhdGFw",
-            "cm9jLnYxLk1ldGFzdG9yZUNvbmZpZ0ID4EEBElwKG3NwYXJrX2hpc3Rvcnlf",
-            "c2VydmVyX2NvbmZpZxgCIAEoCzIyLmdvb2dsZS5jbG91ZC5kYXRhcHJvYy52",
-            "MS5TcGFya0hpc3RvcnlTZXJ2ZXJDb25maWdCA+BBASK6AQoORW5kcG9pbnRD",
-            "b25maWcSUAoKaHR0cF9wb3J0cxgBIAMoCzI3Lmdvb2dsZS5jbG91ZC5kYXRh",
-            "cHJvYy52MS5FbmRwb2ludENvbmZpZy5IdHRwUG9ydHNFbnRyeUID4EEDEiQK",
-            "F2VuYWJsZV9odHRwX3BvcnRfYWNjZXNzGAIgASgIQgPgQQEaMAoOSHR0cFBv",
-            "cnRzRW50cnkSCwoDa2V5GAEgASgJEg0KBXZhbHVlGAIgASgJOgI4ASIsChFB",
-            "dXRvc2NhbGluZ0NvbmZpZxIXCgpwb2xpY3lfdXJpGAEgASgJQgPgQQEicAoQ",
-            "RW5jcnlwdGlvbkNvbmZpZxIgChNnY2VfcGRfa21zX2tleV9uYW1lGAEgASgJ",
-            "QgPgQQESOgoHa21zX2tleRgCIAEoCUIp4EEB+kEjCiFjbG91ZGttcy5nb29n",
-            "bGVhcGlzLmNvbS9DcnlwdG9LZXki3wgKEEdjZUNsdXN0ZXJDb25maWcSFQoI",
-            "em9uZV91cmkYASABKAlCA+BBARIYCgtuZXR3b3JrX3VyaRgCIAEoCUID4EEB",
-            "EhsKDnN1Ym5ldHdvcmtfdXJpGAYgASgJQgPgQQESIgoQaW50ZXJuYWxfaXBf",
-            "b25seRgHIAEoCEID4EEBSACIAQESawoacHJpdmF0ZV9pcHY2X2dvb2dsZV9h",
-            "Y2Nlc3MYDCABKA4yQi5nb29nbGUuY2xvdWQuZGF0YXByb2MudjEuR2NlQ2x1",
-            "c3RlckNvbmZpZy5Qcml2YXRlSXB2Nkdvb2dsZUFjY2Vzc0ID4EEBEhwKD3Nl",
-            "cnZpY2VfYWNjb3VudBgIIAEoCUID4EEBEiMKFnNlcnZpY2VfYWNjb3VudF9z",
-            "Y29wZXMYAyADKAlCA+BBARIMCgR0YWdzGAQgAygJEk8KCG1ldGFkYXRhGAUg",
-            "AygLMjguZ29vZ2xlLmNsb3VkLmRhdGFwcm9jLnYxLkdjZUNsdXN0ZXJDb25m",
-            "aWcuTWV0YWRhdGFFbnRyeUID4EEBElAKFHJlc2VydmF0aW9uX2FmZmluaXR5",
-            "GAsgASgLMi0uZ29vZ2xlLmNsb3VkLmRhdGFwcm9jLnYxLlJlc2VydmF0aW9u",
-            "QWZmaW5pdHlCA+BBARJNChNub2RlX2dyb3VwX2FmZmluaXR5GA0gASgLMisu",
-            "Z29vZ2xlLmNsb3VkLmRhdGFwcm9jLnYxLk5vZGVHcm91cEFmZmluaXR5QgPg",
-            "QQESVwoYc2hpZWxkZWRfaW5zdGFuY2VfY29uZmlnGA4gASgLMjAuZ29vZ2xl",
-            "LmNsb3VkLmRhdGFwcm9jLnYxLlNoaWVsZGVkSW5zdGFuY2VDb25maWdCA+BB",
-            "ARJfChxjb25maWRlbnRpYWxfaW5zdGFuY2VfY29uZmlnGA8gASgLMjQuZ29v",
-            "Z2xlLmNsb3VkLmRhdGFwcm9jLnYxLkNvbmZpZGVudGlhbEluc3RhbmNlQ29u",
-            "ZmlnQgPgQQESZwoVcmVzb3VyY2VfbWFuYWdlcl90YWdzGBAgAygLMkMuZ29v",
-            "Z2xlLmNsb3VkLmRhdGFwcm9jLnYxLkdjZUNsdXN0ZXJDb25maWcuUmVzb3Vy",
-            "Y2VNYW5hZ2VyVGFnc0VudHJ5QgPgQQEaLwoNTWV0YWRhdGFFbnRyeRILCgNr",
-            "ZXkYASABKAkSDQoFdmFsdWUYAiABKAk6AjgBGjoKGFJlc291cmNlTWFuYWdl",
-            "clRhZ3NFbnRyeRILCgNrZXkYASABKAkSDQoFdmFsdWUYAiABKAk6AjgBIoMB",
-            "ChdQcml2YXRlSXB2Nkdvb2dsZUFjY2VzcxIqCiZQUklWQVRFX0lQVjZfR09P",
-            "R0xFX0FDQ0VTU19VTlNQRUNJRklFRBAAEhsKF0lOSEVSSVRfRlJPTV9TVUJO",
-            "RVRXT1JLEAESDAoIT1VUQk9VTkQQAhIRCg1CSURJUkVDVElPTkFMEANCEwoR",
-            "X2ludGVybmFsX2lwX29ubHkiMAoRTm9kZUdyb3VwQWZmaW5pdHkSGwoObm9k",
-            "ZV9ncm91cF91cmkYASABKAlCA+BBAiLTAQoWU2hpZWxkZWRJbnN0YW5jZUNv",
-            "bmZpZxIkChJlbmFibGVfc2VjdXJlX2Jvb3QYASABKAhCA+BBAUgAiAEBEh0K",
-            "C2VuYWJsZV92dHBtGAIgASgIQgPgQQFIAYgBARItChtlbmFibGVfaW50ZWdy",
-            "aXR5X21vbml0b3JpbmcYAyABKAhCA+BBAUgCiAEBQhUKE19lbmFibGVfc2Vj",
-            "dXJlX2Jvb3RCDgoMX2VuYWJsZV92dHBtQh4KHF9lbmFibGVfaW50ZWdyaXR5",
-            "X21vbml0b3JpbmcipwIKGkNvbmZpZGVudGlhbEluc3RhbmNlQ29uZmlnEioK",
-            "G2VuYWJsZV9jb25maWRlbnRpYWxfY29tcHV0ZRgBIAEoCEIFGAHgQQESdgoa",
-            "Y29uZmlkZW50aWFsX2luc3RhbmNlX3R5cGUYAiABKA4yTS5nb29nbGUuY2xv",
-            "dWQuZGF0YXByb2MudjEuQ29uZmlkZW50aWFsSW5zdGFuY2VDb25maWcuQ29u",
-            "ZmlkZW50aWFsSW5zdGFuY2VUeXBlQgPgQQEiZQoYQ29uZmlkZW50aWFsSW5z",
-            "dGFuY2VUeXBlEioKJkNPTkZJREVOVElBTF9JTlNUQU5DRV9UWVBFX1VOU1BF",
-            "Q0lGSUVEEAASBwoDU0VWEAESCwoHU0VWX1NOUBACEgcKA1REWBADIusGChNJ",
-            "bnN0YW5jZUdyb3VwQ29uZmlnEhoKDW51bV9pbnN0YW5jZXMYASABKAVCA+BB",
-            "ARIbCg5pbnN0YW5jZV9uYW1lcxgCIAMoCUID4EEDEk0KE2luc3RhbmNlX3Jl",
-            "ZmVyZW5jZXMYCyADKAsyKy5nb29nbGUuY2xvdWQuZGF0YXByb2MudjEuSW5z",
-            "dGFuY2VSZWZlcmVuY2VCA+BBAxIWCglpbWFnZV91cmkYAyABKAlCA+BBARId",
-            "ChBtYWNoaW5lX3R5cGVfdXJpGAQgASgJQgPgQQESPgoLZGlza19jb25maWcY",
-            "BSABKAsyJC5nb29nbGUuY2xvdWQuZGF0YXByb2MudjEuRGlza0NvbmZpZ0ID",
-            "4EEBEhsKDmlzX3ByZWVtcHRpYmxlGAYgASgIQgPgQQMSWQoOcHJlZW1wdGli",
-            "aWxpdHkYCiABKA4yPC5nb29nbGUuY2xvdWQuZGF0YXByb2MudjEuSW5zdGFu",
-            "Y2VHcm91cENvbmZpZy5QcmVlbXB0aWJpbGl0eUID4EEBEk8KFG1hbmFnZWRf",
-            "Z3JvdXBfY29uZmlnGAcgASgLMiwuZ29vZ2xlLmNsb3VkLmRhdGFwcm9jLnYx",
-            "Lk1hbmFnZWRHcm91cENvbmZpZ0ID4EEDEkYKDGFjY2VsZXJhdG9ycxgIIAMo",
-            "CzIrLmdvb2dsZS5jbG91ZC5kYXRhcHJvYy52MS5BY2NlbGVyYXRvckNvbmZp",
-            "Z0ID4EEBEh0KEG1pbl9jcHVfcGxhdGZvcm0YCSABKAlCA+BBARIeChFtaW5f",
-            "bnVtX2luc3RhbmNlcxgMIAEoBUID4EEBEl0KG2luc3RhbmNlX2ZsZXhpYmls",
-            "aXR5X3BvbGljeRgNIAEoCzIzLmdvb2dsZS5jbG91ZC5kYXRhcHJvYy52MS5J",
-            "bnN0YW5jZUZsZXhpYmlsaXR5UG9saWN5QgPgQQESRAoOc3RhcnR1cF9jb25m",
-            "aWcYDiABKAsyJy5nb29nbGUuY2xvdWQuZGF0YXByb2MudjEuU3RhcnR1cENv",
-            "bmZpZ0ID4EEBImAKDlByZWVtcHRpYmlsaXR5Eh4KGlBSRUVNUFRJQklMSVRZ",
-            "X1VOU1BFQ0lGSUVEEAASEwoPTk9OX1BSRUVNUFRJQkxFEAESDwoLUFJFRU1Q",
-            "VElCTEUQAhIICgRTUE9UEAMiZAoNU3RhcnR1cENvbmZpZxIwCh5yZXF1aXJl",
-            "ZF9yZWdpc3RyYXRpb25fZnJhY3Rpb24YASABKAFCA+BBAUgAiAEBQiEKH19y",
-            "ZXF1aXJlZF9yZWdpc3RyYXRpb25fZnJhY3Rpb24ibQoRSW5zdGFuY2VSZWZl",
-            "cmVuY2USFQoNaW5zdGFuY2VfbmFtZRgBIAEoCRITCgtpbnN0YW5jZV9pZBgC",
-            "IAEoCRISCgpwdWJsaWNfa2V5GAMgASgJEhgKEHB1YmxpY19lY2llc19rZXkY",
-            "BCABKAkijAEKEk1hbmFnZWRHcm91cENvbmZpZxIjChZpbnN0YW5jZV90ZW1w",
-            "bGF0ZV9uYW1lGAEgASgJQgPgQQMSKAobaW5zdGFuY2VfZ3JvdXBfbWFuYWdl",
-            "cl9uYW1lGAIgASgJQgPgQQMSJwoaaW5zdGFuY2VfZ3JvdXBfbWFuYWdlcl91",
-            "cmkYAyABKAlCA+BBAyKmBgoZSW5zdGFuY2VGbGV4aWJpbGl0eVBvbGljeRJt",
-            "ChZwcm92aXNpb25pbmdfbW9kZWxfbWl4GAEgASgLMkguZ29vZ2xlLmNsb3Vk",
-            "LmRhdGFwcm9jLnYxLkluc3RhbmNlRmxleGliaWxpdHlQb2xpY3kuUHJvdmlz",
-            "aW9uaW5nTW9kZWxNaXhCA+BBARJrChdpbnN0YW5jZV9zZWxlY3Rpb25fbGlz",
-            "dBgCIAMoCzJFLmdvb2dsZS5jbG91ZC5kYXRhcHJvYy52MS5JbnN0YW5jZUZs",
-            "ZXhpYmlsaXR5UG9saWN5Lkluc3RhbmNlU2VsZWN0aW9uQgPgQQESdAoaaW5z",
-            "dGFuY2Vfc2VsZWN0aW9uX3Jlc3VsdHMYAyADKAsySy5nb29nbGUuY2xvdWQu",
-            "ZGF0YXByb2MudjEuSW5zdGFuY2VGbGV4aWJpbGl0eVBvbGljeS5JbnN0YW5j",
-            "ZVNlbGVjdGlvblJlc3VsdEID4EEDGrwBChRQcm92aXNpb25pbmdNb2RlbE1p",
-            "eBIoChZzdGFuZGFyZF9jYXBhY2l0eV9iYXNlGAEgASgFQgPgQQFIAIgBARI2",
-            "CiRzdGFuZGFyZF9jYXBhY2l0eV9wZXJjZW50X2Fib3ZlX2Jhc2UYAiABKAVC",
-            "A+BBAUgBiAEBQhkKF19zdGFuZGFyZF9jYXBhY2l0eV9iYXNlQicKJV9zdGFu",
-            "ZGFyZF9jYXBhY2l0eV9wZXJjZW50X2Fib3ZlX2Jhc2UaggEKEUluc3RhbmNl",
-            "U2VsZWN0aW9uEhoKDW1hY2hpbmVfdHlwZXMYASADKAlCA+BBARIRCgRyYW5r",
-            "GAIgASgFQgPgQQESPgoLZGlza19jb25maWcYAyABKAsyJC5nb29nbGUuY2xv",
-            "dWQuZGF0YXByb2MudjEuRGlza0NvbmZpZ0ID4EEBGnMKF0luc3RhbmNlU2Vs",
-            "ZWN0aW9uUmVzdWx0Eh4KDG1hY2hpbmVfdHlwZRgBIAEoCUID4EEDSACIAQES",
-            "GgoIdm1fY291bnQYAiABKAVCA+BBA0gBiAEBQg8KDV9tYWNoaW5lX3R5cGVC",
-            "CwoJX3ZtX2NvdW50IkwKEUFjY2VsZXJhdG9yQ29uZmlnEhwKFGFjY2VsZXJh",
-            "dG9yX3R5cGVfdXJpGAEgASgJEhkKEWFjY2VsZXJhdG9yX2NvdW50GAIgASgF",
-            "IoADCgpEaXNrQ29uZmlnEhsKDmJvb3RfZGlza190eXBlGAMgASgJQgPgQQES",
-            "HgoRYm9vdF9kaXNrX3NpemVfZ2IYASABKAVCA+BBARIbCg5udW1fbG9jYWxf",
-            "c3NkcxgCIAEoBUID4EEBEiAKE2xvY2FsX3NzZF9pbnRlcmZhY2UYBCABKAlC",
-            "A+BBARIsChpib290X2Rpc2tfcHJvdmlzaW9uZWRfaW9wcxgFIAEoA0ID4EEB",
-            "SACIAQESMgogYm9vdF9kaXNrX3Byb3Zpc2lvbmVkX3Rocm91Z2hwdXQYBiAB",
-            "KANCA+BBAUgBiAEBElAKFWF0dGFjaGVkX2Rpc2tfY29uZmlncxgHIAMoCzIs",
-            "Lmdvb2dsZS5jbG91ZC5kYXRhcHJvYy52MS5BdHRhY2hlZERpc2tDb25maWdC",
-            "A+BBAUIdChtfYm9vdF9kaXNrX3Byb3Zpc2lvbmVkX2lvcHNCIwohX2Jvb3Rf",
-            "ZGlza19wcm92aXNpb25lZF90aHJvdWdocHV0Iv8CChJBdHRhY2hlZERpc2tD",
-            "b25maWcSTQoJZGlza190eXBlGAEgASgOMjUuZ29vZ2xlLmNsb3VkLmRhdGFw",
-            "cm9jLnYxLkF0dGFjaGVkRGlza0NvbmZpZy5EaXNrVHlwZUID4EEBEhkKDGRp",
-            "c2tfc2l6ZV9nYhgCIAEoBUID4EEBEiIKEHByb3Zpc2lvbmVkX2lvcHMYAyAB",
-            "KANCA+BBAUgAiAEBEigKFnByb3Zpc2lvbmVkX3Rocm91Z2hwdXQYBCABKANC",
-            "A+BBAUgBiAEBIoABCghEaXNrVHlwZRIZChVESVNLX1RZUEVfVU5TUEVDSUZJ",
-            "RUQQABIWChJIWVBFUkRJU0tfQkFMQU5DRUQQARIVChFIWVBFUkRJU0tfRVhU",
-            "UkVNRRACEhAKDEhZUEVSRElTS19NTBADEhgKFEhZUEVSRElTS19USFJPVUdI",
-            "UFVUEARCEwoRX3Byb3Zpc2lvbmVkX2lvcHNCGQoXX3Byb3Zpc2lvbmVkX3Ro",
-            "cm91Z2hwdXQibgoSQXV4aWxpYXJ5Tm9kZUdyb3VwEjwKCm5vZGVfZ3JvdXAY",
-            "ASABKAsyIy5nb29nbGUuY2xvdWQuZGF0YXByb2MudjEuTm9kZUdyb3VwQgPg",
-            "QQISGgoNbm9kZV9ncm91cF9pZBgCIAEoCUID4EEBIr0DCglOb2RlR3JvdXAS",
-            "DAoEbmFtZRgBIAEoCRI8CgVyb2xlcxgCIAMoDjIoLmdvb2dsZS5jbG91ZC5k",
-            "YXRhcHJvYy52MS5Ob2RlR3JvdXAuUm9sZUID4EECEk0KEW5vZGVfZ3JvdXBf",
-            "Y29uZmlnGAMgASgLMi0uZ29vZ2xlLmNsb3VkLmRhdGFwcm9jLnYxLkluc3Rh",
-            "bmNlR3JvdXBDb25maWdCA+BBARJECgZsYWJlbHMYBCADKAsyLy5nb29nbGUu",
-            "Y2xvdWQuZGF0YXByb2MudjEuTm9kZUdyb3VwLkxhYmVsc0VudHJ5QgPgQQEa",
-            "LQoLTGFiZWxzRW50cnkSCwoDa2V5GAEgASgJEg0KBXZhbHVlGAIgASgJOgI4",
-            "ASIoCgRSb2xlEhQKEFJPTEVfVU5TUEVDSUZJRUQQABIKCgZEUklWRVIQATp2",
-            "6kFzCiFkYXRhcHJvYy5nb29nbGVhcGlzLmNvbS9Ob2RlR3JvdXASTnByb2pl",
-            "Y3RzL3twcm9qZWN0fS9yZWdpb25zL3tyZWdpb259L2NsdXN0ZXJzL3tjbHVz",
-            "dGVyfS9ub2RlR3JvdXBzL3tub2RlX2dyb3VwfSJzChhOb2RlSW5pdGlhbGl6",
-            "YXRpb25BY3Rpb24SHAoPZXhlY3V0YWJsZV9maWxlGAEgASgJQgPgQQISOQoR",
-            "ZXhlY3V0aW9uX3RpbWVvdXQYAiABKAsyGS5nb29nbGUucHJvdG9idWYuRHVy",
-            "YXRpb25CA+BBASLWAwoNQ2x1c3RlclN0YXR1cxJBCgVzdGF0ZRgBIAEoDjIt",
-            "Lmdvb2dsZS5jbG91ZC5kYXRhcHJvYy52MS5DbHVzdGVyU3RhdHVzLlN0YXRl",
-            "QgPgQQMSFgoGZGV0YWlsGAIgASgJQgbgQQPgQQESOQoQc3RhdGVfc3RhcnRf",
-            "dGltZRgDIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCA+BBAxJH",
-            "CghzdWJzdGF0ZRgEIAEoDjIwLmdvb2dsZS5jbG91ZC5kYXRhcHJvYy52MS5D",
-            "bHVzdGVyU3RhdHVzLlN1YnN0YXRlQgPgQQMipwEKBVN0YXRlEgsKB1VOS05P",
-            "V04QABIMCghDUkVBVElORxABEgsKB1JVTk5JTkcQAhIJCgVFUlJPUhADEhcK",
-            "E0VSUk9SX0RVRV9UT19VUERBVEUQCRIMCghERUxFVElORxAEEgwKCFVQREFU",
-            "SU5HEAUSDAoIU1RPUFBJTkcQBhILCgdTVE9QUEVEEAcSDAoIU1RBUlRJTkcQ",
-            "CBINCglSRVBBSVJJTkcQCiI8CghTdWJzdGF0ZRIPCgtVTlNQRUNJRklFRBAA",
-            "Eg0KCVVOSEVBTFRIWRABEhAKDFNUQUxFX1NUQVRVUxACIqABCg5TZWN1cml0",
-            "eUNvbmZpZxJGCg9rZXJiZXJvc19jb25maWcYASABKAsyKC5nb29nbGUuY2xv",
-            "dWQuZGF0YXByb2MudjEuS2VyYmVyb3NDb25maWdCA+BBARJGCg9pZGVudGl0",
-            "eV9jb25maWcYAiABKAsyKC5nb29nbGUuY2xvdWQuZGF0YXByb2MudjEuSWRl",
-            "bnRpdHlDb25maWdCA+BBASKQBAoOS2VyYmVyb3NDb25maWcSHAoPZW5hYmxl",
-            "X2tlcmJlcm9zGAEgASgIQgPgQQESKAobcm9vdF9wcmluY2lwYWxfcGFzc3dv",
-            "cmRfdXJpGAIgASgJQgPgQQESGAoLa21zX2tleV91cmkYAyABKAlCA+BBARIZ",
-            "CgxrZXlzdG9yZV91cmkYBCABKAlCA+BBARIbCg50cnVzdHN0b3JlX3VyaRgF",
-            "IAEoCUID4EEBEiIKFWtleXN0b3JlX3Bhc3N3b3JkX3VyaRgGIAEoCUID4EEB",
-            "Eh0KEGtleV9wYXNzd29yZF91cmkYByABKAlCA+BBARIkChd0cnVzdHN0b3Jl",
-            "X3Bhc3N3b3JkX3VyaRgIIAEoCUID4EEBEiQKF2Nyb3NzX3JlYWxtX3RydXN0",
-            "X3JlYWxtGAkgASgJQgPgQQESIgoVY3Jvc3NfcmVhbG1fdHJ1c3Rfa2RjGAog",
-            "ASgJQgPgQQESKwoeY3Jvc3NfcmVhbG1fdHJ1c3RfYWRtaW5fc2VydmVyGAsg",
-            "ASgJQgPgQQESMgolY3Jvc3NfcmVhbG1fdHJ1c3Rfc2hhcmVkX3Bhc3N3b3Jk",
-            "X3VyaRgMIAEoCUID4EEBEhsKDmtkY19kYl9rZXlfdXJpGA0gASgJQgPgQQES",
-            "HwoSdGd0X2xpZmV0aW1lX2hvdXJzGA4gASgFQgPgQQESEgoFcmVhbG0YDyAB",
-            "KAlCA+BBASLGAQoOSWRlbnRpdHlDb25maWcScgocdXNlcl9zZXJ2aWNlX2Fj",
-            "Y291bnRfbWFwcGluZxgBIAMoCzJHLmdvb2dsZS5jbG91ZC5kYXRhcHJvYy52",
-            "MS5JZGVudGl0eUNvbmZpZy5Vc2VyU2VydmljZUFjY291bnRNYXBwaW5nRW50",
-            "cnlCA+BBAhpACh5Vc2VyU2VydmljZUFjY291bnRNYXBwaW5nRW50cnkSCwoD",
-            "a2V5GAEgASgJEg0KBXZhbHVlGAIgASgJOgI4ASL5AQoOU29mdHdhcmVDb25m",
-            "aWcSGgoNaW1hZ2VfdmVyc2lvbhgBIAEoCUID4EEBElEKCnByb3BlcnRpZXMY",
-            "AiADKAsyOC5nb29nbGUuY2xvdWQuZGF0YXByb2MudjEuU29mdHdhcmVDb25m",
-            "aWcuUHJvcGVydGllc0VudHJ5QgPgQQESRQoTb3B0aW9uYWxfY29tcG9uZW50",
-            "cxgDIAMoDjIjLmdvb2dsZS5jbG91ZC5kYXRhcHJvYy52MS5Db21wb25lbnRC",
-            "A+BBARoxCg9Qcm9wZXJ0aWVzRW50cnkSCwoDa2V5GAEgASgJEg0KBXZhbHVl",
-            "GAIgASgJOgI4ASK6AwoPTGlmZWN5Y2xlQ29uZmlnEjcKD2lkbGVfZGVsZXRl",
-            "X3R0bBgBIAEoCzIZLmdvb2dsZS5wcm90b2J1Zi5EdXJhdGlvbkID4EEBEjsK",
-            "EGF1dG9fZGVsZXRlX3RpbWUYAiABKAsyGi5nb29nbGUucHJvdG9idWYuVGlt",
-            "ZXN0YW1wQgPgQQFIABI5Cg9hdXRvX2RlbGV0ZV90dGwYAyABKAsyGS5nb29n",
-            "bGUucHJvdG9idWYuRHVyYXRpb25CA+BBAUgAEjUKDWlkbGVfc3RvcF90dGwY",
-            "BSABKAsyGS5nb29nbGUucHJvdG9idWYuRHVyYXRpb25CA+BBARI5Cg5hdXRv",
-            "X3N0b3BfdGltZRgGIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBC",
-            "A+BBAUgBEjcKDWF1dG9fc3RvcF90dGwYByABKAsyGS5nb29nbGUucHJvdG9i",
-            "dWYuRHVyYXRpb25CA+BBAUgBEjgKD2lkbGVfc3RhcnRfdGltZRgEIAEoCzIa",
-            "Lmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCA+BBA0IFCgN0dGxCCgoIc3Rv",
-            "cF90dGwiXwoPTWV0YXN0b3JlQ29uZmlnEkwKGmRhdGFwcm9jX21ldGFzdG9y",
-            "ZV9zZXJ2aWNlGAEgASgJQijgQQL6QSIKIG1ldGFzdG9yZS5nb29nbGVhcGlz",
-            "LmNvbS9TZXJ2aWNlIpoCCg5DbHVzdGVyTWV0cmljcxJPCgxoZGZzX21ldHJp",
-            "Y3MYASADKAsyOS5nb29nbGUuY2xvdWQuZGF0YXByb2MudjEuQ2x1c3Rlck1l",
-            "dHJpY3MuSGRmc01ldHJpY3NFbnRyeRJPCgx5YXJuX21ldHJpY3MYAiADKAsy",
-            "OS5nb29nbGUuY2xvdWQuZGF0YXByb2MudjEuQ2x1c3Rlck1ldHJpY3MuWWFy",
-            "bk1ldHJpY3NFbnRyeRoyChBIZGZzTWV0cmljc0VudHJ5EgsKA2tleRgBIAEo",
-            "CRINCgV2YWx1ZRgCIAEoAzoCOAEaMgoQWWFybk1ldHJpY3NFbnRyeRILCgNr",
-            "ZXkYASABKAkSDQoFdmFsdWUYAiABKAM6AjgBIp0DChREYXRhcHJvY01ldHJp",
-            "Y0NvbmZpZxJLCgdtZXRyaWNzGAEgAygLMjUuZ29vZ2xlLmNsb3VkLmRhdGFw",
-            "cm9jLnYxLkRhdGFwcm9jTWV0cmljQ29uZmlnLk1ldHJpY0ID4EECGoABCgZN",
-            "ZXRyaWMSVwoNbWV0cmljX3NvdXJjZRgBIAEoDjI7Lmdvb2dsZS5jbG91ZC5k",
-            "YXRhcHJvYy52MS5EYXRhcHJvY01ldHJpY0NvbmZpZy5NZXRyaWNTb3VyY2VC",
-            "A+BBAhIdChBtZXRyaWNfb3ZlcnJpZGVzGAIgAygJQgPgQQEitAEKDE1ldHJp",
-            "Y1NvdXJjZRIdChlNRVRSSUNfU09VUkNFX1VOU1BFQ0lGSUVEEAASHQoZTU9O",
-            "SVRPUklOR19BR0VOVF9ERUZBVUxUUxABEggKBEhERlMQAhIJCgVTUEFSSxAD",
-            "EggKBFlBUk4QBBIYChRTUEFSS19ISVNUT1JZX1NFUlZFUhAFEg8KC0hJVkVT",
-            "RVJWRVIyEAYSEQoNSElWRU1FVEFTVE9SRRAHEgkKBUZMSU5LEAgi7gEKFENy",
-            "ZWF0ZUNsdXN0ZXJSZXF1ZXN0EhcKCnByb2plY3RfaWQYASABKAlCA+BBAhIT",
-            "CgZyZWdpb24YAyABKAlCA+BBAhI3CgdjbHVzdGVyGAIgASgLMiEuZ29vZ2xl",
-            "LmNsb3VkLmRhdGFwcm9jLnYxLkNsdXN0ZXJCA+BBAhIXCgpyZXF1ZXN0X2lk",
-            "GAQgASgJQgPgQQESVgogYWN0aW9uX29uX2ZhaWxlZF9wcmltYXJ5X3dvcmtl",
-            "cnMYBSABKA4yJy5nb29nbGUuY2xvdWQuZGF0YXByb2MudjEuRmFpbHVyZUFj",
-            "dGlvbkID4EEBIq4CChRVcGRhdGVDbHVzdGVyUmVxdWVzdBIXCgpwcm9qZWN0",
-            "X2lkGAEgASgJQgPgQQISEwoGcmVnaW9uGAUgASgJQgPgQQISGQoMY2x1c3Rl",
-            "cl9uYW1lGAIgASgJQgPgQQISNwoHY2x1c3RlchgDIAEoCzIhLmdvb2dsZS5j",
-            "bG91ZC5kYXRhcHJvYy52MS5DbHVzdGVyQgPgQQISRQodZ3JhY2VmdWxfZGVj",
-            "b21taXNzaW9uX3RpbWVvdXQYBiABKAsyGS5nb29nbGUucHJvdG9idWYuRHVy",
-            "YXRpb25CA+BBARI0Cgt1cGRhdGVfbWFzaxgEIAEoCzIaLmdvb2dsZS5wcm90",
-            "b2J1Zi5GaWVsZE1hc2tCA+BBAhIXCgpyZXF1ZXN0X2lkGAcgASgJQgPgQQEi",
-            "kQEKElN0b3BDbHVzdGVyUmVxdWVzdBIXCgpwcm9qZWN0X2lkGAEgASgJQgPg",
-            "QQISEwoGcmVnaW9uGAIgASgJQgPgQQISGQoMY2x1c3Rlcl9uYW1lGAMgASgJ",
-            "QgPgQQISGQoMY2x1c3Rlcl91dWlkGAQgASgJQgPgQQESFwoKcmVxdWVzdF9p",
-            "ZBgFIAEoCUID4EEBIpIBChNTdGFydENsdXN0ZXJSZXF1ZXN0EhcKCnByb2pl",
-            "Y3RfaWQYASABKAlCA+BBAhITCgZyZWdpb24YAiABKAlCA+BBAhIZCgxjbHVz",
-            "dGVyX25hbWUYAyABKAlCA+BBAhIZCgxjbHVzdGVyX3V1aWQYBCABKAlCA+BB",
-            "ARIXCgpyZXF1ZXN0X2lkGAUgASgJQgPgQQEikwEKFERlbGV0ZUNsdXN0ZXJS",
-            "ZXF1ZXN0EhcKCnByb2plY3RfaWQYASABKAlCA+BBAhITCgZyZWdpb24YAyAB",
-            "KAlCA+BBAhIZCgxjbHVzdGVyX25hbWUYAiABKAlCA+BBAhIZCgxjbHVzdGVy",
-            "X3V1aWQYBCABKAlCA+BBARIXCgpyZXF1ZXN0X2lkGAUgASgJQgPgQQEiXAoR",
-            "R2V0Q2x1c3RlclJlcXVlc3QSFwoKcHJvamVjdF9pZBgBIAEoCUID4EECEhMK",
-            "BnJlZ2lvbhgDIAEoCUID4EECEhkKDGNsdXN0ZXJfbmFtZRgCIAEoCUID4EEC",
-            "IokBChNMaXN0Q2x1c3RlcnNSZXF1ZXN0EhcKCnByb2plY3RfaWQYASABKAlC",
-            "A+BBAhITCgZyZWdpb24YBCABKAlCA+BBAhITCgZmaWx0ZXIYBSABKAlCA+BB",
-            "ARIWCglwYWdlX3NpemUYAiABKAVCA+BBARIXCgpwYWdlX3Rva2VuGAMgASgJ",
-            "QgPgQQEibgoUTGlzdENsdXN0ZXJzUmVzcG9uc2USOAoIY2x1c3RlcnMYASAD",
-            "KAsyIS5nb29nbGUuY2xvdWQuZGF0YXByb2MudjEuQ2x1c3RlckID4EEDEhwK",
-            "D25leHRfcGFnZV90b2tlbhgCIAEoCUID4EEDIrMDChZEaWFnbm9zZUNsdXN0",
-            "ZXJSZXF1ZXN0EhcKCnByb2plY3RfaWQYASABKAlCA+BBAhITCgZyZWdpb24Y",
-            "AyABKAlCA+BBAhIZCgxjbHVzdGVyX25hbWUYAiABKAlCA+BBAhIcCg90YXJi",
-            "YWxsX2djc19kaXIYBCABKAlCA+BBARJbCg50YXJiYWxsX2FjY2VzcxgFIAEo",
-            "DjI+Lmdvb2dsZS5jbG91ZC5kYXRhcHJvYy52MS5EaWFnbm9zZUNsdXN0ZXJS",
-            "ZXF1ZXN0LlRhcmJhbGxBY2Nlc3NCA+BBARI2ChJkaWFnbm9zaXNfaW50ZXJ2",
-            "YWwYBiABKAsyFS5nb29nbGUudHlwZS5JbnRlcnZhbEID4EEBEhEKBGpvYnMY",
-            "CiADKAlCA+BBARIhChR5YXJuX2FwcGxpY2F0aW9uX2lkcxgLIAMoCUID4EEB",
-            "ImcKDVRhcmJhbGxBY2Nlc3MSHgoaVEFSQkFMTF9BQ0NFU1NfVU5TUEVDSUZJ",
-            "RUQQABIYChRHT09HTEVfQ0xPVURfU1VQUE9SVBABEhwKGEdPT0dMRV9EQVRB",
-            "UFJPQ19ESUFHTk9TRRACIjEKFkRpYWdub3NlQ2x1c3RlclJlc3VsdHMSFwoK",
-            "b3V0cHV0X3VyaRgBIAEoCUID4EEDIvgBChNSZXNlcnZhdGlvbkFmZmluaXR5",
-            "ElkKGGNvbnN1bWVfcmVzZXJ2YXRpb25fdHlwZRgBIAEoDjIyLmdvb2dsZS5j",
-            "bG91ZC5kYXRhcHJvYy52MS5SZXNlcnZhdGlvbkFmZmluaXR5LlR5cGVCA+BB",
-            "ARIQCgNrZXkYAiABKAlCA+BBARITCgZ2YWx1ZXMYAyADKAlCA+BBASJfCgRU",
-            "eXBlEhQKEFRZUEVfVU5TUEVDSUZJRUQQABISCg5OT19SRVNFUlZBVElPThAB",
-            "EhMKD0FOWV9SRVNFUlZBVElPThACEhgKFFNQRUNJRklDX1JFU0VSVkFUSU9O",
-            "EAMy5BAKEUNsdXN0ZXJDb250cm9sbGVyEoACCg1DcmVhdGVDbHVzdGVyEi4u",
-            "Z29vZ2xlLmNsb3VkLmRhdGFwcm9jLnYxLkNyZWF0ZUNsdXN0ZXJSZXF1ZXN0",
-            "Gh0uZ29vZ2xlLmxvbmdydW5uaW5nLk9wZXJhdGlvbiKfAcpBPAoHQ2x1c3Rl",
-            "chIxZ29vZ2xlLmNsb3VkLmRhdGFwcm9jLnYxLkNsdXN0ZXJPcGVyYXRpb25N",
-            "ZXRhZGF0YdpBGXByb2plY3RfaWQscmVnaW9uLGNsdXN0ZXKC0+STAj4iMy92",
-            "MS9wcm9qZWN0cy97cHJvamVjdF9pZH0vcmVnaW9ucy97cmVnaW9ufS9jbHVz",
-            "dGVyczoHY2x1c3RlchKoAgoNVXBkYXRlQ2x1c3RlchIuLmdvb2dsZS5jbG91",
-            "ZC5kYXRhcHJvYy52MS5VcGRhdGVDbHVzdGVyUmVxdWVzdBodLmdvb2dsZS5s",
-            "b25ncnVubmluZy5PcGVyYXRpb24ixwHKQTwKB0NsdXN0ZXISMWdvb2dsZS5j",
-            "bG91ZC5kYXRhcHJvYy52MS5DbHVzdGVyT3BlcmF0aW9uTWV0YWRhdGHaQTJw",
-            "cm9qZWN0X2lkLHJlZ2lvbixjbHVzdGVyX25hbWUsY2x1c3Rlcix1cGRhdGVf",
-            "bWFza4LT5JMCTTJCL3YxL3Byb2plY3RzL3twcm9qZWN0X2lkfS9yZWdpb25z",
-            "L3tyZWdpb259L2NsdXN0ZXJzL3tjbHVzdGVyX25hbWV9OgdjbHVzdGVyEu4B",
-            "CgtTdG9wQ2x1c3RlchIsLmdvb2dsZS5jbG91ZC5kYXRhcHJvYy52MS5TdG9w",
-            "Q2x1c3RlclJlcXVlc3QaHS5nb29nbGUubG9uZ3J1bm5pbmcuT3BlcmF0aW9u",
-            "IpEBykE8CgdDbHVzdGVyEjFnb29nbGUuY2xvdWQuZGF0YXByb2MudjEuQ2x1",
-            "c3Rlck9wZXJhdGlvbk1ldGFkYXRhgtPkkwJMIkcvdjEvcHJvamVjdHMve3By",
-            "b2plY3RfaWR9L3JlZ2lvbnMve3JlZ2lvbn0vY2x1c3RlcnMve2NsdXN0ZXJf",
-            "bmFtZX06c3RvcDoBKhLxAQoMU3RhcnRDbHVzdGVyEi0uZ29vZ2xlLmNsb3Vk",
-            "LmRhdGFwcm9jLnYxLlN0YXJ0Q2x1c3RlclJlcXVlc3QaHS5nb29nbGUubG9u",
-            "Z3J1bm5pbmcuT3BlcmF0aW9uIpIBykE8CgdDbHVzdGVyEjFnb29nbGUuY2xv",
-            "dWQuZGF0YXByb2MudjEuQ2x1c3Rlck9wZXJhdGlvbk1ldGFkYXRhgtPkkwJN",
-            "IkgvdjEvcHJvamVjdHMve3Byb2plY3RfaWR9L3JlZ2lvbnMve3JlZ2lvbn0v",
-            "Y2x1c3RlcnMve2NsdXN0ZXJfbmFtZX06c3RhcnQ6ASoSmQIKDURlbGV0ZUNs",
-            "dXN0ZXISLi5nb29nbGUuY2xvdWQuZGF0YXByb2MudjEuRGVsZXRlQ2x1c3Rl",
-            "clJlcXVlc3QaHS5nb29nbGUubG9uZ3J1bm5pbmcuT3BlcmF0aW9uIrgBykFK",
-            "ChVnb29nbGUucHJvdG9idWYuRW1wdHkSMWdvb2dsZS5jbG91ZC5kYXRhcHJv",
-            "Yy52MS5DbHVzdGVyT3BlcmF0aW9uTWV0YWRhdGHaQR5wcm9qZWN0X2lkLHJl",
-            "Z2lvbixjbHVzdGVyX25hbWWC0+STAkQqQi92MS9wcm9qZWN0cy97cHJvamVj",
+            "Z0IE4kEBARJFCgZsYWJlbHMYBCADKAsyLy5nb29nbGUuY2xvdWQuZGF0YXBy",
+            "b2MudjEuTm9kZUdyb3VwLkxhYmVsc0VudHJ5QgTiQQEBGi0KC0xhYmVsc0Vu",
+            "dHJ5EgsKA2tleRgBIAEoCRINCgV2YWx1ZRgCIAEoCToCOAEiKAoEUm9sZRIU",
+            "ChBST0xFX1VOU1BFQ0lGSUVEEAASCgoGRFJJVkVSEAE6dupBcwohZGF0YXBy",
+            "b2MuZ29vZ2xlYXBpcy5jb20vTm9kZUdyb3VwEk5wcm9qZWN0cy97cHJvamVj",
+            "dH0vcmVnaW9ucy97cmVnaW9ufS9jbHVzdGVycy97Y2x1c3Rlcn0vbm9kZUdy",
+            "b3Vwcy97bm9kZV9ncm91cH0idQoYTm9kZUluaXRpYWxpemF0aW9uQWN0aW9u",
+            "Eh0KD2V4ZWN1dGFibGVfZmlsZRgBIAEoCUIE4kEBAhI6ChFleGVjdXRpb25f",
+            "dGltZW91dBgCIAEoCzIZLmdvb2dsZS5wcm90b2J1Zi5EdXJhdGlvbkIE4kEB",
+            "ASLYAwoNQ2x1c3RlclN0YXR1cxJCCgVzdGF0ZRgBIAEoDjItLmdvb2dsZS5j",
+            "bG91ZC5kYXRhcHJvYy52MS5DbHVzdGVyU3RhdHVzLlN0YXRlQgTiQQEDEhUK",
+            "BmRldGFpbBgCIAEoCUIF4kECAwESOgoQc3RhdGVfc3RhcnRfdGltZRgDIAEo",
+            "CzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCBOJBAQMSSAoIc3Vic3Rh",
+            "dGUYBCABKA4yMC5nb29nbGUuY2xvdWQuZGF0YXByb2MudjEuQ2x1c3RlclN0",
+            "YXR1cy5TdWJzdGF0ZUIE4kEBAyKnAQoFU3RhdGUSCwoHVU5LTk9XThAAEgwK",
+            "CENSRUFUSU5HEAESCwoHUlVOTklORxACEgkKBUVSUk9SEAMSFwoTRVJST1Jf",
+            "RFVFX1RPX1VQREFURRAJEgwKCERFTEVUSU5HEAQSDAoIVVBEQVRJTkcQBRIM",
+            "CghTVE9QUElORxAGEgsKB1NUT1BQRUQQBxIMCghTVEFSVElORxAIEg0KCVJF",
+            "UEFJUklORxAKIjwKCFN1YnN0YXRlEg8KC1VOU1BFQ0lGSUVEEAASDQoJVU5I",
+            "RUFMVEhZEAESEAoMU1RBTEVfU1RBVFVTEAIiogEKDlNlY3VyaXR5Q29uZmln",
+            "EkcKD2tlcmJlcm9zX2NvbmZpZxgBIAEoCzIoLmdvb2dsZS5jbG91ZC5kYXRh",
+            "cHJvYy52MS5LZXJiZXJvc0NvbmZpZ0IE4kEBARJHCg9pZGVudGl0eV9jb25m",
+            "aWcYAiABKAsyKC5nb29nbGUuY2xvdWQuZGF0YXByb2MudjEuSWRlbnRpdHlD",
+            "b25maWdCBOJBAQEinwQKDktlcmJlcm9zQ29uZmlnEh0KD2VuYWJsZV9rZXJi",
+            "ZXJvcxgBIAEoCEIE4kEBARIpChtyb290X3ByaW5jaXBhbF9wYXNzd29yZF91",
+            "cmkYAiABKAlCBOJBAQESGQoLa21zX2tleV91cmkYAyABKAlCBOJBAQESGgoM",
+            "a2V5c3RvcmVfdXJpGAQgASgJQgTiQQEBEhwKDnRydXN0c3RvcmVfdXJpGAUg",
+            "ASgJQgTiQQEBEiMKFWtleXN0b3JlX3Bhc3N3b3JkX3VyaRgGIAEoCUIE4kEB",
+            "ARIeChBrZXlfcGFzc3dvcmRfdXJpGAcgASgJQgTiQQEBEiUKF3RydXN0c3Rv",
+            "cmVfcGFzc3dvcmRfdXJpGAggASgJQgTiQQEBEiUKF2Nyb3NzX3JlYWxtX3Ry",
+            "dXN0X3JlYWxtGAkgASgJQgTiQQEBEiMKFWNyb3NzX3JlYWxtX3RydXN0X2tk",
+            "YxgKIAEoCUIE4kEBARIsCh5jcm9zc19yZWFsbV90cnVzdF9hZG1pbl9zZXJ2",
+            "ZXIYCyABKAlCBOJBAQESMwolY3Jvc3NfcmVhbG1fdHJ1c3Rfc2hhcmVkX3Bh",
+            "c3N3b3JkX3VyaRgMIAEoCUIE4kEBARIcCg5rZGNfZGJfa2V5X3VyaRgNIAEo",
+            "CUIE4kEBARIgChJ0Z3RfbGlmZXRpbWVfaG91cnMYDiABKAVCBOJBAQESEwoF",
+            "cmVhbG0YDyABKAlCBOJBAQEixwEKDklkZW50aXR5Q29uZmlnEnMKHHVzZXJf",
+            "c2VydmljZV9hY2NvdW50X21hcHBpbmcYASADKAsyRy5nb29nbGUuY2xvdWQu",
+            "ZGF0YXByb2MudjEuSWRlbnRpdHlDb25maWcuVXNlclNlcnZpY2VBY2NvdW50",
+            "TWFwcGluZ0VudHJ5QgTiQQECGkAKHlVzZXJTZXJ2aWNlQWNjb3VudE1hcHBp",
+            "bmdFbnRyeRILCgNrZXkYASABKAkSDQoFdmFsdWUYAiABKAk6AjgBIvwBCg5T",
+            "b2Z0d2FyZUNvbmZpZxIbCg1pbWFnZV92ZXJzaW9uGAEgASgJQgTiQQEBElIK",
+            "CnByb3BlcnRpZXMYAiADKAsyOC5nb29nbGUuY2xvdWQuZGF0YXByb2MudjEu",
+            "U29mdHdhcmVDb25maWcuUHJvcGVydGllc0VudHJ5QgTiQQEBEkYKE29wdGlv",
+            "bmFsX2NvbXBvbmVudHMYAyADKA4yIy5nb29nbGUuY2xvdWQuZGF0YXByb2Mu",
+            "djEuQ29tcG9uZW50QgTiQQEBGjEKD1Byb3BlcnRpZXNFbnRyeRILCgNrZXkY",
+            "ASABKAkSDQoFdmFsdWUYAiABKAk6AjgBIsEDCg9MaWZlY3ljbGVDb25maWcS",
+            "OAoPaWRsZV9kZWxldGVfdHRsGAEgASgLMhkuZ29vZ2xlLnByb3RvYnVmLkR1",
+            "cmF0aW9uQgTiQQEBEjwKEGF1dG9fZGVsZXRlX3RpbWUYAiABKAsyGi5nb29n",
+            "bGUucHJvdG9idWYuVGltZXN0YW1wQgTiQQEBSAASOgoPYXV0b19kZWxldGVf",
+            "dHRsGAMgASgLMhkuZ29vZ2xlLnByb3RvYnVmLkR1cmF0aW9uQgTiQQEBSAAS",
+            "NgoNaWRsZV9zdG9wX3R0bBgFIAEoCzIZLmdvb2dsZS5wcm90b2J1Zi5EdXJh",
+            "dGlvbkIE4kEBARI6Cg5hdXRvX3N0b3BfdGltZRgGIAEoCzIaLmdvb2dsZS5w",
+            "cm90b2J1Zi5UaW1lc3RhbXBCBOJBAQFIARI4Cg1hdXRvX3N0b3BfdHRsGAcg",
+            "ASgLMhkuZ29vZ2xlLnByb3RvYnVmLkR1cmF0aW9uQgTiQQEBSAESOQoPaWRs",
+            "ZV9zdGFydF90aW1lGAQgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFt",
+            "cEIE4kEBA0IFCgN0dGxCCgoIc3RvcF90dGwiYAoPTWV0YXN0b3JlQ29uZmln",
+            "Ek0KGmRhdGFwcm9jX21ldGFzdG9yZV9zZXJ2aWNlGAEgASgJQiniQQEC+kEi",
+            "CiBtZXRhc3RvcmUuZ29vZ2xlYXBpcy5jb20vU2VydmljZSKaAgoOQ2x1c3Rl",
+            "ck1ldHJpY3MSTwoMaGRmc19tZXRyaWNzGAEgAygLMjkuZ29vZ2xlLmNsb3Vk",
+            "LmRhdGFwcm9jLnYxLkNsdXN0ZXJNZXRyaWNzLkhkZnNNZXRyaWNzRW50cnkS",
+            "TwoMeWFybl9tZXRyaWNzGAIgAygLMjkuZ29vZ2xlLmNsb3VkLmRhdGFwcm9j",
+            "LnYxLkNsdXN0ZXJNZXRyaWNzLllhcm5NZXRyaWNzRW50cnkaMgoQSGRmc01l",
+            "dHJpY3NFbnRyeRILCgNrZXkYASABKAkSDQoFdmFsdWUYAiABKAM6AjgBGjIK",
+            "EFlhcm5NZXRyaWNzRW50cnkSCwoDa2V5GAEgASgJEg0KBXZhbHVlGAIgASgD",
+            "OgI4ASKgAwoURGF0YXByb2NNZXRyaWNDb25maWcSTAoHbWV0cmljcxgBIAMo",
+            "CzI1Lmdvb2dsZS5jbG91ZC5kYXRhcHJvYy52MS5EYXRhcHJvY01ldHJpY0Nv",
+            "bmZpZy5NZXRyaWNCBOJBAQIaggEKBk1ldHJpYxJYCg1tZXRyaWNfc291cmNl",
+            "GAEgASgOMjsuZ29vZ2xlLmNsb3VkLmRhdGFwcm9jLnYxLkRhdGFwcm9jTWV0",
+            "cmljQ29uZmlnLk1ldHJpY1NvdXJjZUIE4kEBAhIeChBtZXRyaWNfb3ZlcnJp",
+            "ZGVzGAIgAygJQgTiQQEBIrQBCgxNZXRyaWNTb3VyY2USHQoZTUVUUklDX1NP",
+            "VVJDRV9VTlNQRUNJRklFRBAAEh0KGU1PTklUT1JJTkdfQUdFTlRfREVGQVVM",
+            "VFMQARIICgRIREZTEAISCQoFU1BBUksQAxIICgRZQVJOEAQSGAoUU1BBUktf",
+            "SElTVE9SWV9TRVJWRVIQBRIPCgtISVZFU0VSVkVSMhAGEhEKDUhJVkVNRVRB",
+            "U1RPUkUQBxIJCgVGTElOSxAIIpABChBTY2hlZHVsaW5nQ29uZmlnEjsKEnNj",
+            "aGVkdWxpbmdfdGltZW91dBgBIAEoCzIZLmdvb2dsZS5wcm90b2J1Zi5EdXJh",
+            "dGlvbkIE4kEBARI/ChZyZXF1ZXN0ZWRfcnVuX2R1cmF0aW9uGAIgASgLMhku",
+            "Z29vZ2xlLnByb3RvYnVmLkR1cmF0aW9uQgTiQQEBIvMBChRDcmVhdGVDbHVz",
+            "dGVyUmVxdWVzdBIYCgpwcm9qZWN0X2lkGAEgASgJQgTiQQECEhQKBnJlZ2lv",
+            "bhgDIAEoCUIE4kEBAhI4CgdjbHVzdGVyGAIgASgLMiEuZ29vZ2xlLmNsb3Vk",
+            "LmRhdGFwcm9jLnYxLkNsdXN0ZXJCBOJBAQISGAoKcmVxdWVzdF9pZBgEIAEo",
+            "CUIE4kEBARJXCiBhY3Rpb25fb25fZmFpbGVkX3ByaW1hcnlfd29ya2VycxgF",
+            "IAEoDjInLmdvb2dsZS5jbG91ZC5kYXRhcHJvYy52MS5GYWlsdXJlQWN0aW9u",
+            "QgTiQQEBIrUCChRVcGRhdGVDbHVzdGVyUmVxdWVzdBIYCgpwcm9qZWN0X2lk",
+            "GAEgASgJQgTiQQECEhQKBnJlZ2lvbhgFIAEoCUIE4kEBAhIaCgxjbHVzdGVy",
+            "X25hbWUYAiABKAlCBOJBAQISOAoHY2x1c3RlchgDIAEoCzIhLmdvb2dsZS5j",
+            "bG91ZC5kYXRhcHJvYy52MS5DbHVzdGVyQgTiQQECEkYKHWdyYWNlZnVsX2Rl",
+            "Y29tbWlzc2lvbl90aW1lb3V0GAYgASgLMhkuZ29vZ2xlLnByb3RvYnVmLkR1",
+            "cmF0aW9uQgTiQQEBEjUKC3VwZGF0ZV9tYXNrGAQgASgLMhouZ29vZ2xlLnBy",
+            "b3RvYnVmLkZpZWxkTWFza0IE4kEBAhIYCgpyZXF1ZXN0X2lkGAcgASgJQgTi",
+            "QQEBIpYBChJTdG9wQ2x1c3RlclJlcXVlc3QSGAoKcHJvamVjdF9pZBgBIAEo",
+            "CUIE4kEBAhIUCgZyZWdpb24YAiABKAlCBOJBAQISGgoMY2x1c3Rlcl9uYW1l",
+            "GAMgASgJQgTiQQECEhoKDGNsdXN0ZXJfdXVpZBgEIAEoCUIE4kEBARIYCgpy",
+            "ZXF1ZXN0X2lkGAUgASgJQgTiQQEBIpcBChNTdGFydENsdXN0ZXJSZXF1ZXN0",
+            "EhgKCnByb2plY3RfaWQYASABKAlCBOJBAQISFAoGcmVnaW9uGAIgASgJQgTi",
+            "QQECEhoKDGNsdXN0ZXJfbmFtZRgDIAEoCUIE4kEBAhIaCgxjbHVzdGVyX3V1",
+            "aWQYBCABKAlCBOJBAQESGAoKcmVxdWVzdF9pZBgFIAEoCUIE4kEBASKYAQoU",
+            "RGVsZXRlQ2x1c3RlclJlcXVlc3QSGAoKcHJvamVjdF9pZBgBIAEoCUIE4kEB",
+            "AhIUCgZyZWdpb24YAyABKAlCBOJBAQISGgoMY2x1c3Rlcl9uYW1lGAIgASgJ",
+            "QgTiQQECEhoKDGNsdXN0ZXJfdXVpZBgEIAEoCUIE4kEBARIYCgpyZXF1ZXN0",
+            "X2lkGAUgASgJQgTiQQEBIl8KEUdldENsdXN0ZXJSZXF1ZXN0EhgKCnByb2pl",
+            "Y3RfaWQYASABKAlCBOJBAQISFAoGcmVnaW9uGAMgASgJQgTiQQECEhoKDGNs",
+            "dXN0ZXJfbmFtZRgCIAEoCUIE4kEBAiKOAQoTTGlzdENsdXN0ZXJzUmVxdWVz",
+            "dBIYCgpwcm9qZWN0X2lkGAEgASgJQgTiQQECEhQKBnJlZ2lvbhgEIAEoCUIE",
+            "4kEBAhIUCgZmaWx0ZXIYBSABKAlCBOJBAQESFwoJcGFnZV9zaXplGAIgASgF",
+            "QgTiQQEBEhgKCnBhZ2VfdG9rZW4YAyABKAlCBOJBAQEicAoUTGlzdENsdXN0",
+            "ZXJzUmVzcG9uc2USOQoIY2x1c3RlcnMYASADKAsyIS5nb29nbGUuY2xvdWQu",
+            "ZGF0YXByb2MudjEuQ2x1c3RlckIE4kEBAxIdCg9uZXh0X3BhZ2VfdG9rZW4Y",
+            "AiABKAlCBOJBAQMiuwMKFkRpYWdub3NlQ2x1c3RlclJlcXVlc3QSGAoKcHJv",
+            "amVjdF9pZBgBIAEoCUIE4kEBAhIUCgZyZWdpb24YAyABKAlCBOJBAQISGgoM",
+            "Y2x1c3Rlcl9uYW1lGAIgASgJQgTiQQECEh0KD3RhcmJhbGxfZ2NzX2RpchgE",
+            "IAEoCUIE4kEBARJcCg50YXJiYWxsX2FjY2VzcxgFIAEoDjI+Lmdvb2dsZS5j",
+            "bG91ZC5kYXRhcHJvYy52MS5EaWFnbm9zZUNsdXN0ZXJSZXF1ZXN0LlRhcmJh",
+            "bGxBY2Nlc3NCBOJBAQESNwoSZGlhZ25vc2lzX2ludGVydmFsGAYgASgLMhUu",
+            "Z29vZ2xlLnR5cGUuSW50ZXJ2YWxCBOJBAQESEgoEam9icxgKIAMoCUIE4kEB",
+            "ARIiChR5YXJuX2FwcGxpY2F0aW9uX2lkcxgLIAMoCUIE4kEBASJnCg1UYXJi",
+            "YWxsQWNjZXNzEh4KGlRBUkJBTExfQUNDRVNTX1VOU1BFQ0lGSUVEEAASGAoU",
+            "R09PR0xFX0NMT1VEX1NVUFBPUlQQARIcChhHT09HTEVfREFUQVBST0NfRElB",
+            "R05PU0UQAiIyChZEaWFnbm9zZUNsdXN0ZXJSZXN1bHRzEhgKCm91dHB1dF91",
+            "cmkYASABKAlCBOJBAQMi+wEKE1Jlc2VydmF0aW9uQWZmaW5pdHkSWgoYY29u",
+            "c3VtZV9yZXNlcnZhdGlvbl90eXBlGAEgASgOMjIuZ29vZ2xlLmNsb3VkLmRh",
+            "dGFwcm9jLnYxLlJlc2VydmF0aW9uQWZmaW5pdHkuVHlwZUIE4kEBARIRCgNr",
+            "ZXkYAiABKAlCBOJBAQESFAoGdmFsdWVzGAMgAygJQgTiQQEBIl8KBFR5cGUS",
+            "FAoQVFlQRV9VTlNQRUNJRklFRBAAEhIKDk5PX1JFU0VSVkFUSU9OEAESEwoP",
+            "QU5ZX1JFU0VSVkFUSU9OEAISGAoUU1BFQ0lGSUNfUkVTRVJWQVRJT04QAzLk",
+            "EAoRQ2x1c3RlckNvbnRyb2xsZXISgAIKDUNyZWF0ZUNsdXN0ZXISLi5nb29n",
+            "bGUuY2xvdWQuZGF0YXByb2MudjEuQ3JlYXRlQ2x1c3RlclJlcXVlc3QaHS5n",
+            "b29nbGUubG9uZ3J1bm5pbmcuT3BlcmF0aW9uIp8BykE8CgdDbHVzdGVyEjFn",
+            "b29nbGUuY2xvdWQuZGF0YXByb2MudjEuQ2x1c3Rlck9wZXJhdGlvbk1ldGFk",
+            "YXRh2kEZcHJvamVjdF9pZCxyZWdpb24sY2x1c3RlcoLT5JMCPiIzL3YxL3By",
+            "b2plY3RzL3twcm9qZWN0X2lkfS9yZWdpb25zL3tyZWdpb259L2NsdXN0ZXJz",
+            "OgdjbHVzdGVyEqgCCg1VcGRhdGVDbHVzdGVyEi4uZ29vZ2xlLmNsb3VkLmRh",
+            "dGFwcm9jLnYxLlVwZGF0ZUNsdXN0ZXJSZXF1ZXN0Gh0uZ29vZ2xlLmxvbmdy",
+            "dW5uaW5nLk9wZXJhdGlvbiLHAcpBPAoHQ2x1c3RlchIxZ29vZ2xlLmNsb3Vk",
+            "LmRhdGFwcm9jLnYxLkNsdXN0ZXJPcGVyYXRpb25NZXRhZGF0YdpBMnByb2pl",
+            "Y3RfaWQscmVnaW9uLGNsdXN0ZXJfbmFtZSxjbHVzdGVyLHVwZGF0ZV9tYXNr",
+            "gtPkkwJNMkIvdjEvcHJvamVjdHMve3Byb2plY3RfaWR9L3JlZ2lvbnMve3Jl",
+            "Z2lvbn0vY2x1c3RlcnMve2NsdXN0ZXJfbmFtZX06B2NsdXN0ZXIS7gEKC1N0",
+            "b3BDbHVzdGVyEiwuZ29vZ2xlLmNsb3VkLmRhdGFwcm9jLnYxLlN0b3BDbHVz",
+            "dGVyUmVxdWVzdBodLmdvb2dsZS5sb25ncnVubmluZy5PcGVyYXRpb24ikQHK",
+            "QTwKB0NsdXN0ZXISMWdvb2dsZS5jbG91ZC5kYXRhcHJvYy52MS5DbHVzdGVy",
+            "T3BlcmF0aW9uTWV0YWRhdGGC0+STAkwiRy92MS9wcm9qZWN0cy97cHJvamVj",
             "dF9pZH0vcmVnaW9ucy97cmVnaW9ufS9jbHVzdGVycy97Y2x1c3Rlcl9uYW1l",
-            "fRLJAQoKR2V0Q2x1c3RlchIrLmdvb2dsZS5jbG91ZC5kYXRhcHJvYy52MS5H",
-            "ZXRDbHVzdGVyUmVxdWVzdBohLmdvb2dsZS5jbG91ZC5kYXRhcHJvYy52MS5D",
-            "bHVzdGVyImvaQR5wcm9qZWN0X2lkLHJlZ2lvbixjbHVzdGVyX25hbWWC0+ST",
-            "AkQSQi92MS9wcm9qZWN0cy97cHJvamVjdF9pZH0vcmVnaW9ucy97cmVnaW9u",
-            "fS9jbHVzdGVycy97Y2x1c3Rlcl9uYW1lfRLZAQoMTGlzdENsdXN0ZXJzEi0u",
-            "Z29vZ2xlLmNsb3VkLmRhdGFwcm9jLnYxLkxpc3RDbHVzdGVyc1JlcXVlc3Qa",
-            "Li5nb29nbGUuY2xvdWQuZGF0YXByb2MudjEuTGlzdENsdXN0ZXJzUmVzcG9u",
-            "c2UiatpBEXByb2plY3RfaWQscmVnaW9u2kEYcHJvamVjdF9pZCxyZWdpb24s",
-            "ZmlsdGVygtPkkwI1EjMvdjEvcHJvamVjdHMve3Byb2plY3RfaWR9L3JlZ2lv",
-            "bnMve3JlZ2lvbn0vY2x1c3RlcnMSqgIKD0RpYWdub3NlQ2x1c3RlchIwLmdv",
-            "b2dsZS5jbG91ZC5kYXRhcHJvYy52MS5EaWFnbm9zZUNsdXN0ZXJSZXF1ZXN0",
-            "Gh0uZ29vZ2xlLmxvbmdydW5uaW5nLk9wZXJhdGlvbiLFAcpBSwoWRGlhZ25v",
-            "c2VDbHVzdGVyUmVzdWx0cxIxZ29vZ2xlLmNsb3VkLmRhdGFwcm9jLnYxLkNs",
-            "dXN0ZXJPcGVyYXRpb25NZXRhZGF0YdpBHnByb2plY3RfaWQscmVnaW9uLGNs",
-            "dXN0ZXJfbmFtZYLT5JMCUCJLL3YxL3Byb2plY3RzL3twcm9qZWN0X2lkfS9y",
-            "ZWdpb25zL3tyZWdpb259L2NsdXN0ZXJzL3tjbHVzdGVyX25hbWV9OmRpYWdu",
-            "b3NlOgEqGkvKQRdkYXRhcHJvYy5nb29nbGVhcGlzLmNvbdJBLmh0dHBzOi8v",
-            "d3d3Lmdvb2dsZWFwaXMuY29tL2F1dGgvY2xvdWQtcGxhdGZvcm1CbAocY29t",
-            "Lmdvb2dsZS5jbG91ZC5kYXRhcHJvYy52MUINQ2x1c3RlcnNQcm90b1ABWjtj",
-            "bG91ZC5nb29nbGUuY29tL2dvL2RhdGFwcm9jL3YyL2FwaXYxL2RhdGFwcm9j",
-            "cGI7ZGF0YXByb2NwYmIGcHJvdG8z"));
+            "fTpzdG9wOgEqEvEBCgxTdGFydENsdXN0ZXISLS5nb29nbGUuY2xvdWQuZGF0",
+            "YXByb2MudjEuU3RhcnRDbHVzdGVyUmVxdWVzdBodLmdvb2dsZS5sb25ncnVu",
+            "bmluZy5PcGVyYXRpb24ikgHKQTwKB0NsdXN0ZXISMWdvb2dsZS5jbG91ZC5k",
+            "YXRhcHJvYy52MS5DbHVzdGVyT3BlcmF0aW9uTWV0YWRhdGGC0+STAk0iSC92",
+            "MS9wcm9qZWN0cy97cHJvamVjdF9pZH0vcmVnaW9ucy97cmVnaW9ufS9jbHVz",
+            "dGVycy97Y2x1c3Rlcl9uYW1lfTpzdGFydDoBKhKZAgoNRGVsZXRlQ2x1c3Rl",
+            "chIuLmdvb2dsZS5jbG91ZC5kYXRhcHJvYy52MS5EZWxldGVDbHVzdGVyUmVx",
+            "dWVzdBodLmdvb2dsZS5sb25ncnVubmluZy5PcGVyYXRpb24iuAHKQUoKFWdv",
+            "b2dsZS5wcm90b2J1Zi5FbXB0eRIxZ29vZ2xlLmNsb3VkLmRhdGFwcm9jLnYx",
+            "LkNsdXN0ZXJPcGVyYXRpb25NZXRhZGF0YdpBHnByb2plY3RfaWQscmVnaW9u",
+            "LGNsdXN0ZXJfbmFtZYLT5JMCRCpCL3YxL3Byb2plY3RzL3twcm9qZWN0X2lk",
+            "fS9yZWdpb25zL3tyZWdpb259L2NsdXN0ZXJzL3tjbHVzdGVyX25hbWV9EskB",
+            "CgpHZXRDbHVzdGVyEisuZ29vZ2xlLmNsb3VkLmRhdGFwcm9jLnYxLkdldENs",
+            "dXN0ZXJSZXF1ZXN0GiEuZ29vZ2xlLmNsb3VkLmRhdGFwcm9jLnYxLkNsdXN0",
+            "ZXIia9pBHnByb2plY3RfaWQscmVnaW9uLGNsdXN0ZXJfbmFtZYLT5JMCRBJC",
+            "L3YxL3Byb2plY3RzL3twcm9qZWN0X2lkfS9yZWdpb25zL3tyZWdpb259L2Ns",
+            "dXN0ZXJzL3tjbHVzdGVyX25hbWV9EtkBCgxMaXN0Q2x1c3RlcnMSLS5nb29n",
+            "bGUuY2xvdWQuZGF0YXByb2MudjEuTGlzdENsdXN0ZXJzUmVxdWVzdBouLmdv",
+            "b2dsZS5jbG91ZC5kYXRhcHJvYy52MS5MaXN0Q2x1c3RlcnNSZXNwb25zZSJq",
+            "2kERcHJvamVjdF9pZCxyZWdpb27aQRhwcm9qZWN0X2lkLHJlZ2lvbixmaWx0",
+            "ZXKC0+STAjUSMy92MS9wcm9qZWN0cy97cHJvamVjdF9pZH0vcmVnaW9ucy97",
+            "cmVnaW9ufS9jbHVzdGVycxKqAgoPRGlhZ25vc2VDbHVzdGVyEjAuZ29vZ2xl",
+            "LmNsb3VkLmRhdGFwcm9jLnYxLkRpYWdub3NlQ2x1c3RlclJlcXVlc3QaHS5n",
+            "b29nbGUubG9uZ3J1bm5pbmcuT3BlcmF0aW9uIsUBykFLChZEaWFnbm9zZUNs",
+            "dXN0ZXJSZXN1bHRzEjFnb29nbGUuY2xvdWQuZGF0YXByb2MudjEuQ2x1c3Rl",
+            "ck9wZXJhdGlvbk1ldGFkYXRh2kEecHJvamVjdF9pZCxyZWdpb24sY2x1c3Rl",
+            "cl9uYW1lgtPkkwJQIksvdjEvcHJvamVjdHMve3Byb2plY3RfaWR9L3JlZ2lv",
+            "bnMve3JlZ2lvbn0vY2x1c3RlcnMve2NsdXN0ZXJfbmFtZX06ZGlhZ25vc2U6",
+            "ASoaS8pBF2RhdGFwcm9jLmdvb2dsZWFwaXMuY29t0kEuaHR0cHM6Ly93d3cu",
+            "Z29vZ2xlYXBpcy5jb20vYXV0aC9jbG91ZC1wbGF0Zm9ybUJsChxjb20uZ29v",
+            "Z2xlLmNsb3VkLmRhdGFwcm9jLnYxQg1DbHVzdGVyc1Byb3RvUAFaO2Nsb3Vk",
+            "Lmdvb2dsZS5jb20vZ28vZGF0YXByb2MvdjIvYXBpdjEvZGF0YXByb2NwYjtk",
+            "YXRhcHJvY3BiYgZwcm90bzM="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Api.AnnotationsReflection.Descriptor, global::Google.Api.ClientReflection.Descriptor, global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, global::Google.Cloud.Dataproc.V1.OperationsReflection.Descriptor, global::Google.Cloud.Dataproc.V1.SharedReflection.Descriptor, global::Google.LongRunning.OperationsReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.DurationReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.EmptyReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.FieldMaskReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.TimestampReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.WrappersReflection.Descriptor, global::Google.Type.IntervalReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.Cluster), global::Google.Cloud.Dataproc.V1.Cluster.Parser, new[]{ "ProjectId", "ClusterName", "Config", "VirtualClusterConfig", "Labels", "Status", "StatusHistory", "ClusterUuid", "Metrics" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { null, }),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.ClusterConfig), global::Google.Cloud.Dataproc.V1.ClusterConfig.Parser, new[]{ "ClusterType", "ClusterTier", "Engine", "ConfigBucket", "TempBucket", "GceClusterConfig", "MasterConfig", "WorkerConfig", "SecondaryWorkerConfig", "SoftwareConfig", "InitializationActions", "EncryptionConfig", "AutoscalingConfig", "SecurityConfig", "LifecycleConfig", "EndpointConfig", "MetastoreConfig", "DataprocMetricConfig", "AuxiliaryNodeGroups" }, null, new[]{ typeof(global::Google.Cloud.Dataproc.V1.ClusterConfig.Types.ClusterType), typeof(global::Google.Cloud.Dataproc.V1.ClusterConfig.Types.ClusterTier), typeof(global::Google.Cloud.Dataproc.V1.ClusterConfig.Types.Engine) }, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.ClusterConfig), global::Google.Cloud.Dataproc.V1.ClusterConfig.Parser, new[]{ "ClusterType", "ClusterTier", "Engine", "ConfigBucket", "TempBucket", "GceClusterConfig", "MasterConfig", "WorkerConfig", "SecondaryWorkerConfig", "SoftwareConfig", "InitializationActions", "EncryptionConfig", "AutoscalingConfig", "SecurityConfig", "LifecycleConfig", "EndpointConfig", "MetastoreConfig", "DataprocMetricConfig", "AuxiliaryNodeGroups", "SchedulingConfig", "MasterFlexibleConfig", "WorkerFlexibleConfig", "SecondaryWorkerFlexibleConfig" }, new[]{ "ProvisioningConfig" }, new[]{ typeof(global::Google.Cloud.Dataproc.V1.ClusterConfig.Types.ClusterType), typeof(global::Google.Cloud.Dataproc.V1.ClusterConfig.Types.ClusterTier), typeof(global::Google.Cloud.Dataproc.V1.ClusterConfig.Types.Engine) }, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.VirtualClusterConfig), global::Google.Cloud.Dataproc.V1.VirtualClusterConfig.Parser, new[]{ "StagingBucket", "KubernetesClusterConfig", "AuxiliaryServicesConfig" }, new[]{ "InfrastructureConfig" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.AuxiliaryServicesConfig), global::Google.Cloud.Dataproc.V1.AuxiliaryServicesConfig.Parser, new[]{ "MetastoreConfig", "SparkHistoryServerConfig" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.EndpointConfig), global::Google.Cloud.Dataproc.V1.EndpointConfig.Parser, new[]{ "HttpPorts", "EnableHttpPortAccess" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { null, }),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.AutoscalingConfig), global::Google.Cloud.Dataproc.V1.AutoscalingConfig.Parser, new[]{ "PolicyUri" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.EncryptionConfig), global::Google.Cloud.Dataproc.V1.EncryptionConfig.Parser, new[]{ "GcePdKmsKeyName", "KmsKey" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.GceClusterConfig), global::Google.Cloud.Dataproc.V1.GceClusterConfig.Parser, new[]{ "ZoneUri", "NetworkUri", "SubnetworkUri", "InternalIpOnly", "PrivateIpv6GoogleAccess", "ServiceAccount", "ServiceAccountScopes", "Tags", "Metadata", "ReservationAffinity", "NodeGroupAffinity", "ShieldedInstanceConfig", "ConfidentialInstanceConfig", "ResourceManagerTags" }, new[]{ "InternalIpOnly" }, new[]{ typeof(global::Google.Cloud.Dataproc.V1.GceClusterConfig.Types.PrivateIpv6GoogleAccess) }, null, new pbr::GeneratedClrTypeInfo[] { null, null, }),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.GceClusterConfig), global::Google.Cloud.Dataproc.V1.GceClusterConfig.Parser, new[]{ "ZoneUri", "MultiZoneConfig", "NetworkUri", "SubnetworkUri", "InternalIpOnly", "PrivateIpv6GoogleAccess", "ServiceAccount", "ServiceAccountScopes", "Tags", "Metadata", "ReservationAffinity", "NodeGroupAffinity", "ShieldedInstanceConfig", "ConfidentialInstanceConfig", "ResourceManagerTags" }, new[]{ "InternalIpOnly" }, new[]{ typeof(global::Google.Cloud.Dataproc.V1.GceClusterConfig.Types.PrivateIpv6GoogleAccess) }, null, new pbr::GeneratedClrTypeInfo[] { null, null, }),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.MultiZoneConfig), global::Google.Cloud.Dataproc.V1.MultiZoneConfig.Parser, new[]{ "TargetShape" }, null, new[]{ typeof(global::Google.Cloud.Dataproc.V1.MultiZoneConfig.Types.TargetShape) }, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.NodeGroupAffinity), global::Google.Cloud.Dataproc.V1.NodeGroupAffinity.Parser, new[]{ "NodeGroupUri" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.ShieldedInstanceConfig), global::Google.Cloud.Dataproc.V1.ShieldedInstanceConfig.Parser, new[]{ "EnableSecureBoot", "EnableVtpm", "EnableIntegrityMonitoring" }, new[]{ "EnableSecureBoot", "EnableVtpm", "EnableIntegrityMonitoring" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.ConfidentialInstanceConfig), global::Google.Cloud.Dataproc.V1.ConfidentialInstanceConfig.Parser, new[]{ "EnableConfidentialCompute", "ConfidentialInstanceType" }, null, new[]{ typeof(global::Google.Cloud.Dataproc.V1.ConfidentialInstanceConfig.Types.ConfidentialInstanceType) }, null, null),
@@ -400,6 +429,7 @@ namespace Google.Cloud.Dataproc.V1 {
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.InstanceFlexibilityPolicy), global::Google.Cloud.Dataproc.V1.InstanceFlexibilityPolicy.Parser, new[]{ "ProvisioningModelMix", "InstanceSelectionList", "InstanceSelectionResults" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.InstanceFlexibilityPolicy.Types.ProvisioningModelMix), global::Google.Cloud.Dataproc.V1.InstanceFlexibilityPolicy.Types.ProvisioningModelMix.Parser, new[]{ "StandardCapacityBase", "StandardCapacityPercentAboveBase" }, new[]{ "StandardCapacityBase", "StandardCapacityPercentAboveBase" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.InstanceFlexibilityPolicy.Types.InstanceSelection), global::Google.Cloud.Dataproc.V1.InstanceFlexibilityPolicy.Types.InstanceSelection.Parser, new[]{ "MachineTypes", "Rank", "DiskConfig" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.InstanceFlexibilityPolicy.Types.InstanceSelectionResult), global::Google.Cloud.Dataproc.V1.InstanceFlexibilityPolicy.Types.InstanceSelectionResult.Parser, new[]{ "MachineType", "VmCount" }, new[]{ "MachineType", "VmCount" }, null, null, null)}),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.FlexibleInstanceGroupConfig), global::Google.Cloud.Dataproc.V1.FlexibleInstanceGroupConfig.Parser, new[]{ "NumInstances", "CoreCount", "BootDiskSizeGb", "HardwareClass" }, null, new[]{ typeof(global::Google.Cloud.Dataproc.V1.FlexibleInstanceGroupConfig.Types.HardwareClass) }, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.AcceleratorConfig), global::Google.Cloud.Dataproc.V1.AcceleratorConfig.Parser, new[]{ "AcceleratorTypeUri", "AcceleratorCount" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.DiskConfig), global::Google.Cloud.Dataproc.V1.DiskConfig.Parser, new[]{ "BootDiskType", "BootDiskSizeGb", "NumLocalSsds", "LocalSsdInterface", "BootDiskProvisionedIops", "BootDiskProvisionedThroughput", "AttachedDiskConfigs" }, new[]{ "BootDiskProvisionedIops", "BootDiskProvisionedThroughput" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.AttachedDiskConfig), global::Google.Cloud.Dataproc.V1.AttachedDiskConfig.Parser, new[]{ "DiskType", "DiskSizeGb", "ProvisionedIops", "ProvisionedThroughput" }, new[]{ "ProvisionedIops", "ProvisionedThroughput" }, new[]{ typeof(global::Google.Cloud.Dataproc.V1.AttachedDiskConfig.Types.DiskType) }, null, null),
@@ -415,6 +445,7 @@ namespace Google.Cloud.Dataproc.V1 {
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.MetastoreConfig), global::Google.Cloud.Dataproc.V1.MetastoreConfig.Parser, new[]{ "DataprocMetastoreService" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.ClusterMetrics), global::Google.Cloud.Dataproc.V1.ClusterMetrics.Parser, new[]{ "HdfsMetrics", "YarnMetrics" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { null, null, }),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.DataprocMetricConfig), global::Google.Cloud.Dataproc.V1.DataprocMetricConfig.Parser, new[]{ "Metrics" }, null, new[]{ typeof(global::Google.Cloud.Dataproc.V1.DataprocMetricConfig.Types.MetricSource) }, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.DataprocMetricConfig.Types.Metric), global::Google.Cloud.Dataproc.V1.DataprocMetricConfig.Types.Metric.Parser, new[]{ "MetricSource", "MetricOverrides" }, null, null, null, null)}),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.SchedulingConfig), global::Google.Cloud.Dataproc.V1.SchedulingConfig.Parser, new[]{ "SchedulingTimeout", "RequestedRunDuration" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.CreateClusterRequest), global::Google.Cloud.Dataproc.V1.CreateClusterRequest.Parser, new[]{ "ProjectId", "Region", "Cluster", "RequestId", "ActionOnFailedPrimaryWorkers" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.UpdateClusterRequest), global::Google.Cloud.Dataproc.V1.UpdateClusterRequest.Parser, new[]{ "ProjectId", "Region", "ClusterName", "Cluster", "GracefulDecommissionTimeout", "UpdateMask", "RequestId" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Dataproc.V1.StopClusterRequest), global::Google.Cloud.Dataproc.V1.StopClusterRequest.Parser, new[]{ "ProjectId", "Region", "ClusterName", "ClusterUuid", "RequestId" }, null, null, null, null),
@@ -1053,6 +1084,15 @@ namespace Google.Cloud.Dataproc.V1 {
       metastoreConfig_ = other.metastoreConfig_ != null ? other.metastoreConfig_.Clone() : null;
       dataprocMetricConfig_ = other.dataprocMetricConfig_ != null ? other.dataprocMetricConfig_.Clone() : null;
       auxiliaryNodeGroups_ = other.auxiliaryNodeGroups_.Clone();
+      masterFlexibleConfig_ = other.masterFlexibleConfig_ != null ? other.masterFlexibleConfig_.Clone() : null;
+      workerFlexibleConfig_ = other.workerFlexibleConfig_ != null ? other.workerFlexibleConfig_.Clone() : null;
+      secondaryWorkerFlexibleConfig_ = other.secondaryWorkerFlexibleConfig_ != null ? other.secondaryWorkerFlexibleConfig_.Clone() : null;
+      switch (other.ProvisioningConfigCase) {
+        case ProvisioningConfigOneofCase.SchedulingConfig:
+          SchedulingConfig = other.SchedulingConfig.Clone();
+          break;
+      }
+
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -1382,6 +1422,131 @@ namespace Google.Cloud.Dataproc.V1 {
       get { return auxiliaryNodeGroups_; }
     }
 
+    /// <summary>Field number for the "scheduling_config" field.</summary>
+    public const int SchedulingConfigFieldNumber = 26;
+    /// <summary>
+    /// Optional. Config for scheduling the resources to be allocated when
+    /// available.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.Dataproc.V1.SchedulingConfig SchedulingConfig {
+      get { return provisioningConfigCase_ == ProvisioningConfigOneofCase.SchedulingConfig ? (global::Google.Cloud.Dataproc.V1.SchedulingConfig) provisioningConfig_ : null; }
+      set {
+        provisioningConfig_ = value;
+        provisioningConfigCase_ = value == null ? ProvisioningConfigOneofCase.None : ProvisioningConfigOneofCase.SchedulingConfig;
+      }
+    }
+
+    /// <summary>Field number for the "master_flexible_config" field.</summary>
+    public const int MasterFlexibleConfigFieldNumber = 31;
+    private global::Google.Cloud.Dataproc.V1.FlexibleInstanceGroupConfig masterFlexibleConfig_;
+    /// <summary>
+    /// Optional. The High Obtainability (HO) config settings for the cluster's
+    /// master instances.
+    ///
+    /// In High Obtainability (HO) mode, flexible configs are the single source of
+    /// truth for desired cluster configuration across node groups:
+    /// * For single-node clusters: `master_flexible_config` must be specified, and
+    ///   no worker configs should be set.
+    /// * For multi-node (standard) clusters: both `master_flexible_config` and
+    ///   [worker_flexible_config][google.cloud.dataproc.v1.ClusterConfig.worker_flexible_config]
+    ///   must be specified. Mixing standard and flexible configs across node
+    ///   groups is not allowed.
+    ///
+    /// Only one of
+    /// [master_config][google.cloud.dataproc.v1.ClusterConfig.master_config] or
+    /// `master_flexible_config` can be set.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.Dataproc.V1.FlexibleInstanceGroupConfig MasterFlexibleConfig {
+      get { return masterFlexibleConfig_; }
+      set {
+        masterFlexibleConfig_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "worker_flexible_config" field.</summary>
+    public const int WorkerFlexibleConfigFieldNumber = 32;
+    private global::Google.Cloud.Dataproc.V1.FlexibleInstanceGroupConfig workerFlexibleConfig_;
+    /// <summary>
+    /// Optional. The High Obtainability (HO) config settings for the cluster's
+    /// worker instances.
+    ///
+    /// In High Obtainability (HO) mode, flexible configs are the single source of
+    /// truth for desired cluster configuration. `num_instances` represents the
+    /// desired capacity of the worker group and is mutable via cluster updates and
+    /// autoscaling.
+    ///
+    /// Only one of
+    /// [worker_config][google.cloud.dataproc.v1.ClusterConfig.worker_config] or
+    /// `worker_flexible_config` can be set.
+    ///
+    /// In High Obtainability (HO) mode, for multi-node (standard) clusters, both
+    /// [master_flexible_config][google.cloud.dataproc.v1.ClusterConfig.master_flexible_config]
+    /// and `worker_flexible_config` must be specified. Mixing standard and
+    /// flexible configs across node groups is not allowed. Single-node clusters do
+    /// not specify worker configs.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.Dataproc.V1.FlexibleInstanceGroupConfig WorkerFlexibleConfig {
+      get { return workerFlexibleConfig_; }
+      set {
+        workerFlexibleConfig_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "secondary_worker_flexible_config" field.</summary>
+    public const int SecondaryWorkerFlexibleConfigFieldNumber = 33;
+    private global::Google.Cloud.Dataproc.V1.FlexibleInstanceGroupConfig secondaryWorkerFlexibleConfig_;
+    /// <summary>
+    /// Optional. The High Obtainability (HO) config settings for a cluster's
+    /// secondary worker instances.
+    ///
+    /// In High Obtainability (HO) mode, flexible configs are the single source of
+    /// truth for desired cluster configuration. `num_instances` represents the
+    /// desired capacity of the secondary worker group and is mutable via cluster
+    /// updates and autoscaling.
+    ///
+    /// Only one of
+    /// [secondary_worker_config][google.cloud.dataproc.v1.ClusterConfig.secondary_worker_config]
+    /// or `secondary_worker_flexible_config` can be set.
+    ///
+    /// In High Obtainability (HO) mode, secondary workers are optional. If
+    /// secondary workers are used in an HO cluster, they must be configured using
+    /// `secondary_worker_flexible_config` (not `secondary_worker_config`).
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.Dataproc.V1.FlexibleInstanceGroupConfig SecondaryWorkerFlexibleConfig {
+      get { return secondaryWorkerFlexibleConfig_; }
+      set {
+        secondaryWorkerFlexibleConfig_ = value;
+      }
+    }
+
+    private object provisioningConfig_;
+    /// <summary>Enum of possible cases for the "provisioning_config" oneof.</summary>
+    public enum ProvisioningConfigOneofCase {
+      None = 0,
+      SchedulingConfig = 26,
+    }
+    private ProvisioningConfigOneofCase provisioningConfigCase_ = ProvisioningConfigOneofCase.None;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public ProvisioningConfigOneofCase ProvisioningConfigCase {
+      get { return provisioningConfigCase_; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearProvisioningConfig() {
+      provisioningConfigCase_ = ProvisioningConfigOneofCase.None;
+      provisioningConfig_ = null;
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -1416,6 +1581,11 @@ namespace Google.Cloud.Dataproc.V1 {
       if (!object.Equals(MetastoreConfig, other.MetastoreConfig)) return false;
       if (!object.Equals(DataprocMetricConfig, other.DataprocMetricConfig)) return false;
       if(!auxiliaryNodeGroups_.Equals(other.auxiliaryNodeGroups_)) return false;
+      if (!object.Equals(SchedulingConfig, other.SchedulingConfig)) return false;
+      if (!object.Equals(MasterFlexibleConfig, other.MasterFlexibleConfig)) return false;
+      if (!object.Equals(WorkerFlexibleConfig, other.WorkerFlexibleConfig)) return false;
+      if (!object.Equals(SecondaryWorkerFlexibleConfig, other.SecondaryWorkerFlexibleConfig)) return false;
+      if (ProvisioningConfigCase != other.ProvisioningConfigCase) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -1442,6 +1612,11 @@ namespace Google.Cloud.Dataproc.V1 {
       if (metastoreConfig_ != null) hash ^= MetastoreConfig.GetHashCode();
       if (dataprocMetricConfig_ != null) hash ^= DataprocMetricConfig.GetHashCode();
       hash ^= auxiliaryNodeGroups_.GetHashCode();
+      if (provisioningConfigCase_ == ProvisioningConfigOneofCase.SchedulingConfig) hash ^= SchedulingConfig.GetHashCode();
+      if (masterFlexibleConfig_ != null) hash ^= MasterFlexibleConfig.GetHashCode();
+      if (workerFlexibleConfig_ != null) hash ^= WorkerFlexibleConfig.GetHashCode();
+      if (secondaryWorkerFlexibleConfig_ != null) hash ^= SecondaryWorkerFlexibleConfig.GetHashCode();
+      hash ^= (int) provisioningConfigCase_;
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -1518,6 +1693,10 @@ namespace Google.Cloud.Dataproc.V1 {
         output.WriteMessage(DataprocMetricConfig);
       }
       auxiliaryNodeGroups_.WriteTo(output, _repeated_auxiliaryNodeGroups_codec);
+      if (provisioningConfigCase_ == ProvisioningConfigOneofCase.SchedulingConfig) {
+        output.WriteRawTag(210, 1);
+        output.WriteMessage(SchedulingConfig);
+      }
       if (ClusterType != global::Google.Cloud.Dataproc.V1.ClusterConfig.Types.ClusterType.Unspecified) {
         output.WriteRawTag(216, 1);
         output.WriteEnum((int) ClusterType);
@@ -1529,6 +1708,18 @@ namespace Google.Cloud.Dataproc.V1 {
       if (Engine != global::Google.Cloud.Dataproc.V1.ClusterConfig.Types.Engine.Unspecified) {
         output.WriteRawTag(240, 1);
         output.WriteEnum((int) Engine);
+      }
+      if (masterFlexibleConfig_ != null) {
+        output.WriteRawTag(250, 1);
+        output.WriteMessage(MasterFlexibleConfig);
+      }
+      if (workerFlexibleConfig_ != null) {
+        output.WriteRawTag(130, 2);
+        output.WriteMessage(WorkerFlexibleConfig);
+      }
+      if (secondaryWorkerFlexibleConfig_ != null) {
+        output.WriteRawTag(138, 2);
+        output.WriteMessage(SecondaryWorkerFlexibleConfig);
       }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
@@ -1598,6 +1789,10 @@ namespace Google.Cloud.Dataproc.V1 {
         output.WriteMessage(DataprocMetricConfig);
       }
       auxiliaryNodeGroups_.WriteTo(ref output, _repeated_auxiliaryNodeGroups_codec);
+      if (provisioningConfigCase_ == ProvisioningConfigOneofCase.SchedulingConfig) {
+        output.WriteRawTag(210, 1);
+        output.WriteMessage(SchedulingConfig);
+      }
       if (ClusterType != global::Google.Cloud.Dataproc.V1.ClusterConfig.Types.ClusterType.Unspecified) {
         output.WriteRawTag(216, 1);
         output.WriteEnum((int) ClusterType);
@@ -1609,6 +1804,18 @@ namespace Google.Cloud.Dataproc.V1 {
       if (Engine != global::Google.Cloud.Dataproc.V1.ClusterConfig.Types.Engine.Unspecified) {
         output.WriteRawTag(240, 1);
         output.WriteEnum((int) Engine);
+      }
+      if (masterFlexibleConfig_ != null) {
+        output.WriteRawTag(250, 1);
+        output.WriteMessage(MasterFlexibleConfig);
+      }
+      if (workerFlexibleConfig_ != null) {
+        output.WriteRawTag(130, 2);
+        output.WriteMessage(WorkerFlexibleConfig);
+      }
+      if (secondaryWorkerFlexibleConfig_ != null) {
+        output.WriteRawTag(138, 2);
+        output.WriteMessage(SecondaryWorkerFlexibleConfig);
       }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
@@ -1673,6 +1880,18 @@ namespace Google.Cloud.Dataproc.V1 {
         size += 2 + pb::CodedOutputStream.ComputeMessageSize(DataprocMetricConfig);
       }
       size += auxiliaryNodeGroups_.CalculateSize(_repeated_auxiliaryNodeGroups_codec);
+      if (provisioningConfigCase_ == ProvisioningConfigOneofCase.SchedulingConfig) {
+        size += 2 + pb::CodedOutputStream.ComputeMessageSize(SchedulingConfig);
+      }
+      if (masterFlexibleConfig_ != null) {
+        size += 2 + pb::CodedOutputStream.ComputeMessageSize(MasterFlexibleConfig);
+      }
+      if (workerFlexibleConfig_ != null) {
+        size += 2 + pb::CodedOutputStream.ComputeMessageSize(WorkerFlexibleConfig);
+      }
+      if (secondaryWorkerFlexibleConfig_ != null) {
+        size += 2 + pb::CodedOutputStream.ComputeMessageSize(SecondaryWorkerFlexibleConfig);
+      }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
       }
@@ -1774,6 +1993,33 @@ namespace Google.Cloud.Dataproc.V1 {
         DataprocMetricConfig.MergeFrom(other.DataprocMetricConfig);
       }
       auxiliaryNodeGroups_.Add(other.auxiliaryNodeGroups_);
+      if (other.masterFlexibleConfig_ != null) {
+        if (masterFlexibleConfig_ == null) {
+          MasterFlexibleConfig = new global::Google.Cloud.Dataproc.V1.FlexibleInstanceGroupConfig();
+        }
+        MasterFlexibleConfig.MergeFrom(other.MasterFlexibleConfig);
+      }
+      if (other.workerFlexibleConfig_ != null) {
+        if (workerFlexibleConfig_ == null) {
+          WorkerFlexibleConfig = new global::Google.Cloud.Dataproc.V1.FlexibleInstanceGroupConfig();
+        }
+        WorkerFlexibleConfig.MergeFrom(other.WorkerFlexibleConfig);
+      }
+      if (other.secondaryWorkerFlexibleConfig_ != null) {
+        if (secondaryWorkerFlexibleConfig_ == null) {
+          SecondaryWorkerFlexibleConfig = new global::Google.Cloud.Dataproc.V1.FlexibleInstanceGroupConfig();
+        }
+        SecondaryWorkerFlexibleConfig.MergeFrom(other.SecondaryWorkerFlexibleConfig);
+      }
+      switch (other.ProvisioningConfigCase) {
+        case ProvisioningConfigOneofCase.SchedulingConfig:
+          if (SchedulingConfig == null) {
+            SchedulingConfig = new global::Google.Cloud.Dataproc.V1.SchedulingConfig();
+          }
+          SchedulingConfig.MergeFrom(other.SchedulingConfig);
+          break;
+      }
+
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
 
@@ -1893,6 +2139,15 @@ namespace Google.Cloud.Dataproc.V1 {
             auxiliaryNodeGroups_.AddEntriesFrom(input, _repeated_auxiliaryNodeGroups_codec);
             break;
           }
+          case 210: {
+            global::Google.Cloud.Dataproc.V1.SchedulingConfig subBuilder = new global::Google.Cloud.Dataproc.V1.SchedulingConfig();
+            if (provisioningConfigCase_ == ProvisioningConfigOneofCase.SchedulingConfig) {
+              subBuilder.MergeFrom(SchedulingConfig);
+            }
+            input.ReadMessage(subBuilder);
+            SchedulingConfig = subBuilder;
+            break;
+          }
           case 216: {
             ClusterType = (global::Google.Cloud.Dataproc.V1.ClusterConfig.Types.ClusterType) input.ReadEnum();
             break;
@@ -1903,6 +2158,27 @@ namespace Google.Cloud.Dataproc.V1 {
           }
           case 240: {
             Engine = (global::Google.Cloud.Dataproc.V1.ClusterConfig.Types.Engine) input.ReadEnum();
+            break;
+          }
+          case 250: {
+            if (masterFlexibleConfig_ == null) {
+              MasterFlexibleConfig = new global::Google.Cloud.Dataproc.V1.FlexibleInstanceGroupConfig();
+            }
+            input.ReadMessage(MasterFlexibleConfig);
+            break;
+          }
+          case 258: {
+            if (workerFlexibleConfig_ == null) {
+              WorkerFlexibleConfig = new global::Google.Cloud.Dataproc.V1.FlexibleInstanceGroupConfig();
+            }
+            input.ReadMessage(WorkerFlexibleConfig);
+            break;
+          }
+          case 266: {
+            if (secondaryWorkerFlexibleConfig_ == null) {
+              SecondaryWorkerFlexibleConfig = new global::Google.Cloud.Dataproc.V1.FlexibleInstanceGroupConfig();
+            }
+            input.ReadMessage(SecondaryWorkerFlexibleConfig);
             break;
           }
         }
@@ -2024,6 +2300,15 @@ namespace Google.Cloud.Dataproc.V1 {
             auxiliaryNodeGroups_.AddEntriesFrom(ref input, _repeated_auxiliaryNodeGroups_codec);
             break;
           }
+          case 210: {
+            global::Google.Cloud.Dataproc.V1.SchedulingConfig subBuilder = new global::Google.Cloud.Dataproc.V1.SchedulingConfig();
+            if (provisioningConfigCase_ == ProvisioningConfigOneofCase.SchedulingConfig) {
+              subBuilder.MergeFrom(SchedulingConfig);
+            }
+            input.ReadMessage(subBuilder);
+            SchedulingConfig = subBuilder;
+            break;
+          }
           case 216: {
             ClusterType = (global::Google.Cloud.Dataproc.V1.ClusterConfig.Types.ClusterType) input.ReadEnum();
             break;
@@ -2034,6 +2319,27 @@ namespace Google.Cloud.Dataproc.V1 {
           }
           case 240: {
             Engine = (global::Google.Cloud.Dataproc.V1.ClusterConfig.Types.Engine) input.ReadEnum();
+            break;
+          }
+          case 250: {
+            if (masterFlexibleConfig_ == null) {
+              MasterFlexibleConfig = new global::Google.Cloud.Dataproc.V1.FlexibleInstanceGroupConfig();
+            }
+            input.ReadMessage(MasterFlexibleConfig);
+            break;
+          }
+          case 258: {
+            if (workerFlexibleConfig_ == null) {
+              WorkerFlexibleConfig = new global::Google.Cloud.Dataproc.V1.FlexibleInstanceGroupConfig();
+            }
+            input.ReadMessage(WorkerFlexibleConfig);
+            break;
+          }
+          case 266: {
+            if (secondaryWorkerFlexibleConfig_ == null) {
+              SecondaryWorkerFlexibleConfig = new global::Google.Cloud.Dataproc.V1.FlexibleInstanceGroupConfig();
+            }
+            input.ReadMessage(SecondaryWorkerFlexibleConfig);
             break;
           }
         }
@@ -3483,6 +3789,7 @@ namespace Google.Cloud.Dataproc.V1 {
     public GceClusterConfig(GceClusterConfig other) : this() {
       _hasBits0 = other._hasBits0;
       zoneUri_ = other.zoneUri_;
+      multiZoneConfig_ = other.multiZoneConfig_ != null ? other.multiZoneConfig_.Clone() : null;
       networkUri_ = other.networkUri_;
       subnetworkUri_ = other.subnetworkUri_;
       internalIpOnly_ = other.internalIpOnly_;
@@ -3525,6 +3832,23 @@ namespace Google.Cloud.Dataproc.V1 {
       get { return zoneUri_; }
       set {
         zoneUri_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "multi_zone_config" field.</summary>
+    public const int MultiZoneConfigFieldNumber = 19;
+    private global::Google.Cloud.Dataproc.V1.MultiZoneConfig multiZoneConfig_;
+    /// <summary>
+    /// Optional. Controls how instances within this Cluster are allowed to exist
+    /// in multiple Zones within the Region. Only one of `zone_uri` or
+    /// `multi_zone_config` must be set.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.Dataproc.V1.MultiZoneConfig MultiZoneConfig {
+      get { return multiZoneConfig_; }
+      set {
+        multiZoneConfig_ = value;
       }
     }
 
@@ -3815,6 +4139,7 @@ namespace Google.Cloud.Dataproc.V1 {
         return true;
       }
       if (ZoneUri != other.ZoneUri) return false;
+      if (!object.Equals(MultiZoneConfig, other.MultiZoneConfig)) return false;
       if (NetworkUri != other.NetworkUri) return false;
       if (SubnetworkUri != other.SubnetworkUri) return false;
       if (InternalIpOnly != other.InternalIpOnly) return false;
@@ -3836,6 +4161,7 @@ namespace Google.Cloud.Dataproc.V1 {
     public override int GetHashCode() {
       int hash = 1;
       if (ZoneUri.Length != 0) hash ^= ZoneUri.GetHashCode();
+      if (multiZoneConfig_ != null) hash ^= MultiZoneConfig.GetHashCode();
       if (NetworkUri.Length != 0) hash ^= NetworkUri.GetHashCode();
       if (SubnetworkUri.Length != 0) hash ^= SubnetworkUri.GetHashCode();
       if (HasInternalIpOnly) hash ^= InternalIpOnly.GetHashCode();
@@ -3911,6 +4237,10 @@ namespace Google.Cloud.Dataproc.V1 {
         output.WriteMessage(ConfidentialInstanceConfig);
       }
       resourceManagerTags_.WriteTo(output, _map_resourceManagerTags_codec);
+      if (multiZoneConfig_ != null) {
+        output.WriteRawTag(154, 1);
+        output.WriteMessage(MultiZoneConfig);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -3965,6 +4295,10 @@ namespace Google.Cloud.Dataproc.V1 {
         output.WriteMessage(ConfidentialInstanceConfig);
       }
       resourceManagerTags_.WriteTo(ref output, _map_resourceManagerTags_codec);
+      if (multiZoneConfig_ != null) {
+        output.WriteRawTag(154, 1);
+        output.WriteMessage(MultiZoneConfig);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -3977,6 +4311,9 @@ namespace Google.Cloud.Dataproc.V1 {
       int size = 0;
       if (ZoneUri.Length != 0) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(ZoneUri);
+      }
+      if (multiZoneConfig_ != null) {
+        size += 2 + pb::CodedOutputStream.ComputeMessageSize(MultiZoneConfig);
       }
       if (NetworkUri.Length != 0) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(NetworkUri);
@@ -4023,6 +4360,12 @@ namespace Google.Cloud.Dataproc.V1 {
       }
       if (other.ZoneUri.Length != 0) {
         ZoneUri = other.ZoneUri;
+      }
+      if (other.multiZoneConfig_ != null) {
+        if (multiZoneConfig_ == null) {
+          MultiZoneConfig = new global::Google.Cloud.Dataproc.V1.MultiZoneConfig();
+        }
+        MultiZoneConfig.MergeFrom(other.MultiZoneConfig);
       }
       if (other.NetworkUri.Length != 0) {
         NetworkUri = other.NetworkUri;
@@ -4154,6 +4497,13 @@ namespace Google.Cloud.Dataproc.V1 {
             resourceManagerTags_.AddEntriesFrom(input, _map_resourceManagerTags_codec);
             break;
           }
+          case 154: {
+            if (multiZoneConfig_ == null) {
+              MultiZoneConfig = new global::Google.Cloud.Dataproc.V1.MultiZoneConfig();
+            }
+            input.ReadMessage(MultiZoneConfig);
+            break;
+          }
         }
       }
     #endif
@@ -4241,6 +4591,13 @@ namespace Google.Cloud.Dataproc.V1 {
             resourceManagerTags_.AddEntriesFrom(ref input, _map_resourceManagerTags_codec);
             break;
           }
+          case 154: {
+            if (multiZoneConfig_ == null) {
+              MultiZoneConfig = new global::Google.Cloud.Dataproc.V1.MultiZoneConfig();
+            }
+            input.ReadMessage(MultiZoneConfig);
+            break;
+          }
         }
       }
     }
@@ -4289,6 +4646,233 @@ namespace Google.Cloud.Dataproc.V1 {
   }
 
   /// <summary>
+  /// Configuration for multi-zonal clusters that can create instances across
+  /// multiple Zones within the Region.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class MultiZoneConfig : pb::IMessage<MultiZoneConfig>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<MultiZoneConfig> _parser = new pb::MessageParser<MultiZoneConfig>(() => new MultiZoneConfig());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<MultiZoneConfig> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[8]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public MultiZoneConfig() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public MultiZoneConfig(MultiZoneConfig other) : this() {
+      targetShape_ = other.targetShape_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public MultiZoneConfig Clone() {
+      return new MultiZoneConfig(this);
+    }
+
+    /// <summary>Field number for the "target_shape" field.</summary>
+    public const int TargetShapeFieldNumber = 1;
+    private global::Google.Cloud.Dataproc.V1.MultiZoneConfig.Types.TargetShape targetShape_ = global::Google.Cloud.Dataproc.V1.MultiZoneConfig.Types.TargetShape.Unspecified;
+    /// <summary>
+    /// Optional. The distribution shape of the nodes in the multi-zonal cluster.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.Dataproc.V1.MultiZoneConfig.Types.TargetShape TargetShape {
+      get { return targetShape_; }
+      set {
+        targetShape_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as MultiZoneConfig);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(MultiZoneConfig other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (TargetShape != other.TargetShape) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (TargetShape != global::Google.Cloud.Dataproc.V1.MultiZoneConfig.Types.TargetShape.Unspecified) hash ^= TargetShape.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (TargetShape != global::Google.Cloud.Dataproc.V1.MultiZoneConfig.Types.TargetShape.Unspecified) {
+        output.WriteRawTag(8);
+        output.WriteEnum((int) TargetShape);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (TargetShape != global::Google.Cloud.Dataproc.V1.MultiZoneConfig.Types.TargetShape.Unspecified) {
+        output.WriteRawTag(8);
+        output.WriteEnum((int) TargetShape);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (TargetShape != global::Google.Cloud.Dataproc.V1.MultiZoneConfig.Types.TargetShape.Unspecified) {
+        size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) TargetShape);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(MultiZoneConfig other) {
+      if (other == null) {
+        return;
+      }
+      if (other.TargetShape != global::Google.Cloud.Dataproc.V1.MultiZoneConfig.Types.TargetShape.Unspecified) {
+        TargetShape = other.TargetShape;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 8: {
+            TargetShape = (global::Google.Cloud.Dataproc.V1.MultiZoneConfig.Types.TargetShape) input.ReadEnum();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 8: {
+            TargetShape = (global::Google.Cloud.Dataproc.V1.MultiZoneConfig.Types.TargetShape) input.ReadEnum();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+    #region Nested types
+    /// <summary>Container for nested types declared in the MultiZoneConfig message type.</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static partial class Types {
+      /// <summary>
+      /// The distribution shape of the nodes in the multi-zonal cluster.
+      /// </summary>
+      public enum TargetShape {
+        /// <summary>
+        /// Target shape is unspecified. Setting this will cause error.
+        /// </summary>
+        [pbr::OriginalName("TARGET_SHAPE_UNSPECIFIED")] Unspecified = 0,
+        /// <summary>
+        /// Instances may exist in any Zones within the Region.
+        /// </summary>
+        [pbr::OriginalName("ANY")] Any = 1,
+      }
+
+    }
+    #endregion
+
+  }
+
+  /// <summary>
   /// Node Group Affinity for clusters using sole-tenant node groups.
   /// **The Dataproc `NodeGroupAffinity` resource is not related to the
   /// Dataproc [NodeGroup][google.cloud.dataproc.v1.NodeGroup] resource.**
@@ -4308,7 +4892,7 @@ namespace Google.Cloud.Dataproc.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[8]; }
+      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[9]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -4523,7 +5107,7 @@ namespace Google.Cloud.Dataproc.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[9]; }
+      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[10]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -4854,7 +5438,7 @@ namespace Google.Cloud.Dataproc.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[10]; }
+      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[11]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -5136,7 +5720,7 @@ namespace Google.Cloud.Dataproc.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[11]; }
+      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[12]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -5973,7 +6557,7 @@ namespace Google.Cloud.Dataproc.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[12]; }
+      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[13]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -6198,7 +6782,7 @@ namespace Google.Cloud.Dataproc.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[13]; }
+      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[14]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -6522,7 +7106,7 @@ namespace Google.Cloud.Dataproc.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[14]; }
+      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[15]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -6809,7 +7393,7 @@ namespace Google.Cloud.Dataproc.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[15]; }
+      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[16]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -7927,6 +8511,389 @@ namespace Google.Cloud.Dataproc.V1 {
   }
 
   /// <summary>
+  /// The configuration for High Obtainability (HO) flexible instance groups.
+  /// Flexible instance group configs serve as the single source of truth for
+  /// desired state.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class FlexibleInstanceGroupConfig : pb::IMessage<FlexibleInstanceGroupConfig>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<FlexibleInstanceGroupConfig> _parser = new pb::MessageParser<FlexibleInstanceGroupConfig>(() => new FlexibleInstanceGroupConfig());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<FlexibleInstanceGroupConfig> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[17]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public FlexibleInstanceGroupConfig() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public FlexibleInstanceGroupConfig(FlexibleInstanceGroupConfig other) : this() {
+      numInstances_ = other.numInstances_;
+      coreCount_ = other.coreCount_;
+      bootDiskSizeGb_ = other.bootDiskSizeGb_;
+      hardwareClass_ = other.hardwareClass_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public FlexibleInstanceGroupConfig Clone() {
+      return new FlexibleInstanceGroupConfig(this);
+    }
+
+    /// <summary>Field number for the "num_instances" field.</summary>
+    public const int NumInstancesFieldNumber = 1;
+    private int numInstances_;
+    /// <summary>
+    /// Optional. The number of VM instances requested.
+    ///
+    /// For master instances, this must be 1. For worker and secondary worker
+    /// instances, this represents the desired capacity of the group and is mutable
+    /// via cluster update operations and autoscaling.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int NumInstances {
+      get { return numInstances_; }
+      set {
+        numInstances_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "core_count" field.</summary>
+    public const int CoreCountFieldNumber = 2;
+    private int coreCount_;
+    /// <summary>
+    /// Optional. The number of vCPUs per instance. Must be a power of 2
+    /// (2, 4, 8, 16, 32). This is a create-time specification and is not currently
+    /// mutable via update masks.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CoreCount {
+      get { return coreCount_; }
+      set {
+        coreCount_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "boot_disk_size_gb" field.</summary>
+    public const int BootDiskSizeGbFieldNumber = 3;
+    private int bootDiskSizeGb_;
+    /// <summary>
+    /// Optional. The boot disk size in GB. This is a create-time specification and
+    /// is not currently mutable via update masks.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int BootDiskSizeGb {
+      get { return bootDiskSizeGb_; }
+      set {
+        bootDiskSizeGb_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "hardware_class" field.</summary>
+    public const int HardwareClassFieldNumber = 4;
+    private global::Google.Cloud.Dataproc.V1.FlexibleInstanceGroupConfig.Types.HardwareClass hardwareClass_ = global::Google.Cloud.Dataproc.V1.FlexibleInstanceGroupConfig.Types.HardwareClass.Unspecified;
+    /// <summary>
+    /// Optional. The hardware class of the instances. This is a create-time
+    /// specification and is not currently mutable via update masks.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.Dataproc.V1.FlexibleInstanceGroupConfig.Types.HardwareClass HardwareClass {
+      get { return hardwareClass_; }
+      set {
+        hardwareClass_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as FlexibleInstanceGroupConfig);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(FlexibleInstanceGroupConfig other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (NumInstances != other.NumInstances) return false;
+      if (CoreCount != other.CoreCount) return false;
+      if (BootDiskSizeGb != other.BootDiskSizeGb) return false;
+      if (HardwareClass != other.HardwareClass) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (NumInstances != 0) hash ^= NumInstances.GetHashCode();
+      if (CoreCount != 0) hash ^= CoreCount.GetHashCode();
+      if (BootDiskSizeGb != 0) hash ^= BootDiskSizeGb.GetHashCode();
+      if (HardwareClass != global::Google.Cloud.Dataproc.V1.FlexibleInstanceGroupConfig.Types.HardwareClass.Unspecified) hash ^= HardwareClass.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (NumInstances != 0) {
+        output.WriteRawTag(8);
+        output.WriteInt32(NumInstances);
+      }
+      if (CoreCount != 0) {
+        output.WriteRawTag(16);
+        output.WriteInt32(CoreCount);
+      }
+      if (BootDiskSizeGb != 0) {
+        output.WriteRawTag(24);
+        output.WriteInt32(BootDiskSizeGb);
+      }
+      if (HardwareClass != global::Google.Cloud.Dataproc.V1.FlexibleInstanceGroupConfig.Types.HardwareClass.Unspecified) {
+        output.WriteRawTag(32);
+        output.WriteEnum((int) HardwareClass);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (NumInstances != 0) {
+        output.WriteRawTag(8);
+        output.WriteInt32(NumInstances);
+      }
+      if (CoreCount != 0) {
+        output.WriteRawTag(16);
+        output.WriteInt32(CoreCount);
+      }
+      if (BootDiskSizeGb != 0) {
+        output.WriteRawTag(24);
+        output.WriteInt32(BootDiskSizeGb);
+      }
+      if (HardwareClass != global::Google.Cloud.Dataproc.V1.FlexibleInstanceGroupConfig.Types.HardwareClass.Unspecified) {
+        output.WriteRawTag(32);
+        output.WriteEnum((int) HardwareClass);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (NumInstances != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeInt32Size(NumInstances);
+      }
+      if (CoreCount != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeInt32Size(CoreCount);
+      }
+      if (BootDiskSizeGb != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeInt32Size(BootDiskSizeGb);
+      }
+      if (HardwareClass != global::Google.Cloud.Dataproc.V1.FlexibleInstanceGroupConfig.Types.HardwareClass.Unspecified) {
+        size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) HardwareClass);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(FlexibleInstanceGroupConfig other) {
+      if (other == null) {
+        return;
+      }
+      if (other.NumInstances != 0) {
+        NumInstances = other.NumInstances;
+      }
+      if (other.CoreCount != 0) {
+        CoreCount = other.CoreCount;
+      }
+      if (other.BootDiskSizeGb != 0) {
+        BootDiskSizeGb = other.BootDiskSizeGb;
+      }
+      if (other.HardwareClass != global::Google.Cloud.Dataproc.V1.FlexibleInstanceGroupConfig.Types.HardwareClass.Unspecified) {
+        HardwareClass = other.HardwareClass;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 8: {
+            NumInstances = input.ReadInt32();
+            break;
+          }
+          case 16: {
+            CoreCount = input.ReadInt32();
+            break;
+          }
+          case 24: {
+            BootDiskSizeGb = input.ReadInt32();
+            break;
+          }
+          case 32: {
+            HardwareClass = (global::Google.Cloud.Dataproc.V1.FlexibleInstanceGroupConfig.Types.HardwareClass) input.ReadEnum();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 8: {
+            NumInstances = input.ReadInt32();
+            break;
+          }
+          case 16: {
+            CoreCount = input.ReadInt32();
+            break;
+          }
+          case 24: {
+            BootDiskSizeGb = input.ReadInt32();
+            break;
+          }
+          case 32: {
+            HardwareClass = (global::Google.Cloud.Dataproc.V1.FlexibleInstanceGroupConfig.Types.HardwareClass) input.ReadEnum();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+    #region Nested types
+    /// <summary>Container for nested types declared in the FlexibleInstanceGroupConfig message type.</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static partial class Types {
+      /// <summary>
+      /// Controls the hardware class for the flexible instance group.
+      /// </summary>
+      public enum HardwareClass {
+        /// <summary>
+        /// Unspecified hardware class.
+        /// </summary>
+        [pbr::OriginalName("HARDWARE_CLASS_UNSPECIFIED")] Unspecified = 0,
+        /// <summary>
+        /// Standard hardware class.
+        /// Provides a balanced compute configuration with approximately 4GB of
+        /// memory per vCPU and standard disk storage tiers.
+        ///
+        /// Candidate machine types include `n4-standard`, `n4d-standard`,
+        /// `n2-standard`, and `n2d-standard` (Rank 0), and `c4-standard` and
+        /// `c4d-standard` (Rank 1) (for requested core counts 2, 4, 8, 16, 32).
+        ///
+        /// Warning: The specific machine families and types selected for this
+        /// hardware class are subject to change. Users should not take a
+        /// dependency on the underlying machine type selection.
+        /// </summary>
+        [pbr::OriginalName("STANDARD")] Standard = 1,
+        /// <summary>
+        /// Performance hardware class.
+        /// Provides a high-performance configuration with approximately 8GB of
+        /// memory per vCPU (e.g. high-memory machine types) and higher-tier disk
+        /// configurations (e.g. higher IOPS and throughput).
+        ///
+        /// Candidate machine types include `n4-highmem`, `n4d-highmem`,
+        /// `n2-highmem`, and `n2d-highmem` (Rank 0), and `c4-highmem` and
+        /// `c4d-highmem` (Rank 1) (for requested core counts 2, 4, 8, 16, 32).
+        /// `n4`, `n4d`, `c4`, and `c4d` use Hyperdisk Balanced with provisioned
+        /// storage, whereas `n2` and `n2d` use SSD persistent disks.
+        ///
+        /// Warning: The specific machine families and types selected for this
+        /// hardware class are subject to change. Users should not take a
+        /// dependency on the underlying machine type selection.
+        /// </summary>
+        [pbr::OriginalName("PERFORMANCE")] Performance = 2,
+      }
+
+    }
+    #endregion
+
+  }
+
+  /// <summary>
   /// Specifies the type and number of accelerator cards attached to the instances
   /// of an instance. See [GPUs on Compute
   /// Engine](https://cloud.google.com/compute/docs/gpus/).
@@ -7946,7 +8913,7 @@ namespace Google.Cloud.Dataproc.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[16]; }
+      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[18]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -8207,7 +9174,7 @@ namespace Google.Cloud.Dataproc.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[17]; }
+      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[19]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -8696,7 +9663,7 @@ namespace Google.Cloud.Dataproc.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[18]; }
+      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[20]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -9087,7 +10054,7 @@ namespace Google.Cloud.Dataproc.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[19]; }
+      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[21]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -9347,7 +10314,7 @@ namespace Google.Cloud.Dataproc.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[20]; }
+      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[22]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -9690,7 +10657,7 @@ namespace Google.Cloud.Dataproc.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[21]; }
+      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[23]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -9949,7 +10916,7 @@ namespace Google.Cloud.Dataproc.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[22]; }
+      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[24]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -10372,7 +11339,7 @@ namespace Google.Cloud.Dataproc.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[23]; }
+      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[25]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -10635,7 +11602,7 @@ namespace Google.Cloud.Dataproc.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[24]; }
+      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[26]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -11422,7 +12389,7 @@ namespace Google.Cloud.Dataproc.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[25]; }
+      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[27]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -11615,7 +12582,7 @@ namespace Google.Cloud.Dataproc.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[26]; }
+      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[28]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -11902,7 +12869,7 @@ namespace Google.Cloud.Dataproc.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[27]; }
+      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[29]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -12513,7 +13480,7 @@ namespace Google.Cloud.Dataproc.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[28]; }
+      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[30]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -12724,7 +13691,7 @@ namespace Google.Cloud.Dataproc.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[29]; }
+      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[31]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -12946,7 +13913,7 @@ namespace Google.Cloud.Dataproc.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[30]; }
+      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[32]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -13441,6 +14408,274 @@ namespace Google.Cloud.Dataproc.V1 {
   }
 
   /// <summary>
+  /// Config for scheduling the request to create Compute Engine resources for the
+  /// cluster, when available.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class SchedulingConfig : pb::IMessage<SchedulingConfig>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<SchedulingConfig> _parser = new pb::MessageParser<SchedulingConfig>(() => new SchedulingConfig());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<SchedulingConfig> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[33]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SchedulingConfig() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SchedulingConfig(SchedulingConfig other) : this() {
+      schedulingTimeout_ = other.schedulingTimeout_ != null ? other.schedulingTimeout_.Clone() : null;
+      requestedRunDuration_ = other.requestedRunDuration_ != null ? other.requestedRunDuration_.Clone() : null;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SchedulingConfig Clone() {
+      return new SchedulingConfig(this);
+    }
+
+    /// <summary>Field number for the "scheduling_timeout" field.</summary>
+    public const int SchedulingTimeoutFieldNumber = 1;
+    private global::Google.Protobuf.WellKnownTypes.Duration schedulingTimeout_;
+    /// <summary>
+    /// Optional. How long to wait for worker resources to be allocated before
+    /// failing the cluster creation request. Max/Default value: 13 days.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Protobuf.WellKnownTypes.Duration SchedulingTimeout {
+      get { return schedulingTimeout_; }
+      set {
+        schedulingTimeout_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "requested_run_duration" field.</summary>
+    public const int RequestedRunDurationFieldNumber = 2;
+    private global::Google.Protobuf.WellKnownTypes.Duration requestedRunDuration_;
+    /// <summary>
+    /// Optional. Required lifetime of the resources, once provisioned.
+    /// Min 10 mins, Max/Default 7 days.
+    /// Note that the cluster can still be deleted before reaching this time.
+    /// This time is a maximum amount of time before the cluster is forcibly
+    /// deleted. Lower times are more likely to start running sooner.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Protobuf.WellKnownTypes.Duration RequestedRunDuration {
+      get { return requestedRunDuration_; }
+      set {
+        requestedRunDuration_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as SchedulingConfig);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(SchedulingConfig other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (!object.Equals(SchedulingTimeout, other.SchedulingTimeout)) return false;
+      if (!object.Equals(RequestedRunDuration, other.RequestedRunDuration)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (schedulingTimeout_ != null) hash ^= SchedulingTimeout.GetHashCode();
+      if (requestedRunDuration_ != null) hash ^= RequestedRunDuration.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (schedulingTimeout_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(SchedulingTimeout);
+      }
+      if (requestedRunDuration_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(RequestedRunDuration);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (schedulingTimeout_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(SchedulingTimeout);
+      }
+      if (requestedRunDuration_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(RequestedRunDuration);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (schedulingTimeout_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(SchedulingTimeout);
+      }
+      if (requestedRunDuration_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(RequestedRunDuration);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(SchedulingConfig other) {
+      if (other == null) {
+        return;
+      }
+      if (other.schedulingTimeout_ != null) {
+        if (schedulingTimeout_ == null) {
+          SchedulingTimeout = new global::Google.Protobuf.WellKnownTypes.Duration();
+        }
+        SchedulingTimeout.MergeFrom(other.SchedulingTimeout);
+      }
+      if (other.requestedRunDuration_ != null) {
+        if (requestedRunDuration_ == null) {
+          RequestedRunDuration = new global::Google.Protobuf.WellKnownTypes.Duration();
+        }
+        RequestedRunDuration.MergeFrom(other.RequestedRunDuration);
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            if (schedulingTimeout_ == null) {
+              SchedulingTimeout = new global::Google.Protobuf.WellKnownTypes.Duration();
+            }
+            input.ReadMessage(SchedulingTimeout);
+            break;
+          }
+          case 18: {
+            if (requestedRunDuration_ == null) {
+              RequestedRunDuration = new global::Google.Protobuf.WellKnownTypes.Duration();
+            }
+            input.ReadMessage(RequestedRunDuration);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (schedulingTimeout_ == null) {
+              SchedulingTimeout = new global::Google.Protobuf.WellKnownTypes.Duration();
+            }
+            input.ReadMessage(SchedulingTimeout);
+            break;
+          }
+          case 18: {
+            if (requestedRunDuration_ == null) {
+              RequestedRunDuration = new global::Google.Protobuf.WellKnownTypes.Duration();
+            }
+            input.ReadMessage(RequestedRunDuration);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
   /// A request to create a cluster.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
@@ -13458,7 +14693,7 @@ namespace Google.Cloud.Dataproc.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[31]; }
+      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[34]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -13843,7 +15078,7 @@ namespace Google.Cloud.Dataproc.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[32]; }
+      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[35]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -14384,7 +15619,7 @@ namespace Google.Cloud.Dataproc.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[33]; }
+      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[36]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -14761,7 +15996,7 @@ namespace Google.Cloud.Dataproc.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[34]; }
+      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[37]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -15138,7 +16373,7 @@ namespace Google.Cloud.Dataproc.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[35]; }
+      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[38]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -15515,7 +16750,7 @@ namespace Google.Cloud.Dataproc.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[36]; }
+      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[39]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -15800,7 +17035,7 @@ namespace Google.Cloud.Dataproc.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[37]; }
+      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[40]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -16183,7 +17418,7 @@ namespace Google.Cloud.Dataproc.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[38]; }
+      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[41]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -16418,7 +17653,7 @@ namespace Google.Cloud.Dataproc.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[39]; }
+      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[42]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -16924,7 +18159,7 @@ namespace Google.Cloud.Dataproc.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[40]; }
+      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[43]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -17130,7 +18365,7 @@ namespace Google.Cloud.Dataproc.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[41]; }
+      get { return global::Google.Cloud.Dataproc.V1.ClustersReflection.Descriptor.MessageTypes[44]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]

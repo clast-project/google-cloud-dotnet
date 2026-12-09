@@ -1,5 +1,24 @@
 # Version history
 
+## Version 5.31.0, released 2026-12-07
+
+### New features
+
+- Expose Serverless Spark UI read APIs in Dataproc v1
+
+## Version 5.30.0, released 2026-12-03
+
+### New features
+
+- Add `SchedulingConfig` and `scheduling_config` field to `ClusterConfig` to support Dataproc DWS scheduled clusters
+
+## Version 5.29.0, released 2026-10-15
+
+### New features
+
+- Add `FlexibleInstanceGroupConfig` and `master_flexible_config`, `worker_flexible_config`, `secondary_worker_flexible_config` fields to `ClusterConfig` to support Dataproc High Obtainability (HO) mode
+- Add `MultiZoneConfig` and `multi_zone_config` field to `GceClusterConfig` to support multi-zonal clusters
+
 ## Version 5.28.0, released 2026-07-06
 
 ### New features

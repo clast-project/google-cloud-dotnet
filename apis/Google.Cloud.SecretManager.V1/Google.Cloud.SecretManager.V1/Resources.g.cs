@@ -30,111 +30,117 @@ namespace Google.Cloud.SecretManager.V1 {
             "b3RvGipnb29nbGUvaWFtL3YxL3Jlc291cmNlX3BvbGljeV9tZW1iZXIucHJv",
             "dG8aHmdvb2dsZS9wcm90b2J1Zi9kdXJhdGlvbi5wcm90bxofZ29vZ2xlL3By",
             "b3RvYnVmL3RpbWVzdGFtcC5wcm90bxoXZ29vZ2xlL3JwYy9zdGF0dXMucHJv",
-            "dG8i+QsKBlNlY3JldBIRCgRuYW1lGAEgASgJQgPgQQMSRwoLcmVwbGljYXRp",
-            "b24YAiABKAsyKi5nb29nbGUuY2xvdWQuc2VjcmV0bWFuYWdlci52MS5SZXBs",
-            "aWNhdGlvbkIG4EEF4EEBEjQKC2NyZWF0ZV90aW1lGAMgASgLMhouZ29vZ2xl",
-            "LnByb3RvYnVmLlRpbWVzdGFtcEID4EEDEkEKBmxhYmVscxgEIAMoCzIxLmdv",
-            "b2dsZS5jbG91ZC5zZWNyZXRtYW5hZ2VyLnYxLlNlY3JldC5MYWJlbHNFbnRy",
-            "eRI5CgZ0b3BpY3MYBSADKAsyJC5nb29nbGUuY2xvdWQuc2VjcmV0bWFuYWdl",
-            "ci52MS5Ub3BpY0ID4EEBEjYKC2V4cGlyZV90aW1lGAYgASgLMhouZ29vZ2xl",
-            "LnByb3RvYnVmLlRpbWVzdGFtcEID4EEBSAASLQoDdHRsGAcgASgLMhkuZ29v",
-            "Z2xlLnByb3RvYnVmLkR1cmF0aW9uQgPgQQRIABIRCgRldGFnGAggASgJQgPg",
-            "QQESPgoIcm90YXRpb24YCSABKAsyJy5nb29nbGUuY2xvdWQuc2VjcmV0bWFu",
-            "YWdlci52MS5Sb3RhdGlvbkID4EEBElcKD3ZlcnNpb25fYWxpYXNlcxgLIAMo",
-            "CzI5Lmdvb2dsZS5jbG91ZC5zZWNyZXRtYW5hZ2VyLnYxLlNlY3JldC5WZXJz",
-            "aW9uQWxpYXNlc0VudHJ5QgPgQQESUAoLYW5ub3RhdGlvbnMYDSADKAsyNi5n",
-            "b29nbGUuY2xvdWQuc2VjcmV0bWFuYWdlci52MS5TZWNyZXQuQW5ub3RhdGlv",
-            "bnNFbnRyeUID4EEBEjsKE3ZlcnNpb25fZGVzdHJveV90dGwYDiABKAsyGS5n",
-            "b29nbGUucHJvdG9idWYuRHVyYXRpb25CA+BBARJiChtjdXN0b21lcl9tYW5h",
-            "Z2VkX2VuY3J5cHRpb24YDyABKAsyOC5nb29nbGUuY2xvdWQuc2VjcmV0bWFu",
-            "YWdlci52MS5DdXN0b21lck1hbmFnZWRFbmNyeXB0aW9uQgPgQQESSAoEdGFn",
-            "cxgQIAMoCzIvLmdvb2dsZS5jbG91ZC5zZWNyZXRtYW5hZ2VyLnYxLlNlY3Jl",
-            "dC5UYWdzRW50cnlCCeBBBOBBBeBBARJNCgtzZWNyZXRfdHlwZRgRIAEoDjIw",
-            "Lmdvb2dsZS5jbG91ZC5zZWNyZXRtYW5hZ2VyLnYxLlNlY3JldC5TZWNyZXRU",
-            "eXBlQgbgQQXgQQESPwoNcG9saWN5X21lbWJlchgSIAEoCzIjLmdvb2dsZS5p",
-            "YW0udjEuUmVzb3VyY2VQb2xpY3lNZW1iZXJCA+BBAxotCgtMYWJlbHNFbnRy",
-            "eRILCgNrZXkYASABKAkSDQoFdmFsdWUYAiABKAk6AjgBGjUKE1ZlcnNpb25B",
-            "bGlhc2VzRW50cnkSCwoDa2V5GAEgASgJEg0KBXZhbHVlGAIgASgDOgI4ARoy",
-            "ChBBbm5vdGF0aW9uc0VudHJ5EgsKA2tleRgBIAEoCRINCgV2YWx1ZRgCIAEo",
-            "CToCOAEaKwoJVGFnc0VudHJ5EgsKA2tleRgBIAEoCRINCgV2YWx1ZRgCIAEo",
-            "CToCOAEijQEKClNlY3JldFR5cGUSGwoXU0VDUkVUX1RZUEVfVU5TUEVDSUZJ",
-            "RUQQABIcChhDTE9VRF9TUUxfREJfQ1JFREVOVElBTFMQARIOCgpBQ0NFU1Nf",
-            "S0VZEAISDwoLQ0VSVElGSUNBVEUQAxIYChRPVEhFUl9EQl9DUkVERU5USUFM",
-            "UxAEEgkKBU9USEVSEDI6mQHqQZUBCiNzZWNyZXRtYW5hZ2VyLmdvb2dsZWFw",
-            "aXMuY29tL1NlY3JldBIjcHJvamVjdHMve3Byb2plY3R9L3NlY3JldHMve3Nl",
-            "Y3JldH0SOHByb2plY3RzL3twcm9qZWN0fS9sb2NhdGlvbnMve2xvY2F0aW9u",
-            "fS9zZWNyZXRzL3tzZWNyZXR9KgdzZWNyZXRzMgZzZWNyZXRCDAoKZXhwaXJh",
-            "dGlvbiLCBgoNU2VjcmV0VmVyc2lvbhIRCgRuYW1lGAEgASgJQgPgQQMSNAoL",
-            "Y3JlYXRlX3RpbWUYAiABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1w",
-            "QgPgQQMSNQoMZGVzdHJveV90aW1lGAMgASgLMhouZ29vZ2xlLnByb3RvYnVm",
-            "LlRpbWVzdGFtcEID4EEDEkYKBXN0YXRlGAQgASgOMjIuZ29vZ2xlLmNsb3Vk",
-            "LnNlY3JldG1hbmFnZXIudjEuU2VjcmV0VmVyc2lvbi5TdGF0ZUID4EEDEkwK",
-            "EnJlcGxpY2F0aW9uX3N0YXR1cxgFIAEoCzIwLmdvb2dsZS5jbG91ZC5zZWNy",
-            "ZXRtYW5hZ2VyLnYxLlJlcGxpY2F0aW9uU3RhdHVzEhEKBGV0YWcYBiABKAlC",
-            "A+BBAxIuCiFjbGllbnRfc3BlY2lmaWVkX3BheWxvYWRfY2hlY2tzdW0YByAB",
-            "KAhCA+BBAxI/ChZzY2hlZHVsZWRfZGVzdHJveV90aW1lGAggASgLMhouZ29v",
-            "Z2xlLnByb3RvYnVmLlRpbWVzdGFtcEID4EEDEmgKG2N1c3RvbWVyX21hbmFn",
-            "ZWRfZW5jcnlwdGlvbhgJIAEoCzI+Lmdvb2dsZS5jbG91ZC5zZWNyZXRtYW5h",
-            "Z2VyLnYxLkN1c3RvbWVyTWFuYWdlZEVuY3J5cHRpb25TdGF0dXNCA+BBAyJI",
-            "CgVTdGF0ZRIVChFTVEFURV9VTlNQRUNJRklFRBAAEgsKB0VOQUJMRUQQARIM",
-            "CghESVNBQkxFRBACEg0KCURFU1RST1lFRBADOuIB6kHeAQoqc2VjcmV0bWFu",
-            "YWdlci5nb29nbGVhcGlzLmNvbS9TZWNyZXRWZXJzaW9uEj1wcm9qZWN0cy97",
-            "cHJvamVjdH0vc2VjcmV0cy97c2VjcmV0fS92ZXJzaW9ucy97c2VjcmV0X3Zl",
-            "cnNpb259ElJwcm9qZWN0cy97cHJvamVjdH0vbG9jYXRpb25zL3tsb2NhdGlv",
-            "bn0vc2VjcmV0cy97c2VjcmV0fS92ZXJzaW9ucy97c2VjcmV0X3ZlcnNpb259",
-            "Kg5zZWNyZXRWZXJzaW9uczINc2VjcmV0VmVyc2lvbiKQBAoLUmVwbGljYXRp",
-            "b24SSQoJYXV0b21hdGljGAEgASgLMjQuZ29vZ2xlLmNsb3VkLnNlY3JldG1h",
-            "bmFnZXIudjEuUmVwbGljYXRpb24uQXV0b21hdGljSAASTgoMdXNlcl9tYW5h",
-            "Z2VkGAIgASgLMjYuZ29vZ2xlLmNsb3VkLnNlY3JldG1hbmFnZXIudjEuUmVw",
-            "bGljYXRpb24uVXNlck1hbmFnZWRIABpvCglBdXRvbWF0aWMSYgobY3VzdG9t",
-            "ZXJfbWFuYWdlZF9lbmNyeXB0aW9uGAEgASgLMjguZ29vZ2xlLmNsb3VkLnNl",
-            "Y3JldG1hbmFnZXIudjEuQ3VzdG9tZXJNYW5hZ2VkRW5jcnlwdGlvbkID4EEB",
-            "GuUBCgtVc2VyTWFuYWdlZBJVCghyZXBsaWNhcxgBIAMoCzI+Lmdvb2dsZS5j",
-            "bG91ZC5zZWNyZXRtYW5hZ2VyLnYxLlJlcGxpY2F0aW9uLlVzZXJNYW5hZ2Vk",
-            "LlJlcGxpY2FCA+BBAhp/CgdSZXBsaWNhEhAKCGxvY2F0aW9uGAEgASgJEmIK",
-            "G2N1c3RvbWVyX21hbmFnZWRfZW5jcnlwdGlvbhgCIAEoCzI4Lmdvb2dsZS5j",
-            "bG91ZC5zZWNyZXRtYW5hZ2VyLnYxLkN1c3RvbWVyTWFuYWdlZEVuY3J5cHRp",
-            "b25CA+BBAUINCgtyZXBsaWNhdGlvbiI2ChlDdXN0b21lck1hbmFnZWRFbmNy",
-            "eXB0aW9uEhkKDGttc19rZXlfbmFtZRgBIAEoCUID4EECIusEChFSZXBsaWNh",
-            "dGlvblN0YXR1cxJVCglhdXRvbWF0aWMYASABKAsyQC5nb29nbGUuY2xvdWQu",
-            "c2VjcmV0bWFuYWdlci52MS5SZXBsaWNhdGlvblN0YXR1cy5BdXRvbWF0aWNT",
-            "dGF0dXNIABJaCgx1c2VyX21hbmFnZWQYAiABKAsyQi5nb29nbGUuY2xvdWQu",
-            "c2VjcmV0bWFuYWdlci52MS5SZXBsaWNhdGlvblN0YXR1cy5Vc2VyTWFuYWdl",
-            "ZFN0YXR1c0gAGnsKD0F1dG9tYXRpY1N0YXR1cxJoChtjdXN0b21lcl9tYW5h",
-            "Z2VkX2VuY3J5cHRpb24YASABKAsyPi5nb29nbGUuY2xvdWQuc2VjcmV0bWFu",
-            "YWdlci52MS5DdXN0b21lck1hbmFnZWRFbmNyeXB0aW9uU3RhdHVzQgPgQQMa",
-            "jwIKEVVzZXJNYW5hZ2VkU3RhdHVzEmcKCHJlcGxpY2FzGAEgAygLMlAuZ29v",
-            "Z2xlLmNsb3VkLnNlY3JldG1hbmFnZXIudjEuUmVwbGljYXRpb25TdGF0dXMu",
-            "VXNlck1hbmFnZWRTdGF0dXMuUmVwbGljYVN0YXR1c0ID4EEDGpABCg1SZXBs",
-            "aWNhU3RhdHVzEhUKCGxvY2F0aW9uGAEgASgJQgPgQQMSaAobY3VzdG9tZXJf",
-            "bWFuYWdlZF9lbmNyeXB0aW9uGAIgASgLMj4uZ29vZ2xlLmNsb3VkLnNlY3Jl",
-            "dG1hbmFnZXIudjEuQ3VzdG9tZXJNYW5hZ2VkRW5jcnlwdGlvblN0YXR1c0ID",
-            "4EEDQhQKEnJlcGxpY2F0aW9uX3N0YXR1cyJECh9DdXN0b21lck1hbmFnZWRF",
-            "bmNyeXB0aW9uU3RhdHVzEiEKFGttc19rZXlfdmVyc2lvbl9uYW1lGAEgASgJ",
-            "QgPgQQIiXwoFVG9waWMSEQoEbmFtZRgBIAEoCUID4EEIOkPqQUAKG3B1YnN1",
-            "Yi5nb29nbGVhcGlzLmNvbS9Ub3BpYxIhcHJvamVjdHMve3Byb2plY3R9L3Rv",
-            "cGljcy97dG9waWN9IroDCghSb3RhdGlvbhI7ChJuZXh0X3JvdGF0aW9uX3Rp",
-            "bWUYASABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgPgQQESNwoP",
-            "cm90YXRpb25fcGVyaW9kGAIgASgLMhkuZ29vZ2xlLnByb3RvYnVmLkR1cmF0",
-            "aW9uQgPgQQQSYwoXbWFuYWdlZF9yb3RhdGlvbl9zdGF0dXMYAyABKAsyPS5n",
-            "b29nbGUuY2xvdWQuc2VjcmV0bWFuYWdlci52MS5Sb3RhdGlvbi5NYW5hZ2Vk",
-            "Um90YXRpb25TdGF0dXNCA+BBAxrSAQoVTWFuYWdlZFJvdGF0aW9uU3RhdHVz",
-            "ElcKBXN0YXRlGAEgASgOMkMuZ29vZ2xlLmNsb3VkLnNlY3JldG1hbmFnZXIu",
-            "djEuUm90YXRpb24uTWFuYWdlZFJvdGF0aW9uU3RhdHVzLlN0YXRlQgPgQQMS",
-            "JgoFZXJyb3IYAiABKAsyEi5nb29nbGUucnBjLlN0YXR1c0ID4EEDIjgKBVN0",
-            "YXRlEhUKEVNUQVRFX1VOU1BFQ0lGSUVEEAASCgoGQUNUSVZFEAESDAoISU5B",
-            "Q1RJVkUQAiJMCg1TZWNyZXRQYXlsb2FkEgwKBGRhdGEYASABKAwSHQoLZGF0",
-            "YV9jcmMzMmMYAiABKANCA+BBAUgAiAEBQg4KDF9kYXRhX2NyYzMyY0LnAQoh",
-            "Y29tLmdvb2dsZS5jbG91ZC5zZWNyZXRtYW5hZ2VyLnYxQg5SZXNvdXJjZXNQ",
-            "cm90b1ABWkdjbG91ZC5nb29nbGUuY29tL2dvL3NlY3JldG1hbmFnZXIvYXBp",
-            "djEvc2VjcmV0bWFuYWdlcnBiO3NlY3JldG1hbmFnZXJwYqICA0dTTaoCHUdv",
-            "b2dsZS5DbG91ZC5TZWNyZXRNYW5hZ2VyLlYxygIdR29vZ2xlXENsb3VkXFNl",
-            "Y3JldE1hbmFnZXJcVjHqAiBHb29nbGU6OkNsb3VkOjpTZWNyZXRNYW5hZ2Vy",
-            "OjpWMWIGcHJvdG8z"));
+            "dG8iiQ0KBlNlY3JldBISCgRuYW1lGAEgASgJQgTiQQEDEkYKC3JlcGxpY2F0",
+            "aW9uGAIgASgLMiouZ29vZ2xlLmNsb3VkLnNlY3JldG1hbmFnZXIudjEuUmVw",
+            "bGljYXRpb25CBeJBAgUBEjUKC2NyZWF0ZV90aW1lGAMgASgLMhouZ29vZ2xl",
+            "LnByb3RvYnVmLlRpbWVzdGFtcEIE4kEBAxJBCgZsYWJlbHMYBCADKAsyMS5n",
+            "b29nbGUuY2xvdWQuc2VjcmV0bWFuYWdlci52MS5TZWNyZXQuTGFiZWxzRW50",
+            "cnkSOgoGdG9waWNzGAUgAygLMiQuZ29vZ2xlLmNsb3VkLnNlY3JldG1hbmFn",
+            "ZXIudjEuVG9waWNCBOJBAQESNwoLZXhwaXJlX3RpbWUYBiABKAsyGi5nb29n",
+            "bGUucHJvdG9idWYuVGltZXN0YW1wQgTiQQEBSAASLgoDdHRsGAcgASgLMhku",
+            "Z29vZ2xlLnByb3RvYnVmLkR1cmF0aW9uQgTiQQEESAASEgoEZXRhZxgIIAEo",
+            "CUIE4kEBARI/Cghyb3RhdGlvbhgJIAEoCzInLmdvb2dsZS5jbG91ZC5zZWNy",
+            "ZXRtYW5hZ2VyLnYxLlJvdGF0aW9uQgTiQQEBElgKD3ZlcnNpb25fYWxpYXNl",
+            "cxgLIAMoCzI5Lmdvb2dsZS5jbG91ZC5zZWNyZXRtYW5hZ2VyLnYxLlNlY3Jl",
+            "dC5WZXJzaW9uQWxpYXNlc0VudHJ5QgTiQQEBElEKC2Fubm90YXRpb25zGA0g",
+            "AygLMjYuZ29vZ2xlLmNsb3VkLnNlY3JldG1hbmFnZXIudjEuU2VjcmV0LkFu",
+            "bm90YXRpb25zRW50cnlCBOJBAQESPAoTdmVyc2lvbl9kZXN0cm95X3R0bBgO",
+            "IAEoCzIZLmdvb2dsZS5wcm90b2J1Zi5EdXJhdGlvbkIE4kEBARJjChtjdXN0",
+            "b21lcl9tYW5hZ2VkX2VuY3J5cHRpb24YDyABKAsyOC5nb29nbGUuY2xvdWQu",
+            "c2VjcmV0bWFuYWdlci52MS5DdXN0b21lck1hbmFnZWRFbmNyeXB0aW9uQgTi",
+            "QQEBEkUKBHRhZ3MYECADKAsyLy5nb29nbGUuY2xvdWQuc2VjcmV0bWFuYWdl",
+            "ci52MS5TZWNyZXQuVGFnc0VudHJ5QgbiQQMEBQESTAoLc2VjcmV0X3R5cGUY",
+            "ESABKA4yMC5nb29nbGUuY2xvdWQuc2VjcmV0bWFuYWdlci52MS5TZWNyZXQu",
+            "U2VjcmV0VHlwZUIF4kECBQESQAoNcG9saWN5X21lbWJlchgSIAEoCzIjLmdv",
+            "b2dsZS5pYW0udjEuUmVzb3VyY2VQb2xpY3lNZW1iZXJCBOJBAQMSQAoFc3Rh",
+            "dGUYEyABKA4yKy5nb29nbGUuY2xvdWQuc2VjcmV0bWFuYWdlci52MS5TZWNy",
+            "ZXQuU3RhdGVCBOJBAQMaLQoLTGFiZWxzRW50cnkSCwoDa2V5GAEgASgJEg0K",
+            "BXZhbHVlGAIgASgJOgI4ARo1ChNWZXJzaW9uQWxpYXNlc0VudHJ5EgsKA2tl",
+            "eRgBIAEoCRINCgV2YWx1ZRgCIAEoAzoCOAEaMgoQQW5ub3RhdGlvbnNFbnRy",
+            "eRILCgNrZXkYASABKAkSDQoFdmFsdWUYAiABKAk6AjgBGisKCVRhZ3NFbnRy",
+            "eRILCgNrZXkYASABKAkSDQoFdmFsdWUYAiABKAk6AjgBIkUKBVN0YXRlEhUK",
+            "EVNUQVRFX1VOU1BFQ0lGSUVEEAASEAoMU1RBVEVfQUNUSVZFEAESEwoPU1RB",
+            "VEVfUkVTVE9SSU5HEAIijQEKClNlY3JldFR5cGUSGwoXU0VDUkVUX1RZUEVf",
+            "VU5TUEVDSUZJRUQQABIcChhDTE9VRF9TUUxfREJfQ1JFREVOVElBTFMQARIO",
+            "CgpBQ0NFU1NfS0VZEAISDwoLQ0VSVElGSUNBVEUQAxIYChRPVEhFUl9EQl9D",
+            "UkVERU5USUFMUxAEEgkKBU9USEVSEDI6mQHqQZUBCiNzZWNyZXRtYW5hZ2Vy",
+            "Lmdvb2dsZWFwaXMuY29tL1NlY3JldBIjcHJvamVjdHMve3Byb2plY3R9L3Nl",
+            "Y3JldHMve3NlY3JldH0SOHByb2plY3RzL3twcm9qZWN0fS9sb2NhdGlvbnMv",
+            "e2xvY2F0aW9ufS9zZWNyZXRzL3tzZWNyZXR9KgdzZWNyZXRzMgZzZWNyZXRC",
+            "DAoKZXhwaXJhdGlvbiLKBgoNU2VjcmV0VmVyc2lvbhISCgRuYW1lGAEgASgJ",
+            "QgTiQQEDEjUKC2NyZWF0ZV90aW1lGAIgASgLMhouZ29vZ2xlLnByb3RvYnVm",
+            "LlRpbWVzdGFtcEIE4kEBAxI2CgxkZXN0cm95X3RpbWUYAyABKAsyGi5nb29n",
+            "bGUucHJvdG9idWYuVGltZXN0YW1wQgTiQQEDEkcKBXN0YXRlGAQgASgOMjIu",
+            "Z29vZ2xlLmNsb3VkLnNlY3JldG1hbmFnZXIudjEuU2VjcmV0VmVyc2lvbi5T",
+            "dGF0ZUIE4kEBAxJMChJyZXBsaWNhdGlvbl9zdGF0dXMYBSABKAsyMC5nb29n",
+            "bGUuY2xvdWQuc2VjcmV0bWFuYWdlci52MS5SZXBsaWNhdGlvblN0YXR1cxIS",
+            "CgRldGFnGAYgASgJQgTiQQEDEi8KIWNsaWVudF9zcGVjaWZpZWRfcGF5bG9h",
+            "ZF9jaGVja3N1bRgHIAEoCEIE4kEBAxJAChZzY2hlZHVsZWRfZGVzdHJveV90",
+            "aW1lGAggASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEIE4kEBAxJp",
+            "ChtjdXN0b21lcl9tYW5hZ2VkX2VuY3J5cHRpb24YCSABKAsyPi5nb29nbGUu",
+            "Y2xvdWQuc2VjcmV0bWFuYWdlci52MS5DdXN0b21lck1hbmFnZWRFbmNyeXB0",
+            "aW9uU3RhdHVzQgTiQQEDIkgKBVN0YXRlEhUKEVNUQVRFX1VOU1BFQ0lGSUVE",
+            "EAASCwoHRU5BQkxFRBABEgwKCERJU0FCTEVEEAISDQoJREVTVFJPWUVEEAM6",
+            "4gHqQd4BCipzZWNyZXRtYW5hZ2VyLmdvb2dsZWFwaXMuY29tL1NlY3JldFZl",
+            "cnNpb24SPXByb2plY3RzL3twcm9qZWN0fS9zZWNyZXRzL3tzZWNyZXR9L3Zl",
+            "cnNpb25zL3tzZWNyZXRfdmVyc2lvbn0SUnByb2plY3RzL3twcm9qZWN0fS9s",
+            "b2NhdGlvbnMve2xvY2F0aW9ufS9zZWNyZXRzL3tzZWNyZXR9L3ZlcnNpb25z",
+            "L3tzZWNyZXRfdmVyc2lvbn0qDnNlY3JldFZlcnNpb25zMg1zZWNyZXRWZXJz",
+            "aW9uIpQECgtSZXBsaWNhdGlvbhJJCglhdXRvbWF0aWMYASABKAsyNC5nb29n",
+            "bGUuY2xvdWQuc2VjcmV0bWFuYWdlci52MS5SZXBsaWNhdGlvbi5BdXRvbWF0",
+            "aWNIABJOCgx1c2VyX21hbmFnZWQYAiABKAsyNi5nb29nbGUuY2xvdWQuc2Vj",
+            "cmV0bWFuYWdlci52MS5SZXBsaWNhdGlvbi5Vc2VyTWFuYWdlZEgAGnAKCUF1",
+            "dG9tYXRpYxJjChtjdXN0b21lcl9tYW5hZ2VkX2VuY3J5cHRpb24YASABKAsy",
+            "OC5nb29nbGUuY2xvdWQuc2VjcmV0bWFuYWdlci52MS5DdXN0b21lck1hbmFn",
+            "ZWRFbmNyeXB0aW9uQgTiQQEBGugBCgtVc2VyTWFuYWdlZBJWCghyZXBsaWNh",
+            "cxgBIAMoCzI+Lmdvb2dsZS5jbG91ZC5zZWNyZXRtYW5hZ2VyLnYxLlJlcGxp",
+            "Y2F0aW9uLlVzZXJNYW5hZ2VkLlJlcGxpY2FCBOJBAQIagAEKB1JlcGxpY2ES",
+            "EAoIbG9jYXRpb24YASABKAkSYwobY3VzdG9tZXJfbWFuYWdlZF9lbmNyeXB0",
+            "aW9uGAIgASgLMjguZ29vZ2xlLmNsb3VkLnNlY3JldG1hbmFnZXIudjEuQ3Vz",
+            "dG9tZXJNYW5hZ2VkRW5jcnlwdGlvbkIE4kEBAUINCgtyZXBsaWNhdGlvbiI3",
+            "ChlDdXN0b21lck1hbmFnZWRFbmNyeXB0aW9uEhoKDGttc19rZXlfbmFtZRgB",
+            "IAEoCUIE4kEBAiLvBAoRUmVwbGljYXRpb25TdGF0dXMSVQoJYXV0b21hdGlj",
+            "GAEgASgLMkAuZ29vZ2xlLmNsb3VkLnNlY3JldG1hbmFnZXIudjEuUmVwbGlj",
+            "YXRpb25TdGF0dXMuQXV0b21hdGljU3RhdHVzSAASWgoMdXNlcl9tYW5hZ2Vk",
+            "GAIgASgLMkIuZ29vZ2xlLmNsb3VkLnNlY3JldG1hbmFnZXIudjEuUmVwbGlj",
+            "YXRpb25TdGF0dXMuVXNlck1hbmFnZWRTdGF0dXNIABp8Cg9BdXRvbWF0aWNT",
+            "dGF0dXMSaQobY3VzdG9tZXJfbWFuYWdlZF9lbmNyeXB0aW9uGAEgASgLMj4u",
+            "Z29vZ2xlLmNsb3VkLnNlY3JldG1hbmFnZXIudjEuQ3VzdG9tZXJNYW5hZ2Vk",
+            "RW5jcnlwdGlvblN0YXR1c0IE4kEBAxqSAgoRVXNlck1hbmFnZWRTdGF0dXMS",
+            "aAoIcmVwbGljYXMYASADKAsyUC5nb29nbGUuY2xvdWQuc2VjcmV0bWFuYWdl",
+            "ci52MS5SZXBsaWNhdGlvblN0YXR1cy5Vc2VyTWFuYWdlZFN0YXR1cy5SZXBs",
+            "aWNhU3RhdHVzQgTiQQEDGpIBCg1SZXBsaWNhU3RhdHVzEhYKCGxvY2F0aW9u",
+            "GAEgASgJQgTiQQEDEmkKG2N1c3RvbWVyX21hbmFnZWRfZW5jcnlwdGlvbhgC",
+            "IAEoCzI+Lmdvb2dsZS5jbG91ZC5zZWNyZXRtYW5hZ2VyLnYxLkN1c3RvbWVy",
+            "TWFuYWdlZEVuY3J5cHRpb25TdGF0dXNCBOJBAQNCFAoScmVwbGljYXRpb25f",
+            "c3RhdHVzIkUKH0N1c3RvbWVyTWFuYWdlZEVuY3J5cHRpb25TdGF0dXMSIgoU",
+            "a21zX2tleV92ZXJzaW9uX25hbWUYASABKAlCBOJBAQIiYAoFVG9waWMSEgoE",
+            "bmFtZRgBIAEoCUIE4kEBCDpD6kFAChtwdWJzdWIuZ29vZ2xlYXBpcy5jb20v",
+            "VG9waWMSIXByb2plY3RzL3twcm9qZWN0fS90b3BpY3Mve3RvcGljfSK/AwoI",
+            "Um90YXRpb24SPAoSbmV4dF9yb3RhdGlvbl90aW1lGAEgASgLMhouZ29vZ2xl",
+            "LnByb3RvYnVmLlRpbWVzdGFtcEIE4kEBARI4Cg9yb3RhdGlvbl9wZXJpb2QY",
+            "AiABKAsyGS5nb29nbGUucHJvdG9idWYuRHVyYXRpb25CBOJBAQQSZAoXbWFu",
+            "YWdlZF9yb3RhdGlvbl9zdGF0dXMYAyABKAsyPS5nb29nbGUuY2xvdWQuc2Vj",
+            "cmV0bWFuYWdlci52MS5Sb3RhdGlvbi5NYW5hZ2VkUm90YXRpb25TdGF0dXNC",
+            "BOJBAQMa1AEKFU1hbmFnZWRSb3RhdGlvblN0YXR1cxJYCgVzdGF0ZRgBIAEo",
+            "DjJDLmdvb2dsZS5jbG91ZC5zZWNyZXRtYW5hZ2VyLnYxLlJvdGF0aW9uLk1h",
+            "bmFnZWRSb3RhdGlvblN0YXR1cy5TdGF0ZUIE4kEBAxInCgVlcnJvchgCIAEo",
+            "CzISLmdvb2dsZS5ycGMuU3RhdHVzQgTiQQEDIjgKBVN0YXRlEhUKEVNUQVRF",
+            "X1VOU1BFQ0lGSUVEEAASCgoGQUNUSVZFEAESDAoISU5BQ1RJVkUQAiJNCg1T",
+            "ZWNyZXRQYXlsb2FkEgwKBGRhdGEYASABKAwSHgoLZGF0YV9jcmMzMmMYAiAB",
+            "KANCBOJBAQFIAIgBAUIOCgxfZGF0YV9jcmMzMmMiagodQ2xvdWRTcWxTaW5n",
+            "bGVVc2VyQ3JlZGVudGlhbHMSGQoLaW5zdGFuY2VfaWQYASABKAlCBOJBAQIS",
+            "FgoIdXNlcm5hbWUYAiABKAlCBOJBAQISFgoIcGFzc3dvcmQYAyABKAlCBOJB",
+            "AQFC5wEKIWNvbS5nb29nbGUuY2xvdWQuc2VjcmV0bWFuYWdlci52MUIOUmVz",
+            "b3VyY2VzUHJvdG9QAVpHY2xvdWQuZ29vZ2xlLmNvbS9nby9zZWNyZXRtYW5h",
+            "Z2VyL2FwaXYxL3NlY3JldG1hbmFnZXJwYjtzZWNyZXRtYW5hZ2VycGKiAgNH",
+            "U02qAh1Hb29nbGUuQ2xvdWQuU2VjcmV0TWFuYWdlci5WMcoCHUdvb2dsZVxD",
+            "bG91ZFxTZWNyZXRNYW5hZ2VyXFYx6gIgR29vZ2xlOjpDbG91ZDo6U2VjcmV0",
+            "TWFuYWdlcjo6VjFiBnByb3RvMw=="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, global::Google.Cloud.Iam.V1.ResourcePolicyMemberReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.DurationReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.TimestampReflection.Descriptor, global::Google.Rpc.StatusReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.SecretManager.V1.Secret), global::Google.Cloud.SecretManager.V1.Secret.Parser, new[]{ "Name", "Replication", "CreateTime", "Labels", "Topics", "ExpireTime", "Ttl", "Etag", "Rotation", "VersionAliases", "Annotations", "VersionDestroyTtl", "CustomerManagedEncryption", "Tags", "SecretType", "PolicyMember" }, new[]{ "Expiration" }, new[]{ typeof(global::Google.Cloud.SecretManager.V1.Secret.Types.SecretType) }, null, new pbr::GeneratedClrTypeInfo[] { null, null, null, null, }),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.SecretManager.V1.Secret), global::Google.Cloud.SecretManager.V1.Secret.Parser, new[]{ "Name", "Replication", "CreateTime", "Labels", "Topics", "ExpireTime", "Ttl", "Etag", "Rotation", "VersionAliases", "Annotations", "VersionDestroyTtl", "CustomerManagedEncryption", "Tags", "SecretType", "PolicyMember", "State" }, new[]{ "Expiration" }, new[]{ typeof(global::Google.Cloud.SecretManager.V1.Secret.Types.State), typeof(global::Google.Cloud.SecretManager.V1.Secret.Types.SecretType) }, null, new pbr::GeneratedClrTypeInfo[] { null, null, null, null, }),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.SecretManager.V1.SecretVersion), global::Google.Cloud.SecretManager.V1.SecretVersion.Parser, new[]{ "Name", "CreateTime", "DestroyTime", "State", "ReplicationStatus", "Etag", "ClientSpecifiedPayloadChecksum", "ScheduledDestroyTime", "CustomerManagedEncryption" }, null, new[]{ typeof(global::Google.Cloud.SecretManager.V1.SecretVersion.Types.State) }, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.SecretManager.V1.Replication), global::Google.Cloud.SecretManager.V1.Replication.Parser, new[]{ "Automatic", "UserManaged" }, new[]{ "Replication" }, null, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.SecretManager.V1.Replication.Types.Automatic), global::Google.Cloud.SecretManager.V1.Replication.Types.Automatic.Parser, new[]{ "CustomerManagedEncryption" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.SecretManager.V1.Replication.Types.UserManaged), global::Google.Cloud.SecretManager.V1.Replication.Types.UserManaged.Parser, new[]{ "Replicas" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.SecretManager.V1.Replication.Types.UserManaged.Types.Replica), global::Google.Cloud.SecretManager.V1.Replication.Types.UserManaged.Types.Replica.Parser, new[]{ "Location", "CustomerManagedEncryption" }, null, null, null, null)})}),
@@ -144,7 +150,8 @@ namespace Google.Cloud.SecretManager.V1 {
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.SecretManager.V1.CustomerManagedEncryptionStatus), global::Google.Cloud.SecretManager.V1.CustomerManagedEncryptionStatus.Parser, new[]{ "KmsKeyVersionName" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.SecretManager.V1.Topic), global::Google.Cloud.SecretManager.V1.Topic.Parser, new[]{ "Name" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.SecretManager.V1.Rotation), global::Google.Cloud.SecretManager.V1.Rotation.Parser, new[]{ "NextRotationTime", "RotationPeriod", "ManagedRotationStatus" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.SecretManager.V1.Rotation.Types.ManagedRotationStatus), global::Google.Cloud.SecretManager.V1.Rotation.Types.ManagedRotationStatus.Parser, new[]{ "State", "Error" }, null, new[]{ typeof(global::Google.Cloud.SecretManager.V1.Rotation.Types.ManagedRotationStatus.Types.State) }, null, null)}),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.SecretManager.V1.SecretPayload), global::Google.Cloud.SecretManager.V1.SecretPayload.Parser, new[]{ "Data", "DataCrc32C" }, new[]{ "DataCrc32C" }, null, null, null)
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.SecretManager.V1.SecretPayload), global::Google.Cloud.SecretManager.V1.SecretPayload.Parser, new[]{ "Data", "DataCrc32C" }, new[]{ "DataCrc32C" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.SecretManager.V1.CloudSqlSingleUserCredentials), global::Google.Cloud.SecretManager.V1.CloudSqlSingleUserCredentials.Parser, new[]{ "InstanceId", "Username", "Password" }, null, null, null, null)
           }));
     }
     #endregion
@@ -208,6 +215,7 @@ namespace Google.Cloud.SecretManager.V1 {
       tags_ = other.tags_.Clone();
       secretType_ = other.secretType_;
       policyMember_ = other.policyMember_ != null ? other.policyMember_.Clone() : null;
+      state_ = other.state_;
       switch (other.ExpirationCase) {
         case ExpirationOneofCase.ExpireTime:
           ExpireTime = other.ExpireTime.Clone();
@@ -530,6 +538,21 @@ namespace Google.Cloud.SecretManager.V1 {
       }
     }
 
+    /// <summary>Field number for the "state" field.</summary>
+    public const int StateFieldNumber = 19;
+    private global::Google.Cloud.SecretManager.V1.Secret.Types.State state_ = global::Google.Cloud.SecretManager.V1.Secret.Types.State.Unspecified;
+    /// <summary>
+    /// Output only. The current state of the Secret.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.SecretManager.V1.Secret.Types.State State {
+      get { return state_; }
+      set {
+        state_ = value;
+      }
+    }
+
     private object expiration_;
     /// <summary>Enum of possible cases for the "expiration" oneof.</summary>
     public enum ExpirationOneofCase {
@@ -582,6 +605,7 @@ namespace Google.Cloud.SecretManager.V1 {
       if (!Tags.Equals(other.Tags)) return false;
       if (SecretType != other.SecretType) return false;
       if (!object.Equals(PolicyMember, other.PolicyMember)) return false;
+      if (State != other.State) return false;
       if (ExpirationCase != other.ExpirationCase) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
@@ -606,6 +630,7 @@ namespace Google.Cloud.SecretManager.V1 {
       hash ^= Tags.GetHashCode();
       if (SecretType != global::Google.Cloud.SecretManager.V1.Secret.Types.SecretType.Unspecified) hash ^= SecretType.GetHashCode();
       if (policyMember_ != null) hash ^= PolicyMember.GetHashCode();
+      if (State != global::Google.Cloud.SecretManager.V1.Secret.Types.State.Unspecified) hash ^= State.GetHashCode();
       hash ^= (int) expirationCase_;
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
@@ -674,6 +699,10 @@ namespace Google.Cloud.SecretManager.V1 {
         output.WriteRawTag(146, 1);
         output.WriteMessage(PolicyMember);
       }
+      if (State != global::Google.Cloud.SecretManager.V1.Secret.Types.State.Unspecified) {
+        output.WriteRawTag(152, 1);
+        output.WriteEnum((int) State);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -733,6 +762,10 @@ namespace Google.Cloud.SecretManager.V1 {
         output.WriteRawTag(146, 1);
         output.WriteMessage(PolicyMember);
       }
+      if (State != global::Google.Cloud.SecretManager.V1.Secret.Types.State.Unspecified) {
+        output.WriteRawTag(152, 1);
+        output.WriteEnum((int) State);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -780,6 +813,9 @@ namespace Google.Cloud.SecretManager.V1 {
       }
       if (policyMember_ != null) {
         size += 2 + pb::CodedOutputStream.ComputeMessageSize(PolicyMember);
+      }
+      if (State != global::Google.Cloud.SecretManager.V1.Secret.Types.State.Unspecified) {
+        size += 2 + pb::CodedOutputStream.ComputeEnumSize((int) State);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -842,6 +878,9 @@ namespace Google.Cloud.SecretManager.V1 {
           PolicyMember = new global::Google.Cloud.Iam.V1.ResourcePolicyMember();
         }
         PolicyMember.MergeFrom(other.PolicyMember);
+      }
+      if (other.State != global::Google.Cloud.SecretManager.V1.Secret.Types.State.Unspecified) {
+        State = other.State;
       }
       switch (other.ExpirationCase) {
         case ExpirationOneofCase.ExpireTime:
@@ -969,6 +1008,10 @@ namespace Google.Cloud.SecretManager.V1 {
             input.ReadMessage(PolicyMember);
             break;
           }
+          case 152: {
+            State = (global::Google.Cloud.SecretManager.V1.Secret.Types.State) input.ReadEnum();
+            break;
+          }
         }
       }
     #endif
@@ -1080,6 +1123,10 @@ namespace Google.Cloud.SecretManager.V1 {
             input.ReadMessage(PolicyMember);
             break;
           }
+          case 152: {
+            State = (global::Google.Cloud.SecretManager.V1.Secret.Types.State) input.ReadEnum();
+            break;
+          }
         }
       }
     }
@@ -1090,6 +1137,25 @@ namespace Google.Cloud.SecretManager.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static partial class Types {
+      /// <summary>
+      /// Represents the current state of the Secret.
+      /// </summary>
+      public enum State {
+        /// <summary>
+        /// Not specified.
+        /// </summary>
+        [pbr::OriginalName("STATE_UNSPECIFIED")] Unspecified = 0,
+        /// <summary>
+        /// Secret is in active state, usage is allowed.
+        /// </summary>
+        [pbr::OriginalName("STATE_ACTIVE")] Active = 1,
+        /// <summary>
+        /// Secret is being restored from a backup. Operations on the secret and its
+        /// versions are restricted.
+        /// </summary>
+        [pbr::OriginalName("STATE_RESTORING")] Restoring = 2,
+      }
+
       /// <summary>
       /// This defines the various values of the type of secret can be.
       /// </summary>
@@ -5305,6 +5371,292 @@ namespace Google.Cloud.SecretManager.V1 {
           }
           case 16: {
             DataCrc32C = input.ReadInt64();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// These are the credentials required for Cloud SQL DB for Single user
+  /// Managed Rotation.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class CloudSqlSingleUserCredentials : pb::IMessage<CloudSqlSingleUserCredentials>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<CloudSqlSingleUserCredentials> _parser = new pb::MessageParser<CloudSqlSingleUserCredentials>(() => new CloudSqlSingleUserCredentials());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<CloudSqlSingleUserCredentials> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.SecretManager.V1.ResourcesReflection.Descriptor.MessageTypes[9]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CloudSqlSingleUserCredentials() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CloudSqlSingleUserCredentials(CloudSqlSingleUserCredentials other) : this() {
+      instanceId_ = other.instanceId_;
+      username_ = other.username_;
+      password_ = other.password_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CloudSqlSingleUserCredentials Clone() {
+      return new CloudSqlSingleUserCredentials(this);
+    }
+
+    /// <summary>Field number for the "instance_id" field.</summary>
+    public const int InstanceIdFieldNumber = 1;
+    private string instanceId_ = "";
+    /// <summary>
+    /// Required. Instance ID of the Cloud SQL instance.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string InstanceId {
+      get { return instanceId_; }
+      set {
+        instanceId_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "username" field.</summary>
+    public const int UsernameFieldNumber = 2;
+    private string username_ = "";
+    /// <summary>
+    /// Required. Username of the Cloud SQL instance.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Username {
+      get { return username_; }
+      set {
+        username_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "password" field.</summary>
+    public const int PasswordFieldNumber = 3;
+    private string password_ = "";
+    /// <summary>
+    /// Optional. Password of the Cloud SQL instance. If this is not provided,
+    /// a random password will be generated.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Password {
+      get { return password_; }
+      set {
+        password_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as CloudSqlSingleUserCredentials);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(CloudSqlSingleUserCredentials other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (InstanceId != other.InstanceId) return false;
+      if (Username != other.Username) return false;
+      if (Password != other.Password) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (InstanceId.Length != 0) hash ^= InstanceId.GetHashCode();
+      if (Username.Length != 0) hash ^= Username.GetHashCode();
+      if (Password.Length != 0) hash ^= Password.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (InstanceId.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(InstanceId);
+      }
+      if (Username.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Username);
+      }
+      if (Password.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(Password);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (InstanceId.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(InstanceId);
+      }
+      if (Username.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Username);
+      }
+      if (Password.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(Password);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (InstanceId.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(InstanceId);
+      }
+      if (Username.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Username);
+      }
+      if (Password.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Password);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(CloudSqlSingleUserCredentials other) {
+      if (other == null) {
+        return;
+      }
+      if (other.InstanceId.Length != 0) {
+        InstanceId = other.InstanceId;
+      }
+      if (other.Username.Length != 0) {
+        Username = other.Username;
+      }
+      if (other.Password.Length != 0) {
+        Password = other.Password;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            InstanceId = input.ReadString();
+            break;
+          }
+          case 18: {
+            Username = input.ReadString();
+            break;
+          }
+          case 26: {
+            Password = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            InstanceId = input.ReadString();
+            break;
+          }
+          case 18: {
+            Username = input.ReadString();
+            break;
+          }
+          case 26: {
+            Password = input.ReadString();
             break;
           }
         }

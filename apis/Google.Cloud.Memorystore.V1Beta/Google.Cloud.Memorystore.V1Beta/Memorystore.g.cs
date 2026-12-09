@@ -34,607 +34,734 @@ namespace Google.Cloud.Memorystore.V1Beta {
             "ZW1wdHkucHJvdG8aIGdvb2dsZS9wcm90b2J1Zi9maWVsZF9tYXNrLnByb3Rv",
             "Gh9nb29nbGUvcHJvdG9idWYvdGltZXN0YW1wLnByb3RvGhtnb29nbGUvdHlw",
             "ZS9kYXlvZndlZWsucHJvdG8aG2dvb2dsZS90eXBlL3RpbWVvZmRheS5wcm90",
-            "byK+KgoISW5zdGFuY2USVwoKZ2NzX3NvdXJjZRgXIAEoCzI5Lmdvb2dsZS5j",
+            "byL8KwoISW5zdGFuY2USVgoKZ2NzX3NvdXJjZRgXIAEoCzI5Lmdvb2dsZS5j",
             "bG91ZC5tZW1vcnlzdG9yZS52MWJldGEuSW5zdGFuY2UuR2NzQmFja3VwU291",
-            "cmNlQgbgQQHgQQVIABJmChVtYW5hZ2VkX2JhY2t1cF9zb3VyY2UYGCABKAsy",
-            "PS5nb29nbGUuY2xvdWQubWVtb3J5c3RvcmUudjFiZXRhLkluc3RhbmNlLk1h",
-            "bmFnZWRCYWNrdXBTb3VyY2VCBuBBAeBBBUgAEhEKBG5hbWUYASABKAlCA+BB",
-            "CBI0CgtjcmVhdGVfdGltZRgCIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1l",
-            "c3RhbXBCA+BBAxI0Cgt1cGRhdGVfdGltZRgDIAEoCzIaLmdvb2dsZS5wcm90",
-            "b2J1Zi5UaW1lc3RhbXBCA+BBAxJKCgZsYWJlbHMYBCADKAsyNS5nb29nbGUu",
-            "Y2xvdWQubWVtb3J5c3RvcmUudjFiZXRhLkluc3RhbmNlLkxhYmVsc0VudHJ5",
-            "QgPgQQESQwoFc3RhdGUYBSABKA4yLy5nb29nbGUuY2xvdWQubWVtb3J5c3Rv",
-            "cmUudjFiZXRhLkluc3RhbmNlLlN0YXRlQgPgQQMSTAoKc3RhdGVfaW5mbxgG",
-            "IAEoCzIzLmdvb2dsZS5jbG91ZC5tZW1vcnlzdG9yZS52MWJldGEuSW5zdGFu",
-            "Y2UuU3RhdGVJbmZvQgPgQQMSGAoDdWlkGAcgASgJQgvgQQPijM/XCAIIARIf",
-            "Cg1yZXBsaWNhX2NvdW50GAggASgFQgPgQQFIAYgBARJfChJhdXRob3JpemF0",
-            "aW9uX21vZGUYCSABKA4yOy5nb29nbGUuY2xvdWQubWVtb3J5c3RvcmUudjFi",
-            "ZXRhLkluc3RhbmNlLkF1dGhvcml6YXRpb25Nb2RlQgbgQQHgQQUSaAoXdHJh",
-            "bnNpdF9lbmNyeXB0aW9uX21vZGUYCiABKA4yPy5nb29nbGUuY2xvdWQubWVt",
-            "b3J5c3RvcmUudjFiZXRhLkluc3RhbmNlLlRyYW5zaXRFbmNyeXB0aW9uTW9k",
-            "ZUIG4EEB4EEFEhgKC3NoYXJkX2NvdW50GAsgASgFQgPgQQESVgoTZGlzY292",
-            "ZXJ5X2VuZHBvaW50cxgMIAMoCzIyLmdvb2dsZS5jbG91ZC5tZW1vcnlzdG9y",
-            "ZS52MWJldGEuRGlzY292ZXJ5RW5kcG9pbnRCBRgB4EEDEkoKCW5vZGVfdHlw",
-            "ZRgNIAEoDjIyLmdvb2dsZS5jbG91ZC5tZW1vcnlzdG9yZS52MWJldGEuSW5z",
-            "dGFuY2UuTm9kZVR5cGVCA+BBARJTChJwZXJzaXN0ZW5jZV9jb25maWcYDiAB",
-            "KAsyMi5nb29nbGUuY2xvdWQubWVtb3J5c3RvcmUudjFiZXRhLlBlcnNpc3Rl",
-            "bmNlQ29uZmlnQgPgQQESGwoOZW5naW5lX3ZlcnNpb24YDyABKAlCA+BBARJZ",
-            "Cg5lbmdpbmVfY29uZmlncxgQIAMoCzI8Lmdvb2dsZS5jbG91ZC5tZW1vcnlz",
-            "dG9yZS52MWJldGEuSW5zdGFuY2UuRW5naW5lQ29uZmlnc0VudHJ5QgPgQQES",
-            "RQoLbm9kZV9jb25maWcYESABKAsyKy5nb29nbGUuY2xvdWQubWVtb3J5c3Rv",
-            "cmUudjFiZXRhLk5vZGVDb25maWdCA+BBAxJhChh6b25lX2Rpc3RyaWJ1dGlv",
-            "bl9jb25maWcYEiABKAsyNy5nb29nbGUuY2xvdWQubWVtb3J5c3RvcmUudjFi",
-            "ZXRhLlpvbmVEaXN0cmlidXRpb25Db25maWdCBuBBAeBBBRItChtkZWxldGlv",
-            "bl9wcm90ZWN0aW9uX2VuYWJsZWQYEyABKAhCA+BBAUgCiAEBEloKFHBzY19h",
-            "dXRvX2Nvbm5lY3Rpb25zGBQgAygLMjIuZ29vZ2xlLmNsb3VkLm1lbW9yeXN0",
-            "b3JlLnYxYmV0YS5Qc2NBdXRvQ29ubmVjdGlvbkIIGAHgQQHgQQUSWQoWcHNj",
-            "X2F0dGFjaG1lbnRfZGV0YWlscxgVIAMoCzI0Lmdvb2dsZS5jbG91ZC5tZW1v",
-            "cnlzdG9yZS52MWJldGEuUHNjQXR0YWNobWVudERldGFpbEID4EEDElIKCWVu",
-            "ZHBvaW50cxgZIAMoCzI6Lmdvb2dsZS5jbG91ZC5tZW1vcnlzdG9yZS52MWJl",
-            "dGEuSW5zdGFuY2UuSW5zdGFuY2VFbmRwb2ludEID4EEBEkQKBG1vZGUYGiAB",
-            "KA4yLi5nb29nbGUuY2xvdWQubWVtb3J5c3RvcmUudjFiZXRhLkluc3RhbmNl",
-            "Lk1vZGVCBuBBAeBBBRIvChpzaW11bGF0ZV9tYWludGVuYW5jZV9ldmVudBgb",
-            "IAEoCEIG4EEB4EEESAOIAQESKwoUb25kZW1hbmRfbWFpbnRlbmFuY2UYHCAB",
-            "KAhCCBgB4EEB4EEESASIAQESIgoNc2F0aXNmaWVzX3B6cxgdIAEoCEIG4EED",
-            "4EEBSAWIAQESIgoNc2F0aXNmaWVzX3B6aRgeIAEoCEIG4EED4EEBSAaIAQES",
-            "UwoSbWFpbnRlbmFuY2VfcG9saWN5GB8gASgLMjIuZ29vZ2xlLmNsb3VkLm1l",
-            "bW9yeXN0b3JlLnYxYmV0YS5NYWludGVuYW5jZVBvbGljeUID4EEBElcKFG1h",
-            "aW50ZW5hbmNlX3NjaGVkdWxlGCAgASgLMjQuZ29vZ2xlLmNsb3VkLm1lbW9y",
-            "eXN0b3JlLnYxYmV0YS5NYWludGVuYW5jZVNjaGVkdWxlQgPgQQMSbwohY3Jv",
-            "c3NfaW5zdGFuY2VfcmVwbGljYXRpb25fY29uZmlnGCEgASgLMj8uZ29vZ2xl",
-            "LmNsb3VkLm1lbW9yeXN0b3JlLnYxYmV0YS5Dcm9zc0luc3RhbmNlUmVwbGlj",
-            "YXRpb25Db25maWdCA+BBARI7Cilhc3luY19pbnN0YW5jZV9lbmRwb2ludHNf",
-            "ZGVsZXRpb25fZW5hYmxlZBgsIAEoCEID4EEBSAeIAQESPwoHa21zX2tleRgt",
-            "IAEoCUIp4EEB+kEjCiFjbG91ZGttcy5nb29nbGVhcGlzLmNvbS9DcnlwdG9L",
-            "ZXlICIgBARJNCg9lbmNyeXB0aW9uX2luZm8YLiABKAsyLy5nb29nbGUuY2xv",
-            "dWQubWVtb3J5c3RvcmUudjFiZXRhLkVuY3J5cHRpb25JbmZvQgPgQQMSUwoR",
-            "YmFja3VwX2NvbGxlY3Rpb24YLyABKAlCM+BBA/pBLQorbWVtb3J5c3RvcmUu",
-            "Z29vZ2xlYXBpcy5jb20vQmFja3VwQ29sbGVjdGlvbkgJiAEBElwKF2F1dG9t",
-            "YXRlZF9iYWNrdXBfY29uZmlnGDAgASgLMjYuZ29vZ2xlLmNsb3VkLm1lbW9y",
-            "eXN0b3JlLnYxYmV0YS5BdXRvbWF0ZWRCYWNrdXBDb25maWdCA+BBARIlChNt",
-            "YWludGVuYW5jZV92ZXJzaW9uGDEgASgJQgPgQQFICogBARIvCh1lZmZlY3Rp",
-            "dmVfbWFpbnRlbmFuY2VfdmVyc2lvbhgyIAEoCUID4EEDSAuIAQESKwoeYXZh",
-            "aWxhYmxlX21haW50ZW5hbmNlX3ZlcnNpb25zGDMgAygJQgPgQQMSLgocYWxs",
-            "b3dfZmV3ZXJfem9uZXNfZGVwbG95bWVudBg2IAEoCEIIGAHgQQHgQQUSWwoO",
-            "c2VydmVyX2NhX21vZGUYOCABKA4yNi5nb29nbGUuY2xvdWQubWVtb3J5c3Rv",
-            "cmUudjFiZXRhLkluc3RhbmNlLlNlcnZlckNhTW9kZUIG4EEB4EEFSAyIAQES",
-            "RwoOc2VydmVyX2NhX3Bvb2wYOSABKAlCKuBBAeBBBfpBIQofcHJpdmF0ZWNh",
-            "Lmdvb2dsZWFwaXMuY29tL0NhUG9vbEgNiAEBEi4KGXJvdGF0ZV9zZXJ2ZXJf",
-            "Y2VydGlmaWNhdGUYOiABKAhCBuBBAeBBBEgOiAEBEk8KEG1pZ3JhdGlvbl9j",
-            "b25maWcYOyABKAsyMC5nb29nbGUuY2xvdWQubWVtb3J5c3RvcmUudjFiZXRh",
-            "Lk1pZ3JhdGlvbkNvbmZpZ0ID4EEDGqwDCglTdGF0ZUluZm8SWgoLdXBkYXRl",
-            "X2luZm8YASABKAsyPi5nb29nbGUuY2xvdWQubWVtb3J5c3RvcmUudjFiZXRh",
-            "Lkluc3RhbmNlLlN0YXRlSW5mby5VcGRhdGVJbmZvQgPgQQNIABq6AgoKVXBk",
-            "YXRlSW5mbxIkChJ0YXJnZXRfc2hhcmRfY291bnQYASABKAVCA+BBA0gAiAEB",
-            "EiYKFHRhcmdldF9yZXBsaWNhX2NvdW50GAIgASgFQgPgQQNIAYgBARInChV0",
-            "YXJnZXRfZW5naW5lX3ZlcnNpb24YAyABKAlCA+BBA0gCiAEBElYKEHRhcmdl",
-            "dF9ub2RlX3R5cGUYBCABKA4yMi5nb29nbGUuY2xvdWQubWVtb3J5c3RvcmUu",
-            "djFiZXRhLkluc3RhbmNlLk5vZGVUeXBlQgPgQQNIA4gBAUIVChNfdGFyZ2V0",
-            "X3NoYXJkX2NvdW50QhcKFV90YXJnZXRfcmVwbGljYV9jb3VudEIYChZfdGFy",
-            "Z2V0X2VuZ2luZV92ZXJzaW9uQhMKEV90YXJnZXRfbm9kZV90eXBlQgYKBGlu",
-            "Zm8aJAoPR2NzQmFja3VwU291cmNlEhEKBHVyaXMYASADKAlCA+BBARoqChNN",
-            "YW5hZ2VkQmFja3VwU291cmNlEhMKBmJhY2t1cBgBIAEoCUID4EEBGmgKEElu",
-            "c3RhbmNlRW5kcG9pbnQSVAoLY29ubmVjdGlvbnMYASADKAsyOi5nb29nbGUu",
-            "Y2xvdWQubWVtb3J5c3RvcmUudjFiZXRhLkluc3RhbmNlLkNvbm5lY3Rpb25E",
-            "ZXRhaWxCA+BBARrCAQoQQ29ubmVjdGlvbkRldGFpbBJWChNwc2NfYXV0b19j",
-            "b25uZWN0aW9uGAEgASgLMjIuZ29vZ2xlLmNsb3VkLm1lbW9yeXN0b3JlLnYx",
-            "YmV0YS5Qc2NBdXRvQ29ubmVjdGlvbkID4EEFSAASSAoOcHNjX2Nvbm5lY3Rp",
-            "b24YAiABKAsyLi5nb29nbGUuY2xvdWQubWVtb3J5c3RvcmUudjFiZXRhLlBz",
-            "Y0Nvbm5lY3Rpb25IAEIMCgpjb25uZWN0aW9uGi0KC0xhYmVsc0VudHJ5EgsK",
-            "A2tleRgBIAEoCRINCgV2YWx1ZRgCIAEoCToCOAEaNAoSRW5naW5lQ29uZmln",
-            "c0VudHJ5EgsKA2tleRgBIAEoCRINCgV2YWx1ZRgCIAEoCToCOAEiYwoFU3Rh",
-            "dGUSFQoRU1RBVEVfVU5TUEVDSUZJRUQQABIMCghDUkVBVElORxABEgoKBkFD",
-            "VElWRRACEgwKCFVQREFUSU5HEAMSDAoIREVMRVRJTkcQBBINCglNSUdSQVRJ",
-            "TkcQBiJoChFBdXRob3JpemF0aW9uTW9kZRIiCh5BVVRIT1JJWkFUSU9OX01P",
-            "REVfVU5TUEVDSUZJRUQQABIRCg1BVVRIX0RJU0FCTEVEEAESDAoISUFNX0FV",
-            "VEgQAhIOCgpUT0tFTl9BVVRIEAMifAoVVHJhbnNpdEVuY3J5cHRpb25Nb2Rl",
-            "EicKI1RSQU5TSVRfRU5DUllQVElPTl9NT0RFX1VOU1BFQ0lGSUVEEAASHwob",
-            "VFJBTlNJVF9FTkNSWVBUSU9OX0RJU0FCTEVEEAESGQoVU0VSVkVSX0FVVEhF",
-            "TlRJQ0FUSU9OEAIi6AEKCE5vZGVUeXBlEhkKFU5PREVfVFlQRV9VTlNQRUNJ",
-            "RklFRBAAEhQKEFNIQVJFRF9DT1JFX05BTk8QARISCg5ISUdITUVNX01FRElV",
-            "TRACEhIKDkhJR0hNRU1fWExBUkdFEAMSEgoOU1RBTkRBUkRfU01BTEwQBBIQ",
-            "CgxDVVNUT01fTUlDUk8QBRIPCgtDVVNUT01fTUlOSRAGEhIKDkhJR0hDUFVf",
-            "TUVESVVNEAcSEgoOU1RBTkRBUkRfTEFSR0UQCBITCg9ISUdITUVNXzJYTEFS",
-            "R0UQCRIPCgtDVVNUT01fUElDTxAKIlMKBE1vZGUSFAoQTU9ERV9VTlNQRUNJ",
-            "RklFRBAAEhIKClNUQU5EQUxPTkUQARoCCAESCwoHQ0xVU1RFUhACEhQKEENM",
-            "VVNURVJfRElTQUJMRUQQBCKpAgoMU2VydmVyQ2FNb2RlEh4KGlNFUlZFUl9D",
-            "QV9NT0RFX1VOU1BFQ0lGSUVEEAASIgoeR09PR0xFX01BTkFHRURfUEVSX0lO",
-            "U1RBTkNFX0NBEAESHAoYR09PR0xFX01BTkFHRURfU0hBUkVEX0NBEAISGwoX",
-            "Q1VTVE9NRVJfTUFOQUdFRF9DQVNfQ0EQAxI1Ci1TRVJWRVJfQ0FfTU9ERV9H",
-            "T09HTEVfTUFOQUdFRF9QRVJfSU5TVEFOQ0VfQ0EQARoCCAESLwonU0VSVkVS",
-            "X0NBX01PREVfR09PR0xFX01BTkFHRURfU0hBUkVEX0NBEAIaAggBEi4KJlNF",
-            "UlZFUl9DQV9NT0RFX0NVU1RPTUVSX01BTkFHRURfQ0FTX0NBEAMaAggBGgIQ",
-            "ATp76kF4CiNtZW1vcnlzdG9yZS5nb29nbGVhcGlzLmNvbS9JbnN0YW5jZRI8",
-            "cHJvamVjdHMve3Byb2plY3R9L2xvY2F0aW9ucy97bG9jYXRpb259L2luc3Rh",
-            "bmNlcy97aW5zdGFuY2V9KglpbnN0YW5jZXMyCGluc3RhbmNlQhAKDmltcG9y",
-            "dF9zb3VyY2VzQhAKDl9yZXBsaWNhX2NvdW50Qh4KHF9kZWxldGlvbl9wcm90",
-            "ZWN0aW9uX2VuYWJsZWRCHQobX3NpbXVsYXRlX21haW50ZW5hbmNlX2V2ZW50",
-            "QhcKFV9vbmRlbWFuZF9tYWludGVuYW5jZUIQCg5fc2F0aXNmaWVzX3B6c0IQ",
-            "Cg5fc2F0aXNmaWVzX3B6aUIsCipfYXN5bmNfaW5zdGFuY2VfZW5kcG9pbnRz",
-            "X2RlbGV0aW9uX2VuYWJsZWRCCgoIX2ttc19rZXlCFAoSX2JhY2t1cF9jb2xs",
-            "ZWN0aW9uQhYKFF9tYWludGVuYW5jZV92ZXJzaW9uQiAKHl9lZmZlY3RpdmVf",
-            "bWFpbnRlbmFuY2VfdmVyc2lvbkIRCg9fc2VydmVyX2NhX21vZGVCEQoPX3Nl",
-            "cnZlcl9jYV9wb29sQhwKGl9yb3RhdGVfc2VydmVyX2NlcnRpZmljYXRlIrQB",
-            "ChVTdGFydE1pZ3JhdGlvblJlcXVlc3QSVgoTc2VsZl9tYW5hZ2VkX3NvdXJj",
-            "ZRgCIAEoCzIyLmdvb2dsZS5jbG91ZC5tZW1vcnlzdG9yZS52MWJldGEuU2Vs",
-            "Zk1hbmFnZWRTb3VyY2VCA+BBAkgAEjkKBG5hbWUYASABKAlCK+BBAvpBJQoj",
-            "bWVtb3J5c3RvcmUuZ29vZ2xlYXBpcy5jb20vSW5zdGFuY2VCCAoGc291cmNl",
-            "ImcKFkZpbmlzaE1pZ3JhdGlvblJlcXVlc3QSOQoEbmFtZRgBIAEoCUIr4EEC",
-            "+kElCiNtZW1vcnlzdG9yZS5nb29nbGVhcGlzLmNvbS9JbnN0YW5jZRISCgVm",
-            "b3JjZRgCIAEoCEID4EEBIpUBChFTZWxmTWFuYWdlZFNvdXJjZRIfCgppcF9h",
-            "ZGRyZXNzGAEgASgJQgvgQQLijM/XCAIIAhIRCgRwb3J0GAIgASgFQgPgQQIS",
-            "TAoSbmV0d29ya19hdHRhY2htZW50GAMgASgJQjDgQQL6QSoKKGNvbXB1dGUu",
-            "Z29vZ2xlYXBpcy5jb20vTmV0d29ya0F0dGFjaG1lbnQi0gIKD01pZ3JhdGlv",
-            "bkNvbmZpZxJWChNzZWxmX21hbmFnZWRfc291cmNlGAIgASgLMjIuZ29vZ2xl",
-            "LmNsb3VkLm1lbW9yeXN0b3JlLnYxYmV0YS5TZWxmTWFuYWdlZFNvdXJjZUID",
-            "4EEDSAASSgoFc3RhdGUYASABKA4yNi5nb29nbGUuY2xvdWQubWVtb3J5c3Rv",
-            "cmUudjFiZXRhLk1pZ3JhdGlvbkNvbmZpZy5TdGF0ZUID4EEDEiMKFmZvcmNl",
-            "X2ZpbmlzaF9taWdyYXRpb24YBCABKAhCA+BBAyJsCgVTdGF0ZRIVChFTVEFU",
-            "RV9VTlNQRUNJRklFRBAAEg8KC1JPTExFRF9CQUNLEAESEAoMUk9MTElOR19C",
-            "QUNLEAUSGwoXUkVQTElDQVRJT05fRVNUQUJMSVNIRUQQBhIMCghNSUdSQVRF",
-            "RBAEQggKBnNvdXJjZSLiAwoVQXV0b21hdGVkQmFja3VwQ29uZmlnEnYKGGZp",
-            "eGVkX2ZyZXF1ZW5jeV9zY2hlZHVsZRgCIAEoCzJNLmdvb2dsZS5jbG91ZC5t",
-            "ZW1vcnlzdG9yZS52MWJldGEuQXV0b21hdGVkQmFja3VwQ29uZmlnLkZpeGVk",
-            "RnJlcXVlbmN5U2NoZWR1bGVCA+BBAUgAEm4KFWF1dG9tYXRlZF9iYWNrdXBf",
-            "bW9kZRgBIAEoDjJKLmdvb2dsZS5jbG91ZC5tZW1vcnlzdG9yZS52MWJldGEu",
-            "QXV0b21hdGVkQmFja3VwQ29uZmlnLkF1dG9tYXRlZEJhY2t1cE1vZGVCA+BB",
-            "ARIxCglyZXRlbnRpb24YAyABKAsyGS5nb29nbGUucHJvdG9idWYuRHVyYXRp",
-            "b25CA+BBARpJChZGaXhlZEZyZXF1ZW5jeVNjaGVkdWxlEi8KCnN0YXJ0X3Rp",
-            "bWUYAiABKAsyFi5nb29nbGUudHlwZS5UaW1lT2ZEYXlCA+BBAiJXChNBdXRv",
-            "bWF0ZWRCYWNrdXBNb2RlEiUKIUFVVE9NQVRFRF9CQUNLVVBfTU9ERV9VTlNQ",
-            "RUNJRklFRBAAEgwKCERJU0FCTEVEEAESCwoHRU5BQkxFRBACQgoKCHNjaGVk",
-            "dWxlIr0EChBCYWNrdXBDb2xsZWN0aW9uEhEKBG5hbWUYASABKAlCA+BBCBIh",
-            "CgxpbnN0YW5jZV91aWQYAyABKAlCC+BBA+KMz9cIAggBEj0KCGluc3RhbmNl",
-            "GAQgASgJQivgQQP6QSUKI21lbW9yeXN0b3JlLmdvb2dsZWFwaXMuY29tL0lu",
-            "c3RhbmNlEjoKB2ttc19rZXkYBSABKAlCKeBBA/pBIwohY2xvdWRrbXMuZ29v",
-            "Z2xlYXBpcy5jb20vQ3J5cHRvS2V5EhgKA3VpZBgGIAEoCUIL4EED4ozP1wgC",
-            "CAESNAoLY3JlYXRlX3RpbWUYByABKAsyGi5nb29nbGUucHJvdG9idWYuVGlt",
-            "ZXN0YW1wQgPgQQMSJAoXdG90YWxfYmFja3VwX3NpemVfYnl0ZXMYCCABKANC",
-            "A+BBAxIfChJ0b3RhbF9iYWNrdXBfY291bnQYCiABKANCA+BBAxI5ChBsYXN0",
-            "X2JhY2t1cF90aW1lGAsgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFt",
-            "cEID4EEDOqUB6kGhAQorbWVtb3J5c3RvcmUuZ29vZ2xlYXBpcy5jb20vQmFj",
-            "a3VwQ29sbGVjdGlvbhJNcHJvamVjdHMve3Byb2plY3R9L2xvY2F0aW9ucy97",
-            "bG9jYXRpb259L2JhY2t1cENvbGxlY3Rpb25zL3tiYWNrdXBfY29sbGVjdGlv",
-            "bn0qEWJhY2t1cENvbGxlY3Rpb25zMhBiYWNrdXBDb2xsZWN0aW9uIqQICgZC",
-            "YWNrdXASEQoEbmFtZRgBIAEoCUID4EEIEjQKC2NyZWF0ZV90aW1lGAIgASgL",
-            "MhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEID4EEDEj0KCGluc3RhbmNl",
-            "GAMgASgJQivgQQP6QSUKI21lbW9yeXN0b3JlLmdvb2dsZWFwaXMuY29tL0lu",
-            "c3RhbmNlEiEKDGluc3RhbmNlX3VpZBgEIAEoCUIL4EED4ozP1wgCCAESHQoQ",
-            "dG90YWxfc2l6ZV9ieXRlcxgFIAEoA0ID4EEDEjQKC2V4cGlyZV90aW1lGAYg",
-            "ASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEID4EEDEhsKDmVuZ2lu",
-            "ZV92ZXJzaW9uGAcgASgJQgPgQQMSRgoMYmFja3VwX2ZpbGVzGAggAygLMisu",
-            "Z29vZ2xlLmNsb3VkLm1lbW9yeXN0b3JlLnYxYmV0YS5CYWNrdXBGaWxlQgPg",
-            "QQMSSgoJbm9kZV90eXBlGAkgASgOMjIuZ29vZ2xlLmNsb3VkLm1lbW9yeXN0",
-            "b3JlLnYxYmV0YS5JbnN0YW5jZS5Ob2RlVHlwZUID4EEDEhoKDXJlcGxpY2Ff",
-            "Y291bnQYCiABKAVCA+BBAxIYCgtzaGFyZF9jb3VudBgLIAEoBUID4EEDEkwK",
-            "C2JhY2t1cF90eXBlGAwgASgOMjIuZ29vZ2xlLmNsb3VkLm1lbW9yeXN0b3Jl",
-            "LnYxYmV0YS5CYWNrdXAuQmFja3VwVHlwZUID4EEDEkEKBXN0YXRlGA0gASgO",
-            "Mi0uZ29vZ2xlLmNsb3VkLm1lbW9yeXN0b3JlLnYxYmV0YS5CYWNrdXAuU3Rh",
-            "dGVCA+BBAxJNCg9lbmNyeXB0aW9uX2luZm8YDiABKAsyLy5nb29nbGUuY2xv",
-            "dWQubWVtb3J5c3RvcmUudjFiZXRhLkVuY3J5cHRpb25JbmZvQgPgQQMSGAoD",
-            "dWlkGA8gASgJQgvgQQPijM/XCAIIASJHCgpCYWNrdXBUeXBlEhsKF0JBQ0tV",
-            "UF9UWVBFX1VOU1BFQ0lGSUVEEAASDQoJT05fREVNQU5EEAESDQoJQVVUT01B",
-            "VEVEEAIiVQoFU3RhdGUSFQoRU1RBVEVfVU5TUEVDSUZJRUQQABIMCghDUkVB",
-            "VElORxABEgoKBkFDVElWRRACEgwKCERFTEVUSU5HEAMSDQoJU1VTUEVOREVE",
-            "EAQ6mAHqQZQBCiFtZW1vcnlzdG9yZS5nb29nbGVhcGlzLmNvbS9CYWNrdXAS",
-            "XnByb2plY3RzL3twcm9qZWN0fS9sb2NhdGlvbnMve2xvY2F0aW9ufS9iYWNr",
-            "dXBDb2xsZWN0aW9ucy97YmFja3VwX2NvbGxlY3Rpb259L2JhY2t1cHMve2Jh",
-            "Y2t1cH0qB2JhY2t1cHMyBmJhY2t1cCJzCgpCYWNrdXBGaWxlEhYKCWZpbGVf",
-            "bmFtZRgBIAEoCUID4EEDEhcKCnNpemVfYnl0ZXMYAiABKANCA+BBAxI0Cgtj",
-            "cmVhdGVfdGltZRgDIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBC",
-            "A+BBAyK2BwoeQ3Jvc3NJbnN0YW5jZVJlcGxpY2F0aW9uQ29uZmlnEmgKDWlu",
-            "c3RhbmNlX3JvbGUYASABKA4yTC5nb29nbGUuY2xvdWQubWVtb3J5c3RvcmUu",
-            "djFiZXRhLkNyb3NzSW5zdGFuY2VSZXBsaWNhdGlvbkNvbmZpZy5JbnN0YW5j",
-            "ZVJvbGVCA+BBAhJtChBwcmltYXJ5X2luc3RhbmNlGAIgASgLMk4uZ29vZ2xl",
-            "LmNsb3VkLm1lbW9yeXN0b3JlLnYxYmV0YS5Dcm9zc0luc3RhbmNlUmVwbGlj",
-            "YXRpb25Db25maWcuUmVtb3RlSW5zdGFuY2VCA+BBARJwChNzZWNvbmRhcnlf",
-            "aW5zdGFuY2VzGAMgAygLMk4uZ29vZ2xlLmNsb3VkLm1lbW9yeXN0b3JlLnYx",
-            "YmV0YS5Dcm9zc0luc3RhbmNlUmVwbGljYXRpb25Db25maWcuUmVtb3RlSW5z",
-            "dGFuY2VCA+BBARI0Cgt1cGRhdGVfdGltZRgEIAEoCzIaLmdvb2dsZS5wcm90",
-            "b2J1Zi5UaW1lc3RhbXBCA+BBAxJjCgptZW1iZXJzaGlwGAUgASgLMkouZ29v",
-            "Z2xlLmNsb3VkLm1lbW9yeXN0b3JlLnYxYmV0YS5Dcm9zc0luc3RhbmNlUmVw",
-            "bGljYXRpb25Db25maWcuTWVtYmVyc2hpcEID4EEDGmkKDlJlbW90ZUluc3Rh",
-            "bmNlEj0KCGluc3RhbmNlGAEgASgJQivgQQH6QSUKI21lbW9yeXN0b3JlLmdv",
-            "b2dsZWFwaXMuY29tL0luc3RhbmNlEhgKA3VpZBgCIAEoCUIL4EED4ozP1wgC",
-            "CAEa7QEKCk1lbWJlcnNoaXASbQoQcHJpbWFyeV9pbnN0YW5jZRgBIAEoCzJO",
-            "Lmdvb2dsZS5jbG91ZC5tZW1vcnlzdG9yZS52MWJldGEuQ3Jvc3NJbnN0YW5j",
-            "ZVJlcGxpY2F0aW9uQ29uZmlnLlJlbW90ZUluc3RhbmNlQgPgQQMScAoTc2Vj",
-            "b25kYXJ5X2luc3RhbmNlcxgCIAMoCzJOLmdvb2dsZS5jbG91ZC5tZW1vcnlz",
-            "dG9yZS52MWJldGEuQ3Jvc3NJbnN0YW5jZVJlcGxpY2F0aW9uQ29uZmlnLlJl",
-            "bW90ZUluc3RhbmNlQgPgQQMiUwoMSW5zdGFuY2VSb2xlEh0KGUlOU1RBTkNF",
-            "X1JPTEVfVU5TUEVDSUZJRUQQABIICgROT05FEAESCwoHUFJJTUFSWRACEg0K",
-            "CVNFQ09OREFSWRADIvECCg1Ub2tlbkF1dGhVc2VyEhEKBG5hbWUYASABKAlC",
-            "A+BBCBJICgVzdGF0ZRgCIAEoDjI0Lmdvb2dsZS5jbG91ZC5tZW1vcnlzdG9y",
-            "ZS52MWJldGEuVG9rZW5BdXRoVXNlci5TdGF0ZUID4EEDIlQKBVN0YXRlEhUK",
-            "EVNUQVRFX1VOU1BFQ0lGSUVEEAASCgoGQUNUSVZFEAESDAoIQ1JFQVRJTkcQ",
-            "AhIMCghVUERBVElORxADEgwKCERFTEVUSU5HEAQ6rAHqQagBCihtZW1vcnlz",
-            "dG9yZS5nb29nbGVhcGlzLmNvbS9Ub2tlbkF1dGhVc2VyEl1wcm9qZWN0cy97",
-            "cHJvamVjdH0vbG9jYXRpb25zL3tsb2NhdGlvbn0vaW5zdGFuY2VzL3tpbnN0",
-            "YW5jZX0vdG9rZW5BdXRoVXNlcnMve3Rva2VuX2F1dGhfdXNlcn0qDnRva2Vu",
-            "QXV0aFVzZXJzMg10b2tlbkF1dGhVc2VyIrEDCglBdXRoVG9rZW4SEQoEbmFt",
-            "ZRgBIAEoCUID4EEIEhIKBXRva2VuGAIgASgJQgPgQQMSNAoLY3JlYXRlX3Rp",
-            "bWUYAyABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgPgQQMSRAoF",
-            "c3RhdGUYBCABKA4yMC5nb29nbGUuY2xvdWQubWVtb3J5c3RvcmUudjFiZXRh",
-            "LkF1dGhUb2tlbi5TdGF0ZUID4EEDIkYKBVN0YXRlEhUKEVNUQVRFX1VOU1BF",
-            "Q0lGSUVEEAASCgoGQUNUSVZFEAESDAoIQ1JFQVRJTkcQAhIMCghERUxFVElO",
-            "RxADOrgB6kG0AQokbWVtb3J5c3RvcmUuZ29vZ2xlYXBpcy5jb20vQXV0aFRv",
-            "a2VuEnVwcm9qZWN0cy97cHJvamVjdH0vbG9jYXRpb25zL3tsb2NhdGlvbn0v",
-            "aW5zdGFuY2VzL3tpbnN0YW5jZX0vdG9rZW5BdXRoVXNlcnMve3Rva2VuX2F1",
-            "dGhfdXNlcn0vYXV0aFRva2Vucy97YXV0aF90b2tlbn0qCmF1dGhUb2tlbnMy",
-            "CWF1dGhUb2tlbiLhAQoRTWFpbnRlbmFuY2VQb2xpY3kSNAoLY3JlYXRlX3Rp",
-            "bWUYASABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgPgQQMSNAoL",
-            "dXBkYXRlX3RpbWUYAiABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1w",
-            "QgPgQQMSYAoZd2Vla2x5X21haW50ZW5hbmNlX3dpbmRvdxgDIAMoCzI4Lmdv",
-            "b2dsZS5jbG91ZC5tZW1vcnlzdG9yZS52MWJldGEuV2Vla2x5TWFpbnRlbmFu",
-            "Y2VXaW5kb3dCA+BBASJ0ChdXZWVrbHlNYWludGVuYW5jZVdpbmRvdxIoCgNk",
-            "YXkYASABKA4yFi5nb29nbGUudHlwZS5EYXlPZldlZWtCA+BBARIvCgpzdGFy",
-            "dF90aW1lGAIgASgLMhYuZ29vZ2xlLnR5cGUuVGltZU9mRGF5QgPgQQEifQoT",
-            "TWFpbnRlbmFuY2VTY2hlZHVsZRIzCgpzdGFydF90aW1lGAEgASgLMhouZ29v",
-            "Z2xlLnByb3RvYnVmLlRpbWVzdGFtcEID4EEDEjEKCGVuZF90aW1lGAIgASgL",
-            "MhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEID4EEDIrIBChNQc2NBdHRh",
-            "Y2htZW50RGV0YWlsEkwKEnNlcnZpY2VfYXR0YWNobWVudBgBIAEoCUIw4EED",
-            "+kEqCihjb21wdXRlLmdvb2dsZWFwaXMuY29tL1NlcnZpY2VBdHRhY2htZW50",
-            "Ek0KD2Nvbm5lY3Rpb25fdHlwZRgEIAEoDjIvLmdvb2dsZS5jbG91ZC5tZW1v",
-            "cnlzdG9yZS52MWJldGEuQ29ubmVjdGlvblR5cGVCA+BBAyKDBAoRUHNjQXV0",
-            "b0Nvbm5lY3Rpb24SEwoEcG9ydBgJIAEoBUID4EEBSAASHgoRcHNjX2Nvbm5l",
-            "Y3Rpb25faWQYASABKAlCA+BBAxIfCgppcF9hZGRyZXNzGAIgASgJQgvgQQPi",
-            "jM/XCAIIAhJGCg9mb3J3YXJkaW5nX3J1bGUYAyABKAlCLeBBA/pBJwolY29t",
-            "cHV0ZS5nb29nbGVhcGlzLmNvbS9Gb3J3YXJkaW5nUnVsZRIXCgpwcm9qZWN0",
-            "X2lkGAQgASgJQgPgQQISNwoHbmV0d29yaxgFIAEoCUIm4EEC+kEgCh5jb21w",
-            "dXRlLmdvb2dsZWFwaXMuY29tL05ldHdvcmsSTAoSc2VydmljZV9hdHRhY2ht",
-            "ZW50GAYgASgJQjDgQQP6QSoKKGNvbXB1dGUuZ29vZ2xlYXBpcy5jb20vU2Vy",
-            "dmljZUF0dGFjaG1lbnQSWAoVcHNjX2Nvbm5lY3Rpb25fc3RhdHVzGAcgASgO",
-            "MjQuZ29vZ2xlLmNsb3VkLm1lbW9yeXN0b3JlLnYxYmV0YS5Qc2NDb25uZWN0",
-            "aW9uU3RhdHVzQgPgQQMSTQoPY29ubmVjdGlvbl90eXBlGAggASgOMi8uZ29v",
-            "Z2xlLmNsb3VkLm1lbW9yeXN0b3JlLnYxYmV0YS5Db25uZWN0aW9uVHlwZUID",
-            "4EEDQgcKBXBvcnRzIv8DCg1Qc2NDb25uZWN0aW9uEhMKBHBvcnQYCSABKAVC",
-            "A+BBAUgAEh4KEXBzY19jb25uZWN0aW9uX2lkGAEgASgJQgPgQQISHwoKaXBf",
-            "YWRkcmVzcxgCIAEoCUIL4EEC4ozP1wgCCAISRgoPZm9yd2FyZGluZ19ydWxl",
-            "GAMgASgJQi3gQQL6QScKJWNvbXB1dGUuZ29vZ2xlYXBpcy5jb20vRm9yd2Fy",
-            "ZGluZ1J1bGUSFwoKcHJvamVjdF9pZBgEIAEoCUID4EEDEjcKB25ldHdvcmsY",
-            "BSABKAlCJuBBAvpBIAoeY29tcHV0ZS5nb29nbGVhcGlzLmNvbS9OZXR3b3Jr",
-            "EkwKEnNlcnZpY2VfYXR0YWNobWVudBgGIAEoCUIw4EEC+kEqCihjb21wdXRl",
-            "Lmdvb2dsZWFwaXMuY29tL1NlcnZpY2VBdHRhY2htZW50ElgKFXBzY19jb25u",
-            "ZWN0aW9uX3N0YXR1cxgHIAEoDjI0Lmdvb2dsZS5jbG91ZC5tZW1vcnlzdG9y",
-            "ZS52MWJldGEuUHNjQ29ubmVjdGlvblN0YXR1c0ID4EEDEk0KD2Nvbm5lY3Rp",
+            "cmNlQgXiQQIBBUgAEmUKFW1hbmFnZWRfYmFja3VwX3NvdXJjZRgYIAEoCzI9",
+            "Lmdvb2dsZS5jbG91ZC5tZW1vcnlzdG9yZS52MWJldGEuSW5zdGFuY2UuTWFu",
+            "YWdlZEJhY2t1cFNvdXJjZUIF4kECAQVIABISCgRuYW1lGAEgASgJQgTiQQEI",
+            "EjUKC2NyZWF0ZV90aW1lGAIgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVz",
+            "dGFtcEIE4kEBAxI1Cgt1cGRhdGVfdGltZRgDIAEoCzIaLmdvb2dsZS5wcm90",
+            "b2J1Zi5UaW1lc3RhbXBCBOJBAQMSSwoGbGFiZWxzGAQgAygLMjUuZ29vZ2xl",
+            "LmNsb3VkLm1lbW9yeXN0b3JlLnYxYmV0YS5JbnN0YW5jZS5MYWJlbHNFbnRy",
+            "eUIE4kEBARJECgVzdGF0ZRgFIAEoDjIvLmdvb2dsZS5jbG91ZC5tZW1vcnlz",
+            "dG9yZS52MWJldGEuSW5zdGFuY2UuU3RhdGVCBOJBAQMSTQoKc3RhdGVfaW5m",
+            "bxgGIAEoCzIzLmdvb2dsZS5jbG91ZC5tZW1vcnlzdG9yZS52MWJldGEuSW5z",
+            "dGFuY2UuU3RhdGVJbmZvQgTiQQEDEhkKA3VpZBgHIAEoCUIM4kEBA+KMz9cI",
+            "AggBEiAKDXJlcGxpY2FfY291bnQYCCABKAVCBOJBAQFIAYgBARJeChJhdXRo",
+            "b3JpemF0aW9uX21vZGUYCSABKA4yOy5nb29nbGUuY2xvdWQubWVtb3J5c3Rv",
+            "cmUudjFiZXRhLkluc3RhbmNlLkF1dGhvcml6YXRpb25Nb2RlQgXiQQIBBRJn",
+            "Chd0cmFuc2l0X2VuY3J5cHRpb25fbW9kZRgKIAEoDjI/Lmdvb2dsZS5jbG91",
+            "ZC5tZW1vcnlzdG9yZS52MWJldGEuSW5zdGFuY2UuVHJhbnNpdEVuY3J5cHRp",
+            "b25Nb2RlQgXiQQIBBRIZCgtzaGFyZF9jb3VudBgLIAEoBUIE4kEBARJXChNk",
+            "aXNjb3ZlcnlfZW5kcG9pbnRzGAwgAygLMjIuZ29vZ2xlLmNsb3VkLm1lbW9y",
+            "eXN0b3JlLnYxYmV0YS5EaXNjb3ZlcnlFbmRwb2ludEIGGAHiQQEDEksKCW5v",
+            "ZGVfdHlwZRgNIAEoDjIyLmdvb2dsZS5jbG91ZC5tZW1vcnlzdG9yZS52MWJl",
+            "dGEuSW5zdGFuY2UuTm9kZVR5cGVCBOJBAQESVAoScGVyc2lzdGVuY2VfY29u",
+            "ZmlnGA4gASgLMjIuZ29vZ2xlLmNsb3VkLm1lbW9yeXN0b3JlLnYxYmV0YS5Q",
+            "ZXJzaXN0ZW5jZUNvbmZpZ0IE4kEBARIcCg5lbmdpbmVfdmVyc2lvbhgPIAEo",
+            "CUIE4kEBARJaCg5lbmdpbmVfY29uZmlncxgQIAMoCzI8Lmdvb2dsZS5jbG91",
+            "ZC5tZW1vcnlzdG9yZS52MWJldGEuSW5zdGFuY2UuRW5naW5lQ29uZmlnc0Vu",
+            "dHJ5QgTiQQEBEkYKC25vZGVfY29uZmlnGBEgASgLMisuZ29vZ2xlLmNsb3Vk",
+            "Lm1lbW9yeXN0b3JlLnYxYmV0YS5Ob2RlQ29uZmlnQgTiQQEDEmAKGHpvbmVf",
+            "ZGlzdHJpYnV0aW9uX2NvbmZpZxgSIAEoCzI3Lmdvb2dsZS5jbG91ZC5tZW1v",
+            "cnlzdG9yZS52MWJldGEuWm9uZURpc3RyaWJ1dGlvbkNvbmZpZ0IF4kECAQUS",
+            "LgobZGVsZXRpb25fcHJvdGVjdGlvbl9lbmFibGVkGBMgASgIQgTiQQEBSAKI",
+            "AQESWQoUcHNjX2F1dG9fY29ubmVjdGlvbnMYFCADKAsyMi5nb29nbGUuY2xv",
+            "dWQubWVtb3J5c3RvcmUudjFiZXRhLlBzY0F1dG9Db25uZWN0aW9uQgcYAeJB",
+            "AgEFEloKFnBzY19hdHRhY2htZW50X2RldGFpbHMYFSADKAsyNC5nb29nbGUu",
+            "Y2xvdWQubWVtb3J5c3RvcmUudjFiZXRhLlBzY0F0dGFjaG1lbnREZXRhaWxC",
+            "BOJBAQMSUwoJZW5kcG9pbnRzGBkgAygLMjouZ29vZ2xlLmNsb3VkLm1lbW9y",
+            "eXN0b3JlLnYxYmV0YS5JbnN0YW5jZS5JbnN0YW5jZUVuZHBvaW50QgTiQQEB",
+            "EkMKBG1vZGUYGiABKA4yLi5nb29nbGUuY2xvdWQubWVtb3J5c3RvcmUudjFi",
+            "ZXRhLkluc3RhbmNlLk1vZGVCBeJBAgEFEi4KGnNpbXVsYXRlX21haW50ZW5h",
+            "bmNlX2V2ZW50GBsgASgIQgXiQQIBBEgDiAEBEioKFG9uZGVtYW5kX21haW50",
+            "ZW5hbmNlGBwgASgIQgcYAeJBAgEESASIAQESIQoNc2F0aXNmaWVzX3B6cxgd",
+            "IAEoCEIF4kECAwFIBYgBARIhCg1zYXRpc2ZpZXNfcHppGB4gASgIQgXiQQID",
+            "AUgGiAEBElQKEm1haW50ZW5hbmNlX3BvbGljeRgfIAEoCzIyLmdvb2dsZS5j",
+            "bG91ZC5tZW1vcnlzdG9yZS52MWJldGEuTWFpbnRlbmFuY2VQb2xpY3lCBOJB",
+            "AQESWAoUbWFpbnRlbmFuY2Vfc2NoZWR1bGUYICABKAsyNC5nb29nbGUuY2xv",
+            "dWQubWVtb3J5c3RvcmUudjFiZXRhLk1haW50ZW5hbmNlU2NoZWR1bGVCBOJB",
+            "AQMScAohY3Jvc3NfaW5zdGFuY2VfcmVwbGljYXRpb25fY29uZmlnGCEgASgL",
+            "Mj8uZ29vZ2xlLmNsb3VkLm1lbW9yeXN0b3JlLnYxYmV0YS5Dcm9zc0luc3Rh",
+            "bmNlUmVwbGljYXRpb25Db25maWdCBOJBAQESPAopYXN5bmNfaW5zdGFuY2Vf",
+            "ZW5kcG9pbnRzX2RlbGV0aW9uX2VuYWJsZWQYLCABKAhCBOJBAQFIB4gBARJA",
+            "CgdrbXNfa2V5GC0gASgJQiriQQEB+kEjCiFjbG91ZGttcy5nb29nbGVhcGlz",
+            "LmNvbS9DcnlwdG9LZXlICIgBARJOCg9lbmNyeXB0aW9uX2luZm8YLiABKAsy",
+            "Ly5nb29nbGUuY2xvdWQubWVtb3J5c3RvcmUudjFiZXRhLkVuY3J5cHRpb25J",
+            "bmZvQgTiQQEDElQKEWJhY2t1cF9jb2xsZWN0aW9uGC8gASgJQjTiQQED+kEt",
+            "CittZW1vcnlzdG9yZS5nb29nbGVhcGlzLmNvbS9CYWNrdXBDb2xsZWN0aW9u",
+            "SAmIAQESXQoXYXV0b21hdGVkX2JhY2t1cF9jb25maWcYMCABKAsyNi5nb29n",
+            "bGUuY2xvdWQubWVtb3J5c3RvcmUudjFiZXRhLkF1dG9tYXRlZEJhY2t1cENv",
+            "bmZpZ0IE4kEBARImChNtYWludGVuYW5jZV92ZXJzaW9uGDEgASgJQgTiQQEB",
+            "SAqIAQESMAodZWZmZWN0aXZlX21haW50ZW5hbmNlX3ZlcnNpb24YMiABKAlC",
+            "BOJBAQNIC4gBARIsCh5hdmFpbGFibGVfbWFpbnRlbmFuY2VfdmVyc2lvbnMY",
+            "MyADKAlCBOJBAQMSLQocYWxsb3dfZmV3ZXJfem9uZXNfZGVwbG95bWVudBg2",
+            "IAEoCEIHGAHiQQIBBRJaCg5zZXJ2ZXJfY2FfbW9kZRg4IAEoDjI2Lmdvb2ds",
+            "ZS5jbG91ZC5tZW1vcnlzdG9yZS52MWJldGEuSW5zdGFuY2UuU2VydmVyQ2FN",
+            "b2RlQgXiQQIBBUgMiAEBEkYKDnNlcnZlcl9jYV9wb29sGDkgASgJQiniQQIB",
+            "BfpBIQofcHJpdmF0ZWNhLmdvb2dsZWFwaXMuY29tL0NhUG9vbEgNiAEBEi0K",
+            "GXJvdGF0ZV9zZXJ2ZXJfY2VydGlmaWNhdGUYOiABKAhCBeJBAgEESA6IAQES",
+            "UAoQbWlncmF0aW9uX2NvbmZpZxg7IAEoCzIwLmdvb2dsZS5jbG91ZC5tZW1v",
+            "cnlzdG9yZS52MWJldGEuTWlncmF0aW9uQ29uZmlnQgTiQQEDEkYKCmFjbF9w",
+            "b2xpY3kYPCABKAlCLeJBAQH6QSYKJG1lbW9yeXN0b3JlLmdvb2dsZWFwaXMu",
+            "Y29tL0FjbFBvbGljeUgPiAEBEk0KD2FjbF9wb2xpY3lfaW5mbxg+IAEoCzIu",
+            "Lmdvb2dsZS5jbG91ZC5tZW1vcnlzdG9yZS52MWJldGEuQWNsUG9saWN5SW5m",
+            "b0IE4kEBAxqxAwoJU3RhdGVJbmZvElsKC3VwZGF0ZV9pbmZvGAEgASgLMj4u",
+            "Z29vZ2xlLmNsb3VkLm1lbW9yeXN0b3JlLnYxYmV0YS5JbnN0YW5jZS5TdGF0",
+            "ZUluZm8uVXBkYXRlSW5mb0IE4kEBA0gAGr4CCgpVcGRhdGVJbmZvEiUKEnRh",
+            "cmdldF9zaGFyZF9jb3VudBgBIAEoBUIE4kEBA0gAiAEBEicKFHRhcmdldF9y",
+            "ZXBsaWNhX2NvdW50GAIgASgFQgTiQQEDSAGIAQESKAoVdGFyZ2V0X2VuZ2lu",
+            "ZV92ZXJzaW9uGAMgASgJQgTiQQEDSAKIAQESVwoQdGFyZ2V0X25vZGVfdHlw",
+            "ZRgEIAEoDjIyLmdvb2dsZS5jbG91ZC5tZW1vcnlzdG9yZS52MWJldGEuSW5z",
+            "dGFuY2UuTm9kZVR5cGVCBOJBAQNIA4gBAUIVChNfdGFyZ2V0X3NoYXJkX2Nv",
+            "dW50QhcKFV90YXJnZXRfcmVwbGljYV9jb3VudEIYChZfdGFyZ2V0X2VuZ2lu",
+            "ZV92ZXJzaW9uQhMKEV90YXJnZXRfbm9kZV90eXBlQgYKBGluZm8aJQoPR2Nz",
+            "QmFja3VwU291cmNlEhIKBHVyaXMYASADKAlCBOJBAQEaKwoTTWFuYWdlZEJh",
+            "Y2t1cFNvdXJjZRIUCgZiYWNrdXAYASABKAlCBOJBAQEaaQoQSW5zdGFuY2VF",
+            "bmRwb2ludBJVCgtjb25uZWN0aW9ucxgBIAMoCzI6Lmdvb2dsZS5jbG91ZC5t",
+            "ZW1vcnlzdG9yZS52MWJldGEuSW5zdGFuY2UuQ29ubmVjdGlvbkRldGFpbEIE",
+            "4kEBARrDAQoQQ29ubmVjdGlvbkRldGFpbBJXChNwc2NfYXV0b19jb25uZWN0",
+            "aW9uGAEgASgLMjIuZ29vZ2xlLmNsb3VkLm1lbW9yeXN0b3JlLnYxYmV0YS5Q",
+            "c2NBdXRvQ29ubmVjdGlvbkIE4kEBBUgAEkgKDnBzY19jb25uZWN0aW9uGAIg",
+            "ASgLMi4uZ29vZ2xlLmNsb3VkLm1lbW9yeXN0b3JlLnYxYmV0YS5Qc2NDb25u",
+            "ZWN0aW9uSABCDAoKY29ubmVjdGlvbhotCgtMYWJlbHNFbnRyeRILCgNrZXkY",
+            "ASABKAkSDQoFdmFsdWUYAiABKAk6AjgBGjQKEkVuZ2luZUNvbmZpZ3NFbnRy",
+            "eRILCgNrZXkYASABKAkSDQoFdmFsdWUYAiABKAk6AjgBImMKBVN0YXRlEhUK",
+            "EVNUQVRFX1VOU1BFQ0lGSUVEEAASDAoIQ1JFQVRJTkcQARIKCgZBQ1RJVkUQ",
+            "AhIMCghVUERBVElORxADEgwKCERFTEVUSU5HEAQSDQoJTUlHUkFUSU5HEAYi",
+            "aAoRQXV0aG9yaXphdGlvbk1vZGUSIgoeQVVUSE9SSVpBVElPTl9NT0RFX1VO",
+            "U1BFQ0lGSUVEEAASEQoNQVVUSF9ESVNBQkxFRBABEgwKCElBTV9BVVRIEAIS",
+            "DgoKVE9LRU5fQVVUSBADInwKFVRyYW5zaXRFbmNyeXB0aW9uTW9kZRInCiNU",
+            "UkFOU0lUX0VOQ1JZUFRJT05fTU9ERV9VTlNQRUNJRklFRBAAEh8KG1RSQU5T",
+            "SVRfRU5DUllQVElPTl9ESVNBQkxFRBABEhkKFVNFUlZFUl9BVVRIRU5USUNB",
+            "VElPThACIugBCghOb2RlVHlwZRIZChVOT0RFX1RZUEVfVU5TUEVDSUZJRUQQ",
+            "ABIUChBTSEFSRURfQ09SRV9OQU5PEAESEgoOSElHSE1FTV9NRURJVU0QAhIS",
+            "Cg5ISUdITUVNX1hMQVJHRRADEhIKDlNUQU5EQVJEX1NNQUxMEAQSEAoMQ1VT",
+            "VE9NX01JQ1JPEAUSDwoLQ1VTVE9NX01JTkkQBhISCg5ISUdIQ1BVX01FRElV",
+            "TRAHEhIKDlNUQU5EQVJEX0xBUkdFEAgSEwoPSElHSE1FTV8yWExBUkdFEAkS",
+            "DwoLQ1VTVE9NX1BJQ08QCiJTCgRNb2RlEhQKEE1PREVfVU5TUEVDSUZJRUQQ",
+            "ABISCgpTVEFOREFMT05FEAEaAggBEgsKB0NMVVNURVIQAhIUChBDTFVTVEVS",
+            "X0RJU0FCTEVEEAQiqQIKDFNlcnZlckNhTW9kZRIeChpTRVJWRVJfQ0FfTU9E",
+            "RV9VTlNQRUNJRklFRBAAEiIKHkdPT0dMRV9NQU5BR0VEX1BFUl9JTlNUQU5D",
+            "RV9DQRABEhwKGEdPT0dMRV9NQU5BR0VEX1NIQVJFRF9DQRACEhsKF0NVU1RP",
+            "TUVSX01BTkFHRURfQ0FTX0NBEAMSNQotU0VSVkVSX0NBX01PREVfR09PR0xF",
+            "X01BTkFHRURfUEVSX0lOU1RBTkNFX0NBEAEaAggBEi8KJ1NFUlZFUl9DQV9N",
+            "T0RFX0dPT0dMRV9NQU5BR0VEX1NIQVJFRF9DQRACGgIIARIuCiZTRVJWRVJf",
+            "Q0FfTU9ERV9DVVNUT01FUl9NQU5BR0VEX0NBU19DQRADGgIIARoCEAE6e+pB",
+            "eAojbWVtb3J5c3RvcmUuZ29vZ2xlYXBpcy5jb20vSW5zdGFuY2USPHByb2pl",
+            "Y3RzL3twcm9qZWN0fS9sb2NhdGlvbnMve2xvY2F0aW9ufS9pbnN0YW5jZXMv",
+            "e2luc3RhbmNlfSoJaW5zdGFuY2VzMghpbnN0YW5jZUIQCg5pbXBvcnRfc291",
+            "cmNlc0IQCg5fcmVwbGljYV9jb3VudEIeChxfZGVsZXRpb25fcHJvdGVjdGlv",
+            "bl9lbmFibGVkQh0KG19zaW11bGF0ZV9tYWludGVuYW5jZV9ldmVudEIXChVf",
+            "b25kZW1hbmRfbWFpbnRlbmFuY2VCEAoOX3NhdGlzZmllc19wenNCEAoOX3Nh",
+            "dGlzZmllc19wemlCLAoqX2FzeW5jX2luc3RhbmNlX2VuZHBvaW50c19kZWxl",
+            "dGlvbl9lbmFibGVkQgoKCF9rbXNfa2V5QhQKEl9iYWNrdXBfY29sbGVjdGlv",
+            "bkIWChRfbWFpbnRlbmFuY2VfdmVyc2lvbkIgCh5fZWZmZWN0aXZlX21haW50",
+            "ZW5hbmNlX3ZlcnNpb25CEQoPX3NlcnZlcl9jYV9tb2RlQhEKD19zZXJ2ZXJf",
+            "Y2FfcG9vbEIcChpfcm90YXRlX3NlcnZlcl9jZXJ0aWZpY2F0ZUINCgtfYWNs",
+            "X3BvbGljeSLOAgoNQWNsUG9saWN5SW5mbxJJChJhcHBsaWVkX2FjbF9wb2xp",
+            "Y3kYASABKAlCLeJBAQP6QSYKJG1lbW9yeXN0b3JlLmdvb2dsZWFwaXMuY29t",
+            "L0FjbFBvbGljeRJaChthcHBsaWVkX2FjbF9wb2xpY3lfcmV2aXNpb24YAiAB",
+            "KAlCNeJBAQP6QS4KLG1lbW9yeXN0b3JlLmdvb2dsZWFwaXMuY29tL0FjbFBv",
+            "bGljeVJldmlzaW9uEjAKImFwcGxpZWRfYWNsX3BvbGljeV9yZXZpc2lvbl9u",
+            "dW1iZXIYAyABKANCBOJBAQMSZAocYWNsX3BvbGljeV9yZXZpc2lvbl9zdGF0",
+            "dXNlcxgEIAMoCzI4Lmdvb2dsZS5jbG91ZC5tZW1vcnlzdG9yZS52MWJldGEu",
+            "QWNsUG9saWN5UmV2aXNpb25TdGF0dXNCBOJBAQMitgEKFVN0YXJ0TWlncmF0",
+            "aW9uUmVxdWVzdBJXChNzZWxmX21hbmFnZWRfc291cmNlGAIgASgLMjIuZ29v",
+            "Z2xlLmNsb3VkLm1lbW9yeXN0b3JlLnYxYmV0YS5TZWxmTWFuYWdlZFNvdXJj",
+            "ZUIE4kEBAkgAEjoKBG5hbWUYASABKAlCLOJBAQL6QSUKI21lbW9yeXN0b3Jl",
+            "Lmdvb2dsZWFwaXMuY29tL0luc3RhbmNlQggKBnNvdXJjZSJpChZGaW5pc2hN",
+            "aWdyYXRpb25SZXF1ZXN0EjoKBG5hbWUYASABKAlCLOJBAQL6QSUKI21lbW9y",
+            "eXN0b3JlLmdvb2dsZWFwaXMuY29tL0luc3RhbmNlEhMKBWZvcmNlGAIgASgI",
+            "QgTiQQEBIpgBChFTZWxmTWFuYWdlZFNvdXJjZRIgCgppcF9hZGRyZXNzGAEg",
+            "ASgJQgziQQEC4ozP1wgCCAISEgoEcG9ydBgCIAEoBUIE4kEBAhJNChJuZXR3",
+            "b3JrX2F0dGFjaG1lbnQYAyABKAlCMeJBAQL6QSoKKGNvbXB1dGUuZ29vZ2xl",
+            "YXBpcy5jb20vTmV0d29ya0F0dGFjaG1lbnQi1QIKD01pZ3JhdGlvbkNvbmZp",
+            "ZxJXChNzZWxmX21hbmFnZWRfc291cmNlGAIgASgLMjIuZ29vZ2xlLmNsb3Vk",
+            "Lm1lbW9yeXN0b3JlLnYxYmV0YS5TZWxmTWFuYWdlZFNvdXJjZUIE4kEBA0gA",
+            "EksKBXN0YXRlGAEgASgOMjYuZ29vZ2xlLmNsb3VkLm1lbW9yeXN0b3JlLnYx",
+            "YmV0YS5NaWdyYXRpb25Db25maWcuU3RhdGVCBOJBAQMSJAoWZm9yY2VfZmlu",
+            "aXNoX21pZ3JhdGlvbhgEIAEoCEIE4kEBAyJsCgVTdGF0ZRIVChFTVEFURV9V",
+            "TlNQRUNJRklFRBAAEg8KC1JPTExFRF9CQUNLEAESEAoMUk9MTElOR19CQUNL",
+            "EAUSGwoXUkVQTElDQVRJT05fRVNUQUJMSVNIRUQQBhIMCghNSUdSQVRFRBAE",
+            "QggKBnNvdXJjZSLxBAoJQWNsUG9saWN5EhIKBG5hbWUYASABKAlCBOJBAQgS",
+            "PQoFcnVsZXMYAiADKAsyKC5nb29nbGUuY2xvdWQubWVtb3J5c3RvcmUudjFi",
+            "ZXRhLkFjbFJ1bGVCBOJBAQISRQoFc3RhdGUYAyABKA4yMC5nb29nbGUuY2xv",
+            "dWQubWVtb3J5c3RvcmUudjFiZXRhLkFjbFBvbGljeS5TdGF0ZUIE4kEBAxIX",
+            "CgRldGFnGAUgASgJQgTiQQEDSACIAQESawofaW5zdGFuY2VfYWNsX3BvbGlj",
+            "eV9hdHRhY2htZW50cxgGIAMoCzI8Lmdvb2dsZS5jbG91ZC5tZW1vcnlzdG9y",
+            "ZS52MWJldGEuSW5zdGFuY2VBY2xQb2xpY3lBdHRhY2htZW50QgTiQQEDEjUK",
+            "C2NyZWF0ZV90aW1lGAcgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFt",
+            "cEIE4kEBAxI1Cgt1cGRhdGVfdGltZRgIIAEoCzIaLmdvb2dsZS5wcm90b2J1",
+            "Zi5UaW1lc3RhbXBCBOJBAQMiRgoFU3RhdGUSFQoRU1RBVEVfVU5TUEVDSUZJ",
+            "RUQQABIKCgZBQ1RJVkUQARIMCghVUERBVElORxACEgwKCERFTEVUSU5HEAM6",
+            "hAHqQYABCiRtZW1vcnlzdG9yZS5nb29nbGVhcGlzLmNvbS9BY2xQb2xpY3kS",
+            "QHByb2plY3RzL3twcm9qZWN0fS9sb2NhdGlvbnMve2xvY2F0aW9ufS9hY2xQ",
+            "b2xpY2llcy97YWNsX3BvbGljeX0qC2FjbFBvbGljaWVzMglhY2xQb2xpY3lC",
+            "BwoFX2V0YWcivgMKEUFjbFBvbGljeVJldmlzaW9uEhIKBG5hbWUYASABKAlC",
+            "BOJBAQgSHQoPcmV2aXNpb25fbnVtYmVyGAIgASgDQgTiQQEDEkIKCHNuYXBz",
+            "aG90GAMgASgLMiouZ29vZ2xlLmNsb3VkLm1lbW9yeXN0b3JlLnYxYmV0YS5B",
+            "Y2xQb2xpY3lCBOJBAQMSNQoLY3JlYXRlX3RpbWUYBCABKAsyGi5nb29nbGUu",
+            "cHJvdG9idWYuVGltZXN0YW1wQgTiQQEDEkgKEmF0dGFjaGVkX2luc3RhbmNl",
+            "cxgFIAMoCUIs4kEBA/pBJQojbWVtb3J5c3RvcmUuZ29vZ2xlYXBpcy5jb20v",
+            "SW5zdGFuY2U6sAHqQawBCixtZW1vcnlzdG9yZS5nb29nbGVhcGlzLmNvbS9B",
+            "Y2xQb2xpY3lSZXZpc2lvbhJVcHJvamVjdHMve3Byb2plY3R9L2xvY2F0aW9u",
+            "cy97bG9jYXRpb259L2FjbFBvbGljaWVzL3thY2xfcG9saWN5fS9yZXZpc2lv",
+            "bnMve3JldmlzaW9ufSoSYWNsUG9saWN5UmV2aXNpb25zMhFhY2xQb2xpY3lS",
+            "ZXZpc2lvbiLQAgoXQWNsUG9saWN5UmV2aXNpb25TdGF0dXMSUgoTYWNsX3Bv",
+            "bGljeV9yZXZpc2lvbhgBIAEoCUI14kEBA/pBLgosbWVtb3J5c3RvcmUuZ29v",
+            "Z2xlYXBpcy5jb20vQWNsUG9saWN5UmV2aXNpb24SKAoaYWNsX3BvbGljeV9y",
+            "ZXZpc2lvbl9udW1iZXIYAiABKANCBOJBAQMSUwoFc3RhdGUYAyABKA4yPi5n",
+            "b29nbGUuY2xvdWQubWVtb3J5c3RvcmUudjFiZXRhLkFjbFBvbGljeVJldmlz",
+            "aW9uU3RhdHVzLlN0YXRlQgTiQQEDEhsKDWVycm9yX21lc3NhZ2UYBCABKAlC",
+            "BOJBAQMiRQoFU3RhdGUSFQoRU1RBVEVfVU5TUEVDSUZJRUQQABIMCghBUFBM",
+            "WUlORxABEgsKB0FQUExJRUQQAhIKCgZGQUlMRUQQAyLDAQobSW5zdGFuY2VB",
+            "Y2xQb2xpY3lBdHRhY2htZW50Ej4KCGluc3RhbmNlGAEgASgJQiziQQED+kEl",
+            "CiNtZW1vcnlzdG9yZS5nb29nbGVhcGlzLmNvbS9JbnN0YW5jZRJkChxhY2xf",
+            "cG9saWN5X3JldmlzaW9uX3N0YXR1c2VzGAIgAygLMjguZ29vZ2xlLmNsb3Vk",
+            "Lm1lbW9yeXN0b3JlLnYxYmV0YS5BY2xQb2xpY3lSZXZpc2lvblN0YXR1c0IE",
+            "4kEBAyI1CgdBY2xSdWxlEhYKCHVzZXJuYW1lGAEgASgJQgTiQQECEhIKBHJ1",
+            "bGUYAiABKAlCBOJBAQIi5gMKFUF1dG9tYXRlZEJhY2t1cENvbmZpZxJ3Chhm",
+            "aXhlZF9mcmVxdWVuY3lfc2NoZWR1bGUYAiABKAsyTS5nb29nbGUuY2xvdWQu",
+            "bWVtb3J5c3RvcmUudjFiZXRhLkF1dG9tYXRlZEJhY2t1cENvbmZpZy5GaXhl",
+            "ZEZyZXF1ZW5jeVNjaGVkdWxlQgTiQQEBSAASbwoVYXV0b21hdGVkX2JhY2t1",
+            "cF9tb2RlGAEgASgOMkouZ29vZ2xlLmNsb3VkLm1lbW9yeXN0b3JlLnYxYmV0",
+            "YS5BdXRvbWF0ZWRCYWNrdXBDb25maWcuQXV0b21hdGVkQmFja3VwTW9kZUIE",
+            "4kEBARIyCglyZXRlbnRpb24YAyABKAsyGS5nb29nbGUucHJvdG9idWYuRHVy",
+            "YXRpb25CBOJBAQEaSgoWRml4ZWRGcmVxdWVuY3lTY2hlZHVsZRIwCgpzdGFy",
+            "dF90aW1lGAIgASgLMhYuZ29vZ2xlLnR5cGUuVGltZU9mRGF5QgTiQQECIlcK",
+            "E0F1dG9tYXRlZEJhY2t1cE1vZGUSJQohQVVUT01BVEVEX0JBQ0tVUF9NT0RF",
+            "X1VOU1BFQ0lGSUVEEAASDAoIRElTQUJMRUQQARILCgdFTkFCTEVEEAJCCgoI",
+            "c2NoZWR1bGUixgQKEEJhY2t1cENvbGxlY3Rpb24SEgoEbmFtZRgBIAEoCUIE",
+            "4kEBCBIiCgxpbnN0YW5jZV91aWQYAyABKAlCDOJBAQPijM/XCAIIARI+Cghp",
+            "bnN0YW5jZRgEIAEoCUIs4kEBA/pBJQojbWVtb3J5c3RvcmUuZ29vZ2xlYXBp",
+            "cy5jb20vSW5zdGFuY2USOwoHa21zX2tleRgFIAEoCUIq4kEBA/pBIwohY2xv",
+            "dWRrbXMuZ29vZ2xlYXBpcy5jb20vQ3J5cHRvS2V5EhkKA3VpZBgGIAEoCUIM",
+            "4kEBA+KMz9cIAggBEjUKC2NyZWF0ZV90aW1lGAcgASgLMhouZ29vZ2xlLnBy",
+            "b3RvYnVmLlRpbWVzdGFtcEIE4kEBAxIlChd0b3RhbF9iYWNrdXBfc2l6ZV9i",
+            "eXRlcxgIIAEoA0IE4kEBAxIgChJ0b3RhbF9iYWNrdXBfY291bnQYCiABKANC",
+            "BOJBAQMSOgoQbGFzdF9iYWNrdXBfdGltZRgLIAEoCzIaLmdvb2dsZS5wcm90",
+            "b2J1Zi5UaW1lc3RhbXBCBOJBAQM6pQHqQaEBCittZW1vcnlzdG9yZS5nb29n",
+            "bGVhcGlzLmNvbS9CYWNrdXBDb2xsZWN0aW9uEk1wcm9qZWN0cy97cHJvamVj",
+            "dH0vbG9jYXRpb25zL3tsb2NhdGlvbn0vYmFja3VwQ29sbGVjdGlvbnMve2Jh",
+            "Y2t1cF9jb2xsZWN0aW9ufSoRYmFja3VwQ29sbGVjdGlvbnMyEGJhY2t1cENv",
+            "bGxlY3Rpb24iswgKBkJhY2t1cBISCgRuYW1lGAEgASgJQgTiQQEIEjUKC2Ny",
+            "ZWF0ZV90aW1lGAIgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEIE",
+            "4kEBAxI+CghpbnN0YW5jZRgDIAEoCUIs4kEBA/pBJQojbWVtb3J5c3RvcmUu",
+            "Z29vZ2xlYXBpcy5jb20vSW5zdGFuY2USIgoMaW5zdGFuY2VfdWlkGAQgASgJ",
+            "QgziQQED4ozP1wgCCAESHgoQdG90YWxfc2l6ZV9ieXRlcxgFIAEoA0IE4kEB",
+            "AxI1CgtleHBpcmVfdGltZRgGIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1l",
+            "c3RhbXBCBOJBAQMSHAoOZW5naW5lX3ZlcnNpb24YByABKAlCBOJBAQMSRwoM",
+            "YmFja3VwX2ZpbGVzGAggAygLMisuZ29vZ2xlLmNsb3VkLm1lbW9yeXN0b3Jl",
+            "LnYxYmV0YS5CYWNrdXBGaWxlQgTiQQEDEksKCW5vZGVfdHlwZRgJIAEoDjIy",
+            "Lmdvb2dsZS5jbG91ZC5tZW1vcnlzdG9yZS52MWJldGEuSW5zdGFuY2UuTm9k",
+            "ZVR5cGVCBOJBAQMSGwoNcmVwbGljYV9jb3VudBgKIAEoBUIE4kEBAxIZCgtz",
+            "aGFyZF9jb3VudBgLIAEoBUIE4kEBAxJNCgtiYWNrdXBfdHlwZRgMIAEoDjIy",
+            "Lmdvb2dsZS5jbG91ZC5tZW1vcnlzdG9yZS52MWJldGEuQmFja3VwLkJhY2t1",
+            "cFR5cGVCBOJBAQMSQgoFc3RhdGUYDSABKA4yLS5nb29nbGUuY2xvdWQubWVt",
+            "b3J5c3RvcmUudjFiZXRhLkJhY2t1cC5TdGF0ZUIE4kEBAxJOCg9lbmNyeXB0",
+            "aW9uX2luZm8YDiABKAsyLy5nb29nbGUuY2xvdWQubWVtb3J5c3RvcmUudjFi",
+            "ZXRhLkVuY3J5cHRpb25JbmZvQgTiQQEDEhkKA3VpZBgPIAEoCUIM4kEBA+KM",
+            "z9cIAggBIkcKCkJhY2t1cFR5cGUSGwoXQkFDS1VQX1RZUEVfVU5TUEVDSUZJ",
+            "RUQQABINCglPTl9ERU1BTkQQARINCglBVVRPTUFURUQQAiJVCgVTdGF0ZRIV",
+            "ChFTVEFURV9VTlNQRUNJRklFRBAAEgwKCENSRUFUSU5HEAESCgoGQUNUSVZF",
+            "EAISDAoIREVMRVRJTkcQAxINCglTVVNQRU5ERUQQBDqYAepBlAEKIW1lbW9y",
+            "eXN0b3JlLmdvb2dsZWFwaXMuY29tL0JhY2t1cBJecHJvamVjdHMve3Byb2pl",
+            "Y3R9L2xvY2F0aW9ucy97bG9jYXRpb259L2JhY2t1cENvbGxlY3Rpb25zL3ti",
+            "YWNrdXBfY29sbGVjdGlvbn0vYmFja3Vwcy97YmFja3VwfSoHYmFja3VwczIG",
+            "YmFja3VwInYKCkJhY2t1cEZpbGUSFwoJZmlsZV9uYW1lGAEgASgJQgTiQQED",
+            "EhgKCnNpemVfYnl0ZXMYAiABKANCBOJBAQMSNQoLY3JlYXRlX3RpbWUYAyAB",
+            "KAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgTiQQEDIr8HCh5Dcm9z",
+            "c0luc3RhbmNlUmVwbGljYXRpb25Db25maWcSaQoNaW5zdGFuY2Vfcm9sZRgB",
+            "IAEoDjJMLmdvb2dsZS5jbG91ZC5tZW1vcnlzdG9yZS52MWJldGEuQ3Jvc3NJ",
+            "bnN0YW5jZVJlcGxpY2F0aW9uQ29uZmlnLkluc3RhbmNlUm9sZUIE4kEBAhJu",
+            "ChBwcmltYXJ5X2luc3RhbmNlGAIgASgLMk4uZ29vZ2xlLmNsb3VkLm1lbW9y",
+            "eXN0b3JlLnYxYmV0YS5Dcm9zc0luc3RhbmNlUmVwbGljYXRpb25Db25maWcu",
+            "UmVtb3RlSW5zdGFuY2VCBOJBAQEScQoTc2Vjb25kYXJ5X2luc3RhbmNlcxgD",
+            "IAMoCzJOLmdvb2dsZS5jbG91ZC5tZW1vcnlzdG9yZS52MWJldGEuQ3Jvc3NJ",
+            "bnN0YW5jZVJlcGxpY2F0aW9uQ29uZmlnLlJlbW90ZUluc3RhbmNlQgTiQQEB",
+            "EjUKC3VwZGF0ZV90aW1lGAQgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVz",
+            "dGFtcEIE4kEBAxJkCgptZW1iZXJzaGlwGAUgASgLMkouZ29vZ2xlLmNsb3Vk",
+            "Lm1lbW9yeXN0b3JlLnYxYmV0YS5Dcm9zc0luc3RhbmNlUmVwbGljYXRpb25D",
+            "b25maWcuTWVtYmVyc2hpcEIE4kEBAxprCg5SZW1vdGVJbnN0YW5jZRI+Cghp",
+            "bnN0YW5jZRgBIAEoCUIs4kEBAfpBJQojbWVtb3J5c3RvcmUuZ29vZ2xlYXBp",
+            "cy5jb20vSW5zdGFuY2USGQoDdWlkGAIgASgJQgziQQED4ozP1wgCCAEa7wEK",
+            "Ck1lbWJlcnNoaXASbgoQcHJpbWFyeV9pbnN0YW5jZRgBIAEoCzJOLmdvb2ds",
+            "ZS5jbG91ZC5tZW1vcnlzdG9yZS52MWJldGEuQ3Jvc3NJbnN0YW5jZVJlcGxp",
+            "Y2F0aW9uQ29uZmlnLlJlbW90ZUluc3RhbmNlQgTiQQEDEnEKE3NlY29uZGFy",
+            "eV9pbnN0YW5jZXMYAiADKAsyTi5nb29nbGUuY2xvdWQubWVtb3J5c3RvcmUu",
+            "djFiZXRhLkNyb3NzSW5zdGFuY2VSZXBsaWNhdGlvbkNvbmZpZy5SZW1vdGVJ",
+            "bnN0YW5jZUIE4kEBAyJTCgxJbnN0YW5jZVJvbGUSHQoZSU5TVEFOQ0VfUk9M",
+            "RV9VTlNQRUNJRklFRBAAEggKBE5PTkUQARILCgdQUklNQVJZEAISDQoJU0VD",
+            "T05EQVJZEAMi8wIKDVRva2VuQXV0aFVzZXISEgoEbmFtZRgBIAEoCUIE4kEB",
+            "CBJJCgVzdGF0ZRgCIAEoDjI0Lmdvb2dsZS5jbG91ZC5tZW1vcnlzdG9yZS52",
+            "MWJldGEuVG9rZW5BdXRoVXNlci5TdGF0ZUIE4kEBAyJUCgVTdGF0ZRIVChFT",
+            "VEFURV9VTlNQRUNJRklFRBAAEgoKBkFDVElWRRABEgwKCENSRUFUSU5HEAIS",
+            "DAoIVVBEQVRJTkcQAxIMCghERUxFVElORxAEOqwB6kGoAQoobWVtb3J5c3Rv",
+            "cmUuZ29vZ2xlYXBpcy5jb20vVG9rZW5BdXRoVXNlchJdcHJvamVjdHMve3By",
+            "b2plY3R9L2xvY2F0aW9ucy97bG9jYXRpb259L2luc3RhbmNlcy97aW5zdGFu",
+            "Y2V9L3Rva2VuQXV0aFVzZXJzL3t0b2tlbl9hdXRoX3VzZXJ9Kg50b2tlbkF1",
+            "dGhVc2VyczINdG9rZW5BdXRoVXNlciK1AwoJQXV0aFRva2VuEhIKBG5hbWUY",
+            "ASABKAlCBOJBAQgSEwoFdG9rZW4YAiABKAlCBOJBAQMSNQoLY3JlYXRlX3Rp",
+            "bWUYAyABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgTiQQEDEkUK",
+            "BXN0YXRlGAQgASgOMjAuZ29vZ2xlLmNsb3VkLm1lbW9yeXN0b3JlLnYxYmV0",
+            "YS5BdXRoVG9rZW4uU3RhdGVCBOJBAQMiRgoFU3RhdGUSFQoRU1RBVEVfVU5T",
+            "UEVDSUZJRUQQABIKCgZBQ1RJVkUQARIMCghDUkVBVElORxACEgwKCERFTEVU",
+            "SU5HEAM6uAHqQbQBCiRtZW1vcnlzdG9yZS5nb29nbGVhcGlzLmNvbS9BdXRo",
+            "VG9rZW4SdXByb2plY3RzL3twcm9qZWN0fS9sb2NhdGlvbnMve2xvY2F0aW9u",
+            "fS9pbnN0YW5jZXMve2luc3RhbmNlfS90b2tlbkF1dGhVc2Vycy97dG9rZW5f",
+            "YXV0aF91c2VyfS9hdXRoVG9rZW5zL3thdXRoX3Rva2VufSoKYXV0aFRva2Vu",
+            "czIJYXV0aFRva2VuIuQBChFNYWludGVuYW5jZVBvbGljeRI1CgtjcmVhdGVf",
+            "dGltZRgBIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCBOJBAQMS",
+            "NQoLdXBkYXRlX3RpbWUYAiABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0",
+            "YW1wQgTiQQEDEmEKGXdlZWtseV9tYWludGVuYW5jZV93aW5kb3cYAyADKAsy",
+            "OC5nb29nbGUuY2xvdWQubWVtb3J5c3RvcmUudjFiZXRhLldlZWtseU1haW50",
+            "ZW5hbmNlV2luZG93QgTiQQEBInYKF1dlZWtseU1haW50ZW5hbmNlV2luZG93",
+            "EikKA2RheRgBIAEoDjIWLmdvb2dsZS50eXBlLkRheU9mV2Vla0IE4kEBARIw",
+            "CgpzdGFydF90aW1lGAIgASgLMhYuZ29vZ2xlLnR5cGUuVGltZU9mRGF5QgTi",
+            "QQEBIn8KE01haW50ZW5hbmNlU2NoZWR1bGUSNAoKc3RhcnRfdGltZRgBIAEo",
+            "CzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCBOJBAQMSMgoIZW5kX3Rp",
+            "bWUYAiABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgTiQQEDIrQB",
+            "ChNQc2NBdHRhY2htZW50RGV0YWlsEk0KEnNlcnZpY2VfYXR0YWNobWVudBgB",
+            "IAEoCUIx4kEBA/pBKgooY29tcHV0ZS5nb29nbGVhcGlzLmNvbS9TZXJ2aWNl",
+            "QXR0YWNobWVudBJOCg9jb25uZWN0aW9uX3R5cGUYBCABKA4yLy5nb29nbGUu",
+            "Y2xvdWQubWVtb3J5c3RvcmUudjFiZXRhLkNvbm5lY3Rpb25UeXBlQgTiQQED",
+            "ItMEChFQc2NBdXRvQ29ubmVjdGlvbhIUCgRwb3J0GAkgASgFQgTiQQEBSAAS",
+            "HwoRcHNjX2Nvbm5lY3Rpb25faWQYASABKAlCBOJBAQMSIAoKaXBfYWRkcmVz",
+            "cxgCIAEoCUIM4kEBA+KMz9cIAggEEkcKD2ZvcndhcmRpbmdfcnVsZRgDIAEo",
+            "CUIu4kEBA/pBJwolY29tcHV0ZS5nb29nbGVhcGlzLmNvbS9Gb3J3YXJkaW5n",
+            "UnVsZRIYCgpwcm9qZWN0X2lkGAQgASgJQgTiQQECEjgKB25ldHdvcmsYBSAB",
+            "KAlCJ+JBAQL6QSAKHmNvbXB1dGUuZ29vZ2xlYXBpcy5jb20vTmV0d29yaxJN",
+            "ChJzZXJ2aWNlX2F0dGFjaG1lbnQYBiABKAlCMeJBAQP6QSoKKGNvbXB1dGUu",
+            "Z29vZ2xlYXBpcy5jb20vU2VydmljZUF0dGFjaG1lbnQSWQoVcHNjX2Nvbm5l",
+            "Y3Rpb25fc3RhdHVzGAcgASgOMjQuZ29vZ2xlLmNsb3VkLm1lbW9yeXN0b3Jl",
+            "LnYxYmV0YS5Qc2NDb25uZWN0aW9uU3RhdHVzQgTiQQEDEk4KD2Nvbm5lY3Rp",
             "b25fdHlwZRgIIAEoDjIvLmdvb2dsZS5jbG91ZC5tZW1vcnlzdG9yZS52MWJl",
-            "dGEuQ29ubmVjdGlvblR5cGVCA+BBA0IHCgVwb3J0cyJ1ChFEaXNjb3ZlcnlF",
-            "bmRwb2ludBIUCgdhZGRyZXNzGAEgASgJQgPgQQMSEQoEcG9ydBgCIAEoBUID",
-            "4EEDEjcKB25ldHdvcmsYBCABKAlCJuBBA/pBIAoeY29tcHV0ZS5nb29nbGVh",
-            "cGlzLmNvbS9OZXR3b3JrIusGChFQZXJzaXN0ZW5jZUNvbmZpZxJVCgRtb2Rl",
-            "GAEgASgOMkIuZ29vZ2xlLmNsb3VkLm1lbW9yeXN0b3JlLnYxYmV0YS5QZXJz",
-            "aXN0ZW5jZUNvbmZpZy5QZXJzaXN0ZW5jZU1vZGVCA+BBARJVCgpyZGJfY29u",
-            "ZmlnGAIgASgLMjwuZ29vZ2xlLmNsb3VkLm1lbW9yeXN0b3JlLnYxYmV0YS5Q",
-            "ZXJzaXN0ZW5jZUNvbmZpZy5SREJDb25maWdCA+BBARJVCgphb2ZfY29uZmln",
-            "GAMgASgLMjwuZ29vZ2xlLmNsb3VkLm1lbW9yeXN0b3JlLnYxYmV0YS5QZXJz",
-            "aXN0ZW5jZUNvbmZpZy5BT0ZDb25maWdCA+BBARq1AgoJUkRCQ29uZmlnEm0K",
-            "E3JkYl9zbmFwc2hvdF9wZXJpb2QYASABKA4ySy5nb29nbGUuY2xvdWQubWVt",
-            "b3J5c3RvcmUudjFiZXRhLlBlcnNpc3RlbmNlQ29uZmlnLlJEQkNvbmZpZy5T",
-            "bmFwc2hvdFBlcmlvZEID4EEBEkAKF3JkYl9zbmFwc2hvdF9zdGFydF90aW1l",
-            "GAIgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEID4EEBIncKDlNu",
-            "YXBzaG90UGVyaW9kEh8KG1NOQVBTSE9UX1BFUklPRF9VTlNQRUNJRklFRBAA",
-            "EgwKCE9ORV9IT1VSEAESDQoJU0lYX0hPVVJTEAISEAoMVFdFTFZFX0hPVVJT",
-            "EAMSFQoRVFdFTlRZX0ZPVVJfSE9VUlMQBBrDAQoJQU9GQ29uZmlnEmMKDGFw",
-            "cGVuZF9mc3luYxgBIAEoDjJILmdvb2dsZS5jbG91ZC5tZW1vcnlzdG9yZS52",
-            "MWJldGEuUGVyc2lzdGVuY2VDb25maWcuQU9GQ29uZmlnLkFwcGVuZEZzeW5j",
-            "QgPgQQEiUQoLQXBwZW5kRnN5bmMSHAoYQVBQRU5EX0ZTWU5DX1VOU1BFQ0lG",
-            "SUVEEAASCQoFTkVWRVIQARINCglFVkVSWV9TRUMQAhIKCgZBTFdBWVMQAyJT",
-            "Cg9QZXJzaXN0ZW5jZU1vZGUSIAocUEVSU0lTVEVOQ0VfTU9ERV9VTlNQRUNJ",
-            "RklFRBAAEgwKCERJU0FCTEVEEAESBwoDUkRCEAISBwoDQU9GEAMiIgoKTm9k",
-            "ZUNvbmZpZxIUCgdzaXplX2diGAEgASgBQgPgQQMi7QEKFlpvbmVEaXN0cmli",
-            "dXRpb25Db25maWcSEQoEem9uZRgCIAEoCUID4EEBEl8KBG1vZGUYASABKA4y",
-            "TC5nb29nbGUuY2xvdWQubWVtb3J5c3RvcmUudjFiZXRhLlpvbmVEaXN0cmli",
-            "dXRpb25Db25maWcuWm9uZURpc3RyaWJ1dGlvbk1vZGVCA+BBASJfChRab25l",
-            "RGlzdHJpYnV0aW9uTW9kZRImCiJaT05FX0RJU1RSSUJVVElPTl9NT0RFX1VO",
-            "U1BFQ0lGSUVEEAASDgoKTVVMVElfWk9ORRABEg8KC1NJTkdMRV9aT05FEAIi",
-            "0gIKHFJlc2NoZWR1bGVNYWludGVuYW5jZVJlcXVlc3QSOQoEbmFtZRgBIAEo",
-            "CUIr4EEC+kElCiNtZW1vcnlzdG9yZS5nb29nbGVhcGlzLmNvbS9JbnN0YW5j",
-            "ZRJqCg9yZXNjaGVkdWxlX3R5cGUYAiABKA4yTC5nb29nbGUuY2xvdWQubWVt",
-            "b3J5c3RvcmUudjFiZXRhLlJlc2NoZWR1bGVNYWludGVuYW5jZVJlcXVlc3Qu",
-            "UmVzY2hlZHVsZVR5cGVCA+BBAhI2Cg1zY2hlZHVsZV90aW1lGAMgASgLMhou",
-            "Z29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEID4EEBIlMKDlJlc2NoZWR1bGVU",
-            "eXBlEh8KG1JFU0NIRURVTEVfVFlQRV9VTlNQRUNJRklFRBAAEg0KCUlNTUVE",
-            "SUFURRABEhEKDVNQRUNJRklDX1RJTUUQAyKwAQoUTGlzdEluc3RhbmNlc1Jl",
-            "cXVlc3QSOwoGcGFyZW50GAEgASgJQivgQQL6QSUSI21lbW9yeXN0b3JlLmdv",
-            "b2dsZWFwaXMuY29tL0luc3RhbmNlEhYKCXBhZ2Vfc2l6ZRgCIAEoBUID4EEB",
-            "EhcKCnBhZ2VfdG9rZW4YAyABKAlCA+BBARITCgZmaWx0ZXIYBCABKAlCA+BB",
-            "ARIVCghvcmRlcl9ieRgFIAEoCUID4EEBIoMBChVMaXN0SW5zdGFuY2VzUmVz",
-            "cG9uc2USPAoJaW5zdGFuY2VzGAEgAygLMikuZ29vZ2xlLmNsb3VkLm1lbW9y",
-            "eXN0b3JlLnYxYmV0YS5JbnN0YW5jZRIXCg9uZXh0X3BhZ2VfdG9rZW4YAiAB",
-            "KAkSEwoLdW5yZWFjaGFibGUYAyADKAkiTwoSR2V0SW5zdGFuY2VSZXF1ZXN0",
-            "EjkKBG5hbWUYASABKAlCK+BBAvpBJQojbWVtb3J5c3RvcmUuZ29vZ2xlYXBp",
-            "cy5jb20vSW5zdGFuY2Ui0QEKFUNyZWF0ZUluc3RhbmNlUmVxdWVzdBI7CgZw",
-            "YXJlbnQYASABKAlCK+BBAvpBJRIjbWVtb3J5c3RvcmUuZ29vZ2xlYXBpcy5j",
-            "b20vSW5zdGFuY2USGAoLaW5zdGFuY2VfaWQYAiABKAlCA+BBAhJACghpbnN0",
-            "YW5jZRgDIAEoCzIpLmdvb2dsZS5jbG91ZC5tZW1vcnlzdG9yZS52MWJldGEu",
-            "SW5zdGFuY2VCA+BBAhIfCgpyZXF1ZXN0X2lkGAQgASgJQgvgQQHijM/XCAII",
-            "ASKwAQoVVXBkYXRlSW5zdGFuY2VSZXF1ZXN0EjQKC3VwZGF0ZV9tYXNrGAEg",
-            "ASgLMhouZ29vZ2xlLnByb3RvYnVmLkZpZWxkTWFza0ID4EEBEkAKCGluc3Rh",
-            "bmNlGAIgASgLMikuZ29vZ2xlLmNsb3VkLm1lbW9yeXN0b3JlLnYxYmV0YS5J",
-            "bnN0YW5jZUID4EECEh8KCnJlcXVlc3RfaWQYAyABKAlCC+BBAeKMz9cIAggB",
-            "InMKFURlbGV0ZUluc3RhbmNlUmVxdWVzdBI5CgRuYW1lGAEgASgJQivgQQL6",
-            "QSUKI21lbW9yeXN0b3JlLmdvb2dsZWFwaXMuY29tL0luc3RhbmNlEh8KCnJl",
-            "cXVlc3RfaWQYAiABKAlCC+BBAeKMz9cIAggBIpQBChxMaXN0QmFja3VwQ29s",
-            "bGVjdGlvbnNSZXF1ZXN0EkMKBnBhcmVudBgBIAEoCUIz4EEC+kEtEittZW1v",
-            "cnlzdG9yZS5nb29nbGVhcGlzLmNvbS9CYWNrdXBDb2xsZWN0aW9uEhYKCXBh",
-            "Z2Vfc2l6ZRgCIAEoBUID4EEBEhcKCnBhZ2VfdG9rZW4YAyABKAlCA+BBASKc",
-            "AQodTGlzdEJhY2t1cENvbGxlY3Rpb25zUmVzcG9uc2USTQoSYmFja3VwX2Nv",
-            "bGxlY3Rpb25zGAEgAygLMjEuZ29vZ2xlLmNsb3VkLm1lbW9yeXN0b3JlLnYx",
-            "YmV0YS5CYWNrdXBDb2xsZWN0aW9uEhcKD25leHRfcGFnZV90b2tlbhgCIAEo",
-            "CRITCgt1bnJlYWNoYWJsZRgDIAMoCSJfChpHZXRCYWNrdXBDb2xsZWN0aW9u",
-            "UmVxdWVzdBJBCgRuYW1lGAEgASgJQjPgQQL6QS0KK21lbW9yeXN0b3JlLmdv",
-            "b2dsZWFwaXMuY29tL0JhY2t1cENvbGxlY3Rpb24igAEKEkxpc3RCYWNrdXBz",
-            "UmVxdWVzdBI5CgZwYXJlbnQYASABKAlCKeBBAvpBIxIhbWVtb3J5c3RvcmUu",
-            "Z29vZ2xlYXBpcy5jb20vQmFja3VwEhYKCXBhZ2Vfc2l6ZRgCIAEoBUID4EEB",
-            "EhcKCnBhZ2VfdG9rZW4YAyABKAlCA+BBASJ9ChNMaXN0QmFja3Vwc1Jlc3Bv",
-            "bnNlEjgKB2JhY2t1cHMYASADKAsyJy5nb29nbGUuY2xvdWQubWVtb3J5c3Rv",
-            "cmUudjFiZXRhLkJhY2t1cBIXCg9uZXh0X3BhZ2VfdG9rZW4YAiABKAkSEwoL",
-            "dW5yZWFjaGFibGUYAyADKAkiSwoQR2V0QmFja3VwUmVxdWVzdBI3CgRuYW1l",
-            "GAEgASgJQingQQL6QSMKIW1lbW9yeXN0b3JlLmdvb2dsZWFwaXMuY29tL0Jh",
-            "Y2t1cCJvChNEZWxldGVCYWNrdXBSZXF1ZXN0EjcKBG5hbWUYASABKAlCKeBB",
-            "AvpBIwohbWVtb3J5c3RvcmUuZ29vZ2xlYXBpcy5jb20vQmFja3VwEh8KCnJl",
-            "cXVlc3RfaWQYAiABKAlCC+BBAeKMz9cIAggBInMKE0V4cG9ydEJhY2t1cFJl",
-            "cXVlc3QSFAoKZ2NzX2J1Y2tldBgCIAEoCUgAEjcKBG5hbWUYASABKAlCKeBB",
-            "AvpBIwohbWVtb3J5c3RvcmUuZ29vZ2xlYXBpcy5jb20vQmFja3VwQg0KC2Rl",
-            "c3RpbmF0aW9uIqoBChVCYWNrdXBJbnN0YW5jZVJlcXVlc3QSOQoEbmFtZRgB",
-            "IAEoCUIr4EEC+kElCiNtZW1vcnlzdG9yZS5nb29nbGVhcGlzLmNvbS9JbnN0",
-            "YW5jZRIrCgN0dGwYAiABKAsyGS5nb29nbGUucHJvdG9idWYuRHVyYXRpb25C",
-            "A+BBARIbCgliYWNrdXBfaWQYAyABKAlCA+BBAUgAiAEBQgwKCl9iYWNrdXBf",
-            "aWQiWwoeR2V0Q2VydGlmaWNhdGVBdXRob3JpdHlSZXF1ZXN0EjkKBG5hbWUY",
-            "ASABKAlCK+BBAvpBJQojbWVtb3J5c3RvcmUuZ29vZ2xlYXBpcy5jb20vSW5z",
-            "dGFuY2UiugEKGUxpc3RUb2tlbkF1dGhVc2Vyc1JlcXVlc3QSQAoGcGFyZW50",
-            "GAEgASgJQjDgQQL6QSoSKG1lbW9yeXN0b3JlLmdvb2dsZWFwaXMuY29tL1Rv",
-            "a2VuQXV0aFVzZXISFgoJcGFnZV9zaXplGAIgASgFQgPgQQESFwoKcGFnZV90",
-            "b2tlbhgDIAEoCUID4EEBEhMKBmZpbHRlchgEIAEoCUID4EEBEhUKCG9yZGVy",
-            "X2J5GAUgASgJQgPgQQEimQEKGkxpc3RUb2tlbkF1dGhVc2Vyc1Jlc3BvbnNl",
-            "EkgKEHRva2VuX2F1dGhfdXNlcnMYASADKAsyLi5nb29nbGUuY2xvdWQubWVt",
-            "b3J5c3RvcmUudjFiZXRhLlRva2VuQXV0aFVzZXISFwoPbmV4dF9wYWdlX3Rv",
-            "a2VuGAIgASgJEhgKC3VucmVhY2hhYmxlGAMgAygJQgPgQQYiWQoXR2V0VG9r",
-            "ZW5BdXRoVXNlclJlcXVlc3QSPgoEbmFtZRgBIAEoCUIw4EEC+kEqCihtZW1v",
-            "cnlzdG9yZS5nb29nbGVhcGlzLmNvbS9Ub2tlbkF1dGhVc2VyIrIBChVMaXN0",
-            "QXV0aFRva2Vuc1JlcXVlc3QSPAoGcGFyZW50GAEgASgJQizgQQL6QSYSJG1l",
-            "bW9yeXN0b3JlLmdvb2dsZWFwaXMuY29tL0F1dGhUb2tlbhIWCglwYWdlX3Np",
-            "emUYAiABKAVCA+BBARIXCgpwYWdlX3Rva2VuGAMgASgJQgPgQQESEwoGZmls",
-            "dGVyGAQgASgJQgPgQQESFQoIb3JkZXJfYnkYBSABKAlCA+BBASKMAQoWTGlz",
-            "dEF1dGhUb2tlbnNSZXNwb25zZRI/CgthdXRoX3Rva2VucxgBIAMoCzIqLmdv",
-            "b2dsZS5jbG91ZC5tZW1vcnlzdG9yZS52MWJldGEuQXV0aFRva2VuEhcKD25l",
-            "eHRfcGFnZV90b2tlbhgCIAEoCRIYCgt1bnJlYWNoYWJsZRgDIAMoCUID4EEG",
-            "IlEKE0dldEF1dGhUb2tlblJlcXVlc3QSOgoEbmFtZRgBIAEoCUIs4EEC+kEm",
-            "CiRtZW1vcnlzdG9yZS5nb29nbGVhcGlzLmNvbS9BdXRoVG9rZW4idgoXQWRk",
-            "VG9rZW5BdXRoVXNlclJlcXVlc3QSPQoIaW5zdGFuY2UYASABKAlCK+BBAvpB",
-            "JQojbWVtb3J5c3RvcmUuZ29vZ2xlYXBpcy5jb20vSW5zdGFuY2USHAoPdG9r",
-            "ZW5fYXV0aF91c2VyGAIgASgJQgPgQQIikQEKGkRlbGV0ZVRva2VuQXV0aFVz",
-            "ZXJSZXF1ZXN0Ej4KBG5hbWUYASABKAlCMOBBAvpBKgoobWVtb3J5c3RvcmUu",
-            "Z29vZ2xlYXBpcy5jb20vVG9rZW5BdXRoVXNlchIfCgpyZXF1ZXN0X2lkGAIg",
-            "ASgJQgvgQQHijM/XCAIIARISCgVmb3JjZRgDIAEoCEID4EEBIqUBChNBZGRB",
-            "dXRoVG9rZW5SZXF1ZXN0EkkKD3Rva2VuX2F1dGhfdXNlchgBIAEoCUIw4EEC",
-            "+kEqCihtZW1vcnlzdG9yZS5nb29nbGVhcGlzLmNvbS9Ub2tlbkF1dGhVc2Vy",
-            "EkMKCmF1dGhfdG9rZW4YAiABKAsyKi5nb29nbGUuY2xvdWQubWVtb3J5c3Rv",
-            "cmUudjFiZXRhLkF1dGhUb2tlbkID4EECIlQKFkRlbGV0ZUF1dGhUb2tlblJl",
-            "cXVlc3QSOgoEbmFtZRgBIAEoCUIs4EEC+kEmCiRtZW1vcnlzdG9yZS5nb29n",
-            "bGVhcGlzLmNvbS9BdXRoVG9rZW4ikQQKFENlcnRpZmljYXRlQXV0aG9yaXR5",
-            "Em4KEW1hbmFnZWRfc2VydmVyX2NhGAIgASgLMlEuZ29vZ2xlLmNsb3VkLm1l",
-            "bW9yeXN0b3JlLnYxYmV0YS5DZXJ0aWZpY2F0ZUF1dGhvcml0eS5NYW5hZ2Vk",
-            "Q2VydGlmaWNhdGVBdXRob3JpdHlIABIRCgRuYW1lGAEgASgJQgPgQQgarwEK",
-            "G01hbmFnZWRDZXJ0aWZpY2F0ZUF1dGhvcml0eRJtCghjYV9jZXJ0cxgBIAMo",
-            "CzJbLmdvb2dsZS5jbG91ZC5tZW1vcnlzdG9yZS52MWJldGEuQ2VydGlmaWNh",
-            "dGVBdXRob3JpdHkuTWFuYWdlZENlcnRpZmljYXRlQXV0aG9yaXR5LkNlcnRD",
-            "aGFpbhohCglDZXJ0Q2hhaW4SFAoMY2VydGlmaWNhdGVzGAEgAygJOrYB6kGy",
-            "AQovbWVtb3J5c3RvcmUuZ29vZ2xlYXBpcy5jb20vQ2VydGlmaWNhdGVBdXRo",
-            "b3JpdHkSUXByb2plY3RzL3twcm9qZWN0fS9sb2NhdGlvbnMve2xvY2F0aW9u",
-            "fS9pbnN0YW5jZXMve2luc3RhbmNlfS9jZXJ0aWZpY2F0ZUF1dGhvcml0eSoW",
-            "Y2VydGlmaWNhdGVBdXRob3JpdGllczIUY2VydGlmaWNhdGVBdXRob3JpdHlC",
-            "CwoJc2VydmVyX2NhIogFCiJTaGFyZWRSZWdpb25hbENlcnRpZmljYXRlQXV0",
-            "aG9yaXR5EoQBChFtYW5hZ2VkX3NlcnZlcl9jYRgCIAEoCzJnLmdvb2dsZS5j",
-            "bG91ZC5tZW1vcnlzdG9yZS52MWJldGEuU2hhcmVkUmVnaW9uYWxDZXJ0aWZp",
-            "Y2F0ZUF1dGhvcml0eS5SZWdpb25hbE1hbmFnZWRDZXJ0aWZpY2F0ZUF1dGhv",
-            "cml0eUgAEhEKBG5hbWUYASABKAlCA+BBCBreAQojUmVnaW9uYWxNYW5hZ2Vk",
-            "Q2VydGlmaWNhdGVBdXRob3JpdHkSiwEKCGNhX2NlcnRzGAEgAygLMnkuZ29v",
-            "Z2xlLmNsb3VkLm1lbW9yeXN0b3JlLnYxYmV0YS5TaGFyZWRSZWdpb25hbENl",
-            "cnRpZmljYXRlQXV0aG9yaXR5LlJlZ2lvbmFsTWFuYWdlZENlcnRpZmljYXRl",
-            "QXV0aG9yaXR5LlJlZ2lvbmFsQ2VydENoYWluGikKEVJlZ2lvbmFsQ2VydENo",
-            "YWluEhQKDGNlcnRpZmljYXRlcxgBIAMoCTrZAepB1QEKPW1lbW9yeXN0b3Jl",
-            "Lmdvb2dsZWFwaXMuY29tL1NoYXJlZFJlZ2lvbmFsQ2VydGlmaWNhdGVBdXRo",
-            "b3JpdHkSSnByb2plY3RzL3twcm9qZWN0fS9sb2NhdGlvbnMve2xvY2F0aW9u",
-            "fS9zaGFyZWRSZWdpb25hbENlcnRpZmljYXRlQXV0aG9yaXR5KiRzaGFyZWRS",
-            "ZWdpb25hbENlcnRpZmljYXRlQXV0aG9yaXRpZXMyInNoYXJlZFJlZ2lvbmFs",
-            "Q2VydGlmaWNhdGVBdXRob3JpdHlCCwoJc2VydmVyX2NhIoMBCixHZXRTaGFy",
-            "ZWRSZWdpb25hbENlcnRpZmljYXRlQXV0aG9yaXR5UmVxdWVzdBJTCgRuYW1l",
-            "GAEgASgJQkXgQQL6QT8KPW1lbW9yeXN0b3JlLmdvb2dsZWFwaXMuY29tL1No",
-            "YXJlZFJlZ2lvbmFsQ2VydGlmaWNhdGVBdXRob3JpdHkigAIKEU9wZXJhdGlv",
-            "bk1ldGFkYXRhEjQKC2NyZWF0ZV90aW1lGAEgASgLMhouZ29vZ2xlLnByb3Rv",
-            "YnVmLlRpbWVzdGFtcEID4EEDEjEKCGVuZF90aW1lGAIgASgLMhouZ29vZ2xl",
-            "LnByb3RvYnVmLlRpbWVzdGFtcEID4EEDEhMKBnRhcmdldBgDIAEoCUID4EED",
-            "EhEKBHZlcmIYBCABKAlCA+BBAxIbCg5zdGF0dXNfbWVzc2FnZRgFIAEoCUID",
-            "4EEDEiMKFnJlcXVlc3RlZF9jYW5jZWxsYXRpb24YBiABKAhCA+BBAxIYCgth",
-            "cGlfdmVyc2lvbhgHIAEoCUID4EEDIv4ECg5FbmNyeXB0aW9uSW5mbxJSCg9l",
-            "bmNyeXB0aW9uX3R5cGUYASABKA4yNC5nb29nbGUuY2xvdWQubWVtb3J5c3Rv",
-            "cmUudjFiZXRhLkVuY3J5cHRpb25JbmZvLlR5cGVCA+BBAxJKChBrbXNfa2V5",
-            "X3ZlcnNpb25zGAIgAygJQjDgQQP6QSoKKGNsb3Vka21zLmdvb2dsZWFwaXMu",
-            "Y29tL0NyeXB0b0tleVZlcnNpb24SXwoVa21zX2tleV9wcmltYXJ5X3N0YXRl",
+            "dGEuQ29ubmVjdGlvblR5cGVCBOJBAQMSRQoKaXBfdmVyc2lvbhgKIAEoDjIq",
+            "Lmdvb2dsZS5jbG91ZC5tZW1vcnlzdG9yZS52MWJldGEuSXBWZXJzaW9uQgXi",
+            "QQIBBUIHCgVwb3J0cyKIBAoNUHNjQ29ubmVjdGlvbhIUCgRwb3J0GAkgASgF",
+            "QgTiQQEBSAASHwoRcHNjX2Nvbm5lY3Rpb25faWQYASABKAlCBOJBAQISIAoK",
+            "aXBfYWRkcmVzcxgCIAEoCUIM4kEBAuKMz9cIAggEEkcKD2ZvcndhcmRpbmdf",
+            "cnVsZRgDIAEoCUIu4kEBAvpBJwolY29tcHV0ZS5nb29nbGVhcGlzLmNvbS9G",
+            "b3J3YXJkaW5nUnVsZRIYCgpwcm9qZWN0X2lkGAQgASgJQgTiQQEDEjgKB25l",
+            "dHdvcmsYBSABKAlCJ+JBAQL6QSAKHmNvbXB1dGUuZ29vZ2xlYXBpcy5jb20v",
+            "TmV0d29yaxJNChJzZXJ2aWNlX2F0dGFjaG1lbnQYBiABKAlCMeJBAQL6QSoK",
+            "KGNvbXB1dGUuZ29vZ2xlYXBpcy5jb20vU2VydmljZUF0dGFjaG1lbnQSWQoV",
+            "cHNjX2Nvbm5lY3Rpb25fc3RhdHVzGAcgASgOMjQuZ29vZ2xlLmNsb3VkLm1l",
+            "bW9yeXN0b3JlLnYxYmV0YS5Qc2NDb25uZWN0aW9uU3RhdHVzQgTiQQEDEk4K",
+            "D2Nvbm5lY3Rpb25fdHlwZRgIIAEoDjIvLmdvb2dsZS5jbG91ZC5tZW1vcnlz",
+            "dG9yZS52MWJldGEuQ29ubmVjdGlvblR5cGVCBOJBAQNCBwoFcG9ydHMieAoR",
+            "RGlzY292ZXJ5RW5kcG9pbnQSFQoHYWRkcmVzcxgBIAEoCUIE4kEBAxISCgRw",
+            "b3J0GAIgASgFQgTiQQEDEjgKB25ldHdvcmsYBCABKAlCJ+JBAQP6QSAKHmNv",
+            "bXB1dGUuZ29vZ2xlYXBpcy5jb20vTmV0d29yayLxBgoRUGVyc2lzdGVuY2VD",
+            "b25maWcSVgoEbW9kZRgBIAEoDjJCLmdvb2dsZS5jbG91ZC5tZW1vcnlzdG9y",
+            "ZS52MWJldGEuUGVyc2lzdGVuY2VDb25maWcuUGVyc2lzdGVuY2VNb2RlQgTi",
+            "QQEBElYKCnJkYl9jb25maWcYAiABKAsyPC5nb29nbGUuY2xvdWQubWVtb3J5",
+            "c3RvcmUudjFiZXRhLlBlcnNpc3RlbmNlQ29uZmlnLlJEQkNvbmZpZ0IE4kEB",
+            "ARJWCgphb2ZfY29uZmlnGAMgASgLMjwuZ29vZ2xlLmNsb3VkLm1lbW9yeXN0",
+            "b3JlLnYxYmV0YS5QZXJzaXN0ZW5jZUNvbmZpZy5BT0ZDb25maWdCBOJBAQEa",
+            "twIKCVJEQkNvbmZpZxJuChNyZGJfc25hcHNob3RfcGVyaW9kGAEgASgOMksu",
+            "Z29vZ2xlLmNsb3VkLm1lbW9yeXN0b3JlLnYxYmV0YS5QZXJzaXN0ZW5jZUNv",
+            "bmZpZy5SREJDb25maWcuU25hcHNob3RQZXJpb2RCBOJBAQESQQoXcmRiX3Nu",
+            "YXBzaG90X3N0YXJ0X3RpbWUYAiABKAsyGi5nb29nbGUucHJvdG9idWYuVGlt",
+            "ZXN0YW1wQgTiQQEBIncKDlNuYXBzaG90UGVyaW9kEh8KG1NOQVBTSE9UX1BF",
+            "UklPRF9VTlNQRUNJRklFRBAAEgwKCE9ORV9IT1VSEAESDQoJU0lYX0hPVVJT",
+            "EAISEAoMVFdFTFZFX0hPVVJTEAMSFQoRVFdFTlRZX0ZPVVJfSE9VUlMQBBrE",
+            "AQoJQU9GQ29uZmlnEmQKDGFwcGVuZF9mc3luYxgBIAEoDjJILmdvb2dsZS5j",
+            "bG91ZC5tZW1vcnlzdG9yZS52MWJldGEuUGVyc2lzdGVuY2VDb25maWcuQU9G",
+            "Q29uZmlnLkFwcGVuZEZzeW5jQgTiQQEBIlEKC0FwcGVuZEZzeW5jEhwKGEFQ",
+            "UEVORF9GU1lOQ19VTlNQRUNJRklFRBAAEgkKBU5FVkVSEAESDQoJRVZFUllf",
+            "U0VDEAISCgoGQUxXQVlTEAMiUwoPUGVyc2lzdGVuY2VNb2RlEiAKHFBFUlNJ",
+            "U1RFTkNFX01PREVfVU5TUEVDSUZJRUQQABIMCghESVNBQkxFRBABEgcKA1JE",
+            "QhACEgcKA0FPRhADIiMKCk5vZGVDb25maWcSFQoHc2l6ZV9nYhgBIAEoAUIE",
+            "4kEBAyKgAgoWWm9uZURpc3RyaWJ1dGlvbkNvbmZpZxISCgR6b25lGAIgASgJ",
+            "QgTiQQEBEhMKBXpvbmVzGAMgAygJQgTiQQEBEhoKDGFjdGl2ZV96b25lcxgE",
+            "IAMoCUIE4kEBAxJgCgRtb2RlGAEgASgOMkwuZ29vZ2xlLmNsb3VkLm1lbW9y",
+            "eXN0b3JlLnYxYmV0YS5ab25lRGlzdHJpYnV0aW9uQ29uZmlnLlpvbmVEaXN0",
+            "cmlidXRpb25Nb2RlQgTiQQEBIl8KFFpvbmVEaXN0cmlidXRpb25Nb2RlEiYK",
+            "IlpPTkVfRElTVFJJQlVUSU9OX01PREVfVU5TUEVDSUZJRUQQABIOCgpNVUxU",
+            "SV9aT05FEAESDwoLU0lOR0xFX1pPTkUQAiLVAgocUmVzY2hlZHVsZU1haW50",
+            "ZW5hbmNlUmVxdWVzdBI6CgRuYW1lGAEgASgJQiziQQEC+kElCiNtZW1vcnlz",
+            "dG9yZS5nb29nbGVhcGlzLmNvbS9JbnN0YW5jZRJrCg9yZXNjaGVkdWxlX3R5",
+            "cGUYAiABKA4yTC5nb29nbGUuY2xvdWQubWVtb3J5c3RvcmUudjFiZXRhLlJl",
+            "c2NoZWR1bGVNYWludGVuYW5jZVJlcXVlc3QuUmVzY2hlZHVsZVR5cGVCBOJB",
+            "AQISNwoNc2NoZWR1bGVfdGltZRgDIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5U",
+            "aW1lc3RhbXBCBOJBAQEiUwoOUmVzY2hlZHVsZVR5cGUSHwobUkVTQ0hFRFVM",
+            "RV9UWVBFX1VOU1BFQ0lGSUVEEAASDQoJSU1NRURJQVRFEAESEQoNU1BFQ0lG",
+            "SUNfVElNRRADIooBChZMaXN0QWNsUG9saWNpZXNSZXF1ZXN0Ej0KBnBhcmVu",
+            "dBgBIAEoCUIt4kEBAvpBJhIkbWVtb3J5c3RvcmUuZ29vZ2xlYXBpcy5jb20v",
+            "QWNsUG9saWN5EhcKCXBhZ2Vfc2l6ZRgCIAEoBUIE4kEBARIYCgpwYWdlX3Rv",
+            "a2VuGAMgASgJQgTiQQEBIo8BChdMaXN0QWNsUG9saWNpZXNSZXNwb25zZRJA",
+            "CgxhY2xfcG9saWNpZXMYASADKAsyKi5nb29nbGUuY2xvdWQubWVtb3J5c3Rv",
+            "cmUudjFiZXRhLkFjbFBvbGljeRIXCg9uZXh0X3BhZ2VfdG9rZW4YAiABKAkS",
+            "GQoLdW5yZWFjaGFibGUYAyADKAlCBOJBAQYimQEKHUxpc3RBY2xQb2xpY3lS",
+            "ZXZpc2lvbnNSZXF1ZXN0EkUKBnBhcmVudBgBIAEoCUI14kEBAvpBLhIsbWVt",
+            "b3J5c3RvcmUuZ29vZ2xlYXBpcy5jb20vQWNsUG9saWN5UmV2aXNpb24SFwoJ",
+            "cGFnZV9zaXplGAIgASgFQgTiQQEBEhgKCnBhZ2VfdG9rZW4YAyABKAlCBOJB",
+            "AQEipgEKHkxpc3RBY2xQb2xpY3lSZXZpc2lvbnNSZXNwb25zZRJQChRhY2xf",
+            "cG9saWN5X3JldmlzaW9ucxgBIAMoCzIyLmdvb2dsZS5jbG91ZC5tZW1vcnlz",
+            "dG9yZS52MWJldGEuQWNsUG9saWN5UmV2aXNpb24SFwoPbmV4dF9wYWdlX3Rv",
+            "a2VuGAIgASgJEhkKC3VucmVhY2hhYmxlGAMgAygJQgTiQQEGIrUBChRMaXN0",
+            "SW5zdGFuY2VzUmVxdWVzdBI8CgZwYXJlbnQYASABKAlCLOJBAQL6QSUSI21l",
+            "bW9yeXN0b3JlLmdvb2dsZWFwaXMuY29tL0luc3RhbmNlEhcKCXBhZ2Vfc2l6",
+            "ZRgCIAEoBUIE4kEBARIYCgpwYWdlX3Rva2VuGAMgASgJQgTiQQEBEhQKBmZp",
+            "bHRlchgEIAEoCUIE4kEBARIWCghvcmRlcl9ieRgFIAEoCUIE4kEBASKDAQoV",
+            "TGlzdEluc3RhbmNlc1Jlc3BvbnNlEjwKCWluc3RhbmNlcxgBIAMoCzIpLmdv",
+            "b2dsZS5jbG91ZC5tZW1vcnlzdG9yZS52MWJldGEuSW5zdGFuY2USFwoPbmV4",
+            "dF9wYWdlX3Rva2VuGAIgASgJEhMKC3VucmVhY2hhYmxlGAMgAygJIlIKE0dl",
+            "dEFjbFBvbGljeVJlcXVlc3QSOwoEbmFtZRgBIAEoCUIt4kEBAvpBJgokbWVt",
+            "b3J5c3RvcmUuZ29vZ2xlYXBpcy5jb20vQWNsUG9saWN5ImIKG0dldEFjbFBv",
+            "bGljeVJldmlzaW9uUmVxdWVzdBJDCgRuYW1lGAEgASgJQjXiQQEC+kEuCixt",
+            "ZW1vcnlzdG9yZS5nb29nbGVhcGlzLmNvbS9BY2xQb2xpY3lSZXZpc2lvbiJQ",
+            "ChJHZXRJbnN0YW5jZVJlcXVlc3QSOgoEbmFtZRgBIAEoCUIs4kEBAvpBJQoj",
+            "bWVtb3J5c3RvcmUuZ29vZ2xlYXBpcy5jb20vSW5zdGFuY2Ui3AEKFkNyZWF0",
+            "ZUFjbFBvbGljeVJlcXVlc3QSPQoGcGFyZW50GAEgASgJQi3iQQEC+kEmEiRt",
+            "ZW1vcnlzdG9yZS5nb29nbGVhcGlzLmNvbS9BY2xQb2xpY3kSGwoNYWNsX3Bv",
+            "bGljeV9pZBgCIAEoCUIE4kEBAhJECgphY2xfcG9saWN5GAMgASgLMiouZ29v",
+            "Z2xlLmNsb3VkLm1lbW9yeXN0b3JlLnYxYmV0YS5BY2xQb2xpY3lCBOJBAQIS",
+            "IAoKcmVxdWVzdF9pZBgEIAEoCUIM4kEBAeKMz9cIAggBItUBChVDcmVhdGVJ",
+            "bnN0YW5jZVJlcXVlc3QSPAoGcGFyZW50GAEgASgJQiziQQEC+kElEiNtZW1v",
+            "cnlzdG9yZS5nb29nbGVhcGlzLmNvbS9JbnN0YW5jZRIZCgtpbnN0YW5jZV9p",
+            "ZBgCIAEoCUIE4kEBAhJBCghpbnN0YW5jZRgDIAEoCzIpLmdvb2dsZS5jbG91",
+            "ZC5tZW1vcnlzdG9yZS52MWJldGEuSW5zdGFuY2VCBOJBAQISIAoKcmVxdWVz",
+            "dF9pZBgEIAEoCUIM4kEBAeKMz9cIAggBIrcBChZVcGRhdGVBY2xQb2xpY3lS",
+            "ZXF1ZXN0EkQKCmFjbF9wb2xpY3kYASABKAsyKi5nb29nbGUuY2xvdWQubWVt",
+            "b3J5c3RvcmUudjFiZXRhLkFjbFBvbGljeUIE4kEBAhI1Cgt1cGRhdGVfbWFz",
+            "axgCIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5GaWVsZE1hc2tCBOJBAQESIAoK",
+            "cmVxdWVzdF9pZBgDIAEoCUIM4kEBAeKMz9cIAggBIrMBChVVcGRhdGVJbnN0",
+            "YW5jZVJlcXVlc3QSNQoLdXBkYXRlX21hc2sYASABKAsyGi5nb29nbGUucHJv",
+            "dG9idWYuRmllbGRNYXNrQgTiQQEBEkEKCGluc3RhbmNlGAIgASgLMikuZ29v",
+            "Z2xlLmNsb3VkLm1lbW9yeXN0b3JlLnYxYmV0YS5JbnN0YW5jZUIE4kEBAhIg",
+            "CgpyZXF1ZXN0X2lkGAMgASgJQgziQQEB4ozP1wgCCAEiiwEKFkRlbGV0ZUFj",
+            "bFBvbGljeVJlcXVlc3QSOwoEbmFtZRgBIAEoCUIt4kEBAvpBJgokbWVtb3J5",
+            "c3RvcmUuZ29vZ2xlYXBpcy5jb20vQWNsUG9saWN5EiAKCnJlcXVlc3RfaWQY",
+            "AiABKAlCDOJBAQHijM/XCAIIARISCgRldGFnGAMgASgJQgTiQQEBInUKFURl",
+            "bGV0ZUluc3RhbmNlUmVxdWVzdBI6CgRuYW1lGAEgASgJQiziQQEC+kElCiNt",
+            "ZW1vcnlzdG9yZS5nb29nbGVhcGlzLmNvbS9JbnN0YW5jZRIgCgpyZXF1ZXN0",
+            "X2lkGAIgASgJQgziQQEB4ozP1wgCCAEilwEKHExpc3RCYWNrdXBDb2xsZWN0",
+            "aW9uc1JlcXVlc3QSRAoGcGFyZW50GAEgASgJQjTiQQEC+kEtEittZW1vcnlz",
+            "dG9yZS5nb29nbGVhcGlzLmNvbS9CYWNrdXBDb2xsZWN0aW9uEhcKCXBhZ2Vf",
+            "c2l6ZRgCIAEoBUIE4kEBARIYCgpwYWdlX3Rva2VuGAMgASgJQgTiQQEBIpwB",
+            "Ch1MaXN0QmFja3VwQ29sbGVjdGlvbnNSZXNwb25zZRJNChJiYWNrdXBfY29s",
+            "bGVjdGlvbnMYASADKAsyMS5nb29nbGUuY2xvdWQubWVtb3J5c3RvcmUudjFi",
+            "ZXRhLkJhY2t1cENvbGxlY3Rpb24SFwoPbmV4dF9wYWdlX3Rva2VuGAIgASgJ",
+            "EhMKC3VucmVhY2hhYmxlGAMgAygJImAKGkdldEJhY2t1cENvbGxlY3Rpb25S",
+            "ZXF1ZXN0EkIKBG5hbWUYASABKAlCNOJBAQL6QS0KK21lbW9yeXN0b3JlLmdv",
+            "b2dsZWFwaXMuY29tL0JhY2t1cENvbGxlY3Rpb24igwEKEkxpc3RCYWNrdXBz",
+            "UmVxdWVzdBI6CgZwYXJlbnQYASABKAlCKuJBAQL6QSMSIW1lbW9yeXN0b3Jl",
+            "Lmdvb2dsZWFwaXMuY29tL0JhY2t1cBIXCglwYWdlX3NpemUYAiABKAVCBOJB",
+            "AQESGAoKcGFnZV90b2tlbhgDIAEoCUIE4kEBASJ9ChNMaXN0QmFja3Vwc1Jl",
+            "c3BvbnNlEjgKB2JhY2t1cHMYASADKAsyJy5nb29nbGUuY2xvdWQubWVtb3J5",
+            "c3RvcmUudjFiZXRhLkJhY2t1cBIXCg9uZXh0X3BhZ2VfdG9rZW4YAiABKAkS",
+            "EwoLdW5yZWFjaGFibGUYAyADKAkiTAoQR2V0QmFja3VwUmVxdWVzdBI4CgRu",
+            "YW1lGAEgASgJQiriQQEC+kEjCiFtZW1vcnlzdG9yZS5nb29nbGVhcGlzLmNv",
+            "bS9CYWNrdXAicQoTRGVsZXRlQmFja3VwUmVxdWVzdBI4CgRuYW1lGAEgASgJ",
+            "QiriQQEC+kEjCiFtZW1vcnlzdG9yZS5nb29nbGVhcGlzLmNvbS9CYWNrdXAS",
+            "IAoKcmVxdWVzdF9pZBgCIAEoCUIM4kEBAeKMz9cIAggBInQKE0V4cG9ydEJh",
+            "Y2t1cFJlcXVlc3QSFAoKZ2NzX2J1Y2tldBgCIAEoCUgAEjgKBG5hbWUYASAB",
+            "KAlCKuJBAQL6QSMKIW1lbW9yeXN0b3JlLmdvb2dsZWFwaXMuY29tL0JhY2t1",
+            "cEINCgtkZXN0aW5hdGlvbiKtAQoVQmFja3VwSW5zdGFuY2VSZXF1ZXN0EjoK",
+            "BG5hbWUYASABKAlCLOJBAQL6QSUKI21lbW9yeXN0b3JlLmdvb2dsZWFwaXMu",
+            "Y29tL0luc3RhbmNlEiwKA3R0bBgCIAEoCzIZLmdvb2dsZS5wcm90b2J1Zi5E",
+            "dXJhdGlvbkIE4kEBARIcCgliYWNrdXBfaWQYAyABKAlCBOJBAQFIAIgBAUIM",
+            "CgpfYmFja3VwX2lkIlwKHkdldENlcnRpZmljYXRlQXV0aG9yaXR5UmVxdWVz",
+            "dBI6CgRuYW1lGAEgASgJQiziQQEC+kElCiNtZW1vcnlzdG9yZS5nb29nbGVh",
+            "cGlzLmNvbS9JbnN0YW5jZSK/AQoZTGlzdFRva2VuQXV0aFVzZXJzUmVxdWVz",
+            "dBJBCgZwYXJlbnQYASABKAlCMeJBAQL6QSoSKG1lbW9yeXN0b3JlLmdvb2ds",
+            "ZWFwaXMuY29tL1Rva2VuQXV0aFVzZXISFwoJcGFnZV9zaXplGAIgASgFQgTi",
+            "QQEBEhgKCnBhZ2VfdG9rZW4YAyABKAlCBOJBAQESFAoGZmlsdGVyGAQgASgJ",
+            "QgTiQQEBEhYKCG9yZGVyX2J5GAUgASgJQgTiQQEBIpoBChpMaXN0VG9rZW5B",
+            "dXRoVXNlcnNSZXNwb25zZRJIChB0b2tlbl9hdXRoX3VzZXJzGAEgAygLMi4u",
+            "Z29vZ2xlLmNsb3VkLm1lbW9yeXN0b3JlLnYxYmV0YS5Ub2tlbkF1dGhVc2Vy",
+            "EhcKD25leHRfcGFnZV90b2tlbhgCIAEoCRIZCgt1bnJlYWNoYWJsZRgDIAMo",
+            "CUIE4kEBBiJaChdHZXRUb2tlbkF1dGhVc2VyUmVxdWVzdBI/CgRuYW1lGAEg",
+            "ASgJQjHiQQEC+kEqCihtZW1vcnlzdG9yZS5nb29nbGVhcGlzLmNvbS9Ub2tl",
+            "bkF1dGhVc2VyIrcBChVMaXN0QXV0aFRva2Vuc1JlcXVlc3QSPQoGcGFyZW50",
+            "GAEgASgJQi3iQQEC+kEmEiRtZW1vcnlzdG9yZS5nb29nbGVhcGlzLmNvbS9B",
+            "dXRoVG9rZW4SFwoJcGFnZV9zaXplGAIgASgFQgTiQQEBEhgKCnBhZ2VfdG9r",
+            "ZW4YAyABKAlCBOJBAQESFAoGZmlsdGVyGAQgASgJQgTiQQEBEhYKCG9yZGVy",
+            "X2J5GAUgASgJQgTiQQEBIo0BChZMaXN0QXV0aFRva2Vuc1Jlc3BvbnNlEj8K",
+            "C2F1dGhfdG9rZW5zGAEgAygLMiouZ29vZ2xlLmNsb3VkLm1lbW9yeXN0b3Jl",
+            "LnYxYmV0YS5BdXRoVG9rZW4SFwoPbmV4dF9wYWdlX3Rva2VuGAIgASgJEhkK",
+            "C3VucmVhY2hhYmxlGAMgAygJQgTiQQEGIlIKE0dldEF1dGhUb2tlblJlcXVl",
+            "c3QSOwoEbmFtZRgBIAEoCUIt4kEBAvpBJgokbWVtb3J5c3RvcmUuZ29vZ2xl",
+            "YXBpcy5jb20vQXV0aFRva2VuIngKF0FkZFRva2VuQXV0aFVzZXJSZXF1ZXN0",
+            "Ej4KCGluc3RhbmNlGAEgASgJQiziQQEC+kElCiNtZW1vcnlzdG9yZS5nb29n",
+            "bGVhcGlzLmNvbS9JbnN0YW5jZRIdCg90b2tlbl9hdXRoX3VzZXIYAiABKAlC",
+            "BOJBAQIilAEKGkRlbGV0ZVRva2VuQXV0aFVzZXJSZXF1ZXN0Ej8KBG5hbWUY",
+            "ASABKAlCMeJBAQL6QSoKKG1lbW9yeXN0b3JlLmdvb2dsZWFwaXMuY29tL1Rv",
+            "a2VuQXV0aFVzZXISIAoKcmVxdWVzdF9pZBgCIAEoCUIM4kEBAeKMz9cIAggB",
+            "EhMKBWZvcmNlGAMgASgIQgTiQQEBIqcBChNBZGRBdXRoVG9rZW5SZXF1ZXN0",
+            "EkoKD3Rva2VuX2F1dGhfdXNlchgBIAEoCUIx4kEBAvpBKgoobWVtb3J5c3Rv",
+            "cmUuZ29vZ2xlYXBpcy5jb20vVG9rZW5BdXRoVXNlchJECgphdXRoX3Rva2Vu",
+            "GAIgASgLMiouZ29vZ2xlLmNsb3VkLm1lbW9yeXN0b3JlLnYxYmV0YS5BdXRo",
+            "VG9rZW5CBOJBAQIiVQoWRGVsZXRlQXV0aFRva2VuUmVxdWVzdBI7CgRuYW1l",
+            "GAEgASgJQi3iQQEC+kEmCiRtZW1vcnlzdG9yZS5nb29nbGVhcGlzLmNvbS9B",
+            "dXRoVG9rZW4ikgQKFENlcnRpZmljYXRlQXV0aG9yaXR5Em4KEW1hbmFnZWRf",
+            "c2VydmVyX2NhGAIgASgLMlEuZ29vZ2xlLmNsb3VkLm1lbW9yeXN0b3JlLnYx",
+            "YmV0YS5DZXJ0aWZpY2F0ZUF1dGhvcml0eS5NYW5hZ2VkQ2VydGlmaWNhdGVB",
+            "dXRob3JpdHlIABISCgRuYW1lGAEgASgJQgTiQQEIGq8BChtNYW5hZ2VkQ2Vy",
+            "dGlmaWNhdGVBdXRob3JpdHkSbQoIY2FfY2VydHMYASADKAsyWy5nb29nbGUu",
+            "Y2xvdWQubWVtb3J5c3RvcmUudjFiZXRhLkNlcnRpZmljYXRlQXV0aG9yaXR5",
+            "Lk1hbmFnZWRDZXJ0aWZpY2F0ZUF1dGhvcml0eS5DZXJ0Q2hhaW4aIQoJQ2Vy",
+            "dENoYWluEhQKDGNlcnRpZmljYXRlcxgBIAMoCTq2AepBsgEKL21lbW9yeXN0",
+            "b3JlLmdvb2dsZWFwaXMuY29tL0NlcnRpZmljYXRlQXV0aG9yaXR5ElFwcm9q",
+            "ZWN0cy97cHJvamVjdH0vbG9jYXRpb25zL3tsb2NhdGlvbn0vaW5zdGFuY2Vz",
+            "L3tpbnN0YW5jZX0vY2VydGlmaWNhdGVBdXRob3JpdHkqFmNlcnRpZmljYXRl",
+            "QXV0aG9yaXRpZXMyFGNlcnRpZmljYXRlQXV0aG9yaXR5QgsKCXNlcnZlcl9j",
+            "YSKJBQoiU2hhcmVkUmVnaW9uYWxDZXJ0aWZpY2F0ZUF1dGhvcml0eRKEAQoR",
+            "bWFuYWdlZF9zZXJ2ZXJfY2EYAiABKAsyZy5nb29nbGUuY2xvdWQubWVtb3J5",
+            "c3RvcmUudjFiZXRhLlNoYXJlZFJlZ2lvbmFsQ2VydGlmaWNhdGVBdXRob3Jp",
+            "dHkuUmVnaW9uYWxNYW5hZ2VkQ2VydGlmaWNhdGVBdXRob3JpdHlIABISCgRu",
+            "YW1lGAEgASgJQgTiQQEIGt4BCiNSZWdpb25hbE1hbmFnZWRDZXJ0aWZpY2F0",
+            "ZUF1dGhvcml0eRKLAQoIY2FfY2VydHMYASADKAsyeS5nb29nbGUuY2xvdWQu",
+            "bWVtb3J5c3RvcmUudjFiZXRhLlNoYXJlZFJlZ2lvbmFsQ2VydGlmaWNhdGVB",
+            "dXRob3JpdHkuUmVnaW9uYWxNYW5hZ2VkQ2VydGlmaWNhdGVBdXRob3JpdHku",
+            "UmVnaW9uYWxDZXJ0Q2hhaW4aKQoRUmVnaW9uYWxDZXJ0Q2hhaW4SFAoMY2Vy",
+            "dGlmaWNhdGVzGAEgAygJOtkB6kHVAQo9bWVtb3J5c3RvcmUuZ29vZ2xlYXBp",
+            "cy5jb20vU2hhcmVkUmVnaW9uYWxDZXJ0aWZpY2F0ZUF1dGhvcml0eRJKcHJv",
+            "amVjdHMve3Byb2plY3R9L2xvY2F0aW9ucy97bG9jYXRpb259L3NoYXJlZFJl",
+            "Z2lvbmFsQ2VydGlmaWNhdGVBdXRob3JpdHkqJHNoYXJlZFJlZ2lvbmFsQ2Vy",
+            "dGlmaWNhdGVBdXRob3JpdGllczIic2hhcmVkUmVnaW9uYWxDZXJ0aWZpY2F0",
+            "ZUF1dGhvcml0eUILCglzZXJ2ZXJfY2EihAEKLEdldFNoYXJlZFJlZ2lvbmFs",
+            "Q2VydGlmaWNhdGVBdXRob3JpdHlSZXF1ZXN0ElQKBG5hbWUYASABKAlCRuJB",
+            "AQL6QT8KPW1lbW9yeXN0b3JlLmdvb2dsZWFwaXMuY29tL1NoYXJlZFJlZ2lv",
+            "bmFsQ2VydGlmaWNhdGVBdXRob3JpdHkihwIKEU9wZXJhdGlvbk1ldGFkYXRh",
+            "EjUKC2NyZWF0ZV90aW1lGAEgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVz",
+            "dGFtcEIE4kEBAxIyCghlbmRfdGltZRgCIAEoCzIaLmdvb2dsZS5wcm90b2J1",
+            "Zi5UaW1lc3RhbXBCBOJBAQMSFAoGdGFyZ2V0GAMgASgJQgTiQQEDEhIKBHZl",
+            "cmIYBCABKAlCBOJBAQMSHAoOc3RhdHVzX21lc3NhZ2UYBSABKAlCBOJBAQMS",
+            "JAoWcmVxdWVzdGVkX2NhbmNlbGxhdGlvbhgGIAEoCEIE4kEBAxIZCgthcGlf",
+            "dmVyc2lvbhgHIAEoCUIE4kEBAyKCBQoORW5jcnlwdGlvbkluZm8SUwoPZW5j",
+            "cnlwdGlvbl90eXBlGAEgASgOMjQuZ29vZ2xlLmNsb3VkLm1lbW9yeXN0b3Jl",
+            "LnYxYmV0YS5FbmNyeXB0aW9uSW5mby5UeXBlQgTiQQEDEksKEGttc19rZXlf",
+            "dmVyc2lvbnMYAiADKAlCMeJBAQP6QSoKKGNsb3Vka21zLmdvb2dsZWFwaXMu",
+            "Y29tL0NyeXB0b0tleVZlcnNpb24SYAoVa21zX2tleV9wcmltYXJ5X3N0YXRl",
             "GAMgASgOMjsuZ29vZ2xlLmNsb3VkLm1lbW9yeXN0b3JlLnYxYmV0YS5FbmNy",
-            "eXB0aW9uSW5mby5LbXNLZXlTdGF0ZUID4EEDEjkKEGxhc3RfdXBkYXRlX3Rp",
-            "bWUYBCABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgPgQQMiXAoE",
-            "VHlwZRIUChBUWVBFX1VOU1BFQ0lGSUVEEAASHQoZR09PR0xFX0RFRkFVTFRf",
-            "RU5DUllQVElPThABEh8KG0NVU1RPTUVSX01BTkFHRURfRU5DUllQVElPThAC",
-            "ItEBCgtLbXNLZXlTdGF0ZRIdChlLTVNfS0VZX1NUQVRFX1VOU1BFQ0lGSUVE",
-            "EAASCwoHRU5BQkxFRBABEhUKEVBFUk1JU1NJT05fREVOSUVEEAISDAoIRElT",
-            "QUJMRUQQAxINCglERVNUUk9ZRUQQBBIVChFERVNUUk9ZX1NDSEVEVUxFRBAF",
-            "EiAKHEVLTV9LRVlfVU5SRUFDSEFCTEVfREVURUNURUQQBhIUChBCSUxMSU5H",
-            "X0RJU0FCTEVEEAcSEwoPVU5LTk9XTl9GQUlMVVJFEAgqVwoTUHNjQ29ubmVj",
-            "dGlvblN0YXR1cxIlCiFQU0NfQ09OTkVDVElPTl9TVEFUVVNfVU5TUEVDSUZJ",
-            "RUQQABIKCgZBQ1RJVkUQARINCglOT1RfRk9VTkQQAiqJAQoOQ29ubmVjdGlv",
-            "blR5cGUSHwobQ09OTkVDVElPTl9UWVBFX1VOU1BFQ0lGSUVEEAASHQoZQ09O",
-            "TkVDVElPTl9UWVBFX0RJU0NPVkVSWRABEhsKF0NPTk5FQ1RJT05fVFlQRV9Q",
-            "UklNQVJZEAISGgoWQ09OTkVDVElPTl9UWVBFX1JFQURFUhADMpUuCgtNZW1v",
-            "cnlzdG9yZRLCAQoNTGlzdEluc3RhbmNlcxI1Lmdvb2dsZS5jbG91ZC5tZW1v",
-            "cnlzdG9yZS52MWJldGEuTGlzdEluc3RhbmNlc1JlcXVlc3QaNi5nb29nbGUu",
-            "Y2xvdWQubWVtb3J5c3RvcmUudjFiZXRhLkxpc3RJbnN0YW5jZXNSZXNwb25z",
-            "ZSJC2kEGcGFyZW50gtPkkwIzEjEvdjFiZXRhL3twYXJlbnQ9cHJvamVjdHMv",
-            "Ki9sb2NhdGlvbnMvKn0vaW5zdGFuY2VzEq8BCgtHZXRJbnN0YW5jZRIzLmdv",
-            "b2dsZS5jbG91ZC5tZW1vcnlzdG9yZS52MWJldGEuR2V0SW5zdGFuY2VSZXF1",
-            "ZXN0GikuZ29vZ2xlLmNsb3VkLm1lbW9yeXN0b3JlLnYxYmV0YS5JbnN0YW5j",
-            "ZSJA2kEEbmFtZYLT5JMCMxIxL3YxYmV0YS97bmFtZT1wcm9qZWN0cy8qL2xv",
-            "Y2F0aW9ucy8qL2luc3RhbmNlcy8qfRLrAQoOQ3JlYXRlSW5zdGFuY2USNi5n",
-            "b29nbGUuY2xvdWQubWVtb3J5c3RvcmUudjFiZXRhLkNyZWF0ZUluc3RhbmNl",
-            "UmVxdWVzdBodLmdvb2dsZS5sb25ncnVubmluZy5PcGVyYXRpb24igQHKQR0K",
-            "CEluc3RhbmNlEhFPcGVyYXRpb25NZXRhZGF0YdpBG3BhcmVudCxpbnN0YW5j",
-            "ZSxpbnN0YW5jZV9pZILT5JMCPSIxL3YxYmV0YS97cGFyZW50PXByb2plY3Rz",
-            "LyovbG9jYXRpb25zLyp9L2luc3RhbmNlczoIaW5zdGFuY2US7QEKDlVwZGF0",
-            "ZUluc3RhbmNlEjYuZ29vZ2xlLmNsb3VkLm1lbW9yeXN0b3JlLnYxYmV0YS5V",
-            "cGRhdGVJbnN0YW5jZVJlcXVlc3QaHS5nb29nbGUubG9uZ3J1bm5pbmcuT3Bl",
-            "cmF0aW9uIoMBykEdCghJbnN0YW5jZRIRT3BlcmF0aW9uTWV0YWRhdGHaQRRp",
-            "bnN0YW5jZSx1cGRhdGVfbWFza4LT5JMCRjI6L3YxYmV0YS97aW5zdGFuY2Uu",
-            "bmFtZT1wcm9qZWN0cy8qL2xvY2F0aW9ucy8qL2luc3RhbmNlcy8qfToIaW5z",
-            "dGFuY2US1gEKDkRlbGV0ZUluc3RhbmNlEjYuZ29vZ2xlLmNsb3VkLm1lbW9y",
-            "eXN0b3JlLnYxYmV0YS5EZWxldGVJbnN0YW5jZVJlcXVlc3QaHS5nb29nbGUu",
-            "bG9uZ3J1bm5pbmcuT3BlcmF0aW9uIm3KQSoKFWdvb2dsZS5wcm90b2J1Zi5F",
-            "bXB0eRIRT3BlcmF0aW9uTWV0YWRhdGHaQQRuYW1lgtPkkwIzKjEvdjFiZXRh",
-            "L3tuYW1lPXByb2plY3RzLyovbG9jYXRpb25zLyovaW5zdGFuY2VzLyp9EugB",
-            "ChdHZXRDZXJ0aWZpY2F0ZUF1dGhvcml0eRI/Lmdvb2dsZS5jbG91ZC5tZW1v",
-            "cnlzdG9yZS52MWJldGEuR2V0Q2VydGlmaWNhdGVBdXRob3JpdHlSZXF1ZXN0",
-            "GjUuZ29vZ2xlLmNsb3VkLm1lbW9yeXN0b3JlLnYxYmV0YS5DZXJ0aWZpY2F0",
-            "ZUF1dGhvcml0eSJV2kEEbmFtZYLT5JMCSBJGL3YxYmV0YS97bmFtZT1wcm9q",
-            "ZWN0cy8qL2xvY2F0aW9ucy8qL2luc3RhbmNlcy8qfS9jZXJ0aWZpY2F0ZUF1",
-            "dGhvcml0eRKUAgolR2V0U2hhcmVkUmVnaW9uYWxDZXJ0aWZpY2F0ZUF1dGhv",
-            "cml0eRJNLmdvb2dsZS5jbG91ZC5tZW1vcnlzdG9yZS52MWJldGEuR2V0U2hh",
-            "cmVkUmVnaW9uYWxDZXJ0aWZpY2F0ZUF1dGhvcml0eVJlcXVlc3QaQy5nb29n",
-            "bGUuY2xvdWQubWVtb3J5c3RvcmUudjFiZXRhLlNoYXJlZFJlZ2lvbmFsQ2Vy",
-            "dGlmaWNhdGVBdXRob3JpdHkiV9pBBG5hbWWC0+STAkoSSC92MWJldGEve25h",
-            "bWU9cHJvamVjdHMvKi9sb2NhdGlvbnMvKi9zaGFyZWRSZWdpb25hbENlcnRp",
-            "ZmljYXRlQXV0aG9yaXR5fRKPAgoVUmVzY2hlZHVsZU1haW50ZW5hbmNlEj0u",
-            "Z29vZ2xlLmNsb3VkLm1lbW9yeXN0b3JlLnYxYmV0YS5SZXNjaGVkdWxlTWFp",
-            "bnRlbmFuY2VSZXF1ZXN0Gh0uZ29vZ2xlLmxvbmdydW5uaW5nLk9wZXJhdGlv",
-            "biKXAcpBHQoISW5zdGFuY2USEU9wZXJhdGlvbk1ldGFkYXRh2kEibmFtZSxy",
-            "ZXNjaGVkdWxlX3R5cGUsc2NoZWR1bGVfdGltZYLT5JMCTCJHL3YxYmV0YS97",
-            "bmFtZT1wcm9qZWN0cy8qL2xvY2F0aW9ucy8qL2luc3RhbmNlcy8qfTpyZXNj",
-            "aGVkdWxlTWFpbnRlbmFuY2U6ASoS4gEKFUxpc3RCYWNrdXBDb2xsZWN0aW9u",
-            "cxI9Lmdvb2dsZS5jbG91ZC5tZW1vcnlzdG9yZS52MWJldGEuTGlzdEJhY2t1",
-            "cENvbGxlY3Rpb25zUmVxdWVzdBo+Lmdvb2dsZS5jbG91ZC5tZW1vcnlzdG9y",
-            "ZS52MWJldGEuTGlzdEJhY2t1cENvbGxlY3Rpb25zUmVzcG9uc2UiStpBBnBh",
-            "cmVudILT5JMCOxI5L3YxYmV0YS97cGFyZW50PXByb2plY3RzLyovbG9jYXRp",
-            "b25zLyp9L2JhY2t1cENvbGxlY3Rpb25zEs8BChNHZXRCYWNrdXBDb2xsZWN0",
-            "aW9uEjsuZ29vZ2xlLmNsb3VkLm1lbW9yeXN0b3JlLnYxYmV0YS5HZXRCYWNr",
-            "dXBDb2xsZWN0aW9uUmVxdWVzdBoxLmdvb2dsZS5jbG91ZC5tZW1vcnlzdG9y",
-            "ZS52MWJldGEuQmFja3VwQ29sbGVjdGlvbiJI2kEEbmFtZYLT5JMCOxI5L3Yx",
-            "YmV0YS97bmFtZT1wcm9qZWN0cy8qL2xvY2F0aW9ucy8qL2JhY2t1cENvbGxl",
-            "Y3Rpb25zLyp9Es4BCgtMaXN0QmFja3VwcxIzLmdvb2dsZS5jbG91ZC5tZW1v",
-            "cnlzdG9yZS52MWJldGEuTGlzdEJhY2t1cHNSZXF1ZXN0GjQuZ29vZ2xlLmNs",
-            "b3VkLm1lbW9yeXN0b3JlLnYxYmV0YS5MaXN0QmFja3Vwc1Jlc3BvbnNlIlTa",
-            "QQZwYXJlbnSC0+STAkUSQy92MWJldGEve3BhcmVudD1wcm9qZWN0cy8qL2xv",
-            "Y2F0aW9ucy8qL2JhY2t1cENvbGxlY3Rpb25zLyp9L2JhY2t1cHMSuwEKCUdl",
-            "dEJhY2t1cBIxLmdvb2dsZS5jbG91ZC5tZW1vcnlzdG9yZS52MWJldGEuR2V0",
-            "QmFja3VwUmVxdWVzdBonLmdvb2dsZS5jbG91ZC5tZW1vcnlzdG9yZS52MWJl",
-            "dGEuQmFja3VwIlLaQQRuYW1lgtPkkwJFEkMvdjFiZXRhL3tuYW1lPXByb2pl",
-            "Y3RzLyovbG9jYXRpb25zLyovYmFja3VwQ29sbGVjdGlvbnMvKi9iYWNrdXBz",
-            "Lyp9EuQBCgxEZWxldGVCYWNrdXASNC5nb29nbGUuY2xvdWQubWVtb3J5c3Rv",
-            "cmUudjFiZXRhLkRlbGV0ZUJhY2t1cFJlcXVlc3QaHS5nb29nbGUubG9uZ3J1",
-            "bm5pbmcuT3BlcmF0aW9uIn/KQSoKFWdvb2dsZS5wcm90b2J1Zi5FbXB0eRIR",
-            "T3BlcmF0aW9uTWV0YWRhdGHaQQRuYW1lgtPkkwJFKkMvdjFiZXRhL3tuYW1l",
-            "PXByb2plY3RzLyovbG9jYXRpb25zLyovYmFja3VwQ29sbGVjdGlvbnMvKi9i",
-            "YWNrdXBzLyp9EtgBCgxFeHBvcnRCYWNrdXASNC5nb29nbGUuY2xvdWQubWVt",
-            "b3J5c3RvcmUudjFiZXRhLkV4cG9ydEJhY2t1cFJlcXVlc3QaHS5nb29nbGUu",
-            "bG9uZ3J1bm5pbmcuT3BlcmF0aW9uInPKQRsKBkJhY2t1cBIRT3BlcmF0aW9u",
-            "TWV0YWRhdGGC0+STAk8iSi92MWJldGEve25hbWU9cHJvamVjdHMvKi9sb2Nh",
-            "dGlvbnMvKi9iYWNrdXBDb2xsZWN0aW9ucy8qL2JhY2t1cHMvKn06ZXhwb3J0",
-            "OgEqEtMBCg5CYWNrdXBJbnN0YW5jZRI2Lmdvb2dsZS5jbG91ZC5tZW1vcnlz",
-            "dG9yZS52MWJldGEuQmFja3VwSW5zdGFuY2VSZXF1ZXN0Gh0uZ29vZ2xlLmxv",
-            "bmdydW5uaW5nLk9wZXJhdGlvbiJqykEdCghJbnN0YW5jZRIRT3BlcmF0aW9u",
-            "TWV0YWRhdGHaQQRuYW1lgtPkkwI9IjgvdjFiZXRhL3tuYW1lPXByb2plY3Rz",
-            "LyovbG9jYXRpb25zLyovaW5zdGFuY2VzLyp9OmJhY2t1cDoBKhLUAQoOU3Rh",
-            "cnRNaWdyYXRpb24SNi5nb29nbGUuY2xvdWQubWVtb3J5c3RvcmUudjFiZXRh",
-            "LlN0YXJ0TWlncmF0aW9uUmVxdWVzdBodLmdvb2dsZS5sb25ncnVubmluZy5P",
-            "cGVyYXRpb24ia8pBHQoISW5zdGFuY2USEU9wZXJhdGlvbk1ldGFkYXRhgtPk",
-            "kwJFIkAvdjFiZXRhL3tuYW1lPXByb2plY3RzLyovbG9jYXRpb25zLyovaW5z",
-            "dGFuY2VzLyp9OnN0YXJ0TWlncmF0aW9uOgEqEuQBCg9GaW5pc2hNaWdyYXRp",
-            "b24SNy5nb29nbGUuY2xvdWQubWVtb3J5c3RvcmUudjFiZXRhLkZpbmlzaE1p",
-            "Z3JhdGlvblJlcXVlc3QaHS5nb29nbGUubG9uZ3J1bm5pbmcuT3BlcmF0aW9u",
-            "InnKQR0KCEluc3RhbmNlEhFPcGVyYXRpb25NZXRhZGF0YdpBCm5hbWUsZm9y",
-            "Y2WC0+STAkYiQS92MWJldGEve25hbWU9cHJvamVjdHMvKi9sb2NhdGlvbnMv",
-            "Ki9pbnN0YW5jZXMvKn06ZmluaXNoTWlncmF0aW9uOgEqEuIBChJMaXN0VG9r",
-            "ZW5BdXRoVXNlcnMSOi5nb29nbGUuY2xvdWQubWVtb3J5c3RvcmUudjFiZXRh",
-            "Lkxpc3RUb2tlbkF1dGhVc2Vyc1JlcXVlc3QaOy5nb29nbGUuY2xvdWQubWVt",
-            "b3J5c3RvcmUudjFiZXRhLkxpc3RUb2tlbkF1dGhVc2Vyc1Jlc3BvbnNlIlPa",
-            "QQZwYXJlbnSC0+STAkQSQi92MWJldGEve3BhcmVudD1wcm9qZWN0cy8qL2xv",
-            "Y2F0aW9ucy8qL2luc3RhbmNlcy8qfS90b2tlbkF1dGhVc2VycxLPAQoQR2V0",
-            "VG9rZW5BdXRoVXNlchI4Lmdvb2dsZS5jbG91ZC5tZW1vcnlzdG9yZS52MWJl",
-            "dGEuR2V0VG9rZW5BdXRoVXNlclJlcXVlc3QaLi5nb29nbGUuY2xvdWQubWVt",
-            "b3J5c3RvcmUudjFiZXRhLlRva2VuQXV0aFVzZXIiUdpBBG5hbWWC0+STAkQS",
-            "Qi92MWJldGEve25hbWU9cHJvamVjdHMvKi9sb2NhdGlvbnMvKi9pbnN0YW5j",
-            "ZXMvKi90b2tlbkF1dGhVc2Vycy8qfRLjAQoOTGlzdEF1dGhUb2tlbnMSNi5n",
-            "b29nbGUuY2xvdWQubWVtb3J5c3RvcmUudjFiZXRhLkxpc3RBdXRoVG9rZW5z",
-            "UmVxdWVzdBo3Lmdvb2dsZS5jbG91ZC5tZW1vcnlzdG9yZS52MWJldGEuTGlz",
-            "dEF1dGhUb2tlbnNSZXNwb25zZSJg2kEGcGFyZW50gtPkkwJREk8vdjFiZXRh",
-            "L3twYXJlbnQ9cHJvamVjdHMvKi9sb2NhdGlvbnMvKi9pbnN0YW5jZXMvKi90",
-            "b2tlbkF1dGhVc2Vycy8qfS9hdXRoVG9rZW5zEtABCgxHZXRBdXRoVG9rZW4S",
-            "NC5nb29nbGUuY2xvdWQubWVtb3J5c3RvcmUudjFiZXRhLkdldEF1dGhUb2tl",
-            "blJlcXVlc3QaKi5nb29nbGUuY2xvdWQubWVtb3J5c3RvcmUudjFiZXRhLkF1",
-            "dGhUb2tlbiJe2kEEbmFtZYLT5JMCURJPL3YxYmV0YS97bmFtZT1wcm9qZWN0",
-            "cy8qL2xvY2F0aW9ucy8qL2luc3RhbmNlcy8qL3Rva2VuQXV0aFVzZXJzLyov",
-            "YXV0aFRva2Vucy8qfRL6AQoQQWRkVG9rZW5BdXRoVXNlchI4Lmdvb2dsZS5j",
-            "bG91ZC5tZW1vcnlzdG9yZS52MWJldGEuQWRkVG9rZW5BdXRoVXNlclJlcXVl",
-            "c3QaHS5nb29nbGUubG9uZ3J1bm5pbmcuT3BlcmF0aW9uIowBykEdCghJbnN0",
-            "YW5jZRIRT3BlcmF0aW9uTWV0YWRhdGHaQRhpbnN0YW5jZSx0b2tlbl9hdXRo",
-            "X3VzZXKC0+STAksiRi92MWJldGEve2luc3RhbmNlPXByb2plY3RzLyovbG9j",
-            "YXRpb25zLyovaW5zdGFuY2VzLyp9OmFkZFRva2VuQXV0aFVzZXI6ASoS8QEK",
-            "E0RlbGV0ZVRva2VuQXV0aFVzZXISOy5nb29nbGUuY2xvdWQubWVtb3J5c3Rv",
-            "cmUudjFiZXRhLkRlbGV0ZVRva2VuQXV0aFVzZXJSZXF1ZXN0Gh0uZ29vZ2xl",
-            "LmxvbmdydW5uaW5nLk9wZXJhdGlvbiJ+ykEqChVnb29nbGUucHJvdG9idWYu",
-            "RW1wdHkSEU9wZXJhdGlvbk1ldGFkYXRh2kEEbmFtZYLT5JMCRCpCL3YxYmV0",
-            "YS97bmFtZT1wcm9qZWN0cy8qL2xvY2F0aW9ucy8qL2luc3RhbmNlcy8qL3Rv",
-            "a2VuQXV0aFVzZXJzLyp9Eo0CCgxBZGRBdXRoVG9rZW4SNC5nb29nbGUuY2xv",
-            "dWQubWVtb3J5c3RvcmUudjFiZXRhLkFkZEF1dGhUb2tlblJlcXVlc3QaHS5n",
-            "b29nbGUubG9uZ3J1bm5pbmcuT3BlcmF0aW9uIqcBykEiCg1Ub2tlbkF1dGhV",
-            "c2VyEhFPcGVyYXRpb25NZXRhZGF0YdpBGnRva2VuX2F1dGhfdXNlcixhdXRo",
-            "X3Rva2VugtPkkwJfIlovdjFiZXRhL3t0b2tlbl9hdXRoX3VzZXI9cHJvamVj",
-            "dHMvKi9sb2NhdGlvbnMvKi9pbnN0YW5jZXMvKi90b2tlbkF1dGhVc2Vycy8q",
-            "fTphZGRBdXRoVG9rZW46ASoS9wEKD0RlbGV0ZUF1dGhUb2tlbhI3Lmdvb2ds",
-            "ZS5jbG91ZC5tZW1vcnlzdG9yZS52MWJldGEuRGVsZXRlQXV0aFRva2VuUmVx",
-            "dWVzdBodLmdvb2dsZS5sb25ncnVubmluZy5PcGVyYXRpb24iiwHKQSoKFWdv",
-            "b2dsZS5wcm90b2J1Zi5FbXB0eRIRT3BlcmF0aW9uTWV0YWRhdGHaQQRuYW1l",
-            "gtPkkwJRKk8vdjFiZXRhL3tuYW1lPXByb2plY3RzLyovbG9jYXRpb25zLyov",
-            "aW5zdGFuY2VzLyovdG9rZW5BdXRoVXNlcnMvKi9hdXRoVG9rZW5zLyp9GrwB",
-            "ykEabWVtb3J5c3RvcmUuZ29vZ2xlYXBpcy5jb23SQZsBaHR0cHM6Ly93d3cu",
-            "Z29vZ2xlYXBpcy5jb20vYXV0aC9jbG91ZC1wbGF0Zm9ybSxodHRwczovL3d3",
-            "dy5nb29nbGVhcGlzLmNvbS9hdXRoL21lbW9yeXN0b3JlLnJlYWQtb25seSxo",
-            "dHRwczovL3d3dy5nb29nbGVhcGlzLmNvbS9hdXRoL21lbW9yeXN0b3JlLnJl",
-            "YWQtd3JpdGVCnggKI2NvbS5nb29nbGUuY2xvdWQubWVtb3J5c3RvcmUudjFi",
-            "ZXRhQgtWMW1haW5Qcm90b1ABWkVjbG91ZC5nb29nbGUuY29tL2dvL21lbW9y",
-            "eXN0b3JlL2FwaXYxYmV0YS9tZW1vcnlzdG9yZXBiO21lbW9yeXN0b3JlcGKq",
-            "Ah9Hb29nbGUuQ2xvdWQuTWVtb3J5c3RvcmUuVjFCZXRhygIfR29vZ2xlXENs",
-            "b3VkXE1lbW9yeXN0b3JlXFYxYmV0YeoCIkdvb2dsZTo6Q2xvdWQ6Ok1lbW9y",
-            "eXN0b3JlOjpWMWJldGHqQW4KJWNvbXB1dGUuZ29vZ2xlYXBpcy5jb20vRm9y",
-            "d2FyZGluZ1J1bGUSRXByb2plY3RzL3twcm9qZWN0fS9yZWdpb25zL3tyZWdp",
-            "b259L2ZvcndhcmRpbmdSdWxlcy97Zm9yd2FyZGluZ19ydWxlfepBTgoeY29t",
-            "cHV0ZS5nb29nbGVhcGlzLmNvbS9OZXR3b3JrEixwcm9qZWN0cy97cHJvamVj",
-            "dH0vZ2xvYmFsL25ldHdvcmtzL3tuZXR3b3JrfepBdwooY29tcHV0ZS5nb29n",
-            "bGVhcGlzLmNvbS9TZXJ2aWNlQXR0YWNobWVudBJLcHJvamVjdHMve3Byb2pl",
-            "Y3R9L3JlZ2lvbnMve3JlZ2lvbn0vc2VydmljZUF0dGFjaG1lbnRzL3tzZXJ2",
-            "aWNlX2F0dGFjaG1lbnR96kF4CiFjbG91ZGttcy5nb29nbGVhcGlzLmNvbS9D",
-            "cnlwdG9LZXkSU3Byb2plY3RzL3twcm9qZWN0fS9sb2NhdGlvbnMve2xvY2F0",
-            "aW9ufS9rZXlSaW5ncy97a2V5X3Jpbmd9L2NyeXB0b0tleXMve2NyeXB0b19r",
-            "ZXl96kGmAQooY2xvdWRrbXMuZ29vZ2xlYXBpcy5jb20vQ3J5cHRvS2V5VmVy",
-            "c2lvbhJ6cHJvamVjdHMve3Byb2plY3R9L2xvY2F0aW9ucy97bG9jYXRpb259",
-            "L2tleVJpbmdzL3trZXlfcmluZ30vY3J5cHRvS2V5cy97Y3J5cHRvX2tleX0v",
-            "Y3J5cHRvS2V5VmVyc2lvbnMve2NyeXB0b19rZXlfdmVyc2lvbn3qQVwKH3By",
-            "aXZhdGVjYS5nb29nbGVhcGlzLmNvbS9DYVBvb2wSOXByb2plY3RzL3twcm9q",
-            "ZWN0fS9sb2NhdGlvbnMve2xvY2F0aW9ufS9jYVBvb2xzL3tjYV9wb29sfepB",
-            "dwooY29tcHV0ZS5nb29nbGVhcGlzLmNvbS9OZXR3b3JrQXR0YWNobWVudBJL",
-            "cHJvamVjdHMve3Byb2plY3R9L3JlZ2lvbnMve3JlZ2lvbn0vbmV0d29ya0F0",
-            "dGFjaG1lbnRzL3tuZXR3b3JrX2F0dGFjaG1lbnR9YgZwcm90bzM="));
+            "eXB0aW9uSW5mby5LbXNLZXlTdGF0ZUIE4kEBAxI6ChBsYXN0X3VwZGF0ZV90",
+            "aW1lGAQgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEIE4kEBAyJc",
+            "CgRUeXBlEhQKEFRZUEVfVU5TUEVDSUZJRUQQABIdChlHT09HTEVfREVGQVVM",
+            "VF9FTkNSWVBUSU9OEAESHwobQ1VTVE9NRVJfTUFOQUdFRF9FTkNSWVBUSU9O",
+            "EAIi0QEKC0ttc0tleVN0YXRlEh0KGUtNU19LRVlfU1RBVEVfVU5TUEVDSUZJ",
+            "RUQQABILCgdFTkFCTEVEEAESFQoRUEVSTUlTU0lPTl9ERU5JRUQQAhIMCghE",
+            "SVNBQkxFRBADEg0KCURFU1RST1lFRBAEEhUKEURFU1RST1lfU0NIRURVTEVE",
+            "EAUSIAocRUtNX0tFWV9VTlJFQUNIQUJMRV9ERVRFQ1RFRBAGEhQKEEJJTExJ",
+            "TkdfRElTQUJMRUQQBxITCg9VTktOT1dOX0ZBSUxVUkUQCCpXChNQc2NDb25u",
+            "ZWN0aW9uU3RhdHVzEiUKIVBTQ19DT05ORUNUSU9OX1NUQVRVU19VTlNQRUNJ",
+            "RklFRBAAEgoKBkFDVElWRRABEg0KCU5PVF9GT1VORBACKokBCg5Db25uZWN0",
+            "aW9uVHlwZRIfChtDT05ORUNUSU9OX1RZUEVfVU5TUEVDSUZJRUQQABIdChlD",
+            "T05ORUNUSU9OX1RZUEVfRElTQ09WRVJZEAESGwoXQ09OTkVDVElPTl9UWVBF",
+            "X1BSSU1BUlkQAhIaChZDT05ORUNUSU9OX1RZUEVfUkVBREVSEAMqOwoJSXBW",
+            "ZXJzaW9uEhoKFklQX1ZFUlNJT05fVU5TUEVDSUZJRUQQABIICgRJUFY0EAES",
+            "CAoESVBWNhACMp46CgtNZW1vcnlzdG9yZRLKAQoPTGlzdEFjbFBvbGljaWVz",
+            "EjcuZ29vZ2xlLmNsb3VkLm1lbW9yeXN0b3JlLnYxYmV0YS5MaXN0QWNsUG9s",
+            "aWNpZXNSZXF1ZXN0GjguZ29vZ2xlLmNsb3VkLm1lbW9yeXN0b3JlLnYxYmV0",
+            "YS5MaXN0QWNsUG9saWNpZXNSZXNwb25zZSJE2kEGcGFyZW50gtPkkwI1EjMv",
+            "djFiZXRhL3twYXJlbnQ9cHJvamVjdHMvKi9sb2NhdGlvbnMvKn0vYWNsUG9s",
+            "aWNpZXMSwgEKDUxpc3RJbnN0YW5jZXMSNS5nb29nbGUuY2xvdWQubWVtb3J5",
+            "c3RvcmUudjFiZXRhLkxpc3RJbnN0YW5jZXNSZXF1ZXN0GjYuZ29vZ2xlLmNs",
+            "b3VkLm1lbW9yeXN0b3JlLnYxYmV0YS5MaXN0SW5zdGFuY2VzUmVzcG9uc2Ui",
+            "QtpBBnBhcmVudILT5JMCMxIxL3YxYmV0YS97cGFyZW50PXByb2plY3RzLyov",
+            "bG9jYXRpb25zLyp9L2luc3RhbmNlcxK0AQoMR2V0QWNsUG9saWN5EjQuZ29v",
+            "Z2xlLmNsb3VkLm1lbW9yeXN0b3JlLnYxYmV0YS5HZXRBY2xQb2xpY3lSZXF1",
+            "ZXN0GiouZ29vZ2xlLmNsb3VkLm1lbW9yeXN0b3JlLnYxYmV0YS5BY2xQb2xp",
+            "Y3kiQtpBBG5hbWWC0+STAjUSMy92MWJldGEve25hbWU9cHJvamVjdHMvKi9s",
+            "b2NhdGlvbnMvKi9hY2xQb2xpY2llcy8qfRKvAQoLR2V0SW5zdGFuY2USMy5n",
+            "b29nbGUuY2xvdWQubWVtb3J5c3RvcmUudjFiZXRhLkdldEluc3RhbmNlUmVx",
+            "dWVzdBopLmdvb2dsZS5jbG91ZC5tZW1vcnlzdG9yZS52MWJldGEuSW5zdGFu",
+            "Y2UiQNpBBG5hbWWC0+STAjMSMS92MWJldGEve25hbWU9cHJvamVjdHMvKi9s",
+            "b2NhdGlvbnMvKi9pbnN0YW5jZXMvKn0S4QEKD0NyZWF0ZUFjbFBvbGljeRI3",
+            "Lmdvb2dsZS5jbG91ZC5tZW1vcnlzdG9yZS52MWJldGEuQ3JlYXRlQWNsUG9s",
+            "aWN5UmVxdWVzdBoqLmdvb2dsZS5jbG91ZC5tZW1vcnlzdG9yZS52MWJldGEu",
+            "QWNsUG9saWN5ImnaQR9wYXJlbnQsYWNsX3BvbGljeSxhY2xfcG9saWN5X2lk",
+            "gtPkkwJBIjMvdjFiZXRhL3twYXJlbnQ9cHJvamVjdHMvKi9sb2NhdGlvbnMv",
+            "Kn0vYWNsUG9saWNpZXM6CmFjbF9wb2xpY3kS6wEKDkNyZWF0ZUluc3RhbmNl",
+            "EjYuZ29vZ2xlLmNsb3VkLm1lbW9yeXN0b3JlLnYxYmV0YS5DcmVhdGVJbnN0",
+            "YW5jZVJlcXVlc3QaHS5nb29nbGUubG9uZ3J1bm5pbmcuT3BlcmF0aW9uIoEB",
+            "ykEdCghJbnN0YW5jZRIRT3BlcmF0aW9uTWV0YWRhdGHaQRtwYXJlbnQsaW5z",
+            "dGFuY2UsaW5zdGFuY2VfaWSC0+STAj0iMS92MWJldGEve3BhcmVudD1wcm9q",
+            "ZWN0cy8qL2xvY2F0aW9ucy8qfS9pbnN0YW5jZXM6CGluc3RhbmNlEvgBCg9V",
+            "cGRhdGVBY2xQb2xpY3kSNy5nb29nbGUuY2xvdWQubWVtb3J5c3RvcmUudjFi",
+            "ZXRhLlVwZGF0ZUFjbFBvbGljeVJlcXVlc3QaHS5nb29nbGUubG9uZ3J1bm5p",
+            "bmcuT3BlcmF0aW9uIowBykEeCglBY2xQb2xpY3kSEU9wZXJhdGlvbk1ldGFk",
+            "YXRh2kEWYWNsX3BvbGljeSx1cGRhdGVfbWFza4LT5JMCTDI+L3YxYmV0YS97",
+            "YWNsX3BvbGljeS5uYW1lPXByb2plY3RzLyovbG9jYXRpb25zLyovYWNsUG9s",
+            "aWNpZXMvKn06CmFjbF9wb2xpY3kS7QEKDlVwZGF0ZUluc3RhbmNlEjYuZ29v",
+            "Z2xlLmNsb3VkLm1lbW9yeXN0b3JlLnYxYmV0YS5VcGRhdGVJbnN0YW5jZVJl",
+            "cXVlc3QaHS5nb29nbGUubG9uZ3J1bm5pbmcuT3BlcmF0aW9uIoMBykEdCghJ",
+            "bnN0YW5jZRIRT3BlcmF0aW9uTWV0YWRhdGHaQRRpbnN0YW5jZSx1cGRhdGVf",
+            "bWFza4LT5JMCRjI6L3YxYmV0YS97aW5zdGFuY2UubmFtZT1wcm9qZWN0cy8q",
+            "L2xvY2F0aW9ucy8qL2luc3RhbmNlcy8qfToIaW5zdGFuY2US2gEKD0RlbGV0",
+            "ZUFjbFBvbGljeRI3Lmdvb2dsZS5jbG91ZC5tZW1vcnlzdG9yZS52MWJldGEu",
+            "RGVsZXRlQWNsUG9saWN5UmVxdWVzdBodLmdvb2dsZS5sb25ncnVubmluZy5P",
+            "cGVyYXRpb24ib8pBKgoVZ29vZ2xlLnByb3RvYnVmLkVtcHR5EhFPcGVyYXRp",
+            "b25NZXRhZGF0YdpBBG5hbWWC0+STAjUqMy92MWJldGEve25hbWU9cHJvamVj",
+            "dHMvKi9sb2NhdGlvbnMvKi9hY2xQb2xpY2llcy8qfRLYAQoUR2V0QWNsUG9s",
+            "aWN5UmV2aXNpb24SPC5nb29nbGUuY2xvdWQubWVtb3J5c3RvcmUudjFiZXRh",
+            "LkdldEFjbFBvbGljeVJldmlzaW9uUmVxdWVzdBoyLmdvb2dsZS5jbG91ZC5t",
+            "ZW1vcnlzdG9yZS52MWJldGEuQWNsUG9saWN5UmV2aXNpb24iTtpBBG5hbWWC",
+            "0+STAkESPy92MWJldGEve25hbWU9cHJvamVjdHMvKi9sb2NhdGlvbnMvKi9h",
+            "Y2xQb2xpY2llcy8qL3JldmlzaW9ucy8qfRLrAQoWTGlzdEFjbFBvbGljeVJl",
+            "dmlzaW9ucxI+Lmdvb2dsZS5jbG91ZC5tZW1vcnlzdG9yZS52MWJldGEuTGlz",
+            "dEFjbFBvbGljeVJldmlzaW9uc1JlcXVlc3QaPy5nb29nbGUuY2xvdWQubWVt",
+            "b3J5c3RvcmUudjFiZXRhLkxpc3RBY2xQb2xpY3lSZXZpc2lvbnNSZXNwb25z",
+            "ZSJQ2kEGcGFyZW50gtPkkwJBEj8vdjFiZXRhL3twYXJlbnQ9cHJvamVjdHMv",
+            "Ki9sb2NhdGlvbnMvKi9hY2xQb2xpY2llcy8qfS9yZXZpc2lvbnMS1gEKDkRl",
+            "bGV0ZUluc3RhbmNlEjYuZ29vZ2xlLmNsb3VkLm1lbW9yeXN0b3JlLnYxYmV0",
+            "YS5EZWxldGVJbnN0YW5jZVJlcXVlc3QaHS5nb29nbGUubG9uZ3J1bm5pbmcu",
+            "T3BlcmF0aW9uIm3KQSoKFWdvb2dsZS5wcm90b2J1Zi5FbXB0eRIRT3BlcmF0",
+            "aW9uTWV0YWRhdGHaQQRuYW1lgtPkkwIzKjEvdjFiZXRhL3tuYW1lPXByb2pl",
+            "Y3RzLyovbG9jYXRpb25zLyovaW5zdGFuY2VzLyp9EugBChdHZXRDZXJ0aWZp",
+            "Y2F0ZUF1dGhvcml0eRI/Lmdvb2dsZS5jbG91ZC5tZW1vcnlzdG9yZS52MWJl",
+            "dGEuR2V0Q2VydGlmaWNhdGVBdXRob3JpdHlSZXF1ZXN0GjUuZ29vZ2xlLmNs",
+            "b3VkLm1lbW9yeXN0b3JlLnYxYmV0YS5DZXJ0aWZpY2F0ZUF1dGhvcml0eSJV",
+            "2kEEbmFtZYLT5JMCSBJGL3YxYmV0YS97bmFtZT1wcm9qZWN0cy8qL2xvY2F0",
+            "aW9ucy8qL2luc3RhbmNlcy8qfS9jZXJ0aWZpY2F0ZUF1dGhvcml0eRKUAgol",
+            "R2V0U2hhcmVkUmVnaW9uYWxDZXJ0aWZpY2F0ZUF1dGhvcml0eRJNLmdvb2ds",
+            "ZS5jbG91ZC5tZW1vcnlzdG9yZS52MWJldGEuR2V0U2hhcmVkUmVnaW9uYWxD",
+            "ZXJ0aWZpY2F0ZUF1dGhvcml0eVJlcXVlc3QaQy5nb29nbGUuY2xvdWQubWVt",
+            "b3J5c3RvcmUudjFiZXRhLlNoYXJlZFJlZ2lvbmFsQ2VydGlmaWNhdGVBdXRo",
+            "b3JpdHkiV9pBBG5hbWWC0+STAkoSSC92MWJldGEve25hbWU9cHJvamVjdHMv",
+            "Ki9sb2NhdGlvbnMvKi9zaGFyZWRSZWdpb25hbENlcnRpZmljYXRlQXV0aG9y",
+            "aXR5fRKPAgoVUmVzY2hlZHVsZU1haW50ZW5hbmNlEj0uZ29vZ2xlLmNsb3Vk",
+            "Lm1lbW9yeXN0b3JlLnYxYmV0YS5SZXNjaGVkdWxlTWFpbnRlbmFuY2VSZXF1",
+            "ZXN0Gh0uZ29vZ2xlLmxvbmdydW5uaW5nLk9wZXJhdGlvbiKXAcpBHQoISW5z",
+            "dGFuY2USEU9wZXJhdGlvbk1ldGFkYXRh2kEibmFtZSxyZXNjaGVkdWxlX3R5",
+            "cGUsc2NoZWR1bGVfdGltZYLT5JMCTCJHL3YxYmV0YS97bmFtZT1wcm9qZWN0",
+            "cy8qL2xvY2F0aW9ucy8qL2luc3RhbmNlcy8qfTpyZXNjaGVkdWxlTWFpbnRl",
+            "bmFuY2U6ASoS4gEKFUxpc3RCYWNrdXBDb2xsZWN0aW9ucxI9Lmdvb2dsZS5j",
+            "bG91ZC5tZW1vcnlzdG9yZS52MWJldGEuTGlzdEJhY2t1cENvbGxlY3Rpb25z",
+            "UmVxdWVzdBo+Lmdvb2dsZS5jbG91ZC5tZW1vcnlzdG9yZS52MWJldGEuTGlz",
+            "dEJhY2t1cENvbGxlY3Rpb25zUmVzcG9uc2UiStpBBnBhcmVudILT5JMCOxI5",
+            "L3YxYmV0YS97cGFyZW50PXByb2plY3RzLyovbG9jYXRpb25zLyp9L2JhY2t1",
+            "cENvbGxlY3Rpb25zEs8BChNHZXRCYWNrdXBDb2xsZWN0aW9uEjsuZ29vZ2xl",
+            "LmNsb3VkLm1lbW9yeXN0b3JlLnYxYmV0YS5HZXRCYWNrdXBDb2xsZWN0aW9u",
+            "UmVxdWVzdBoxLmdvb2dsZS5jbG91ZC5tZW1vcnlzdG9yZS52MWJldGEuQmFj",
+            "a3VwQ29sbGVjdGlvbiJI2kEEbmFtZYLT5JMCOxI5L3YxYmV0YS97bmFtZT1w",
+            "cm9qZWN0cy8qL2xvY2F0aW9ucy8qL2JhY2t1cENvbGxlY3Rpb25zLyp9Es4B",
+            "CgtMaXN0QmFja3VwcxIzLmdvb2dsZS5jbG91ZC5tZW1vcnlzdG9yZS52MWJl",
+            "dGEuTGlzdEJhY2t1cHNSZXF1ZXN0GjQuZ29vZ2xlLmNsb3VkLm1lbW9yeXN0",
+            "b3JlLnYxYmV0YS5MaXN0QmFja3Vwc1Jlc3BvbnNlIlTaQQZwYXJlbnSC0+ST",
+            "AkUSQy92MWJldGEve3BhcmVudD1wcm9qZWN0cy8qL2xvY2F0aW9ucy8qL2Jh",
+            "Y2t1cENvbGxlY3Rpb25zLyp9L2JhY2t1cHMSuwEKCUdldEJhY2t1cBIxLmdv",
+            "b2dsZS5jbG91ZC5tZW1vcnlzdG9yZS52MWJldGEuR2V0QmFja3VwUmVxdWVz",
+            "dBonLmdvb2dsZS5jbG91ZC5tZW1vcnlzdG9yZS52MWJldGEuQmFja3VwIlLa",
+            "QQRuYW1lgtPkkwJFEkMvdjFiZXRhL3tuYW1lPXByb2plY3RzLyovbG9jYXRp",
+            "b25zLyovYmFja3VwQ29sbGVjdGlvbnMvKi9iYWNrdXBzLyp9EuQBCgxEZWxl",
+            "dGVCYWNrdXASNC5nb29nbGUuY2xvdWQubWVtb3J5c3RvcmUudjFiZXRhLkRl",
+            "bGV0ZUJhY2t1cFJlcXVlc3QaHS5nb29nbGUubG9uZ3J1bm5pbmcuT3BlcmF0",
+            "aW9uIn/KQSoKFWdvb2dsZS5wcm90b2J1Zi5FbXB0eRIRT3BlcmF0aW9uTWV0",
+            "YWRhdGHaQQRuYW1lgtPkkwJFKkMvdjFiZXRhL3tuYW1lPXByb2plY3RzLyov",
+            "bG9jYXRpb25zLyovYmFja3VwQ29sbGVjdGlvbnMvKi9iYWNrdXBzLyp9EtgB",
+            "CgxFeHBvcnRCYWNrdXASNC5nb29nbGUuY2xvdWQubWVtb3J5c3RvcmUudjFi",
+            "ZXRhLkV4cG9ydEJhY2t1cFJlcXVlc3QaHS5nb29nbGUubG9uZ3J1bm5pbmcu",
+            "T3BlcmF0aW9uInPKQRsKBkJhY2t1cBIRT3BlcmF0aW9uTWV0YWRhdGGC0+ST",
+            "Ak8iSi92MWJldGEve25hbWU9cHJvamVjdHMvKi9sb2NhdGlvbnMvKi9iYWNr",
+            "dXBDb2xsZWN0aW9ucy8qL2JhY2t1cHMvKn06ZXhwb3J0OgEqEtMBCg5CYWNr",
+            "dXBJbnN0YW5jZRI2Lmdvb2dsZS5jbG91ZC5tZW1vcnlzdG9yZS52MWJldGEu",
+            "QmFja3VwSW5zdGFuY2VSZXF1ZXN0Gh0uZ29vZ2xlLmxvbmdydW5uaW5nLk9w",
+            "ZXJhdGlvbiJqykEdCghJbnN0YW5jZRIRT3BlcmF0aW9uTWV0YWRhdGHaQQRu",
+            "YW1lgtPkkwI9IjgvdjFiZXRhL3tuYW1lPXByb2plY3RzLyovbG9jYXRpb25z",
+            "LyovaW5zdGFuY2VzLyp9OmJhY2t1cDoBKhLUAQoOU3RhcnRNaWdyYXRpb24S",
+            "Ni5nb29nbGUuY2xvdWQubWVtb3J5c3RvcmUudjFiZXRhLlN0YXJ0TWlncmF0",
+            "aW9uUmVxdWVzdBodLmdvb2dsZS5sb25ncnVubmluZy5PcGVyYXRpb24ia8pB",
+            "HQoISW5zdGFuY2USEU9wZXJhdGlvbk1ldGFkYXRhgtPkkwJFIkAvdjFiZXRh",
+            "L3tuYW1lPXByb2plY3RzLyovbG9jYXRpb25zLyovaW5zdGFuY2VzLyp9OnN0",
+            "YXJ0TWlncmF0aW9uOgEqEuQBCg9GaW5pc2hNaWdyYXRpb24SNy5nb29nbGUu",
+            "Y2xvdWQubWVtb3J5c3RvcmUudjFiZXRhLkZpbmlzaE1pZ3JhdGlvblJlcXVl",
+            "c3QaHS5nb29nbGUubG9uZ3J1bm5pbmcuT3BlcmF0aW9uInnKQR0KCEluc3Rh",
+            "bmNlEhFPcGVyYXRpb25NZXRhZGF0YdpBCm5hbWUsZm9yY2WC0+STAkYiQS92",
+            "MWJldGEve25hbWU9cHJvamVjdHMvKi9sb2NhdGlvbnMvKi9pbnN0YW5jZXMv",
+            "Kn06ZmluaXNoTWlncmF0aW9uOgEqEuIBChJMaXN0VG9rZW5BdXRoVXNlcnMS",
+            "Oi5nb29nbGUuY2xvdWQubWVtb3J5c3RvcmUudjFiZXRhLkxpc3RUb2tlbkF1",
+            "dGhVc2Vyc1JlcXVlc3QaOy5nb29nbGUuY2xvdWQubWVtb3J5c3RvcmUudjFi",
+            "ZXRhLkxpc3RUb2tlbkF1dGhVc2Vyc1Jlc3BvbnNlIlPaQQZwYXJlbnSC0+ST",
+            "AkQSQi92MWJldGEve3BhcmVudD1wcm9qZWN0cy8qL2xvY2F0aW9ucy8qL2lu",
+            "c3RhbmNlcy8qfS90b2tlbkF1dGhVc2VycxLPAQoQR2V0VG9rZW5BdXRoVXNl",
+            "chI4Lmdvb2dsZS5jbG91ZC5tZW1vcnlzdG9yZS52MWJldGEuR2V0VG9rZW5B",
+            "dXRoVXNlclJlcXVlc3QaLi5nb29nbGUuY2xvdWQubWVtb3J5c3RvcmUudjFi",
+            "ZXRhLlRva2VuQXV0aFVzZXIiUdpBBG5hbWWC0+STAkQSQi92MWJldGEve25h",
+            "bWU9cHJvamVjdHMvKi9sb2NhdGlvbnMvKi9pbnN0YW5jZXMvKi90b2tlbkF1",
+            "dGhVc2Vycy8qfRLjAQoOTGlzdEF1dGhUb2tlbnMSNi5nb29nbGUuY2xvdWQu",
+            "bWVtb3J5c3RvcmUudjFiZXRhLkxpc3RBdXRoVG9rZW5zUmVxdWVzdBo3Lmdv",
+            "b2dsZS5jbG91ZC5tZW1vcnlzdG9yZS52MWJldGEuTGlzdEF1dGhUb2tlbnNS",
+            "ZXNwb25zZSJg2kEGcGFyZW50gtPkkwJREk8vdjFiZXRhL3twYXJlbnQ9cHJv",
+            "amVjdHMvKi9sb2NhdGlvbnMvKi9pbnN0YW5jZXMvKi90b2tlbkF1dGhVc2Vy",
+            "cy8qfS9hdXRoVG9rZW5zEtABCgxHZXRBdXRoVG9rZW4SNC5nb29nbGUuY2xv",
+            "dWQubWVtb3J5c3RvcmUudjFiZXRhLkdldEF1dGhUb2tlblJlcXVlc3QaKi5n",
+            "b29nbGUuY2xvdWQubWVtb3J5c3RvcmUudjFiZXRhLkF1dGhUb2tlbiJe2kEE",
+            "bmFtZYLT5JMCURJPL3YxYmV0YS97bmFtZT1wcm9qZWN0cy8qL2xvY2F0aW9u",
+            "cy8qL2luc3RhbmNlcy8qL3Rva2VuQXV0aFVzZXJzLyovYXV0aFRva2Vucy8q",
+            "fRL6AQoQQWRkVG9rZW5BdXRoVXNlchI4Lmdvb2dsZS5jbG91ZC5tZW1vcnlz",
+            "dG9yZS52MWJldGEuQWRkVG9rZW5BdXRoVXNlclJlcXVlc3QaHS5nb29nbGUu",
+            "bG9uZ3J1bm5pbmcuT3BlcmF0aW9uIowBykEdCghJbnN0YW5jZRIRT3BlcmF0",
+            "aW9uTWV0YWRhdGHaQRhpbnN0YW5jZSx0b2tlbl9hdXRoX3VzZXKC0+STAksi",
+            "Ri92MWJldGEve2luc3RhbmNlPXByb2plY3RzLyovbG9jYXRpb25zLyovaW5z",
+            "dGFuY2VzLyp9OmFkZFRva2VuQXV0aFVzZXI6ASoS8QEKE0RlbGV0ZVRva2Vu",
+            "QXV0aFVzZXISOy5nb29nbGUuY2xvdWQubWVtb3J5c3RvcmUudjFiZXRhLkRl",
+            "bGV0ZVRva2VuQXV0aFVzZXJSZXF1ZXN0Gh0uZ29vZ2xlLmxvbmdydW5uaW5n",
+            "Lk9wZXJhdGlvbiJ+ykEqChVnb29nbGUucHJvdG9idWYuRW1wdHkSEU9wZXJh",
+            "dGlvbk1ldGFkYXRh2kEEbmFtZYLT5JMCRCpCL3YxYmV0YS97bmFtZT1wcm9q",
+            "ZWN0cy8qL2xvY2F0aW9ucy8qL2luc3RhbmNlcy8qL3Rva2VuQXV0aFVzZXJz",
+            "Lyp9Eo0CCgxBZGRBdXRoVG9rZW4SNC5nb29nbGUuY2xvdWQubWVtb3J5c3Rv",
+            "cmUudjFiZXRhLkFkZEF1dGhUb2tlblJlcXVlc3QaHS5nb29nbGUubG9uZ3J1",
+            "bm5pbmcuT3BlcmF0aW9uIqcBykEiCg1Ub2tlbkF1dGhVc2VyEhFPcGVyYXRp",
+            "b25NZXRhZGF0YdpBGnRva2VuX2F1dGhfdXNlcixhdXRoX3Rva2VugtPkkwJf",
+            "IlovdjFiZXRhL3t0b2tlbl9hdXRoX3VzZXI9cHJvamVjdHMvKi9sb2NhdGlv",
+            "bnMvKi9pbnN0YW5jZXMvKi90b2tlbkF1dGhVc2Vycy8qfTphZGRBdXRoVG9r",
+            "ZW46ASoS9wEKD0RlbGV0ZUF1dGhUb2tlbhI3Lmdvb2dsZS5jbG91ZC5tZW1v",
+            "cnlzdG9yZS52MWJldGEuRGVsZXRlQXV0aFRva2VuUmVxdWVzdBodLmdvb2ds",
+            "ZS5sb25ncnVubmluZy5PcGVyYXRpb24iiwHKQSoKFWdvb2dsZS5wcm90b2J1",
+            "Zi5FbXB0eRIRT3BlcmF0aW9uTWV0YWRhdGHaQQRuYW1lgtPkkwJRKk8vdjFi",
+            "ZXRhL3tuYW1lPXByb2plY3RzLyovbG9jYXRpb25zLyovaW5zdGFuY2VzLyov",
+            "dG9rZW5BdXRoVXNlcnMvKi9hdXRoVG9rZW5zLyp9GrwBykEabWVtb3J5c3Rv",
+            "cmUuZ29vZ2xlYXBpcy5jb23SQZsBaHR0cHM6Ly93d3cuZ29vZ2xlYXBpcy5j",
+            "b20vYXV0aC9jbG91ZC1wbGF0Zm9ybSxodHRwczovL3d3dy5nb29nbGVhcGlz",
+            "LmNvbS9hdXRoL21lbW9yeXN0b3JlLnJlYWQtb25seSxodHRwczovL3d3dy5n",
+            "b29nbGVhcGlzLmNvbS9hdXRoL21lbW9yeXN0b3JlLnJlYWQtd3JpdGVCnggK",
+            "I2NvbS5nb29nbGUuY2xvdWQubWVtb3J5c3RvcmUudjFiZXRhQgtWMW1haW5Q",
+            "cm90b1ABWkVjbG91ZC5nb29nbGUuY29tL2dvL21lbW9yeXN0b3JlL2FwaXYx",
+            "YmV0YS9tZW1vcnlzdG9yZXBiO21lbW9yeXN0b3JlcGKqAh9Hb29nbGUuQ2xv",
+            "dWQuTWVtb3J5c3RvcmUuVjFCZXRhygIfR29vZ2xlXENsb3VkXE1lbW9yeXN0",
+            "b3JlXFYxYmV0YeoCIkdvb2dsZTo6Q2xvdWQ6Ok1lbW9yeXN0b3JlOjpWMWJl",
+            "dGHqQW4KJWNvbXB1dGUuZ29vZ2xlYXBpcy5jb20vRm9yd2FyZGluZ1J1bGUS",
+            "RXByb2plY3RzL3twcm9qZWN0fS9yZWdpb25zL3tyZWdpb259L2ZvcndhcmRp",
+            "bmdSdWxlcy97Zm9yd2FyZGluZ19ydWxlfepBTgoeY29tcHV0ZS5nb29nbGVh",
+            "cGlzLmNvbS9OZXR3b3JrEixwcm9qZWN0cy97cHJvamVjdH0vZ2xvYmFsL25l",
+            "dHdvcmtzL3tuZXR3b3JrfepBdwooY29tcHV0ZS5nb29nbGVhcGlzLmNvbS9T",
+            "ZXJ2aWNlQXR0YWNobWVudBJLcHJvamVjdHMve3Byb2plY3R9L3JlZ2lvbnMv",
+            "e3JlZ2lvbn0vc2VydmljZUF0dGFjaG1lbnRzL3tzZXJ2aWNlX2F0dGFjaG1l",
+            "bnR96kF4CiFjbG91ZGttcy5nb29nbGVhcGlzLmNvbS9DcnlwdG9LZXkSU3By",
+            "b2plY3RzL3twcm9qZWN0fS9sb2NhdGlvbnMve2xvY2F0aW9ufS9rZXlSaW5n",
+            "cy97a2V5X3Jpbmd9L2NyeXB0b0tleXMve2NyeXB0b19rZXl96kGmAQooY2xv",
+            "dWRrbXMuZ29vZ2xlYXBpcy5jb20vQ3J5cHRvS2V5VmVyc2lvbhJ6cHJvamVj",
+            "dHMve3Byb2plY3R9L2xvY2F0aW9ucy97bG9jYXRpb259L2tleVJpbmdzL3tr",
+            "ZXlfcmluZ30vY3J5cHRvS2V5cy97Y3J5cHRvX2tleX0vY3J5cHRvS2V5VmVy",
+            "c2lvbnMve2NyeXB0b19rZXlfdmVyc2lvbn3qQVwKH3ByaXZhdGVjYS5nb29n",
+            "bGVhcGlzLmNvbS9DYVBvb2wSOXByb2plY3RzL3twcm9qZWN0fS9sb2NhdGlv",
+            "bnMve2xvY2F0aW9ufS9jYVBvb2xzL3tjYV9wb29sfepBdwooY29tcHV0ZS5n",
+            "b29nbGVhcGlzLmNvbS9OZXR3b3JrQXR0YWNobWVudBJLcHJvamVjdHMve3By",
+            "b2plY3R9L3JlZ2lvbnMve3JlZ2lvbn0vbmV0d29ya0F0dGFjaG1lbnRzL3tu",
+            "ZXR3b3JrX2F0dGFjaG1lbnR9YgZwcm90bzM="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Api.AnnotationsReflection.Descriptor, global::Google.Api.ClientReflection.Descriptor, global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.FieldInfoReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, global::Google.LongRunning.OperationsReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.DurationReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.EmptyReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.FieldMaskReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.TimestampReflection.Descriptor, global::Google.Type.DayofweekReflection.Descriptor, global::Google.Type.TimeofdayReflection.Descriptor, },
-          new pbr::GeneratedClrTypeInfo(new[] {typeof(global::Google.Cloud.Memorystore.V1Beta.PscConnectionStatus), typeof(global::Google.Cloud.Memorystore.V1Beta.ConnectionType), }, null, new pbr::GeneratedClrTypeInfo[] {
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Memorystore.V1Beta.Instance), global::Google.Cloud.Memorystore.V1Beta.Instance.Parser, new[]{ "GcsSource", "ManagedBackupSource", "Name", "CreateTime", "UpdateTime", "Labels", "State", "StateInfo", "Uid", "ReplicaCount", "AuthorizationMode", "TransitEncryptionMode", "ShardCount", "DiscoveryEndpoints", "NodeType", "PersistenceConfig", "EngineVersion", "EngineConfigs", "NodeConfig", "ZoneDistributionConfig", "DeletionProtectionEnabled", "PscAutoConnections", "PscAttachmentDetails", "Endpoints", "Mode", "SimulateMaintenanceEvent", "OndemandMaintenance", "SatisfiesPzs", "SatisfiesPzi", "MaintenancePolicy", "MaintenanceSchedule", "CrossInstanceReplicationConfig", "AsyncInstanceEndpointsDeletionEnabled", "KmsKey", "EncryptionInfo", "BackupCollection", "AutomatedBackupConfig", "MaintenanceVersion", "EffectiveMaintenanceVersion", "AvailableMaintenanceVersions", "AllowFewerZonesDeployment", "ServerCaMode", "ServerCaPool", "RotateServerCertificate", "MigrationConfig" }, new[]{ "ImportSources", "ReplicaCount", "DeletionProtectionEnabled", "SimulateMaintenanceEvent", "OndemandMaintenance", "SatisfiesPzs", "SatisfiesPzi", "AsyncInstanceEndpointsDeletionEnabled", "KmsKey", "BackupCollection", "MaintenanceVersion", "EffectiveMaintenanceVersion", "ServerCaMode", "ServerCaPool", "RotateServerCertificate" }, new[]{ typeof(global::Google.Cloud.Memorystore.V1Beta.Instance.Types.State), typeof(global::Google.Cloud.Memorystore.V1Beta.Instance.Types.AuthorizationMode), typeof(global::Google.Cloud.Memorystore.V1Beta.Instance.Types.TransitEncryptionMode), typeof(global::Google.Cloud.Memorystore.V1Beta.Instance.Types.NodeType), typeof(global::Google.Cloud.Memorystore.V1Beta.Instance.Types.Mode), typeof(global::Google.Cloud.Memorystore.V1Beta.Instance.Types.ServerCaMode) }, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Memorystore.V1Beta.Instance.Types.StateInfo), global::Google.Cloud.Memorystore.V1Beta.Instance.Types.StateInfo.Parser, new[]{ "UpdateInfo" }, new[]{ "Info" }, null, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Memorystore.V1Beta.Instance.Types.StateInfo.Types.UpdateInfo), global::Google.Cloud.Memorystore.V1Beta.Instance.Types.StateInfo.Types.UpdateInfo.Parser, new[]{ "TargetShardCount", "TargetReplicaCount", "TargetEngineVersion", "TargetNodeType" }, new[]{ "TargetShardCount", "TargetReplicaCount", "TargetEngineVersion", "TargetNodeType" }, null, null, null)}),
+          new pbr::GeneratedClrTypeInfo(new[] {typeof(global::Google.Cloud.Memorystore.V1Beta.PscConnectionStatus), typeof(global::Google.Cloud.Memorystore.V1Beta.ConnectionType), typeof(global::Google.Cloud.Memorystore.V1Beta.IpVersion), }, null, new pbr::GeneratedClrTypeInfo[] {
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Memorystore.V1Beta.Instance), global::Google.Cloud.Memorystore.V1Beta.Instance.Parser, new[]{ "GcsSource", "ManagedBackupSource", "Name", "CreateTime", "UpdateTime", "Labels", "State", "StateInfo", "Uid", "ReplicaCount", "AuthorizationMode", "TransitEncryptionMode", "ShardCount", "DiscoveryEndpoints", "NodeType", "PersistenceConfig", "EngineVersion", "EngineConfigs", "NodeConfig", "ZoneDistributionConfig", "DeletionProtectionEnabled", "PscAutoConnections", "PscAttachmentDetails", "Endpoints", "Mode", "SimulateMaintenanceEvent", "OndemandMaintenance", "SatisfiesPzs", "SatisfiesPzi", "MaintenancePolicy", "MaintenanceSchedule", "CrossInstanceReplicationConfig", "AsyncInstanceEndpointsDeletionEnabled", "KmsKey", "EncryptionInfo", "BackupCollection", "AutomatedBackupConfig", "MaintenanceVersion", "EffectiveMaintenanceVersion", "AvailableMaintenanceVersions", "AllowFewerZonesDeployment", "ServerCaMode", "ServerCaPool", "RotateServerCertificate", "MigrationConfig", "AclPolicy", "AclPolicyInfo" }, new[]{ "ImportSources", "ReplicaCount", "DeletionProtectionEnabled", "SimulateMaintenanceEvent", "OndemandMaintenance", "SatisfiesPzs", "SatisfiesPzi", "AsyncInstanceEndpointsDeletionEnabled", "KmsKey", "BackupCollection", "MaintenanceVersion", "EffectiveMaintenanceVersion", "ServerCaMode", "ServerCaPool", "RotateServerCertificate", "AclPolicy" }, new[]{ typeof(global::Google.Cloud.Memorystore.V1Beta.Instance.Types.State), typeof(global::Google.Cloud.Memorystore.V1Beta.Instance.Types.AuthorizationMode), typeof(global::Google.Cloud.Memorystore.V1Beta.Instance.Types.TransitEncryptionMode), typeof(global::Google.Cloud.Memorystore.V1Beta.Instance.Types.NodeType), typeof(global::Google.Cloud.Memorystore.V1Beta.Instance.Types.Mode), typeof(global::Google.Cloud.Memorystore.V1Beta.Instance.Types.ServerCaMode) }, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Memorystore.V1Beta.Instance.Types.StateInfo), global::Google.Cloud.Memorystore.V1Beta.Instance.Types.StateInfo.Parser, new[]{ "UpdateInfo" }, new[]{ "Info" }, null, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Memorystore.V1Beta.Instance.Types.StateInfo.Types.UpdateInfo), global::Google.Cloud.Memorystore.V1Beta.Instance.Types.StateInfo.Types.UpdateInfo.Parser, new[]{ "TargetShardCount", "TargetReplicaCount", "TargetEngineVersion", "TargetNodeType" }, new[]{ "TargetShardCount", "TargetReplicaCount", "TargetEngineVersion", "TargetNodeType" }, null, null, null)}),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Memorystore.V1Beta.Instance.Types.GcsBackupSource), global::Google.Cloud.Memorystore.V1Beta.Instance.Types.GcsBackupSource.Parser, new[]{ "Uris" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Memorystore.V1Beta.Instance.Types.ManagedBackupSource), global::Google.Cloud.Memorystore.V1Beta.Instance.Types.ManagedBackupSource.Parser, new[]{ "Backup" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Memorystore.V1Beta.Instance.Types.InstanceEndpoint), global::Google.Cloud.Memorystore.V1Beta.Instance.Types.InstanceEndpoint.Parser, new[]{ "Connections" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Memorystore.V1Beta.Instance.Types.ConnectionDetail), global::Google.Cloud.Memorystore.V1Beta.Instance.Types.ConnectionDetail.Parser, new[]{ "PscAutoConnection", "PscConnection" }, new[]{ "Connection" }, null, null, null),
             null, null, }),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Memorystore.V1Beta.AclPolicyInfo), global::Google.Cloud.Memorystore.V1Beta.AclPolicyInfo.Parser, new[]{ "AppliedAclPolicy", "AppliedAclPolicyRevision", "AppliedAclPolicyRevisionNumber", "AclPolicyRevisionStatuses" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Memorystore.V1Beta.StartMigrationRequest), global::Google.Cloud.Memorystore.V1Beta.StartMigrationRequest.Parser, new[]{ "SelfManagedSource", "Name" }, new[]{ "Source" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Memorystore.V1Beta.FinishMigrationRequest), global::Google.Cloud.Memorystore.V1Beta.FinishMigrationRequest.Parser, new[]{ "Name", "Force" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Memorystore.V1Beta.SelfManagedSource), global::Google.Cloud.Memorystore.V1Beta.SelfManagedSource.Parser, new[]{ "IpAddress", "Port", "NetworkAttachment" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Memorystore.V1Beta.MigrationConfig), global::Google.Cloud.Memorystore.V1Beta.MigrationConfig.Parser, new[]{ "SelfManagedSource", "State", "ForceFinishMigration" }, new[]{ "Source" }, new[]{ typeof(global::Google.Cloud.Memorystore.V1Beta.MigrationConfig.Types.State) }, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Memorystore.V1Beta.AclPolicy), global::Google.Cloud.Memorystore.V1Beta.AclPolicy.Parser, new[]{ "Name", "Rules", "State", "Etag", "InstanceAclPolicyAttachments", "CreateTime", "UpdateTime" }, new[]{ "Etag" }, new[]{ typeof(global::Google.Cloud.Memorystore.V1Beta.AclPolicy.Types.State) }, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Memorystore.V1Beta.AclPolicyRevision), global::Google.Cloud.Memorystore.V1Beta.AclPolicyRevision.Parser, new[]{ "Name", "RevisionNumber", "Snapshot", "CreateTime", "AttachedInstances" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Memorystore.V1Beta.AclPolicyRevisionStatus), global::Google.Cloud.Memorystore.V1Beta.AclPolicyRevisionStatus.Parser, new[]{ "AclPolicyRevision", "AclPolicyRevisionNumber", "State", "ErrorMessage" }, null, new[]{ typeof(global::Google.Cloud.Memorystore.V1Beta.AclPolicyRevisionStatus.Types.State) }, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Memorystore.V1Beta.InstanceAclPolicyAttachment), global::Google.Cloud.Memorystore.V1Beta.InstanceAclPolicyAttachment.Parser, new[]{ "Instance", "AclPolicyRevisionStatuses" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Memorystore.V1Beta.AclRule), global::Google.Cloud.Memorystore.V1Beta.AclRule.Parser, new[]{ "Username", "Rule" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Memorystore.V1Beta.AutomatedBackupConfig), global::Google.Cloud.Memorystore.V1Beta.AutomatedBackupConfig.Parser, new[]{ "FixedFrequencySchedule", "AutomatedBackupMode", "Retention" }, new[]{ "Schedule" }, new[]{ typeof(global::Google.Cloud.Memorystore.V1Beta.AutomatedBackupConfig.Types.AutomatedBackupMode) }, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Memorystore.V1Beta.AutomatedBackupConfig.Types.FixedFrequencySchedule), global::Google.Cloud.Memorystore.V1Beta.AutomatedBackupConfig.Types.FixedFrequencySchedule.Parser, new[]{ "StartTime" }, null, null, null, null)}),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Memorystore.V1Beta.BackupCollection), global::Google.Cloud.Memorystore.V1Beta.BackupCollection.Parser, new[]{ "Name", "InstanceUid", "Instance", "KmsKey", "Uid", "CreateTime", "TotalBackupSizeBytes", "TotalBackupCount", "LastBackupTime" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Memorystore.V1Beta.Backup), global::Google.Cloud.Memorystore.V1Beta.Backup.Parser, new[]{ "Name", "CreateTime", "Instance", "InstanceUid", "TotalSizeBytes", "ExpireTime", "EngineVersion", "BackupFiles", "NodeType", "ReplicaCount", "ShardCount", "BackupType", "State", "EncryptionInfo", "Uid" }, null, new[]{ typeof(global::Google.Cloud.Memorystore.V1Beta.Backup.Types.BackupType), typeof(global::Google.Cloud.Memorystore.V1Beta.Backup.Types.State) }, null, null),
@@ -647,19 +774,28 @@ namespace Google.Cloud.Memorystore.V1Beta {
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Memorystore.V1Beta.WeeklyMaintenanceWindow), global::Google.Cloud.Memorystore.V1Beta.WeeklyMaintenanceWindow.Parser, new[]{ "Day", "StartTime" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Memorystore.V1Beta.MaintenanceSchedule), global::Google.Cloud.Memorystore.V1Beta.MaintenanceSchedule.Parser, new[]{ "StartTime", "EndTime" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Memorystore.V1Beta.PscAttachmentDetail), global::Google.Cloud.Memorystore.V1Beta.PscAttachmentDetail.Parser, new[]{ "ServiceAttachment", "ConnectionType" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Memorystore.V1Beta.PscAutoConnection), global::Google.Cloud.Memorystore.V1Beta.PscAutoConnection.Parser, new[]{ "Port", "PscConnectionId", "IpAddress", "ForwardingRule", "ProjectId", "Network", "ServiceAttachment", "PscConnectionStatus", "ConnectionType" }, new[]{ "Ports" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Memorystore.V1Beta.PscAutoConnection), global::Google.Cloud.Memorystore.V1Beta.PscAutoConnection.Parser, new[]{ "Port", "PscConnectionId", "IpAddress", "ForwardingRule", "ProjectId", "Network", "ServiceAttachment", "PscConnectionStatus", "ConnectionType", "IpVersion" }, new[]{ "Ports" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Memorystore.V1Beta.PscConnection), global::Google.Cloud.Memorystore.V1Beta.PscConnection.Parser, new[]{ "Port", "PscConnectionId", "IpAddress", "ForwardingRule", "ProjectId", "Network", "ServiceAttachment", "PscConnectionStatus", "ConnectionType" }, new[]{ "Ports" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Memorystore.V1Beta.DiscoveryEndpoint), global::Google.Cloud.Memorystore.V1Beta.DiscoveryEndpoint.Parser, new[]{ "Address", "Port", "Network" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Memorystore.V1Beta.PersistenceConfig), global::Google.Cloud.Memorystore.V1Beta.PersistenceConfig.Parser, new[]{ "Mode", "RdbConfig", "AofConfig" }, null, new[]{ typeof(global::Google.Cloud.Memorystore.V1Beta.PersistenceConfig.Types.PersistenceMode) }, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Memorystore.V1Beta.PersistenceConfig.Types.RDBConfig), global::Google.Cloud.Memorystore.V1Beta.PersistenceConfig.Types.RDBConfig.Parser, new[]{ "RdbSnapshotPeriod", "RdbSnapshotStartTime" }, null, new[]{ typeof(global::Google.Cloud.Memorystore.V1Beta.PersistenceConfig.Types.RDBConfig.Types.SnapshotPeriod) }, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Memorystore.V1Beta.PersistenceConfig.Types.AOFConfig), global::Google.Cloud.Memorystore.V1Beta.PersistenceConfig.Types.AOFConfig.Parser, new[]{ "AppendFsync" }, null, new[]{ typeof(global::Google.Cloud.Memorystore.V1Beta.PersistenceConfig.Types.AOFConfig.Types.AppendFsync) }, null, null)}),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Memorystore.V1Beta.NodeConfig), global::Google.Cloud.Memorystore.V1Beta.NodeConfig.Parser, new[]{ "SizeGb" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Memorystore.V1Beta.ZoneDistributionConfig), global::Google.Cloud.Memorystore.V1Beta.ZoneDistributionConfig.Parser, new[]{ "Zone", "Mode" }, null, new[]{ typeof(global::Google.Cloud.Memorystore.V1Beta.ZoneDistributionConfig.Types.ZoneDistributionMode) }, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Memorystore.V1Beta.ZoneDistributionConfig), global::Google.Cloud.Memorystore.V1Beta.ZoneDistributionConfig.Parser, new[]{ "Zone", "Zones", "ActiveZones", "Mode" }, null, new[]{ typeof(global::Google.Cloud.Memorystore.V1Beta.ZoneDistributionConfig.Types.ZoneDistributionMode) }, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Memorystore.V1Beta.RescheduleMaintenanceRequest), global::Google.Cloud.Memorystore.V1Beta.RescheduleMaintenanceRequest.Parser, new[]{ "Name", "RescheduleType", "ScheduleTime" }, null, new[]{ typeof(global::Google.Cloud.Memorystore.V1Beta.RescheduleMaintenanceRequest.Types.RescheduleType) }, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Memorystore.V1Beta.ListAclPoliciesRequest), global::Google.Cloud.Memorystore.V1Beta.ListAclPoliciesRequest.Parser, new[]{ "Parent", "PageSize", "PageToken" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Memorystore.V1Beta.ListAclPoliciesResponse), global::Google.Cloud.Memorystore.V1Beta.ListAclPoliciesResponse.Parser, new[]{ "AclPolicies", "NextPageToken", "Unreachable" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Memorystore.V1Beta.ListAclPolicyRevisionsRequest), global::Google.Cloud.Memorystore.V1Beta.ListAclPolicyRevisionsRequest.Parser, new[]{ "Parent", "PageSize", "PageToken" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Memorystore.V1Beta.ListAclPolicyRevisionsResponse), global::Google.Cloud.Memorystore.V1Beta.ListAclPolicyRevisionsResponse.Parser, new[]{ "AclPolicyRevisions", "NextPageToken", "Unreachable" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Memorystore.V1Beta.ListInstancesRequest), global::Google.Cloud.Memorystore.V1Beta.ListInstancesRequest.Parser, new[]{ "Parent", "PageSize", "PageToken", "Filter", "OrderBy" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Memorystore.V1Beta.ListInstancesResponse), global::Google.Cloud.Memorystore.V1Beta.ListInstancesResponse.Parser, new[]{ "Instances", "NextPageToken", "Unreachable" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Memorystore.V1Beta.GetAclPolicyRequest), global::Google.Cloud.Memorystore.V1Beta.GetAclPolicyRequest.Parser, new[]{ "Name" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Memorystore.V1Beta.GetAclPolicyRevisionRequest), global::Google.Cloud.Memorystore.V1Beta.GetAclPolicyRevisionRequest.Parser, new[]{ "Name" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Memorystore.V1Beta.GetInstanceRequest), global::Google.Cloud.Memorystore.V1Beta.GetInstanceRequest.Parser, new[]{ "Name" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Memorystore.V1Beta.CreateAclPolicyRequest), global::Google.Cloud.Memorystore.V1Beta.CreateAclPolicyRequest.Parser, new[]{ "Parent", "AclPolicyId", "AclPolicy", "RequestId" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Memorystore.V1Beta.CreateInstanceRequest), global::Google.Cloud.Memorystore.V1Beta.CreateInstanceRequest.Parser, new[]{ "Parent", "InstanceId", "Instance", "RequestId" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Memorystore.V1Beta.UpdateAclPolicyRequest), global::Google.Cloud.Memorystore.V1Beta.UpdateAclPolicyRequest.Parser, new[]{ "AclPolicy", "UpdateMask", "RequestId" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Memorystore.V1Beta.UpdateInstanceRequest), global::Google.Cloud.Memorystore.V1Beta.UpdateInstanceRequest.Parser, new[]{ "UpdateMask", "Instance", "RequestId" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Memorystore.V1Beta.DeleteAclPolicyRequest), global::Google.Cloud.Memorystore.V1Beta.DeleteAclPolicyRequest.Parser, new[]{ "Name", "RequestId", "Etag" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Memorystore.V1Beta.DeleteInstanceRequest), global::Google.Cloud.Memorystore.V1Beta.DeleteInstanceRequest.Parser, new[]{ "Name", "RequestId" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Memorystore.V1Beta.ListBackupCollectionsRequest), global::Google.Cloud.Memorystore.V1Beta.ListBackupCollectionsRequest.Parser, new[]{ "Parent", "PageSize", "PageToken" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Memorystore.V1Beta.ListBackupCollectionsResponse), global::Google.Cloud.Memorystore.V1Beta.ListBackupCollectionsResponse.Parser, new[]{ "BackupCollections", "NextPageToken", "Unreachable" }, null, null, null, null),
@@ -730,6 +866,24 @@ namespace Google.Cloud.Memorystore.V1Beta {
     /// Connection that will be used as reader endpoint to access replicas.
     /// </summary>
     [pbr::OriginalName("CONNECTION_TYPE_READER")] Reader = 3,
+  }
+
+  /// <summary>
+  /// IP version for PSC consumer endpoints.
+  /// </summary>
+  public enum IpVersion {
+    /// <summary>
+    /// Not specified. Defaults to IPV4 on CreateInstance.
+    /// </summary>
+    [pbr::OriginalName("IP_VERSION_UNSPECIFIED")] Unspecified = 0,
+    /// <summary>
+    /// IPv4 address family.
+    /// </summary>
+    [pbr::OriginalName("IPV4")] Ipv4 = 1,
+    /// <summary>
+    /// IPv6 address family.
+    /// </summary>
+    [pbr::OriginalName("IPV6")] Ipv6 = 2,
   }
 
   #endregion
@@ -818,6 +972,8 @@ namespace Google.Cloud.Memorystore.V1Beta {
       serverCaPool_ = other.serverCaPool_;
       rotateServerCertificate_ = other.rotateServerCertificate_;
       migrationConfig_ = other.migrationConfig_ != null ? other.migrationConfig_.Clone() : null;
+      aclPolicy_ = other.aclPolicy_;
+      aclPolicyInfo_ = other.aclPolicyInfo_ != null ? other.aclPolicyInfo_.Clone() : null;
       switch (other.ImportSourcesCase) {
         case ImportSourcesOneofCase.GcsSource:
           GcsSource = other.GcsSource.Clone();
@@ -1740,6 +1896,51 @@ namespace Google.Cloud.Memorystore.V1Beta {
       }
     }
 
+    /// <summary>Field number for the "acl_policy" field.</summary>
+    public const int AclPolicyFieldNumber = 60;
+    private readonly static string AclPolicyDefaultValue = "";
+
+    private string aclPolicy_;
+    /// <summary>
+    /// Optional. The ACL policy for the instance.
+    /// Format: projects/{project}/locations/{location}/aclPolicies/{acl_policy}
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string AclPolicy {
+      get { return aclPolicy_ ?? AclPolicyDefaultValue; }
+      set {
+        aclPolicy_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+    /// <summary>Gets whether the "acl_policy" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasAclPolicy {
+      get { return aclPolicy_ != null; }
+    }
+    /// <summary>Clears the value of the "acl_policy" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearAclPolicy() {
+      aclPolicy_ = null;
+    }
+
+    /// <summary>Field number for the "acl_policy_info" field.</summary>
+    public const int AclPolicyInfoFieldNumber = 62;
+    private global::Google.Cloud.Memorystore.V1Beta.AclPolicyInfo aclPolicyInfo_;
+    /// <summary>
+    /// Output only. Details of the applied ACL policy.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.Memorystore.V1Beta.AclPolicyInfo AclPolicyInfo {
+      get { return aclPolicyInfo_; }
+      set {
+        aclPolicyInfo_ = value;
+      }
+    }
+
     private object importSources_;
     /// <summary>Enum of possible cases for the "import_sources" oneof.</summary>
     public enum ImportSourcesOneofCase {
@@ -1821,6 +2022,8 @@ namespace Google.Cloud.Memorystore.V1Beta {
       if (ServerCaPool != other.ServerCaPool) return false;
       if (RotateServerCertificate != other.RotateServerCertificate) return false;
       if (!object.Equals(MigrationConfig, other.MigrationConfig)) return false;
+      if (AclPolicy != other.AclPolicy) return false;
+      if (!object.Equals(AclPolicyInfo, other.AclPolicyInfo)) return false;
       if (ImportSourcesCase != other.ImportSourcesCase) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
@@ -1874,6 +2077,8 @@ namespace Google.Cloud.Memorystore.V1Beta {
       if (HasServerCaPool) hash ^= ServerCaPool.GetHashCode();
       if (HasRotateServerCertificate) hash ^= RotateServerCertificate.GetHashCode();
       if (migrationConfig_ != null) hash ^= MigrationConfig.GetHashCode();
+      if (HasAclPolicy) hash ^= AclPolicy.GetHashCode();
+      if (aclPolicyInfo_ != null) hash ^= AclPolicyInfo.GetHashCode();
       hash ^= (int) importSourcesCase_;
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
@@ -2052,6 +2257,14 @@ namespace Google.Cloud.Memorystore.V1Beta {
         output.WriteRawTag(218, 3);
         output.WriteMessage(MigrationConfig);
       }
+      if (HasAclPolicy) {
+        output.WriteRawTag(226, 3);
+        output.WriteString(AclPolicy);
+      }
+      if (aclPolicyInfo_ != null) {
+        output.WriteRawTag(242, 3);
+        output.WriteMessage(AclPolicyInfo);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -2221,6 +2434,14 @@ namespace Google.Cloud.Memorystore.V1Beta {
         output.WriteRawTag(218, 3);
         output.WriteMessage(MigrationConfig);
       }
+      if (HasAclPolicy) {
+        output.WriteRawTag(226, 3);
+        output.WriteString(AclPolicy);
+      }
+      if (aclPolicyInfo_ != null) {
+        output.WriteRawTag(242, 3);
+        output.WriteMessage(AclPolicyInfo);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -2351,6 +2572,12 @@ namespace Google.Cloud.Memorystore.V1Beta {
       }
       if (migrationConfig_ != null) {
         size += 2 + pb::CodedOutputStream.ComputeMessageSize(MigrationConfig);
+      }
+      if (HasAclPolicy) {
+        size += 2 + pb::CodedOutputStream.ComputeStringSize(AclPolicy);
+      }
+      if (aclPolicyInfo_ != null) {
+        size += 2 + pb::CodedOutputStream.ComputeMessageSize(AclPolicyInfo);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -2514,6 +2741,15 @@ namespace Google.Cloud.Memorystore.V1Beta {
           MigrationConfig = new global::Google.Cloud.Memorystore.V1Beta.MigrationConfig();
         }
         MigrationConfig.MergeFrom(other.MigrationConfig);
+      }
+      if (other.HasAclPolicy) {
+        AclPolicy = other.AclPolicy;
+      }
+      if (other.aclPolicyInfo_ != null) {
+        if (aclPolicyInfo_ == null) {
+          AclPolicyInfo = new global::Google.Cloud.Memorystore.V1Beta.AclPolicyInfo();
+        }
+        AclPolicyInfo.MergeFrom(other.AclPolicyInfo);
       }
       switch (other.ImportSourcesCase) {
         case ImportSourcesOneofCase.GcsSource:
@@ -2775,6 +3011,17 @@ namespace Google.Cloud.Memorystore.V1Beta {
             input.ReadMessage(MigrationConfig);
             break;
           }
+          case 482: {
+            AclPolicy = input.ReadString();
+            break;
+          }
+          case 498: {
+            if (aclPolicyInfo_ == null) {
+              AclPolicyInfo = new global::Google.Cloud.Memorystore.V1Beta.AclPolicyInfo();
+            }
+            input.ReadMessage(AclPolicyInfo);
+            break;
+          }
         }
       }
     #endif
@@ -3018,6 +3265,17 @@ namespace Google.Cloud.Memorystore.V1Beta {
               MigrationConfig = new global::Google.Cloud.Memorystore.V1Beta.MigrationConfig();
             }
             input.ReadMessage(MigrationConfig);
+            break;
+          }
+          case 482: {
+            AclPolicy = input.ReadString();
+            break;
+          }
+          case 498: {
+            if (aclPolicyInfo_ == null) {
+              AclPolicyInfo = new global::Google.Cloud.Memorystore.V1Beta.AclPolicyInfo();
+            }
+            input.ReadMessage(AclPolicyInfo);
             break;
           }
         }
@@ -4761,6 +5019,324 @@ namespace Google.Cloud.Memorystore.V1Beta {
   }
 
   /// <summary>
+  /// Details of the applied ACL policy.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class AclPolicyInfo : pb::IMessage<AclPolicyInfo>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<AclPolicyInfo> _parser = new pb::MessageParser<AclPolicyInfo>(() => new AclPolicyInfo());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<AclPolicyInfo> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[1]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AclPolicyInfo() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AclPolicyInfo(AclPolicyInfo other) : this() {
+      appliedAclPolicy_ = other.appliedAclPolicy_;
+      appliedAclPolicyRevision_ = other.appliedAclPolicyRevision_;
+      appliedAclPolicyRevisionNumber_ = other.appliedAclPolicyRevisionNumber_;
+      aclPolicyRevisionStatuses_ = other.aclPolicyRevisionStatuses_.Clone();
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AclPolicyInfo Clone() {
+      return new AclPolicyInfo(this);
+    }
+
+    /// <summary>Field number for the "applied_acl_policy" field.</summary>
+    public const int AppliedAclPolicyFieldNumber = 1;
+    private string appliedAclPolicy_ = "";
+    /// <summary>
+    /// Output only. The resource name of the applied ACL policy.
+    /// Format:
+    /// "projects/{project}/locations/{location}/aclPolicies/{acl_policy}"
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string AppliedAclPolicy {
+      get { return appliedAclPolicy_; }
+      set {
+        appliedAclPolicy_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "applied_acl_policy_revision" field.</summary>
+    public const int AppliedAclPolicyRevisionFieldNumber = 2;
+    private string appliedAclPolicyRevision_ = "";
+    /// <summary>
+    /// Output only. The resource name of the applied ACL policy revision.
+    /// Format:
+    /// "projects/{project}/locations/{location}/aclPolicies/{acl_policy}/revisions/{revision}"
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string AppliedAclPolicyRevision {
+      get { return appliedAclPolicyRevision_; }
+      set {
+        appliedAclPolicyRevision_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "applied_acl_policy_revision_number" field.</summary>
+    public const int AppliedAclPolicyRevisionNumberFieldNumber = 3;
+    private long appliedAclPolicyRevisionNumber_;
+    /// <summary>
+    /// Output only. The revision number of the applied ACL policy revision.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public long AppliedAclPolicyRevisionNumber {
+      get { return appliedAclPolicyRevisionNumber_; }
+      set {
+        appliedAclPolicyRevisionNumber_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "acl_policy_revision_statuses" field.</summary>
+    public const int AclPolicyRevisionStatusesFieldNumber = 4;
+    private static readonly pb::FieldCodec<global::Google.Cloud.Memorystore.V1Beta.AclPolicyRevisionStatus> _repeated_aclPolicyRevisionStatuses_codec
+        = pb::FieldCodec.ForMessage(34, global::Google.Cloud.Memorystore.V1Beta.AclPolicyRevisionStatus.Parser);
+    private readonly pbc::RepeatedField<global::Google.Cloud.Memorystore.V1Beta.AclPolicyRevisionStatus> aclPolicyRevisionStatuses_ = new pbc::RepeatedField<global::Google.Cloud.Memorystore.V1Beta.AclPolicyRevisionStatus>();
+    /// <summary>
+    /// Output only. A list of status for various revisions of this ACL policy on
+    /// the instance.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<global::Google.Cloud.Memorystore.V1Beta.AclPolicyRevisionStatus> AclPolicyRevisionStatuses {
+      get { return aclPolicyRevisionStatuses_; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as AclPolicyInfo);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(AclPolicyInfo other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (AppliedAclPolicy != other.AppliedAclPolicy) return false;
+      if (AppliedAclPolicyRevision != other.AppliedAclPolicyRevision) return false;
+      if (AppliedAclPolicyRevisionNumber != other.AppliedAclPolicyRevisionNumber) return false;
+      if(!aclPolicyRevisionStatuses_.Equals(other.aclPolicyRevisionStatuses_)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (AppliedAclPolicy.Length != 0) hash ^= AppliedAclPolicy.GetHashCode();
+      if (AppliedAclPolicyRevision.Length != 0) hash ^= AppliedAclPolicyRevision.GetHashCode();
+      if (AppliedAclPolicyRevisionNumber != 0L) hash ^= AppliedAclPolicyRevisionNumber.GetHashCode();
+      hash ^= aclPolicyRevisionStatuses_.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (AppliedAclPolicy.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(AppliedAclPolicy);
+      }
+      if (AppliedAclPolicyRevision.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(AppliedAclPolicyRevision);
+      }
+      if (AppliedAclPolicyRevisionNumber != 0L) {
+        output.WriteRawTag(24);
+        output.WriteInt64(AppliedAclPolicyRevisionNumber);
+      }
+      aclPolicyRevisionStatuses_.WriteTo(output, _repeated_aclPolicyRevisionStatuses_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (AppliedAclPolicy.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(AppliedAclPolicy);
+      }
+      if (AppliedAclPolicyRevision.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(AppliedAclPolicyRevision);
+      }
+      if (AppliedAclPolicyRevisionNumber != 0L) {
+        output.WriteRawTag(24);
+        output.WriteInt64(AppliedAclPolicyRevisionNumber);
+      }
+      aclPolicyRevisionStatuses_.WriteTo(ref output, _repeated_aclPolicyRevisionStatuses_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (AppliedAclPolicy.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(AppliedAclPolicy);
+      }
+      if (AppliedAclPolicyRevision.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(AppliedAclPolicyRevision);
+      }
+      if (AppliedAclPolicyRevisionNumber != 0L) {
+        size += 1 + pb::CodedOutputStream.ComputeInt64Size(AppliedAclPolicyRevisionNumber);
+      }
+      size += aclPolicyRevisionStatuses_.CalculateSize(_repeated_aclPolicyRevisionStatuses_codec);
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(AclPolicyInfo other) {
+      if (other == null) {
+        return;
+      }
+      if (other.AppliedAclPolicy.Length != 0) {
+        AppliedAclPolicy = other.AppliedAclPolicy;
+      }
+      if (other.AppliedAclPolicyRevision.Length != 0) {
+        AppliedAclPolicyRevision = other.AppliedAclPolicyRevision;
+      }
+      if (other.AppliedAclPolicyRevisionNumber != 0L) {
+        AppliedAclPolicyRevisionNumber = other.AppliedAclPolicyRevisionNumber;
+      }
+      aclPolicyRevisionStatuses_.Add(other.aclPolicyRevisionStatuses_);
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            AppliedAclPolicy = input.ReadString();
+            break;
+          }
+          case 18: {
+            AppliedAclPolicyRevision = input.ReadString();
+            break;
+          }
+          case 24: {
+            AppliedAclPolicyRevisionNumber = input.ReadInt64();
+            break;
+          }
+          case 34: {
+            aclPolicyRevisionStatuses_.AddEntriesFrom(input, _repeated_aclPolicyRevisionStatuses_codec);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            AppliedAclPolicy = input.ReadString();
+            break;
+          }
+          case 18: {
+            AppliedAclPolicyRevision = input.ReadString();
+            break;
+          }
+          case 24: {
+            AppliedAclPolicyRevisionNumber = input.ReadInt64();
+            break;
+          }
+          case 34: {
+            aclPolicyRevisionStatuses_.AddEntriesFrom(ref input, _repeated_aclPolicyRevisionStatuses_codec);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
   /// Request for `StartMigration`.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
@@ -4778,7 +5354,7 @@ namespace Google.Cloud.Memorystore.V1Beta {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[1]; }
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[2]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -5067,7 +5643,7 @@ namespace Google.Cloud.Memorystore.V1Beta {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[2]; }
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[3]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -5314,7 +5890,7 @@ namespace Google.Cloud.Memorystore.V1Beta {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[3]; }
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[4]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -5611,7 +6187,7 @@ namespace Google.Cloud.Memorystore.V1Beta {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[4]; }
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[5]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -5966,6 +6542,1708 @@ namespace Google.Cloud.Memorystore.V1Beta {
   }
 
   /// <summary>
+  /// The ACL policy resource.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class AclPolicy : pb::IMessage<AclPolicy>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<AclPolicy> _parser = new pb::MessageParser<AclPolicy>(() => new AclPolicy());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<AclPolicy> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[6]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AclPolicy() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AclPolicy(AclPolicy other) : this() {
+      name_ = other.name_;
+      rules_ = other.rules_.Clone();
+      state_ = other.state_;
+      etag_ = other.etag_;
+      instanceAclPolicyAttachments_ = other.instanceAclPolicyAttachments_.Clone();
+      createTime_ = other.createTime_ != null ? other.createTime_.Clone() : null;
+      updateTime_ = other.updateTime_ != null ? other.updateTime_.Clone() : null;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AclPolicy Clone() {
+      return new AclPolicy(this);
+    }
+
+    /// <summary>Field number for the "name" field.</summary>
+    public const int NameFieldNumber = 1;
+    private string name_ = "";
+    /// <summary>
+    /// Identifier. Full resource path of the ACL policy.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Name {
+      get { return name_; }
+      set {
+        name_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "rules" field.</summary>
+    public const int RulesFieldNumber = 2;
+    private static readonly pb::FieldCodec<global::Google.Cloud.Memorystore.V1Beta.AclRule> _repeated_rules_codec
+        = pb::FieldCodec.ForMessage(18, global::Google.Cloud.Memorystore.V1Beta.AclRule.Parser);
+    private readonly pbc::RepeatedField<global::Google.Cloud.Memorystore.V1Beta.AclRule> rules_ = new pbc::RepeatedField<global::Google.Cloud.Memorystore.V1Beta.AclRule>();
+    /// <summary>
+    /// Required. The ACL rules within the ACL policy.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<global::Google.Cloud.Memorystore.V1Beta.AclRule> Rules {
+      get { return rules_; }
+    }
+
+    /// <summary>Field number for the "state" field.</summary>
+    public const int StateFieldNumber = 3;
+    private global::Google.Cloud.Memorystore.V1Beta.AclPolicy.Types.State state_ = global::Google.Cloud.Memorystore.V1Beta.AclPolicy.Types.State.Unspecified;
+    /// <summary>
+    /// Output only. The state of the ACL policy.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.Memorystore.V1Beta.AclPolicy.Types.State State {
+      get { return state_; }
+      set {
+        state_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "etag" field.</summary>
+    public const int EtagFieldNumber = 5;
+    private readonly static string EtagDefaultValue = "";
+
+    private string etag_;
+    /// <summary>
+    /// Output only. Etag of the ACL policy.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Etag {
+      get { return etag_ ?? EtagDefaultValue; }
+      set {
+        etag_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+    /// <summary>Gets whether the "etag" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasEtag {
+      get { return etag_ != null; }
+    }
+    /// <summary>Clears the value of the "etag" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearEtag() {
+      etag_ = null;
+    }
+
+    /// <summary>Field number for the "instance_acl_policy_attachments" field.</summary>
+    public const int InstanceAclPolicyAttachmentsFieldNumber = 6;
+    private static readonly pb::FieldCodec<global::Google.Cloud.Memorystore.V1Beta.InstanceAclPolicyAttachment> _repeated_instanceAclPolicyAttachments_codec
+        = pb::FieldCodec.ForMessage(50, global::Google.Cloud.Memorystore.V1Beta.InstanceAclPolicyAttachment.Parser);
+    private readonly pbc::RepeatedField<global::Google.Cloud.Memorystore.V1Beta.InstanceAclPolicyAttachment> instanceAclPolicyAttachments_ = new pbc::RepeatedField<global::Google.Cloud.Memorystore.V1Beta.InstanceAclPolicyAttachment>();
+    /// <summary>
+    /// Output only. The ACL policy attachment status for each attached instance.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<global::Google.Cloud.Memorystore.V1Beta.InstanceAclPolicyAttachment> InstanceAclPolicyAttachments {
+      get { return instanceAclPolicyAttachments_; }
+    }
+
+    /// <summary>Field number for the "create_time" field.</summary>
+    public const int CreateTimeFieldNumber = 7;
+    private global::Google.Protobuf.WellKnownTypes.Timestamp createTime_;
+    /// <summary>
+    /// Output only. The timestamp that the ACL policy was created.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Protobuf.WellKnownTypes.Timestamp CreateTime {
+      get { return createTime_; }
+      set {
+        createTime_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "update_time" field.</summary>
+    public const int UpdateTimeFieldNumber = 8;
+    private global::Google.Protobuf.WellKnownTypes.Timestamp updateTime_;
+    /// <summary>
+    /// Output only. The timestamp that the ACL policy was last updated.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Protobuf.WellKnownTypes.Timestamp UpdateTime {
+      get { return updateTime_; }
+      set {
+        updateTime_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as AclPolicy);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(AclPolicy other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Name != other.Name) return false;
+      if(!rules_.Equals(other.rules_)) return false;
+      if (State != other.State) return false;
+      if (Etag != other.Etag) return false;
+      if(!instanceAclPolicyAttachments_.Equals(other.instanceAclPolicyAttachments_)) return false;
+      if (!object.Equals(CreateTime, other.CreateTime)) return false;
+      if (!object.Equals(UpdateTime, other.UpdateTime)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Name.Length != 0) hash ^= Name.GetHashCode();
+      hash ^= rules_.GetHashCode();
+      if (State != global::Google.Cloud.Memorystore.V1Beta.AclPolicy.Types.State.Unspecified) hash ^= State.GetHashCode();
+      if (HasEtag) hash ^= Etag.GetHashCode();
+      hash ^= instanceAclPolicyAttachments_.GetHashCode();
+      if (createTime_ != null) hash ^= CreateTime.GetHashCode();
+      if (updateTime_ != null) hash ^= UpdateTime.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      rules_.WriteTo(output, _repeated_rules_codec);
+      if (State != global::Google.Cloud.Memorystore.V1Beta.AclPolicy.Types.State.Unspecified) {
+        output.WriteRawTag(24);
+        output.WriteEnum((int) State);
+      }
+      if (HasEtag) {
+        output.WriteRawTag(42);
+        output.WriteString(Etag);
+      }
+      instanceAclPolicyAttachments_.WriteTo(output, _repeated_instanceAclPolicyAttachments_codec);
+      if (createTime_ != null) {
+        output.WriteRawTag(58);
+        output.WriteMessage(CreateTime);
+      }
+      if (updateTime_ != null) {
+        output.WriteRawTag(66);
+        output.WriteMessage(UpdateTime);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      rules_.WriteTo(ref output, _repeated_rules_codec);
+      if (State != global::Google.Cloud.Memorystore.V1Beta.AclPolicy.Types.State.Unspecified) {
+        output.WriteRawTag(24);
+        output.WriteEnum((int) State);
+      }
+      if (HasEtag) {
+        output.WriteRawTag(42);
+        output.WriteString(Etag);
+      }
+      instanceAclPolicyAttachments_.WriteTo(ref output, _repeated_instanceAclPolicyAttachments_codec);
+      if (createTime_ != null) {
+        output.WriteRawTag(58);
+        output.WriteMessage(CreateTime);
+      }
+      if (updateTime_ != null) {
+        output.WriteRawTag(66);
+        output.WriteMessage(UpdateTime);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Name.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Name);
+      }
+      size += rules_.CalculateSize(_repeated_rules_codec);
+      if (State != global::Google.Cloud.Memorystore.V1Beta.AclPolicy.Types.State.Unspecified) {
+        size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) State);
+      }
+      if (HasEtag) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Etag);
+      }
+      size += instanceAclPolicyAttachments_.CalculateSize(_repeated_instanceAclPolicyAttachments_codec);
+      if (createTime_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(CreateTime);
+      }
+      if (updateTime_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(UpdateTime);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(AclPolicy other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Name.Length != 0) {
+        Name = other.Name;
+      }
+      rules_.Add(other.rules_);
+      if (other.State != global::Google.Cloud.Memorystore.V1Beta.AclPolicy.Types.State.Unspecified) {
+        State = other.State;
+      }
+      if (other.HasEtag) {
+        Etag = other.Etag;
+      }
+      instanceAclPolicyAttachments_.Add(other.instanceAclPolicyAttachments_);
+      if (other.createTime_ != null) {
+        if (createTime_ == null) {
+          CreateTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+        }
+        CreateTime.MergeFrom(other.CreateTime);
+      }
+      if (other.updateTime_ != null) {
+        if (updateTime_ == null) {
+          UpdateTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+        }
+        UpdateTime.MergeFrom(other.UpdateTime);
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            rules_.AddEntriesFrom(input, _repeated_rules_codec);
+            break;
+          }
+          case 24: {
+            State = (global::Google.Cloud.Memorystore.V1Beta.AclPolicy.Types.State) input.ReadEnum();
+            break;
+          }
+          case 42: {
+            Etag = input.ReadString();
+            break;
+          }
+          case 50: {
+            instanceAclPolicyAttachments_.AddEntriesFrom(input, _repeated_instanceAclPolicyAttachments_codec);
+            break;
+          }
+          case 58: {
+            if (createTime_ == null) {
+              CreateTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+            }
+            input.ReadMessage(CreateTime);
+            break;
+          }
+          case 66: {
+            if (updateTime_ == null) {
+              UpdateTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+            }
+            input.ReadMessage(UpdateTime);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            rules_.AddEntriesFrom(ref input, _repeated_rules_codec);
+            break;
+          }
+          case 24: {
+            State = (global::Google.Cloud.Memorystore.V1Beta.AclPolicy.Types.State) input.ReadEnum();
+            break;
+          }
+          case 42: {
+            Etag = input.ReadString();
+            break;
+          }
+          case 50: {
+            instanceAclPolicyAttachments_.AddEntriesFrom(ref input, _repeated_instanceAclPolicyAttachments_codec);
+            break;
+          }
+          case 58: {
+            if (createTime_ == null) {
+              CreateTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+            }
+            input.ReadMessage(CreateTime);
+            break;
+          }
+          case 66: {
+            if (updateTime_ == null) {
+              UpdateTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+            }
+            input.ReadMessage(UpdateTime);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+    #region Nested types
+    /// <summary>Container for nested types declared in the AclPolicy message type.</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static partial class Types {
+      /// <summary>
+      /// Represents the different states of an ACL policy.
+      /// </summary>
+      public enum State {
+        /// <summary>
+        /// Not set.
+        /// </summary>
+        [pbr::OriginalName("STATE_UNSPECIFIED")] Unspecified = 0,
+        /// <summary>
+        /// ACL policy has been created and is fully usable.
+        /// </summary>
+        [pbr::OriginalName("ACTIVE")] Active = 1,
+        /// <summary>
+        /// ACL policy is being updated.
+        /// </summary>
+        [pbr::OriginalName("UPDATING")] Updating = 2,
+        /// <summary>
+        /// ACL policy is being deleted.
+        /// </summary>
+        [pbr::OriginalName("DELETING")] Deleting = 3,
+      }
+
+    }
+    #endregion
+
+  }
+
+  /// <summary>
+  /// The ACL policy revision resource.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class AclPolicyRevision : pb::IMessage<AclPolicyRevision>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<AclPolicyRevision> _parser = new pb::MessageParser<AclPolicyRevision>(() => new AclPolicyRevision());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<AclPolicyRevision> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[7]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AclPolicyRevision() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AclPolicyRevision(AclPolicyRevision other) : this() {
+      name_ = other.name_;
+      revisionNumber_ = other.revisionNumber_;
+      snapshot_ = other.snapshot_ != null ? other.snapshot_.Clone() : null;
+      createTime_ = other.createTime_ != null ? other.createTime_.Clone() : null;
+      attachedInstances_ = other.attachedInstances_.Clone();
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AclPolicyRevision Clone() {
+      return new AclPolicyRevision(this);
+    }
+
+    /// <summary>Field number for the "name" field.</summary>
+    public const int NameFieldNumber = 1;
+    private string name_ = "";
+    /// <summary>
+    /// Identifier. The name of the ACL policy revision.
+    /// Format:
+    /// "projects/{project}/locations/{location}/aclPolicies/{acl_policy}/revisions/{revision}"
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Name {
+      get { return name_; }
+      set {
+        name_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "revision_number" field.</summary>
+    public const int RevisionNumberFieldNumber = 2;
+    private long revisionNumber_;
+    /// <summary>
+    /// Output only. The revision number of the ACL policy revision.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public long RevisionNumber {
+      get { return revisionNumber_; }
+      set {
+        revisionNumber_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "snapshot" field.</summary>
+    public const int SnapshotFieldNumber = 3;
+    private global::Google.Cloud.Memorystore.V1Beta.AclPolicy snapshot_;
+    /// <summary>
+    /// Output only. The snapshot of the ACL policy at the time of revision
+    /// creation.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.Memorystore.V1Beta.AclPolicy Snapshot {
+      get { return snapshot_; }
+      set {
+        snapshot_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "create_time" field.</summary>
+    public const int CreateTimeFieldNumber = 4;
+    private global::Google.Protobuf.WellKnownTypes.Timestamp createTime_;
+    /// <summary>
+    /// Output only. The timestamp that the revision was created.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Protobuf.WellKnownTypes.Timestamp CreateTime {
+      get { return createTime_; }
+      set {
+        createTime_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "attached_instances" field.</summary>
+    public const int AttachedInstancesFieldNumber = 5;
+    private static readonly pb::FieldCodec<string> _repeated_attachedInstances_codec
+        = pb::FieldCodec.ForString(42);
+    private readonly pbc::RepeatedField<string> attachedInstances_ = new pbc::RepeatedField<string>();
+    /// <summary>
+    /// Output only. A list of instances that are attached to this ACL policy
+    /// revision.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<string> AttachedInstances {
+      get { return attachedInstances_; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as AclPolicyRevision);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(AclPolicyRevision other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Name != other.Name) return false;
+      if (RevisionNumber != other.RevisionNumber) return false;
+      if (!object.Equals(Snapshot, other.Snapshot)) return false;
+      if (!object.Equals(CreateTime, other.CreateTime)) return false;
+      if(!attachedInstances_.Equals(other.attachedInstances_)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Name.Length != 0) hash ^= Name.GetHashCode();
+      if (RevisionNumber != 0L) hash ^= RevisionNumber.GetHashCode();
+      if (snapshot_ != null) hash ^= Snapshot.GetHashCode();
+      if (createTime_ != null) hash ^= CreateTime.GetHashCode();
+      hash ^= attachedInstances_.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (RevisionNumber != 0L) {
+        output.WriteRawTag(16);
+        output.WriteInt64(RevisionNumber);
+      }
+      if (snapshot_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(Snapshot);
+      }
+      if (createTime_ != null) {
+        output.WriteRawTag(34);
+        output.WriteMessage(CreateTime);
+      }
+      attachedInstances_.WriteTo(output, _repeated_attachedInstances_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (RevisionNumber != 0L) {
+        output.WriteRawTag(16);
+        output.WriteInt64(RevisionNumber);
+      }
+      if (snapshot_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(Snapshot);
+      }
+      if (createTime_ != null) {
+        output.WriteRawTag(34);
+        output.WriteMessage(CreateTime);
+      }
+      attachedInstances_.WriteTo(ref output, _repeated_attachedInstances_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Name.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Name);
+      }
+      if (RevisionNumber != 0L) {
+        size += 1 + pb::CodedOutputStream.ComputeInt64Size(RevisionNumber);
+      }
+      if (snapshot_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(Snapshot);
+      }
+      if (createTime_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(CreateTime);
+      }
+      size += attachedInstances_.CalculateSize(_repeated_attachedInstances_codec);
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(AclPolicyRevision other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Name.Length != 0) {
+        Name = other.Name;
+      }
+      if (other.RevisionNumber != 0L) {
+        RevisionNumber = other.RevisionNumber;
+      }
+      if (other.snapshot_ != null) {
+        if (snapshot_ == null) {
+          Snapshot = new global::Google.Cloud.Memorystore.V1Beta.AclPolicy();
+        }
+        Snapshot.MergeFrom(other.Snapshot);
+      }
+      if (other.createTime_ != null) {
+        if (createTime_ == null) {
+          CreateTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+        }
+        CreateTime.MergeFrom(other.CreateTime);
+      }
+      attachedInstances_.Add(other.attachedInstances_);
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 16: {
+            RevisionNumber = input.ReadInt64();
+            break;
+          }
+          case 26: {
+            if (snapshot_ == null) {
+              Snapshot = new global::Google.Cloud.Memorystore.V1Beta.AclPolicy();
+            }
+            input.ReadMessage(Snapshot);
+            break;
+          }
+          case 34: {
+            if (createTime_ == null) {
+              CreateTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+            }
+            input.ReadMessage(CreateTime);
+            break;
+          }
+          case 42: {
+            attachedInstances_.AddEntriesFrom(input, _repeated_attachedInstances_codec);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 16: {
+            RevisionNumber = input.ReadInt64();
+            break;
+          }
+          case 26: {
+            if (snapshot_ == null) {
+              Snapshot = new global::Google.Cloud.Memorystore.V1Beta.AclPolicy();
+            }
+            input.ReadMessage(Snapshot);
+            break;
+          }
+          case 34: {
+            if (createTime_ == null) {
+              CreateTime = new global::Google.Protobuf.WellKnownTypes.Timestamp();
+            }
+            input.ReadMessage(CreateTime);
+            break;
+          }
+          case 42: {
+            attachedInstances_.AddEntriesFrom(ref input, _repeated_attachedInstances_codec);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// AclPolicyRevisionStatus stores the per-revision status for an attached
+  /// instance.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class AclPolicyRevisionStatus : pb::IMessage<AclPolicyRevisionStatus>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<AclPolicyRevisionStatus> _parser = new pb::MessageParser<AclPolicyRevisionStatus>(() => new AclPolicyRevisionStatus());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<AclPolicyRevisionStatus> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[8]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AclPolicyRevisionStatus() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AclPolicyRevisionStatus(AclPolicyRevisionStatus other) : this() {
+      aclPolicyRevision_ = other.aclPolicyRevision_;
+      aclPolicyRevisionNumber_ = other.aclPolicyRevisionNumber_;
+      state_ = other.state_;
+      errorMessage_ = other.errorMessage_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AclPolicyRevisionStatus Clone() {
+      return new AclPolicyRevisionStatus(this);
+    }
+
+    /// <summary>Field number for the "acl_policy_revision" field.</summary>
+    public const int AclPolicyRevisionFieldNumber = 1;
+    private string aclPolicyRevision_ = "";
+    /// <summary>
+    /// Output only. The resource name of the ACL policy revision this status
+    /// refers to. Format:
+    /// "projects/{project}/locations/{location}/aclPolicies/{acl_policy}/revisions/{revision}"
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string AclPolicyRevision {
+      get { return aclPolicyRevision_; }
+      set {
+        aclPolicyRevision_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "acl_policy_revision_number" field.</summary>
+    public const int AclPolicyRevisionNumberFieldNumber = 2;
+    private long aclPolicyRevisionNumber_;
+    /// <summary>
+    /// Output only. The revision number of the ACL policy revision this status
+    /// refers to.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public long AclPolicyRevisionNumber {
+      get { return aclPolicyRevisionNumber_; }
+      set {
+        aclPolicyRevisionNumber_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "state" field.</summary>
+    public const int StateFieldNumber = 3;
+    private global::Google.Cloud.Memorystore.V1Beta.AclPolicyRevisionStatus.Types.State state_ = global::Google.Cloud.Memorystore.V1Beta.AclPolicyRevisionStatus.Types.State.Unspecified;
+    /// <summary>
+    /// Output only. AclPolicyRevision state.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.Memorystore.V1Beta.AclPolicyRevisionStatus.Types.State State {
+      get { return state_; }
+      set {
+        state_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "error_message" field.</summary>
+    public const int ErrorMessageFieldNumber = 4;
+    private string errorMessage_ = "";
+    /// <summary>
+    /// Output only. Human-readable error message providing more details for FAILED
+    /// states.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string ErrorMessage {
+      get { return errorMessage_; }
+      set {
+        errorMessage_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as AclPolicyRevisionStatus);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(AclPolicyRevisionStatus other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (AclPolicyRevision != other.AclPolicyRevision) return false;
+      if (AclPolicyRevisionNumber != other.AclPolicyRevisionNumber) return false;
+      if (State != other.State) return false;
+      if (ErrorMessage != other.ErrorMessage) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (AclPolicyRevision.Length != 0) hash ^= AclPolicyRevision.GetHashCode();
+      if (AclPolicyRevisionNumber != 0L) hash ^= AclPolicyRevisionNumber.GetHashCode();
+      if (State != global::Google.Cloud.Memorystore.V1Beta.AclPolicyRevisionStatus.Types.State.Unspecified) hash ^= State.GetHashCode();
+      if (ErrorMessage.Length != 0) hash ^= ErrorMessage.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (AclPolicyRevision.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(AclPolicyRevision);
+      }
+      if (AclPolicyRevisionNumber != 0L) {
+        output.WriteRawTag(16);
+        output.WriteInt64(AclPolicyRevisionNumber);
+      }
+      if (State != global::Google.Cloud.Memorystore.V1Beta.AclPolicyRevisionStatus.Types.State.Unspecified) {
+        output.WriteRawTag(24);
+        output.WriteEnum((int) State);
+      }
+      if (ErrorMessage.Length != 0) {
+        output.WriteRawTag(34);
+        output.WriteString(ErrorMessage);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (AclPolicyRevision.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(AclPolicyRevision);
+      }
+      if (AclPolicyRevisionNumber != 0L) {
+        output.WriteRawTag(16);
+        output.WriteInt64(AclPolicyRevisionNumber);
+      }
+      if (State != global::Google.Cloud.Memorystore.V1Beta.AclPolicyRevisionStatus.Types.State.Unspecified) {
+        output.WriteRawTag(24);
+        output.WriteEnum((int) State);
+      }
+      if (ErrorMessage.Length != 0) {
+        output.WriteRawTag(34);
+        output.WriteString(ErrorMessage);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (AclPolicyRevision.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(AclPolicyRevision);
+      }
+      if (AclPolicyRevisionNumber != 0L) {
+        size += 1 + pb::CodedOutputStream.ComputeInt64Size(AclPolicyRevisionNumber);
+      }
+      if (State != global::Google.Cloud.Memorystore.V1Beta.AclPolicyRevisionStatus.Types.State.Unspecified) {
+        size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) State);
+      }
+      if (ErrorMessage.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(ErrorMessage);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(AclPolicyRevisionStatus other) {
+      if (other == null) {
+        return;
+      }
+      if (other.AclPolicyRevision.Length != 0) {
+        AclPolicyRevision = other.AclPolicyRevision;
+      }
+      if (other.AclPolicyRevisionNumber != 0L) {
+        AclPolicyRevisionNumber = other.AclPolicyRevisionNumber;
+      }
+      if (other.State != global::Google.Cloud.Memorystore.V1Beta.AclPolicyRevisionStatus.Types.State.Unspecified) {
+        State = other.State;
+      }
+      if (other.ErrorMessage.Length != 0) {
+        ErrorMessage = other.ErrorMessage;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            AclPolicyRevision = input.ReadString();
+            break;
+          }
+          case 16: {
+            AclPolicyRevisionNumber = input.ReadInt64();
+            break;
+          }
+          case 24: {
+            State = (global::Google.Cloud.Memorystore.V1Beta.AclPolicyRevisionStatus.Types.State) input.ReadEnum();
+            break;
+          }
+          case 34: {
+            ErrorMessage = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            AclPolicyRevision = input.ReadString();
+            break;
+          }
+          case 16: {
+            AclPolicyRevisionNumber = input.ReadInt64();
+            break;
+          }
+          case 24: {
+            State = (global::Google.Cloud.Memorystore.V1Beta.AclPolicyRevisionStatus.Types.State) input.ReadEnum();
+            break;
+          }
+          case 34: {
+            ErrorMessage = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+    #region Nested types
+    /// <summary>Container for nested types declared in the AclPolicyRevisionStatus message type.</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static partial class Types {
+      /// <summary>
+      /// Enum indicating the status of this ACL policy revision on the instance.
+      /// </summary>
+      public enum State {
+        /// <summary>
+        /// Not set.
+        /// </summary>
+        [pbr::OriginalName("STATE_UNSPECIFIED")] Unspecified = 0,
+        /// <summary>
+        /// The instance is attempting to apply this revision.
+        /// </summary>
+        [pbr::OriginalName("APPLYING")] Applying = 1,
+        /// <summary>
+        /// The instance has successfully applied this revision.
+        /// </summary>
+        [pbr::OriginalName("APPLIED")] Applied = 2,
+        /// <summary>
+        /// The instance failed to apply this revision.
+        /// </summary>
+        [pbr::OriginalName("FAILED")] Failed = 3,
+      }
+
+    }
+    #endregion
+
+  }
+
+  /// <summary>
+  /// InstanceAclPolicyAttachment stores the ACL policy status for an attached
+  /// instance for the revisions successfully applied, under application or failed.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class InstanceAclPolicyAttachment : pb::IMessage<InstanceAclPolicyAttachment>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<InstanceAclPolicyAttachment> _parser = new pb::MessageParser<InstanceAclPolicyAttachment>(() => new InstanceAclPolicyAttachment());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<InstanceAclPolicyAttachment> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[9]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public InstanceAclPolicyAttachment() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public InstanceAclPolicyAttachment(InstanceAclPolicyAttachment other) : this() {
+      instance_ = other.instance_;
+      aclPolicyRevisionStatuses_ = other.aclPolicyRevisionStatuses_.Clone();
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public InstanceAclPolicyAttachment Clone() {
+      return new InstanceAclPolicyAttachment(this);
+    }
+
+    /// <summary>Field number for the "instance" field.</summary>
+    public const int InstanceFieldNumber = 1;
+    private string instance_ = "";
+    /// <summary>
+    /// Output only. The resource name of the attached instance.
+    /// Format:
+    /// "projects/{project}/locations/{location}/instances/{instance}"
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Instance {
+      get { return instance_; }
+      set {
+        instance_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "acl_policy_revision_statuses" field.</summary>
+    public const int AclPolicyRevisionStatusesFieldNumber = 2;
+    private static readonly pb::FieldCodec<global::Google.Cloud.Memorystore.V1Beta.AclPolicyRevisionStatus> _repeated_aclPolicyRevisionStatuses_codec
+        = pb::FieldCodec.ForMessage(18, global::Google.Cloud.Memorystore.V1Beta.AclPolicyRevisionStatus.Parser);
+    private readonly pbc::RepeatedField<global::Google.Cloud.Memorystore.V1Beta.AclPolicyRevisionStatus> aclPolicyRevisionStatuses_ = new pbc::RepeatedField<global::Google.Cloud.Memorystore.V1Beta.AclPolicyRevisionStatus>();
+    /// <summary>
+    /// Output only. A list of status for various revisions of this ACL policy on
+    /// the instance.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<global::Google.Cloud.Memorystore.V1Beta.AclPolicyRevisionStatus> AclPolicyRevisionStatuses {
+      get { return aclPolicyRevisionStatuses_; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as InstanceAclPolicyAttachment);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(InstanceAclPolicyAttachment other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Instance != other.Instance) return false;
+      if(!aclPolicyRevisionStatuses_.Equals(other.aclPolicyRevisionStatuses_)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Instance.Length != 0) hash ^= Instance.GetHashCode();
+      hash ^= aclPolicyRevisionStatuses_.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Instance.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Instance);
+      }
+      aclPolicyRevisionStatuses_.WriteTo(output, _repeated_aclPolicyRevisionStatuses_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Instance.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Instance);
+      }
+      aclPolicyRevisionStatuses_.WriteTo(ref output, _repeated_aclPolicyRevisionStatuses_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Instance.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Instance);
+      }
+      size += aclPolicyRevisionStatuses_.CalculateSize(_repeated_aclPolicyRevisionStatuses_codec);
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(InstanceAclPolicyAttachment other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Instance.Length != 0) {
+        Instance = other.Instance;
+      }
+      aclPolicyRevisionStatuses_.Add(other.aclPolicyRevisionStatuses_);
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Instance = input.ReadString();
+            break;
+          }
+          case 18: {
+            aclPolicyRevisionStatuses_.AddEntriesFrom(input, _repeated_aclPolicyRevisionStatuses_codec);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Instance = input.ReadString();
+            break;
+          }
+          case 18: {
+            aclPolicyRevisionStatuses_.AddEntriesFrom(ref input, _repeated_aclPolicyRevisionStatuses_codec);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// A single ACL rule which defines the policy for a user.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class AclRule : pb::IMessage<AclRule>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<AclRule> _parser = new pb::MessageParser<AclRule>(() => new AclRule());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<AclRule> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[10]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AclRule() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AclRule(AclRule other) : this() {
+      username_ = other.username_;
+      rule_ = other.rule_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public AclRule Clone() {
+      return new AclRule(this);
+    }
+
+    /// <summary>Field number for the "username" field.</summary>
+    public const int UsernameFieldNumber = 1;
+    private string username_ = "";
+    /// <summary>
+    /// Required. Specifies the IAM user or service account to be added to the ACL
+    /// policy. This username will be directly set on the Valkey OSS.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Username {
+      get { return username_; }
+      set {
+        username_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "rule" field.</summary>
+    public const int RuleFieldNumber = 2;
+    private string rule_ = "";
+    /// <summary>
+    /// Required. The rule to be applied to the username. Ex: "on >password123 ~*
+    /// +@all" The format of the rule is defined by Valkey OSS:
+    /// https://valkey.io/topics/acl/
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Rule {
+      get { return rule_; }
+      set {
+        rule_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as AclRule);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(AclRule other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Username != other.Username) return false;
+      if (Rule != other.Rule) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Username.Length != 0) hash ^= Username.GetHashCode();
+      if (Rule.Length != 0) hash ^= Rule.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Username.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Username);
+      }
+      if (Rule.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Rule);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Username.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Username);
+      }
+      if (Rule.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(Rule);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Username.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Username);
+      }
+      if (Rule.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Rule);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(AclRule other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Username.Length != 0) {
+        Username = other.Username;
+      }
+      if (other.Rule.Length != 0) {
+        Rule = other.Rule;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Username = input.ReadString();
+            break;
+          }
+          case 18: {
+            Rule = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Username = input.ReadString();
+            break;
+          }
+          case 18: {
+            Rule = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
   /// The automated backup config for an instance.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
@@ -5983,7 +8261,7 @@ namespace Google.Cloud.Memorystore.V1Beta {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[5]; }
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[11]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -6563,7 +8841,7 @@ namespace Google.Cloud.Memorystore.V1Beta {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[6]; }
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[12]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -7108,7 +9386,7 @@ namespace Google.Cloud.Memorystore.V1Beta {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[7]; }
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[13]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -7944,7 +10222,7 @@ namespace Google.Cloud.Memorystore.V1Beta {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[8]; }
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[14]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -8237,7 +10515,7 @@ namespace Google.Cloud.Memorystore.V1Beta {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[9]; }
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[15]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -9159,7 +11437,7 @@ namespace Google.Cloud.Memorystore.V1Beta {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[10]; }
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[16]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -9438,7 +11716,7 @@ namespace Google.Cloud.Memorystore.V1Beta {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[11]; }
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[17]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -9802,7 +12080,7 @@ namespace Google.Cloud.Memorystore.V1Beta {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[12]; }
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[18]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -10095,7 +12373,7 @@ namespace Google.Cloud.Memorystore.V1Beta {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[13]; }
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[19]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -10348,7 +12626,7 @@ namespace Google.Cloud.Memorystore.V1Beta {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[14]; }
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[20]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -10613,7 +12891,7 @@ namespace Google.Cloud.Memorystore.V1Beta {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[15]; }
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[21]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -10858,7 +13136,7 @@ namespace Google.Cloud.Memorystore.V1Beta {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[16]; }
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[22]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -10886,6 +13164,7 @@ namespace Google.Cloud.Memorystore.V1Beta {
       serviceAttachment_ = other.serviceAttachment_;
       pscConnectionStatus_ = other.pscConnectionStatus_;
       connectionType_ = other.connectionType_;
+      ipVersion_ = other.ipVersion_;
       switch (other.PortsCase) {
         case PortsOneofCase.Port:
           Port = other.Port;
@@ -11061,6 +13340,22 @@ namespace Google.Cloud.Memorystore.V1Beta {
       }
     }
 
+    /// <summary>Field number for the "ip_version" field.</summary>
+    public const int IpVersionFieldNumber = 10;
+    private global::Google.Cloud.Memorystore.V1Beta.IpVersion ipVersion_ = global::Google.Cloud.Memorystore.V1Beta.IpVersion.Unspecified;
+    /// <summary>
+    /// Optional. Immutable. The IP version used for the PSC auto-created
+    /// endpoint. If not specified, defaults to IPV4.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.Memorystore.V1Beta.IpVersion IpVersion {
+      get { return ipVersion_; }
+      set {
+        ipVersion_ = value;
+      }
+    }
+
     private object ports_;
     /// <summary>Enum of possible cases for the "ports" oneof.</summary>
     public enum PortsOneofCase {
@@ -11105,6 +13400,7 @@ namespace Google.Cloud.Memorystore.V1Beta {
       if (ServiceAttachment != other.ServiceAttachment) return false;
       if (PscConnectionStatus != other.PscConnectionStatus) return false;
       if (ConnectionType != other.ConnectionType) return false;
+      if (IpVersion != other.IpVersion) return false;
       if (PortsCase != other.PortsCase) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
@@ -11122,6 +13418,7 @@ namespace Google.Cloud.Memorystore.V1Beta {
       if (ServiceAttachment.Length != 0) hash ^= ServiceAttachment.GetHashCode();
       if (PscConnectionStatus != global::Google.Cloud.Memorystore.V1Beta.PscConnectionStatus.Unspecified) hash ^= PscConnectionStatus.GetHashCode();
       if (ConnectionType != global::Google.Cloud.Memorystore.V1Beta.ConnectionType.Unspecified) hash ^= ConnectionType.GetHashCode();
+      if (IpVersion != global::Google.Cloud.Memorystore.V1Beta.IpVersion.Unspecified) hash ^= IpVersion.GetHashCode();
       hash ^= (int) portsCase_;
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
@@ -11177,6 +13474,10 @@ namespace Google.Cloud.Memorystore.V1Beta {
         output.WriteRawTag(72);
         output.WriteInt32(Port);
       }
+      if (IpVersion != global::Google.Cloud.Memorystore.V1Beta.IpVersion.Unspecified) {
+        output.WriteRawTag(80);
+        output.WriteEnum((int) IpVersion);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -11223,6 +13524,10 @@ namespace Google.Cloud.Memorystore.V1Beta {
         output.WriteRawTag(72);
         output.WriteInt32(Port);
       }
+      if (IpVersion != global::Google.Cloud.Memorystore.V1Beta.IpVersion.Unspecified) {
+        output.WriteRawTag(80);
+        output.WriteEnum((int) IpVersion);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -11260,6 +13565,9 @@ namespace Google.Cloud.Memorystore.V1Beta {
       if (ConnectionType != global::Google.Cloud.Memorystore.V1Beta.ConnectionType.Unspecified) {
         size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) ConnectionType);
       }
+      if (IpVersion != global::Google.Cloud.Memorystore.V1Beta.IpVersion.Unspecified) {
+        size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) IpVersion);
+      }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
       }
@@ -11295,6 +13603,9 @@ namespace Google.Cloud.Memorystore.V1Beta {
       }
       if (other.ConnectionType != global::Google.Cloud.Memorystore.V1Beta.ConnectionType.Unspecified) {
         ConnectionType = other.ConnectionType;
+      }
+      if (other.IpVersion != global::Google.Cloud.Memorystore.V1Beta.IpVersion.Unspecified) {
+        IpVersion = other.IpVersion;
       }
       switch (other.PortsCase) {
         case PortsOneofCase.Port:
@@ -11357,6 +13668,10 @@ namespace Google.Cloud.Memorystore.V1Beta {
             Port = input.ReadInt32();
             break;
           }
+          case 80: {
+            IpVersion = (global::Google.Cloud.Memorystore.V1Beta.IpVersion) input.ReadEnum();
+            break;
+          }
         }
       }
     #endif
@@ -11412,6 +13727,10 @@ namespace Google.Cloud.Memorystore.V1Beta {
             Port = input.ReadInt32();
             break;
           }
+          case 80: {
+            IpVersion = (global::Google.Cloud.Memorystore.V1Beta.IpVersion) input.ReadEnum();
+            break;
+          }
         }
       }
     }
@@ -11437,7 +13756,7 @@ namespace Google.Cloud.Memorystore.V1Beta {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[17]; }
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[23]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -12016,7 +14335,7 @@ namespace Google.Cloud.Memorystore.V1Beta {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[18]; }
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[24]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -12302,7 +14621,7 @@ namespace Google.Cloud.Memorystore.V1Beta {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[19]; }
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[25]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -13160,7 +15479,7 @@ namespace Google.Cloud.Memorystore.V1Beta {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[20]; }
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[26]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -13364,7 +15683,7 @@ namespace Google.Cloud.Memorystore.V1Beta {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[21]; }
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[27]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -13385,6 +15704,8 @@ namespace Google.Cloud.Memorystore.V1Beta {
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public ZoneDistributionConfig(ZoneDistributionConfig other) : this() {
       zone_ = other.zone_;
+      zones_ = other.zones_.Clone();
+      activeZones_ = other.activeZones_.Clone();
       mode_ = other.mode_;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
@@ -13409,6 +15730,37 @@ namespace Google.Cloud.Memorystore.V1Beta {
       set {
         zone_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
       }
+    }
+
+    /// <summary>Field number for the "zones" field.</summary>
+    public const int ZonesFieldNumber = 3;
+    private static readonly pb::FieldCodec<string> _repeated_zones_codec
+        = pb::FieldCodec.ForString(26);
+    private readonly pbc::RepeatedField<string> zones_ = new pbc::RepeatedField<string>();
+    /// <summary>
+    /// Optional. Specify the zones of a multi-zone instance where Memorystore
+    /// instance allocates resources. This flag isn't applicable for single-zone
+    /// instances.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<string> Zones {
+      get { return zones_; }
+    }
+
+    /// <summary>Field number for the "active_zones" field.</summary>
+    public const int ActiveZonesFieldNumber = 4;
+    private static readonly pb::FieldCodec<string> _repeated_activeZones_codec
+        = pb::FieldCodec.ForString(34);
+    private readonly pbc::RepeatedField<string> activeZones_ = new pbc::RepeatedField<string>();
+    /// <summary>
+    /// Output only. The exact list of zones where the instance currently has
+    /// active VMs.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<string> ActiveZones {
+      get { return activeZones_; }
     }
 
     /// <summary>Field number for the "mode" field.</summary>
@@ -13442,6 +15794,8 @@ namespace Google.Cloud.Memorystore.V1Beta {
         return true;
       }
       if (Zone != other.Zone) return false;
+      if(!zones_.Equals(other.zones_)) return false;
+      if(!activeZones_.Equals(other.activeZones_)) return false;
       if (Mode != other.Mode) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
@@ -13451,6 +15805,8 @@ namespace Google.Cloud.Memorystore.V1Beta {
     public override int GetHashCode() {
       int hash = 1;
       if (Zone.Length != 0) hash ^= Zone.GetHashCode();
+      hash ^= zones_.GetHashCode();
+      hash ^= activeZones_.GetHashCode();
       if (Mode != global::Google.Cloud.Memorystore.V1Beta.ZoneDistributionConfig.Types.ZoneDistributionMode.Unspecified) hash ^= Mode.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
@@ -13478,6 +15834,8 @@ namespace Google.Cloud.Memorystore.V1Beta {
         output.WriteRawTag(18);
         output.WriteString(Zone);
       }
+      zones_.WriteTo(output, _repeated_zones_codec);
+      activeZones_.WriteTo(output, _repeated_activeZones_codec);
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -13496,6 +15854,8 @@ namespace Google.Cloud.Memorystore.V1Beta {
         output.WriteRawTag(18);
         output.WriteString(Zone);
       }
+      zones_.WriteTo(ref output, _repeated_zones_codec);
+      activeZones_.WriteTo(ref output, _repeated_activeZones_codec);
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -13509,6 +15869,8 @@ namespace Google.Cloud.Memorystore.V1Beta {
       if (Zone.Length != 0) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(Zone);
       }
+      size += zones_.CalculateSize(_repeated_zones_codec);
+      size += activeZones_.CalculateSize(_repeated_activeZones_codec);
       if (Mode != global::Google.Cloud.Memorystore.V1Beta.ZoneDistributionConfig.Types.ZoneDistributionMode.Unspecified) {
         size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) Mode);
       }
@@ -13527,6 +15889,8 @@ namespace Google.Cloud.Memorystore.V1Beta {
       if (other.Zone.Length != 0) {
         Zone = other.Zone;
       }
+      zones_.Add(other.zones_);
+      activeZones_.Add(other.activeZones_);
       if (other.Mode != global::Google.Cloud.Memorystore.V1Beta.ZoneDistributionConfig.Types.ZoneDistributionMode.Unspecified) {
         Mode = other.Mode;
       }
@@ -13557,6 +15921,14 @@ namespace Google.Cloud.Memorystore.V1Beta {
             Zone = input.ReadString();
             break;
           }
+          case 26: {
+            zones_.AddEntriesFrom(input, _repeated_zones_codec);
+            break;
+          }
+          case 34: {
+            activeZones_.AddEntriesFrom(input, _repeated_activeZones_codec);
+            break;
+          }
         }
       }
     #endif
@@ -13582,6 +15954,14 @@ namespace Google.Cloud.Memorystore.V1Beta {
           }
           case 18: {
             Zone = input.ReadString();
+            break;
+          }
+          case 26: {
+            zones_.AddEntriesFrom(ref input, _repeated_zones_codec);
+            break;
+          }
+          case 34: {
+            activeZones_.AddEntriesFrom(ref input, _repeated_activeZones_codec);
             break;
           }
         }
@@ -13636,7 +16016,7 @@ namespace Google.Cloud.Memorystore.V1Beta {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[22]; }
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[28]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -13941,6 +16321,1117 @@ namespace Google.Cloud.Memorystore.V1Beta {
   }
 
   /// <summary>
+  /// Request for `ListAclPolicies`.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class ListAclPoliciesRequest : pb::IMessage<ListAclPoliciesRequest>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<ListAclPoliciesRequest> _parser = new pb::MessageParser<ListAclPoliciesRequest>(() => new ListAclPoliciesRequest());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<ListAclPoliciesRequest> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[29]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public ListAclPoliciesRequest() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public ListAclPoliciesRequest(ListAclPoliciesRequest other) : this() {
+      parent_ = other.parent_;
+      pageSize_ = other.pageSize_;
+      pageToken_ = other.pageToken_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public ListAclPoliciesRequest Clone() {
+      return new ListAclPoliciesRequest(this);
+    }
+
+    /// <summary>Field number for the "parent" field.</summary>
+    public const int ParentFieldNumber = 1;
+    private string parent_ = "";
+    /// <summary>
+    /// Required. The resource name of the ACL policy location using the form:
+    ///     `projects/{project}/locations/{location}`
+    /// where `location` refers to a Google Cloud region.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Parent {
+      get { return parent_; }
+      set {
+        parent_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "page_size" field.</summary>
+    public const int PageSizeFieldNumber = 2;
+    private int pageSize_;
+    /// <summary>
+    /// Optional. The maximum number of items to return.
+    ///
+    /// If not specified, a default value of 1000 will be used by the service.
+    /// Regardless of the page_size value, the response may include a partial list
+    /// and a caller should only rely on response's
+    /// `next_page_token`
+    /// to determine if there are more ACL policies left to be queried.
+    ///
+    /// The maximum value is 1000; values above 1000 will be coerced to 1000.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int PageSize {
+      get { return pageSize_; }
+      set {
+        pageSize_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "page_token" field.</summary>
+    public const int PageTokenFieldNumber = 3;
+    private string pageToken_ = "";
+    /// <summary>
+    /// Optional. The `next_page_token` value returned from a previous
+    /// `ListAclPolicies` request, if any.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string PageToken {
+      get { return pageToken_; }
+      set {
+        pageToken_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as ListAclPoliciesRequest);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(ListAclPoliciesRequest other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Parent != other.Parent) return false;
+      if (PageSize != other.PageSize) return false;
+      if (PageToken != other.PageToken) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Parent.Length != 0) hash ^= Parent.GetHashCode();
+      if (PageSize != 0) hash ^= PageSize.GetHashCode();
+      if (PageToken.Length != 0) hash ^= PageToken.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Parent.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Parent);
+      }
+      if (PageSize != 0) {
+        output.WriteRawTag(16);
+        output.WriteInt32(PageSize);
+      }
+      if (PageToken.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(PageToken);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Parent.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Parent);
+      }
+      if (PageSize != 0) {
+        output.WriteRawTag(16);
+        output.WriteInt32(PageSize);
+      }
+      if (PageToken.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(PageToken);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Parent.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Parent);
+      }
+      if (PageSize != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeInt32Size(PageSize);
+      }
+      if (PageToken.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(PageToken);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(ListAclPoliciesRequest other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Parent.Length != 0) {
+        Parent = other.Parent;
+      }
+      if (other.PageSize != 0) {
+        PageSize = other.PageSize;
+      }
+      if (other.PageToken.Length != 0) {
+        PageToken = other.PageToken;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Parent = input.ReadString();
+            break;
+          }
+          case 16: {
+            PageSize = input.ReadInt32();
+            break;
+          }
+          case 26: {
+            PageToken = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Parent = input.ReadString();
+            break;
+          }
+          case 16: {
+            PageSize = input.ReadInt32();
+            break;
+          }
+          case 26: {
+            PageToken = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// Response for `ListAclPolicies`.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class ListAclPoliciesResponse : pb::IMessage<ListAclPoliciesResponse>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<ListAclPoliciesResponse> _parser = new pb::MessageParser<ListAclPoliciesResponse>(() => new ListAclPoliciesResponse());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<ListAclPoliciesResponse> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[30]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public ListAclPoliciesResponse() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public ListAclPoliciesResponse(ListAclPoliciesResponse other) : this() {
+      aclPolicies_ = other.aclPolicies_.Clone();
+      nextPageToken_ = other.nextPageToken_;
+      unreachable_ = other.unreachable_.Clone();
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public ListAclPoliciesResponse Clone() {
+      return new ListAclPoliciesResponse(this);
+    }
+
+    /// <summary>Field number for the "acl_policies" field.</summary>
+    public const int AclPoliciesFieldNumber = 1;
+    private static readonly pb::FieldCodec<global::Google.Cloud.Memorystore.V1Beta.AclPolicy> _repeated_aclPolicies_codec
+        = pb::FieldCodec.ForMessage(10, global::Google.Cloud.Memorystore.V1Beta.AclPolicy.Parser);
+    private readonly pbc::RepeatedField<global::Google.Cloud.Memorystore.V1Beta.AclPolicy> aclPolicies_ = new pbc::RepeatedField<global::Google.Cloud.Memorystore.V1Beta.AclPolicy>();
+    /// <summary>
+    /// A list of ACL policies in the project in the specified location,
+    /// or across all locations.
+    ///
+    /// If the `location` in the parent field of the request is "-", all regions
+    /// available to the project are queried, and the results aggregated.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<global::Google.Cloud.Memorystore.V1Beta.AclPolicy> AclPolicies {
+      get { return aclPolicies_; }
+    }
+
+    /// <summary>Field number for the "next_page_token" field.</summary>
+    public const int NextPageTokenFieldNumber = 2;
+    private string nextPageToken_ = "";
+    /// <summary>
+    /// Token to retrieve the next page of results, or empty if there are no more
+    /// results in the list.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string NextPageToken {
+      get { return nextPageToken_; }
+      set {
+        nextPageToken_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "unreachable" field.</summary>
+    public const int UnreachableFieldNumber = 3;
+    private static readonly pb::FieldCodec<string> _repeated_unreachable_codec
+        = pb::FieldCodec.ForString(26);
+    private readonly pbc::RepeatedField<string> unreachable_ = new pbc::RepeatedField<string>();
+    /// <summary>
+    /// Unordered list. Locations that could not be reached.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<string> Unreachable {
+      get { return unreachable_; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as ListAclPoliciesResponse);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(ListAclPoliciesResponse other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if(!aclPolicies_.Equals(other.aclPolicies_)) return false;
+      if (NextPageToken != other.NextPageToken) return false;
+      if(!unreachable_.Equals(other.unreachable_)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      hash ^= aclPolicies_.GetHashCode();
+      if (NextPageToken.Length != 0) hash ^= NextPageToken.GetHashCode();
+      hash ^= unreachable_.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      aclPolicies_.WriteTo(output, _repeated_aclPolicies_codec);
+      if (NextPageToken.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(NextPageToken);
+      }
+      unreachable_.WriteTo(output, _repeated_unreachable_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      aclPolicies_.WriteTo(ref output, _repeated_aclPolicies_codec);
+      if (NextPageToken.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(NextPageToken);
+      }
+      unreachable_.WriteTo(ref output, _repeated_unreachable_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      size += aclPolicies_.CalculateSize(_repeated_aclPolicies_codec);
+      if (NextPageToken.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(NextPageToken);
+      }
+      size += unreachable_.CalculateSize(_repeated_unreachable_codec);
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(ListAclPoliciesResponse other) {
+      if (other == null) {
+        return;
+      }
+      aclPolicies_.Add(other.aclPolicies_);
+      if (other.NextPageToken.Length != 0) {
+        NextPageToken = other.NextPageToken;
+      }
+      unreachable_.Add(other.unreachable_);
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            aclPolicies_.AddEntriesFrom(input, _repeated_aclPolicies_codec);
+            break;
+          }
+          case 18: {
+            NextPageToken = input.ReadString();
+            break;
+          }
+          case 26: {
+            unreachable_.AddEntriesFrom(input, _repeated_unreachable_codec);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            aclPolicies_.AddEntriesFrom(ref input, _repeated_aclPolicies_codec);
+            break;
+          }
+          case 18: {
+            NextPageToken = input.ReadString();
+            break;
+          }
+          case 26: {
+            unreachable_.AddEntriesFrom(ref input, _repeated_unreachable_codec);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// Request for `ListAclPolicyRevisions`.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class ListAclPolicyRevisionsRequest : pb::IMessage<ListAclPolicyRevisionsRequest>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<ListAclPolicyRevisionsRequest> _parser = new pb::MessageParser<ListAclPolicyRevisionsRequest>(() => new ListAclPolicyRevisionsRequest());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<ListAclPolicyRevisionsRequest> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[31]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public ListAclPolicyRevisionsRequest() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public ListAclPolicyRevisionsRequest(ListAclPolicyRevisionsRequest other) : this() {
+      parent_ = other.parent_;
+      pageSize_ = other.pageSize_;
+      pageToken_ = other.pageToken_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public ListAclPolicyRevisionsRequest Clone() {
+      return new ListAclPolicyRevisionsRequest(this);
+    }
+
+    /// <summary>Field number for the "parent" field.</summary>
+    public const int ParentFieldNumber = 1;
+    private string parent_ = "";
+    /// <summary>
+    /// Required. The resource name of the ACL policy to list revisions for.
+    /// Format: "projects/{project}/locations/{location}/aclPolicies/{acl_policy}"
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Parent {
+      get { return parent_; }
+      set {
+        parent_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "page_size" field.</summary>
+    public const int PageSizeFieldNumber = 2;
+    private int pageSize_;
+    /// <summary>
+    /// Optional. The maximum number of items to return.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int PageSize {
+      get { return pageSize_; }
+      set {
+        pageSize_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "page_token" field.</summary>
+    public const int PageTokenFieldNumber = 3;
+    private string pageToken_ = "";
+    /// <summary>
+    /// Optional. The `next_page_token` value returned from a previous
+    /// `ListAclPolicyRevisions` request, if any.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string PageToken {
+      get { return pageToken_; }
+      set {
+        pageToken_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as ListAclPolicyRevisionsRequest);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(ListAclPolicyRevisionsRequest other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Parent != other.Parent) return false;
+      if (PageSize != other.PageSize) return false;
+      if (PageToken != other.PageToken) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Parent.Length != 0) hash ^= Parent.GetHashCode();
+      if (PageSize != 0) hash ^= PageSize.GetHashCode();
+      if (PageToken.Length != 0) hash ^= PageToken.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Parent.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Parent);
+      }
+      if (PageSize != 0) {
+        output.WriteRawTag(16);
+        output.WriteInt32(PageSize);
+      }
+      if (PageToken.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(PageToken);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Parent.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Parent);
+      }
+      if (PageSize != 0) {
+        output.WriteRawTag(16);
+        output.WriteInt32(PageSize);
+      }
+      if (PageToken.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(PageToken);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Parent.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Parent);
+      }
+      if (PageSize != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeInt32Size(PageSize);
+      }
+      if (PageToken.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(PageToken);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(ListAclPolicyRevisionsRequest other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Parent.Length != 0) {
+        Parent = other.Parent;
+      }
+      if (other.PageSize != 0) {
+        PageSize = other.PageSize;
+      }
+      if (other.PageToken.Length != 0) {
+        PageToken = other.PageToken;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Parent = input.ReadString();
+            break;
+          }
+          case 16: {
+            PageSize = input.ReadInt32();
+            break;
+          }
+          case 26: {
+            PageToken = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Parent = input.ReadString();
+            break;
+          }
+          case 16: {
+            PageSize = input.ReadInt32();
+            break;
+          }
+          case 26: {
+            PageToken = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// Response for `ListAclPolicyRevisions`.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class ListAclPolicyRevisionsResponse : pb::IMessage<ListAclPolicyRevisionsResponse>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<ListAclPolicyRevisionsResponse> _parser = new pb::MessageParser<ListAclPolicyRevisionsResponse>(() => new ListAclPolicyRevisionsResponse());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<ListAclPolicyRevisionsResponse> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[32]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public ListAclPolicyRevisionsResponse() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public ListAclPolicyRevisionsResponse(ListAclPolicyRevisionsResponse other) : this() {
+      aclPolicyRevisions_ = other.aclPolicyRevisions_.Clone();
+      nextPageToken_ = other.nextPageToken_;
+      unreachable_ = other.unreachable_.Clone();
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public ListAclPolicyRevisionsResponse Clone() {
+      return new ListAclPolicyRevisionsResponse(this);
+    }
+
+    /// <summary>Field number for the "acl_policy_revisions" field.</summary>
+    public const int AclPolicyRevisionsFieldNumber = 1;
+    private static readonly pb::FieldCodec<global::Google.Cloud.Memorystore.V1Beta.AclPolicyRevision> _repeated_aclPolicyRevisions_codec
+        = pb::FieldCodec.ForMessage(10, global::Google.Cloud.Memorystore.V1Beta.AclPolicyRevision.Parser);
+    private readonly pbc::RepeatedField<global::Google.Cloud.Memorystore.V1Beta.AclPolicyRevision> aclPolicyRevisions_ = new pbc::RepeatedField<global::Google.Cloud.Memorystore.V1Beta.AclPolicyRevision>();
+    /// <summary>
+    /// A list of ACL policy revisions.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<global::Google.Cloud.Memorystore.V1Beta.AclPolicyRevision> AclPolicyRevisions {
+      get { return aclPolicyRevisions_; }
+    }
+
+    /// <summary>Field number for the "next_page_token" field.</summary>
+    public const int NextPageTokenFieldNumber = 2;
+    private string nextPageToken_ = "";
+    /// <summary>
+    /// Token to retrieve the next page of results, or empty if there are no more
+    /// results in the list.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string NextPageToken {
+      get { return nextPageToken_; }
+      set {
+        nextPageToken_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "unreachable" field.</summary>
+    public const int UnreachableFieldNumber = 3;
+    private static readonly pb::FieldCodec<string> _repeated_unreachable_codec
+        = pb::FieldCodec.ForString(26);
+    private readonly pbc::RepeatedField<string> unreachable_ = new pbc::RepeatedField<string>();
+    /// <summary>
+    /// Unordered list. Locations that could not be reached.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<string> Unreachable {
+      get { return unreachable_; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as ListAclPolicyRevisionsResponse);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(ListAclPolicyRevisionsResponse other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if(!aclPolicyRevisions_.Equals(other.aclPolicyRevisions_)) return false;
+      if (NextPageToken != other.NextPageToken) return false;
+      if(!unreachable_.Equals(other.unreachable_)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      hash ^= aclPolicyRevisions_.GetHashCode();
+      if (NextPageToken.Length != 0) hash ^= NextPageToken.GetHashCode();
+      hash ^= unreachable_.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      aclPolicyRevisions_.WriteTo(output, _repeated_aclPolicyRevisions_codec);
+      if (NextPageToken.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(NextPageToken);
+      }
+      unreachable_.WriteTo(output, _repeated_unreachable_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      aclPolicyRevisions_.WriteTo(ref output, _repeated_aclPolicyRevisions_codec);
+      if (NextPageToken.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(NextPageToken);
+      }
+      unreachable_.WriteTo(ref output, _repeated_unreachable_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      size += aclPolicyRevisions_.CalculateSize(_repeated_aclPolicyRevisions_codec);
+      if (NextPageToken.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(NextPageToken);
+      }
+      size += unreachable_.CalculateSize(_repeated_unreachable_codec);
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(ListAclPolicyRevisionsResponse other) {
+      if (other == null) {
+        return;
+      }
+      aclPolicyRevisions_.Add(other.aclPolicyRevisions_);
+      if (other.NextPageToken.Length != 0) {
+        NextPageToken = other.NextPageToken;
+      }
+      unreachable_.Add(other.unreachable_);
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            aclPolicyRevisions_.AddEntriesFrom(input, _repeated_aclPolicyRevisions_codec);
+            break;
+          }
+          case 18: {
+            NextPageToken = input.ReadString();
+            break;
+          }
+          case 26: {
+            unreachable_.AddEntriesFrom(input, _repeated_unreachable_codec);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            aclPolicyRevisions_.AddEntriesFrom(ref input, _repeated_aclPolicyRevisions_codec);
+            break;
+          }
+          case 18: {
+            NextPageToken = input.ReadString();
+            break;
+          }
+          case 26: {
+            unreachable_.AddEntriesFrom(ref input, _repeated_unreachable_codec);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
   /// Request message for `ListInstances`.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
@@ -13958,7 +17449,7 @@ namespace Google.Cloud.Memorystore.V1Beta {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[23]; }
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[33]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -14325,7 +17816,7 @@ namespace Google.Cloud.Memorystore.V1Beta {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[24]; }
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[34]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -14573,6 +18064,418 @@ namespace Google.Cloud.Memorystore.V1Beta {
   }
 
   /// <summary>
+  /// Request for `GetAclPolicy`.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class GetAclPolicyRequest : pb::IMessage<GetAclPolicyRequest>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<GetAclPolicyRequest> _parser = new pb::MessageParser<GetAclPolicyRequest>(() => new GetAclPolicyRequest());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<GetAclPolicyRequest> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[35]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public GetAclPolicyRequest() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public GetAclPolicyRequest(GetAclPolicyRequest other) : this() {
+      name_ = other.name_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public GetAclPolicyRequest Clone() {
+      return new GetAclPolicyRequest(this);
+    }
+
+    /// <summary>Field number for the "name" field.</summary>
+    public const int NameFieldNumber = 1;
+    private string name_ = "";
+    /// <summary>
+    /// Required. Memorystore ACL policy resource name using the form:
+    ///     `projects/{project}/locations/{location}/aclPolicies/{acl_policy}`
+    /// where `location` refers to a Google Cloud region.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Name {
+      get { return name_; }
+      set {
+        name_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as GetAclPolicyRequest);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(GetAclPolicyRequest other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Name != other.Name) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Name.Length != 0) hash ^= Name.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Name.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Name);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(GetAclPolicyRequest other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Name.Length != 0) {
+        Name = other.Name;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// Request for `GetAclPolicyRevision`.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class GetAclPolicyRevisionRequest : pb::IMessage<GetAclPolicyRevisionRequest>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<GetAclPolicyRevisionRequest> _parser = new pb::MessageParser<GetAclPolicyRevisionRequest>(() => new GetAclPolicyRevisionRequest());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<GetAclPolicyRevisionRequest> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[36]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public GetAclPolicyRevisionRequest() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public GetAclPolicyRevisionRequest(GetAclPolicyRevisionRequest other) : this() {
+      name_ = other.name_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public GetAclPolicyRevisionRequest Clone() {
+      return new GetAclPolicyRevisionRequest(this);
+    }
+
+    /// <summary>Field number for the "name" field.</summary>
+    public const int NameFieldNumber = 1;
+    private string name_ = "";
+    /// <summary>
+    /// Required. Memorystore ACL policy revision resource name using the form:
+    ///     `projects/{project}/locations/{location}/aclPolicies/{acl_policy}/revisions/{revision}`
+    /// where `location` refers to a Google Cloud region.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Name {
+      get { return name_; }
+      set {
+        name_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as GetAclPolicyRevisionRequest);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(GetAclPolicyRevisionRequest other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Name != other.Name) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Name.Length != 0) hash ^= Name.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Name.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Name);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(GetAclPolicyRevisionRequest other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Name.Length != 0) {
+        Name = other.Name;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
   /// Request message for `GetInstance`.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
@@ -14590,7 +18493,7 @@ namespace Google.Cloud.Memorystore.V1Beta {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[25]; }
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[37]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -14778,6 +18681,349 @@ namespace Google.Cloud.Memorystore.V1Beta {
   }
 
   /// <summary>
+  /// Request for `CreateAclPolicy`.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class CreateAclPolicyRequest : pb::IMessage<CreateAclPolicyRequest>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<CreateAclPolicyRequest> _parser = new pb::MessageParser<CreateAclPolicyRequest>(() => new CreateAclPolicyRequest());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<CreateAclPolicyRequest> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[38]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CreateAclPolicyRequest() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CreateAclPolicyRequest(CreateAclPolicyRequest other) : this() {
+      parent_ = other.parent_;
+      aclPolicyId_ = other.aclPolicyId_;
+      aclPolicy_ = other.aclPolicy_ != null ? other.aclPolicy_.Clone() : null;
+      requestId_ = other.requestId_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CreateAclPolicyRequest Clone() {
+      return new CreateAclPolicyRequest(this);
+    }
+
+    /// <summary>Field number for the "parent" field.</summary>
+    public const int ParentFieldNumber = 1;
+    private string parent_ = "";
+    /// <summary>
+    /// Required. The resource name of the ACL policy location using the form:
+    ///     `projects/{project}/locations/{location}`
+    /// where `location` refers to a Google Cloud region.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Parent {
+      get { return parent_; }
+      set {
+        parent_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "acl_policy_id" field.</summary>
+    public const int AclPolicyIdFieldNumber = 2;
+    private string aclPolicyId_ = "";
+    /// <summary>
+    /// Required. The logical name of the ACL policy in the customer project
+    /// with the following restrictions:
+    ///
+    /// * Must contain only lowercase letters, numbers, and hyphens.
+    /// * Must start with a letter.
+    /// * Must be between 1-63 characters.
+    /// * Must end with a number or a letter.
+    /// * Must be unique within the customer project / location
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string AclPolicyId {
+      get { return aclPolicyId_; }
+      set {
+        aclPolicyId_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "acl_policy" field.</summary>
+    public const int AclPolicyFieldNumber = 3;
+    private global::Google.Cloud.Memorystore.V1Beta.AclPolicy aclPolicy_;
+    /// <summary>
+    /// Required. The ACL policy that is to be created.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.Memorystore.V1Beta.AclPolicy AclPolicy {
+      get { return aclPolicy_; }
+      set {
+        aclPolicy_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "request_id" field.</summary>
+    public const int RequestIdFieldNumber = 4;
+    private string requestId_ = "";
+    /// <summary>
+    /// Optional. Idempotent request UUID.
+    /// .
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string RequestId {
+      get { return requestId_; }
+      set {
+        requestId_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as CreateAclPolicyRequest);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(CreateAclPolicyRequest other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Parent != other.Parent) return false;
+      if (AclPolicyId != other.AclPolicyId) return false;
+      if (!object.Equals(AclPolicy, other.AclPolicy)) return false;
+      if (RequestId != other.RequestId) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Parent.Length != 0) hash ^= Parent.GetHashCode();
+      if (AclPolicyId.Length != 0) hash ^= AclPolicyId.GetHashCode();
+      if (aclPolicy_ != null) hash ^= AclPolicy.GetHashCode();
+      if (RequestId.Length != 0) hash ^= RequestId.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Parent.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Parent);
+      }
+      if (AclPolicyId.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(AclPolicyId);
+      }
+      if (aclPolicy_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(AclPolicy);
+      }
+      if (RequestId.Length != 0) {
+        output.WriteRawTag(34);
+        output.WriteString(RequestId);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Parent.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Parent);
+      }
+      if (AclPolicyId.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(AclPolicyId);
+      }
+      if (aclPolicy_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(AclPolicy);
+      }
+      if (RequestId.Length != 0) {
+        output.WriteRawTag(34);
+        output.WriteString(RequestId);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Parent.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Parent);
+      }
+      if (AclPolicyId.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(AclPolicyId);
+      }
+      if (aclPolicy_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(AclPolicy);
+      }
+      if (RequestId.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(RequestId);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(CreateAclPolicyRequest other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Parent.Length != 0) {
+        Parent = other.Parent;
+      }
+      if (other.AclPolicyId.Length != 0) {
+        AclPolicyId = other.AclPolicyId;
+      }
+      if (other.aclPolicy_ != null) {
+        if (aclPolicy_ == null) {
+          AclPolicy = new global::Google.Cloud.Memorystore.V1Beta.AclPolicy();
+        }
+        AclPolicy.MergeFrom(other.AclPolicy);
+      }
+      if (other.RequestId.Length != 0) {
+        RequestId = other.RequestId;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Parent = input.ReadString();
+            break;
+          }
+          case 18: {
+            AclPolicyId = input.ReadString();
+            break;
+          }
+          case 26: {
+            if (aclPolicy_ == null) {
+              AclPolicy = new global::Google.Cloud.Memorystore.V1Beta.AclPolicy();
+            }
+            input.ReadMessage(AclPolicy);
+            break;
+          }
+          case 34: {
+            RequestId = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Parent = input.ReadString();
+            break;
+          }
+          case 18: {
+            AclPolicyId = input.ReadString();
+            break;
+          }
+          case 26: {
+            if (aclPolicy_ == null) {
+              AclPolicy = new global::Google.Cloud.Memorystore.V1Beta.AclPolicy();
+            }
+            input.ReadMessage(AclPolicy);
+            break;
+          }
+          case 34: {
+            RequestId = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
   /// Request message for [CreateInstance][].
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
@@ -14795,7 +19041,7 @@ namespace Google.Cloud.Memorystore.V1Beta {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[26]; }
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[39]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -15133,6 +19379,312 @@ namespace Google.Cloud.Memorystore.V1Beta {
   }
 
   /// <summary>
+  /// Request for `UpdateAclPolicy`.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class UpdateAclPolicyRequest : pb::IMessage<UpdateAclPolicyRequest>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<UpdateAclPolicyRequest> _parser = new pb::MessageParser<UpdateAclPolicyRequest>(() => new UpdateAclPolicyRequest());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<UpdateAclPolicyRequest> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[40]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public UpdateAclPolicyRequest() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public UpdateAclPolicyRequest(UpdateAclPolicyRequest other) : this() {
+      aclPolicy_ = other.aclPolicy_ != null ? other.aclPolicy_.Clone() : null;
+      updateMask_ = other.updateMask_ != null ? other.updateMask_.Clone() : null;
+      requestId_ = other.requestId_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public UpdateAclPolicyRequest Clone() {
+      return new UpdateAclPolicyRequest(this);
+    }
+
+    /// <summary>Field number for the "acl_policy" field.</summary>
+    public const int AclPolicyFieldNumber = 1;
+    private global::Google.Cloud.Memorystore.V1Beta.AclPolicy aclPolicy_;
+    /// <summary>
+    /// Required. The ACL policy to be updated.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.Memorystore.V1Beta.AclPolicy AclPolicy {
+      get { return aclPolicy_; }
+      set {
+        aclPolicy_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "update_mask" field.</summary>
+    public const int UpdateMaskFieldNumber = 2;
+    private global::Google.Protobuf.WellKnownTypes.FieldMask updateMask_;
+    /// <summary>
+    /// Optional. Mask of fields to be updated. At least one path must be supplied
+    /// in this field. The elements of the repeated paths field may only include
+    /// these fields from `AclPolicy`:
+    ///
+    ///  *   `rules`
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Protobuf.WellKnownTypes.FieldMask UpdateMask {
+      get { return updateMask_; }
+      set {
+        updateMask_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "request_id" field.</summary>
+    public const int RequestIdFieldNumber = 3;
+    private string requestId_ = "";
+    /// <summary>
+    /// Optional. Idempotent request UUID.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string RequestId {
+      get { return requestId_; }
+      set {
+        requestId_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as UpdateAclPolicyRequest);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(UpdateAclPolicyRequest other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (!object.Equals(AclPolicy, other.AclPolicy)) return false;
+      if (!object.Equals(UpdateMask, other.UpdateMask)) return false;
+      if (RequestId != other.RequestId) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (aclPolicy_ != null) hash ^= AclPolicy.GetHashCode();
+      if (updateMask_ != null) hash ^= UpdateMask.GetHashCode();
+      if (RequestId.Length != 0) hash ^= RequestId.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (aclPolicy_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(AclPolicy);
+      }
+      if (updateMask_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(UpdateMask);
+      }
+      if (RequestId.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(RequestId);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (aclPolicy_ != null) {
+        output.WriteRawTag(10);
+        output.WriteMessage(AclPolicy);
+      }
+      if (updateMask_ != null) {
+        output.WriteRawTag(18);
+        output.WriteMessage(UpdateMask);
+      }
+      if (RequestId.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(RequestId);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (aclPolicy_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(AclPolicy);
+      }
+      if (updateMask_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(UpdateMask);
+      }
+      if (RequestId.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(RequestId);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(UpdateAclPolicyRequest other) {
+      if (other == null) {
+        return;
+      }
+      if (other.aclPolicy_ != null) {
+        if (aclPolicy_ == null) {
+          AclPolicy = new global::Google.Cloud.Memorystore.V1Beta.AclPolicy();
+        }
+        AclPolicy.MergeFrom(other.AclPolicy);
+      }
+      if (other.updateMask_ != null) {
+        if (updateMask_ == null) {
+          UpdateMask = new global::Google.Protobuf.WellKnownTypes.FieldMask();
+        }
+        UpdateMask.MergeFrom(other.UpdateMask);
+      }
+      if (other.RequestId.Length != 0) {
+        RequestId = other.RequestId;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            if (aclPolicy_ == null) {
+              AclPolicy = new global::Google.Cloud.Memorystore.V1Beta.AclPolicy();
+            }
+            input.ReadMessage(AclPolicy);
+            break;
+          }
+          case 18: {
+            if (updateMask_ == null) {
+              UpdateMask = new global::Google.Protobuf.WellKnownTypes.FieldMask();
+            }
+            input.ReadMessage(UpdateMask);
+            break;
+          }
+          case 26: {
+            RequestId = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            if (aclPolicy_ == null) {
+              AclPolicy = new global::Google.Cloud.Memorystore.V1Beta.AclPolicy();
+            }
+            input.ReadMessage(AclPolicy);
+            break;
+          }
+          case 18: {
+            if (updateMask_ == null) {
+              UpdateMask = new global::Google.Protobuf.WellKnownTypes.FieldMask();
+            }
+            input.ReadMessage(UpdateMask);
+            break;
+          }
+          case 26: {
+            RequestId = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
   /// Request message for [UpdateInstance][].
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
@@ -15150,7 +19702,7 @@ namespace Google.Cloud.Memorystore.V1Beta {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[27]; }
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[41]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -15448,6 +20000,293 @@ namespace Google.Cloud.Memorystore.V1Beta {
   }
 
   /// <summary>
+  /// Request for `DeleteAclPolicy`.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class DeleteAclPolicyRequest : pb::IMessage<DeleteAclPolicyRequest>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<DeleteAclPolicyRequest> _parser = new pb::MessageParser<DeleteAclPolicyRequest>(() => new DeleteAclPolicyRequest());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<DeleteAclPolicyRequest> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[42]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public DeleteAclPolicyRequest() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public DeleteAclPolicyRequest(DeleteAclPolicyRequest other) : this() {
+      name_ = other.name_;
+      requestId_ = other.requestId_;
+      etag_ = other.etag_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public DeleteAclPolicyRequest Clone() {
+      return new DeleteAclPolicyRequest(this);
+    }
+
+    /// <summary>Field number for the "name" field.</summary>
+    public const int NameFieldNumber = 1;
+    private string name_ = "";
+    /// <summary>
+    /// Required. Memorystore ACL policy resource name using the form:
+    ///     `projects/{project}/locations/{location}/aclPolicies/{acl_policy_id}`
+    /// where `location` refers to a Google Cloud region.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Name {
+      get { return name_; }
+      set {
+        name_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "request_id" field.</summary>
+    public const int RequestIdFieldNumber = 2;
+    private string requestId_ = "";
+    /// <summary>
+    /// Optional. Idempotent request UUID.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string RequestId {
+      get { return requestId_; }
+      set {
+        requestId_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "etag" field.</summary>
+    public const int EtagFieldNumber = 3;
+    private string etag_ = "";
+    /// <summary>
+    /// Optional. Etag of the ACL policy. If this is different from the server's
+    /// etag, the request will fail with an ABORTED error.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Etag {
+      get { return etag_; }
+      set {
+        etag_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as DeleteAclPolicyRequest);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(DeleteAclPolicyRequest other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Name != other.Name) return false;
+      if (RequestId != other.RequestId) return false;
+      if (Etag != other.Etag) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Name.Length != 0) hash ^= Name.GetHashCode();
+      if (RequestId.Length != 0) hash ^= RequestId.GetHashCode();
+      if (Etag.Length != 0) hash ^= Etag.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (RequestId.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(RequestId);
+      }
+      if (Etag.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(Etag);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Name.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Name);
+      }
+      if (RequestId.Length != 0) {
+        output.WriteRawTag(18);
+        output.WriteString(RequestId);
+      }
+      if (Etag.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(Etag);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Name.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Name);
+      }
+      if (RequestId.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(RequestId);
+      }
+      if (Etag.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Etag);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(DeleteAclPolicyRequest other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Name.Length != 0) {
+        Name = other.Name;
+      }
+      if (other.RequestId.Length != 0) {
+        RequestId = other.RequestId;
+      }
+      if (other.Etag.Length != 0) {
+        Etag = other.Etag;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            RequestId = input.ReadString();
+            break;
+          }
+          case 26: {
+            Etag = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Name = input.ReadString();
+            break;
+          }
+          case 18: {
+            RequestId = input.ReadString();
+            break;
+          }
+          case 26: {
+            Etag = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
   /// Request message for [DeleteInstance][].
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
@@ -15465,7 +20304,7 @@ namespace Google.Cloud.Memorystore.V1Beta {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[28]; }
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[43]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -15722,7 +20561,7 @@ namespace Google.Cloud.Memorystore.V1Beta {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[29]; }
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[44]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -16016,7 +20855,7 @@ namespace Google.Cloud.Memorystore.V1Beta {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[30]; }
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[45]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -16288,7 +21127,7 @@ namespace Google.Cloud.Memorystore.V1Beta {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[31]; }
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[46]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -16494,7 +21333,7 @@ namespace Google.Cloud.Memorystore.V1Beta {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[32]; }
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[47]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -16786,7 +21625,7 @@ namespace Google.Cloud.Memorystore.V1Beta {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[33]; }
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[48]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -17049,7 +21888,7 @@ namespace Google.Cloud.Memorystore.V1Beta {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[34]; }
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[49]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -17254,7 +22093,7 @@ namespace Google.Cloud.Memorystore.V1Beta {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[35]; }
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[50]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -17499,7 +22338,7 @@ namespace Google.Cloud.Memorystore.V1Beta {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[36]; }
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[51]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -17788,7 +22627,7 @@ namespace Google.Cloud.Memorystore.V1Beta {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[37]; }
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[52]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -18099,7 +22938,7 @@ namespace Google.Cloud.Memorystore.V1Beta {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[38]; }
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[53]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -18305,7 +23144,7 @@ namespace Google.Cloud.Memorystore.V1Beta {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[39]; }
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[54]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -18676,7 +23515,7 @@ namespace Google.Cloud.Memorystore.V1Beta {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[40]; }
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[55]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -18939,7 +23778,7 @@ namespace Google.Cloud.Memorystore.V1Beta {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[41]; }
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[56]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -19145,7 +23984,7 @@ namespace Google.Cloud.Memorystore.V1Beta {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[42]; }
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[57]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -19519,7 +24358,7 @@ namespace Google.Cloud.Memorystore.V1Beta {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[43]; }
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[58]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -19782,7 +24621,7 @@ namespace Google.Cloud.Memorystore.V1Beta {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[44]; }
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[59]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -19988,7 +24827,7 @@ namespace Google.Cloud.Memorystore.V1Beta {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[45]; }
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[60]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -20233,7 +25072,7 @@ namespace Google.Cloud.Memorystore.V1Beta {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[46]; }
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[61]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -20533,7 +25372,7 @@ namespace Google.Cloud.Memorystore.V1Beta {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[47]; }
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[62]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -20787,7 +25626,7 @@ namespace Google.Cloud.Memorystore.V1Beta {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[48]; }
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[63]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -20993,7 +25832,7 @@ namespace Google.Cloud.Memorystore.V1Beta {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[49]; }
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[64]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -21684,7 +26523,7 @@ namespace Google.Cloud.Memorystore.V1Beta {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[50]; }
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[65]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -22376,7 +27215,7 @@ namespace Google.Cloud.Memorystore.V1Beta {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[51]; }
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[66]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -22582,7 +27421,7 @@ namespace Google.Cloud.Memorystore.V1Beta {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[52]; }
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[67]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -23048,7 +27887,7 @@ namespace Google.Cloud.Memorystore.V1Beta {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[53]; }
+      get { return global::Google.Cloud.Memorystore.V1Beta.MemorystoreReflection.Descriptor.MessageTypes[68]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]

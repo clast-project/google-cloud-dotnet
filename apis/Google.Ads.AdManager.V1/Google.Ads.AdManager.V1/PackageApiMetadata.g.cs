@@ -48,6 +48,7 @@ namespace Google.Ads.AdManager.V1
             yield return AdBreakMessagesReflection.Descriptor;
             yield return AdBreakOptimizationTypeEnumReflection.Descriptor;
             yield return AdBreakServiceReflection.Descriptor;
+            yield return AdCategoryMessagesReflection.Descriptor;
             yield return AdReviewCenterAdEnumsReflection.Descriptor;
             yield return AdReviewCenterAdMessagesReflection.Descriptor;
             yield return AdReviewCenterAdServiceReflection.Descriptor;
@@ -66,10 +67,15 @@ namespace Google.Ads.AdManager.V1
             yield return AdUnitMessagesReflection.Descriptor;
             yield return AdUnitServiceReflection.Descriptor;
             yield return AdmanagerErrorReflection.Descriptor;
+            yield return AllocationDeliveryProfileMessagesReflection.Descriptor;
             yield return ApplicationEnumsReflection.Descriptor;
             yield return ApplicationMessagesReflection.Descriptor;
             yield return ApplicationServiceReflection.Descriptor;
             yield return AppliedLabelReflection.Descriptor;
+            yield return AssetEnumsReflection.Descriptor;
+            yield return AssetMessagesReflection.Descriptor;
+            yield return AudienceSegmentCategoryMessagesReflection.Descriptor;
+            yield return AudienceSegmentCategoryServiceReflection.Descriptor;
             yield return AudienceSegmentEnumsReflection.Descriptor;
             yield return AudienceSegmentMessagesReflection.Descriptor;
             yield return AudienceSegmentServiceReflection.Descriptor;
@@ -88,6 +94,9 @@ namespace Google.Ads.AdManager.V1
             yield return CdnConfigTypeEnumReflection.Descriptor;
             yield return CdnSecurityPolicyEnumReflection.Descriptor;
             yield return CdnSecurityPolicyOriginForwardingEnumReflection.Descriptor;
+            yield return ChangeEventEnumsReflection.Descriptor;
+            yield return ChangeEventMessagesReflection.Descriptor;
+            yield return ChangeEventServiceReflection.Descriptor;
             yield return ChildContentEligibilityEnumReflection.Descriptor;
             yield return ChildPublisherMessagesReflection.Descriptor;
             yield return ChildPublisherServiceReflection.Descriptor;
@@ -112,8 +121,11 @@ namespace Google.Ads.AdManager.V1
             yield return ContentMessagesReflection.Descriptor;
             yield return ContentServiceReflection.Descriptor;
             yield return ConversionEventEnumReflection.Descriptor;
+            yield return CreativeAssetReflection.Descriptor;
+            yield return CreativeEnumsReflection.Descriptor;
             yield return CreativeMessagesReflection.Descriptor;
             yield return CreativePlaceholderReflection.Descriptor;
+            yield return CreativeServiceReflection.Descriptor;
             yield return CreativeSetMessagesReflection.Descriptor;
             yield return CreativeSetServiceReflection.Descriptor;
             yield return CreativeTargetingReflection.Descriptor;
@@ -121,9 +133,11 @@ namespace Google.Ads.AdManager.V1
             yield return CreativeTemplateMessagesReflection.Descriptor;
             yield return CreativeTemplateServiceReflection.Descriptor;
             yield return CreativeTemplateVariableUrlTypeEnumReflection.Descriptor;
+            yield return CreativeThirdPartyDataDeclarationStatusEnumReflection.Descriptor;
             yield return CreativeWrapperEnumsReflection.Descriptor;
             yield return CreativeWrapperMessagesReflection.Descriptor;
             yield return CreativeWrapperServiceReflection.Descriptor;
+            yield return CustomCreativeAssetReflection.Descriptor;
             yield return CustomFieldEnumsReflection.Descriptor;
             yield return CustomFieldMessagesReflection.Descriptor;
             yield return CustomFieldServiceReflection.Descriptor;
@@ -145,6 +159,8 @@ namespace Google.Ads.AdManager.V1
             yield return DaiSessionEnumsReflection.Descriptor;
             yield return DaiSessionMessagesReflection.Descriptor;
             yield return DaiSessionServiceReflection.Descriptor;
+            yield return DateRangeReflection.Descriptor;
+            yield return DaypartingTimeZoneEnumReflection.Descriptor;
             yield return DealBuyerPermissionTypeEnumReflection.Descriptor;
             yield return DealPriorityTierEnumReflection.Descriptor;
             yield return DeliveryEnumsReflection.Descriptor;
@@ -162,6 +178,12 @@ namespace Google.Ads.AdManager.V1
             yield return EnvironmentTypeEnumReflection.Descriptor;
             yield return ExchangeSyndicationProductEnumReflection.Descriptor;
             yield return ExclusionScopeEnumReflection.Descriptor;
+            yield return ForecastAdjustmentEnumsReflection.Descriptor;
+            yield return ForecastAdjustmentMessagesReflection.Descriptor;
+            yield return ForecastAdjustmentServiceReflection.Descriptor;
+            yield return ForecastMessagesReflection.Descriptor;
+            yield return ForecastServiceReflection.Descriptor;
+            yield return ForecastingEnumsReflection.Descriptor;
             yield return FrequencyCapReflection.Descriptor;
             yield return GeoTargetMessagesReflection.Descriptor;
             yield return GeoTargetServiceReflection.Descriptor;
@@ -170,10 +192,14 @@ namespace Google.Ads.AdManager.V1
             yield return GrpProviderEnumReflection.Descriptor;
             yield return GrpSettingsReflection.Descriptor;
             yield return GrpTargetGenderEnumReflection.Descriptor;
+            yield return InventoryUrlMessagesReflection.Descriptor;
             yield return LabelEnumsReflection.Descriptor;
             yield return LabelMessagesReflection.Descriptor;
             yield return LabelServiceReflection.Descriptor;
             yield return LineItemAllowedFormatEnumReflection.Descriptor;
+            yield return LineItemCreativeAssociationEnumsReflection.Descriptor;
+            yield return LineItemCreativeAssociationMessagesReflection.Descriptor;
+            yield return LineItemCreativeAssociationServiceReflection.Descriptor;
             yield return LineItemDealInfoReflection.Descriptor;
             yield return LineItemDeliveryForecastSourceEnumReflection.Descriptor;
             yield return LineItemDiscountReflection.Descriptor;
@@ -181,6 +207,8 @@ namespace Google.Ads.AdManager.V1
             yield return LineItemMessagesReflection.Descriptor;
             yield return LineItemServiceReflection.Descriptor;
             yield return LineItemStatsReflection.Descriptor;
+            yield return LineItemTemplateMessagesReflection.Descriptor;
+            yield return LineItemTemplateServiceReflection.Descriptor;
             yield return LinkedDeviceEnumsReflection.Descriptor;
             yield return LinkedDeviceMessagesReflection.Descriptor;
             yield return LinkedDeviceServiceReflection.Descriptor;
@@ -224,6 +252,11 @@ namespace Google.Ads.AdManager.V1
             yield return PrivateMarketplaceEnumsReflection.Descriptor;
             yield return ProgrammaticBuyerMessagesReflection.Descriptor;
             yield return ProgrammaticBuyerServiceReflection.Descriptor;
+            yield return ProposalEnumsReflection.Descriptor;
+            yield return ProposalEnvironmentTypeEnumReflection.Descriptor;
+            yield return ProposalMessagesReflection.Descriptor;
+            yield return ProposalNegotiationStatusEnumReflection.Descriptor;
+            yield return ProposalServiceReflection.Descriptor;
             yield return ReachPartnerEnumReflection.Descriptor;
             yield return ReportDefinitionReflection.Descriptor;
             yield return ReportDeliveryReflection.Descriptor;
@@ -235,6 +268,10 @@ namespace Google.Ads.AdManager.V1
             yield return RichMediaAdsCompanyEnumsReflection.Descriptor;
             yield return RichMediaAdsCompanyMessagesReflection.Descriptor;
             yield return RichMediaAdsCompanyServiceReflection.Descriptor;
+            yield return RichMediaStudioChildAssetTypeEnumReflection.Descriptor;
+            yield return RichMediaStudioCreativeBillingAttributeEnumReflection.Descriptor;
+            yield return RichMediaStudioCreativeFormatEnumReflection.Descriptor;
+            yield return RichMediaStudioMessagesReflection.Descriptor;
             yield return RoleEnumsReflection.Descriptor;
             yield return RoleMessagesReflection.Descriptor;
             yield return RoleServiceReflection.Descriptor;
@@ -248,6 +285,7 @@ namespace Google.Ads.AdManager.V1
             yield return SlateServiceReflection.Descriptor;
             yield return SuggestedAdUnitMessagesReflection.Descriptor;
             yield return SuggestedAdUnitServiceReflection.Descriptor;
+            yield return SupplyPathTypeEnumReflection.Descriptor;
             yield return TargetPlatformEnumReflection.Descriptor;
             yield return TargetedVideoBumperTypeEnumReflection.Descriptor;
             yield return TargetingReflection.Descriptor;
@@ -267,8 +305,11 @@ namespace Google.Ads.AdManager.V1
             yield return ThirdPartyDataDeclarationTypeEnumReflection.Descriptor;
             yield return ThirdPartyMeasurementSettingsReflection.Descriptor;
             yield return TimeUnitEnumReflection.Descriptor;
+            yield return TrafficForecastSegmentMessagesReflection.Descriptor;
+            yield return TrafficForecastSegmentServiceReflection.Descriptor;
             yield return UserMessagesReflection.Descriptor;
             yield return UserServiceReflection.Descriptor;
+            yield return VastRedirectTypeEnumReflection.Descriptor;
             yield return VideoPositionEnumReflection.Descriptor;
             yield return VideoTrackingUrlReflection.Descriptor;
             yield return VideoTranscodeStatusEnumReflection.Descriptor;
@@ -276,6 +317,13 @@ namespace Google.Ads.AdManager.V1
             yield return ViewabilityProviderMessagesReflection.Descriptor;
             yield return ViewabilityProviderServiceReflection.Descriptor;
             yield return WebPropertyReflection.Descriptor;
+            yield return YieldEnumsReflection.Descriptor;
+            yield return YieldEnvironmentTypeEnumReflection.Descriptor;
+            yield return YieldFormatEnumReflection.Descriptor;
+            yield return YieldGroupMessagesReflection.Descriptor;
+            yield return YieldGroupServiceReflection.Descriptor;
+            yield return YieldPartnerMessagesReflection.Descriptor;
+            yield return YieldPartnerServiceReflection.Descriptor;
             yield return lro::OperationsReflection.Descriptor;
         }
     }

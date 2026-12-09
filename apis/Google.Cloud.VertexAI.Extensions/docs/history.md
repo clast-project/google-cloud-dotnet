@@ -1,5 +1,19 @@
 # Version history
 
+## Version 1.0.0-beta10, released 2026-10-21
+
+### Bug fixes
+
+- Also handle a null ThoughtSignature
+- Send the thought signature of non-function parts in PredictionServiceChatClient
+
+## Version 1.0.0-beta09, released 2026-10-19
+
+### Bug fixes
+
+- Pass the cancellation token to Predict in the embedding and image generators
+- Keep all citations in PredictionServiceChatClient responses
+
 ## Version 1.0.0-beta08, released 2026-05-11
 
 ### New features
