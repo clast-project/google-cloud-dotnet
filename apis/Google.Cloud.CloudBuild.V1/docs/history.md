@@ -1,5 +1,34 @@
 # Version history
 
+## Version 2.24.0, released 2026-12-07
+
+### New features
+
+- Update Cloud Build v1 public API definitions
+
+## Version 2.23.0, released 2026-11-09
+
+### New features
+
+- Add BEST_EFFORT Build Verification option
+
+### Documentation improvements
+
+- Deprecate `LEGACY_BUCKET` in enum `DefaultLogsBucketBehavior` is changed
+- Deprecate `private_service_connect` in message `.google.devtools.cloudbuild.v1.PrivatePoolV1Config`
+
+## Version 2.22.0, released 2026-10-19
+
+### New features
+
+- Expose approval_config on BuildTrigger in Cloud Build v1
+
+## Version 2.21.0, released 2026-10-12
+
+### New features
+
+- Add option to configure the worker_release of a Build
+
 ## Version 2.20.0, released 2026-08-17
 
 ### New features

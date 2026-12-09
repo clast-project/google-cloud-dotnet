@@ -1,5 +1,103 @@
 # Version history
 
+## Version 1.0.0-beta15, released 2026-11-17
+
+### New features
+
+- Added create and update methods for `Creative`
+- Added `targetedVerticals` and `excludedVerticals` to `ContextualTargeting`
+- Added `AdCategory` resource
+- Added `YieldGroupService`
+- Added `ProposalService`
+- Added the `CURATOR` enum value to `ReportDefinition.TimeZoneSource` to run reports in the time zone from the curator's account settings.
+- Added `adSpot` to `VideoPosition`
+
+### Documentation improvements
+
+- Changed `YieldAdSource.ad_source_id` field behavior from `OUTPUT_ONLY` to `OPTIONAL` and `NON_EMPTY_DEFAULT`
+- Updated `VideoPosition.podPosition` and `VideoPosition.bumperType` comments to reference `adSpot`
+
+## Version 1.0.0-beta14, released 2026-11-09
+
+### New features
+
+- Added `inventoryUrlTargeting`, `dateTimeRangeTargeting`, `dayPartTargeting`, `contextualTargeting`, `publisherProvidedSignalsTargeting`, and `buyerUserListTargeting` to `Targeting`
+- Added `InventoryUrl` resource
+- Added `AudienceSegmentCategoryService`
+- Added support for `InventorySizeTargeting`
+- Added `allocationDeliveryProfile` to `LineItem`
+- Added `AllocationDeliveryProfile` resource
+- Added LineItems on `RunDeliveryForecast` and `RunAvailabilityForecast` in ForecastService
+- Added `YieldPartnerService` with `GetYieldPartner` and `ListYieldPartners`
+- Added `ForecastAdjustmentService`
+- Added `TrafficForecastSegmentService`
+- Added `EUROPEAN_REGULATIONS_NON_BLOCKING_MESSAGES_SHOWN` report metric
+- Added `BEGIN_TO_RENDER_IMPRESSIONS` report metrics
+- Deprecate EntitySignalsMapping.audience_segment_id
+- Deprecate EntitySignalsMapping.content_bundle_id
+- Deprecate EntitySignalsMapping.custom_targeting_value_id
+- Deprecate EntitySignalsMapping.taxonomy_category_ids
+- Deprecate EntitySignalsMapping.rejected_taxonomy_category_ids
+- A new dimension `LINE_ITEM_TYPE_EXTENDED` is added to enum `Dimension`
+- A new dimension `LINE_ITEM_TYPE_EXTENDED_ALL` is added to enum `Dimension`
+- A new dimension `LINE_ITEM_TYPE_EXTENDED_NAME` is added to enum `Dimension`
+- Added new PUBLIC metric: EUROPEAN_REGULATIONS_FALLBACK_MESSAGES_SHOWN
+- Added `ChangeEventService`
+- Added write and preview operations for `LineItemCreativeAssociation`
+- Added support for filtering on `thirdPartyAudienceSegment.licenseType` in `ListAudienceSegments`
+- Added `key` and `createTime` fields to `DaiAuthenticationKey`
+- Added `SPONSORED_PRODUCT` report dimensions and metrics
+
+### Documentation improvements
+
+- Fix broken links and formatting in Ad Manager API documentation
+- Add additional documentation to AudienceSegmentService#ListAudienceSegmentsRequest.filter
+
+## Version 1.0.0-beta13, released 2026-10-08
+
+### New features
+
+- Added new PUBLIC metric: ADVERTISER_COST_PER_ATTRIBUTED_ITEM_PURCHASED
+- Added new PUBLIC metric: ATTRIBUTED_ITEMS_PURCHASED
+- Added new PUBLIC metric: ATTRIBUTED_ITEMS_PURCHASED_ROAS
+- Added new PUBLIC metric: REVENUE_ON_ATTRIBUTED_ITEMS_PURCHASED
+- Added update methods to `AudienceSegmentService`
+- Added `OFF_PROPERTY_VIDEO` report metrics
+- Exposes BUDDER_ID dimension
+- Added `CreateNativeStyle` and `UpdateNativeStyle` to `NativeStyleService`
+- Added LineItemTemplateService
+- Make `ad_badging_enabled` optionally mutable
+- Add UserService.ListUsers
+- Add UserService.CreateUser
+- Add UserService.BatchCreateUsers
+- Add UserService.UpdateUser
+- Add UserService.BatchUpdateUsers
+- Add UserService.BatchActivateUsers
+- Add UserService.BatchDeactivateUsers
+- Added GET and LIST operations for `LineItemCreativeAssociation`
+- Added RunAvailabilityForecast to ForecastService
+- A new message `TemplateCreativeDetails` is added
+- Added new AdReviewCenterAd fields and methods
+- Expose `LineItemService` write and batch action methods in v1.
+- Added new PUBLIC dimension: NON_GUARANTEED_DEAL_PRIORITY_TIER_NAME
+- Added new API dimension: NON_GUARANTEED_DEAL_PRIORITY_TIER
+- Added GET and LIST operations for Creative
+- Added create and update methods for `LineItems`
+- Added ForecastService
+- Added `draftReportDefinition` to Reports.
+- New REQUIRED field `advertiser` in message `.google.ads.admanager.v1.Creative`
+- New REQUIRED field `size` in message `.google.ads.admanager.v1.Creative`
+
+### Documentation improvements
+
+- Make `CreativeAsset.size` optionally mutable
+- A comment for field `creative_targetings` in message `.google.ads.admanager.v1.LineItem` is changed
+- Clarified manualReviewStatus vs. status filter usage based on Manual Creative Review (MCR) settings in adReviewCenterAds:search.
+- Added deprecation notices for deprecated report dimensions
+- Updated Ad Review Center docs
+- Fixed documentation cross-references
+- Updated link in DAI session docs
+
 ## Version 1.0.0-beta12, released 2026-09-17
 
 ### New features

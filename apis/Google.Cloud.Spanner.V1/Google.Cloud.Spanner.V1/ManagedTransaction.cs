@@ -720,7 +720,13 @@ public sealed class ManagedTransaction : IAsyncDisposable
         _client.MaybeApplyRouteToLeaderHeader(ref callSettings, _transactionOptions.ModeCase);
         MaybeApplyDirectedReadOptions(request.UnderlyingRequest);
 
-        ResultStream stream = new ResultStream(_client, request, this, callSettings);
+        Grpc.Core.IAsyncStreamReader<PartialResultSet> stream = new ResultStream(_client, request, this, callSettings);
+        stream = new SpannerBuiltInMetrics.InstrumentedOperationStreamReader(
+            stream,
+            SpannerBuiltInMetrics.DefaultStopwatchProvider.Instance.StartNew(),
+            request.IsQuery ? nameof(SpannerClient.ExecuteStreamingSql) : nameof(SpannerClient.StreamingRead),
+            request,
+            _client.ClientIdentity);
         return new ReliableStreamReader(stream, _client.Settings.Logger);
     }
 

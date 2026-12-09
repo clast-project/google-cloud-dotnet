@@ -10,6 +10,18 @@
         "grpc": {
           "libraryClient": "BackupDRClient",
           "rpcs": {
+            "CreateAutoProtectionPolicy": {
+              "methods": [
+                "CreateAutoProtectionPolicy",
+                "CreateAutoProtectionPolicyAsync"
+              ]
+            },
+            "CreateAutoProtectionPolicyBinding": {
+              "methods": [
+                "CreateAutoProtectionPolicyBinding",
+                "CreateAutoProtectionPolicyBindingAsync"
+              ]
+            },
             "CreateBackupPlan": {
               "methods": [
                 "CreateBackupPlan",
@@ -32,6 +44,30 @@
               "methods": [
                 "CreateManagementServer",
                 "CreateManagementServerAsync"
+              ]
+            },
+            "CreateRestoreTemplate": {
+              "methods": [
+                "CreateRestoreTemplate",
+                "CreateRestoreTemplateAsync"
+              ]
+            },
+            "CreateRestoreVerificationPlan": {
+              "methods": [
+                "CreateRestoreVerificationPlan",
+                "CreateRestoreVerificationPlanAsync"
+              ]
+            },
+            "CreateRestoreVerificationPlanAssociation": {
+              "methods": [
+                "CreateRestoreVerificationPlanAssociation",
+                "CreateRestoreVerificationPlanAssociationAsync"
+              ]
+            },
+            "DeleteAutoProtectionPolicy": {
+              "methods": [
+                "DeleteAutoProtectionPolicy",
+                "DeleteAutoProtectionPolicyAsync"
               ]
             },
             "DeleteBackup": {
@@ -64,6 +100,24 @@
                 "DeleteManagementServerAsync"
               ]
             },
+            "DeleteRestoreTemplate": {
+              "methods": [
+                "DeleteRestoreTemplate",
+                "DeleteRestoreTemplateAsync"
+              ]
+            },
+            "DeleteRestoreVerificationPlan": {
+              "methods": [
+                "DeleteRestoreVerificationPlan",
+                "DeleteRestoreVerificationPlanAsync"
+              ]
+            },
+            "DeleteRestoreVerificationPlanAssociation": {
+              "methods": [
+                "DeleteRestoreVerificationPlanAssociation",
+                "DeleteRestoreVerificationPlanAssociationAsync"
+              ]
+            },
             "FetchBackupPlanAssociationsForResourceType": {
               "methods": [
                 "FetchBackupPlanAssociationsForResourceType",
@@ -86,6 +140,18 @@
               "methods": [
                 "FetchUsableBackupVaults",
                 "FetchUsableBackupVaultsAsync"
+              ]
+            },
+            "GetAutoProtectionPolicy": {
+              "methods": [
+                "GetAutoProtectionPolicy",
+                "GetAutoProtectionPolicyAsync"
+              ]
+            },
+            "GetAutoProtectionPolicyBinding": {
+              "methods": [
+                "GetAutoProtectionPolicyBinding",
+                "GetAutoProtectionPolicyBindingAsync"
               ]
             },
             "GetBackup": {
@@ -136,10 +202,58 @@
                 "GetManagementServerAsync"
               ]
             },
+            "GetRestoreTemplate": {
+              "methods": [
+                "GetRestoreTemplate",
+                "GetRestoreTemplateAsync"
+              ]
+            },
+            "GetRestoreTemplateExecution": {
+              "methods": [
+                "GetRestoreTemplateExecution",
+                "GetRestoreTemplateExecutionAsync"
+              ]
+            },
+            "GetRestoreVerificationPlan": {
+              "methods": [
+                "GetRestoreVerificationPlan",
+                "GetRestoreVerificationPlanAsync"
+              ]
+            },
+            "GetRestoreVerificationPlanAssociation": {
+              "methods": [
+                "GetRestoreVerificationPlanAssociation",
+                "GetRestoreVerificationPlanAssociationAsync"
+              ]
+            },
             "InitializeService": {
               "methods": [
                 "InitializeService",
                 "InitializeServiceAsync"
+              ]
+            },
+            "InitiateDeleteAutoProtectionPolicyBinding": {
+              "methods": [
+                "InitiateDeleteAutoProtectionPolicyBinding",
+                "InitiateDeleteAutoProtectionPolicyBindingAsync"
+              ]
+            },
+            "ListAppliedAutoProtectionPolicies": {
+              "methods": [
+                "ListAppliedAutoProtectionPolicies",
+                "ListAppliedAutoProtectionPoliciesAsync"
+              ]
+            },
+            "ListAutoProtectionPolicies": {
+              "methods": [
+                "ListAutoProtectionPolicies",
+                "ListAutoProtectionPoliciesAsync"
+              ]
+            },
+            "ListAutoProtectionPolicyBindings": {
+              "methods": [
+                "ListAutoProtectionPolicyBindings",
+                "ListAutoProtectionPolicyBindingsAsync"
               ]
             },
             "ListBackupPlanAssociations": {
@@ -172,6 +286,12 @@
                 "ListBackupsAsync"
               ]
             },
+            "ListBindingMatchingResources": {
+              "methods": [
+                "ListBindingMatchingResources",
+                "ListBindingMatchingResourcesAsync"
+              ]
+            },
             "ListDataSourceReferences": {
               "methods": [
                 "ListDataSourceReferences",
@@ -190,16 +310,64 @@
                 "ListManagementServersAsync"
               ]
             },
+            "ListRestoreTemplateExecutions": {
+              "methods": [
+                "ListRestoreTemplateExecutions",
+                "ListRestoreTemplateExecutionsAsync"
+              ]
+            },
+            "ListRestoreTemplates": {
+              "methods": [
+                "ListRestoreTemplates",
+                "ListRestoreTemplatesAsync"
+              ]
+            },
+            "ListRestoreVerificationPlanAssociations": {
+              "methods": [
+                "ListRestoreVerificationPlanAssociations",
+                "ListRestoreVerificationPlanAssociationsAsync"
+              ]
+            },
+            "ListRestoreVerificationPlans": {
+              "methods": [
+                "ListRestoreVerificationPlans",
+                "ListRestoreVerificationPlansAsync"
+              ]
+            },
             "RestoreBackup": {
               "methods": [
                 "RestoreBackup",
                 "RestoreBackupAsync"
               ]
             },
+            "RunRestoreTemplate": {
+              "methods": [
+                "RunRestoreTemplate",
+                "RunRestoreTemplateAsync"
+              ]
+            },
             "TriggerBackup": {
               "methods": [
                 "TriggerBackup",
                 "TriggerBackupAsync"
+              ]
+            },
+            "TriggerRestoreCleanup": {
+              "methods": [
+                "TriggerRestoreCleanup",
+                "TriggerRestoreCleanupAsync"
+              ]
+            },
+            "TriggerRestoreVerification": {
+              "methods": [
+                "TriggerRestoreVerification",
+                "TriggerRestoreVerificationAsync"
+              ]
+            },
+            "UpdateAutoProtectionPolicy": {
+              "methods": [
+                "UpdateAutoProtectionPolicy",
+                "UpdateAutoProtectionPolicyAsync"
               ]
             },
             "UpdateBackup": {
@@ -230,6 +398,12 @@
               "methods": [
                 "UpdateDataSource",
                 "UpdateDataSourceAsync"
+              ]
+            },
+            "UpdateRestoreTemplate": {
+              "methods": [
+                "UpdateRestoreTemplate",
+                "UpdateRestoreTemplateAsync"
               ]
             }
           }

@@ -37,112 +37,118 @@ namespace Google.Cloud.Run.V2 {
             "cm90bxoaZ29vZ2xlL2lhbS92MS9wb2xpY3kucHJvdG8aI2dvb2dsZS9sb25n",
             "cnVubmluZy9vcGVyYXRpb25zLnByb3RvGh5nb29nbGUvcHJvdG9idWYvZHVy",
             "YXRpb24ucHJvdG8aH2dvb2dsZS9wcm90b2J1Zi90aW1lc3RhbXAucHJvdG8i",
-            "mgEKEENyZWF0ZUpvYlJlcXVlc3QSLgoGcGFyZW50GAEgASgJQh7gQQL6QRgS",
-            "FnJ1bi5nb29nbGVhcGlzLmNvbS9Kb2ISKgoDam9iGAIgASgLMhguZ29vZ2xl",
-            "LmNsb3VkLnJ1bi52Mi5Kb2JCA+BBAhITCgZqb2JfaWQYAyABKAlCA+BBAhIV",
-            "Cg12YWxpZGF0ZV9vbmx5GAQgASgIIj0KDUdldEpvYlJlcXVlc3QSLAoEbmFt",
-            "ZRgBIAEoCUIe4EEC+kEYChZydW4uZ29vZ2xlYXBpcy5jb20vSm9iInEKEFVw",
-            "ZGF0ZUpvYlJlcXVlc3QSKgoDam9iGAEgASgLMhguZ29vZ2xlLmNsb3VkLnJ1",
-            "bi52Mi5Kb2JCA+BBAhIVCg12YWxpZGF0ZV9vbmx5GAMgASgIEhoKDWFsbG93",
-            "X21pc3NpbmcYBCABKAhCA+BBASJ+Cg9MaXN0Sm9ic1JlcXVlc3QSLgoGcGFy",
-            "ZW50GAEgASgJQh7gQQL6QRgSFnJ1bi5nb29nbGVhcGlzLmNvbS9Kb2ISEQoJ",
-            "cGFnZV9zaXplGAIgASgFEhIKCnBhZ2VfdG9rZW4YAyABKAkSFAoMc2hvd19k",
-            "ZWxldGVkGAQgASgIIlMKEExpc3RKb2JzUmVzcG9uc2USJgoEam9icxgBIAMo",
-            "CzIYLmdvb2dsZS5jbG91ZC5ydW4udjIuSm9iEhcKD25leHRfcGFnZV90b2tl",
-            "bhgCIAEoCSJlChBEZWxldGVKb2JSZXF1ZXN0EiwKBG5hbWUYASABKAlCHuBB",
-            "AvpBGAoWcnVuLmdvb2dsZWFwaXMuY29tL0pvYhIVCg12YWxpZGF0ZV9vbmx5",
-            "GAMgASgIEgwKBGV0YWcYBCABKAkizAMKDVJ1bkpvYlJlcXVlc3QSLAoEbmFt",
-            "ZRgBIAEoCUIe4EEC+kEYChZydW4uZ29vZ2xlYXBpcy5jb20vSm9iEhUKDXZh",
-            "bGlkYXRlX29ubHkYAiABKAgSDAoEZXRhZxgDIAEoCRI/CglvdmVycmlkZXMY",
-            "BCABKAsyLC5nb29nbGUuY2xvdWQucnVuLnYyLlJ1bkpvYlJlcXVlc3QuT3Zl",
-            "cnJpZGVzGqYCCglPdmVycmlkZXMSWwoTY29udGFpbmVyX292ZXJyaWRlcxgB",
-            "IAMoCzI+Lmdvb2dsZS5jbG91ZC5ydW4udjIuUnVuSm9iUmVxdWVzdC5PdmVy",
-            "cmlkZXMuQ29udGFpbmVyT3ZlcnJpZGUSFwoKdGFza19jb3VudBgCIAEoBUID",
-            "4EEBEioKB3RpbWVvdXQYBCABKAsyGS5nb29nbGUucHJvdG9idWYuRHVyYXRp",
-            "b24adwoRQ29udGFpbmVyT3ZlcnJpZGUSDAoEbmFtZRgBIAEoCRIRCgRhcmdz",
-            "GAIgAygJQgPgQQESKAoDZW52GAMgAygLMhsuZ29vZ2xlLmNsb3VkLnJ1bi52",
-            "Mi5FbnZWYXISFwoKY2xlYXJfYXJncxgEIAEoCEID4EEBIvoJCgNKb2ISDAoE",
-            "bmFtZRgBIAEoCRIQCgN1aWQYAiABKAlCA+BBAxIXCgpnZW5lcmF0aW9uGAMg",
-            "ASgDQgPgQQMSNAoGbGFiZWxzGAQgAygLMiQuZ29vZ2xlLmNsb3VkLnJ1bi52",
-            "Mi5Kb2IuTGFiZWxzRW50cnkSPgoLYW5ub3RhdGlvbnMYBSADKAsyKS5nb29n",
-            "bGUuY2xvdWQucnVuLnYyLkpvYi5Bbm5vdGF0aW9uc0VudHJ5EjQKC2NyZWF0",
-            "ZV90aW1lGAYgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEID4EED",
-            "EjQKC3VwZGF0ZV90aW1lGAcgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVz",
-            "dGFtcEID4EEDEjQKC2RlbGV0ZV90aW1lGAggASgLMhouZ29vZ2xlLnByb3Rv",
-            "YnVmLlRpbWVzdGFtcEID4EEDEjQKC2V4cGlyZV90aW1lGAkgASgLMhouZ29v",
-            "Z2xlLnByb3RvYnVmLlRpbWVzdGFtcEID4EEDEhQKB2NyZWF0b3IYCiABKAlC",
-            "A+BBAxIaCg1sYXN0X21vZGlmaWVyGAsgASgJQgPgQQMSDgoGY2xpZW50GAwg",
-            "ASgJEhYKDmNsaWVudF92ZXJzaW9uGA0gASgJEi0KDGxhdW5jaF9zdGFnZRgO",
-            "IAEoDjIXLmdvb2dsZS5hcGkuTGF1bmNoU3RhZ2USRgoUYmluYXJ5X2F1dGhv",
-            "cml6YXRpb24YDyABKAsyKC5nb29nbGUuY2xvdWQucnVuLnYyLkJpbmFyeUF1",
-            "dGhvcml6YXRpb24SPQoIdGVtcGxhdGUYECABKAsyJi5nb29nbGUuY2xvdWQu",
-            "cnVuLnYyLkV4ZWN1dGlvblRlbXBsYXRlQgPgQQISIAoTb2JzZXJ2ZWRfZ2Vu",
-            "ZXJhdGlvbhgRIAEoA0ID4EEDEj8KEnRlcm1pbmFsX2NvbmRpdGlvbhgSIAEo",
-            "CzIeLmdvb2dsZS5jbG91ZC5ydW4udjIuQ29uZGl0aW9uQgPgQQMSNwoKY29u",
-            "ZGl0aW9ucxgTIAMoCzIeLmdvb2dsZS5jbG91ZC5ydW4udjIuQ29uZGl0aW9u",
-            "QgPgQQMSHAoPZXhlY3V0aW9uX2NvdW50GBQgASgFQgPgQQMSTgoYbGF0ZXN0",
-            "X2NyZWF0ZWRfZXhlY3V0aW9uGBYgASgLMicuZ29vZ2xlLmNsb3VkLnJ1bi52",
-            "Mi5FeGVjdXRpb25SZWZlcmVuY2VCA+BBAxIYCgtyZWNvbmNpbGluZxgXIAEo",
-            "CEID4EEDEhoKDXNhdGlzZmllc19wenMYGSABKAhCA+BBAxIfChVzdGFydF9l",
-            "eGVjdXRpb25fdG9rZW4YGiABKAlIABIdChNydW5fZXhlY3V0aW9uX3Rva2Vu",
-            "GBsgASgJSAASEQoEZXRhZxhjIAEoCUID4EEBGi0KC0xhYmVsc0VudHJ5EgsK",
-            "A2tleRgBIAEoCRINCgV2YWx1ZRgCIAEoCToCOAEaMgoQQW5ub3RhdGlvbnNF",
-            "bnRyeRILCgNrZXkYASABKAkSDQoFdmFsdWUYAiABKAk6AjgBOlLqQU8KFnJ1",
-            "bi5nb29nbGVhcGlzLmNvbS9Kb2ISMnByb2plY3RzL3twcm9qZWN0fS9sb2Nh",
-            "dGlvbnMve2xvY2F0aW9ufS9qb2JzL3tqb2J9UgEBQhIKEGNyZWF0ZV9leGVj",
-            "dXRpb24i3wMKEkV4ZWN1dGlvblJlZmVyZW5jZRIvCgRuYW1lGAEgASgJQiH6",
-            "QR4KHHJ1bi5nb29nbGVhcGlzLmNvbS9FeGVjdXRpb24SLwoLY3JlYXRlX3Rp",
-            "bWUYAiABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wEjMKD2NvbXBs",
-            "ZXRpb25fdGltZRgDIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXAS",
-            "LwoLZGVsZXRlX3RpbWUYBSABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0",
-            "YW1wElMKEWNvbXBsZXRpb25fc3RhdHVzGAQgASgOMjguZ29vZ2xlLmNsb3Vk",
-            "LnJ1bi52Mi5FeGVjdXRpb25SZWZlcmVuY2UuQ29tcGxldGlvblN0YXR1cyKr",
-            "AQoQQ29tcGxldGlvblN0YXR1cxIhCh1DT01QTEVUSU9OX1NUQVRVU19VTlNQ",
-            "RUNJRklFRBAAEhcKE0VYRUNVVElPTl9TVUNDRUVERUQQARIUChBFWEVDVVRJ",
-            "T05fRkFJTEVEEAISFQoRRVhFQ1VUSU9OX1JVTk5JTkcQAxIVChFFWEVDVVRJ",
-            "T05fUEVORElORxAEEhcKE0VYRUNVVElPTl9DQU5DRUxMRUQQBTKKDgoESm9i",
-            "cxLdAQoJQ3JlYXRlSm9iEiUuZ29vZ2xlLmNsb3VkLnJ1bi52Mi5DcmVhdGVK",
-            "b2JSZXF1ZXN0Gh0uZ29vZ2xlLmxvbmdydW5uaW5nLk9wZXJhdGlvbiKJAcpB",
-            "CgoDSm9iEgNKb2LaQRFwYXJlbnQsam9iLGpvYl9pZILT5JMCLyIoL3YyL3tw",
-            "YXJlbnQ9cHJvamVjdHMvKi9sb2NhdGlvbnMvKn0vam9iczoDam9iitPkkwIt",
-            "EisKBnBhcmVudBIhcHJvamVjdHMvKi9sb2NhdGlvbnMve2xvY2F0aW9uPSp9",
-            "ErMBCgZHZXRKb2ISIi5nb29nbGUuY2xvdWQucnVuLnYyLkdldEpvYlJlcXVl",
-            "c3QaGC5nb29nbGUuY2xvdWQucnVuLnYyLkpvYiJr2kEEbmFtZYLT5JMCKhIo",
-            "L3YyL3tuYW1lPXByb2plY3RzLyovbG9jYXRpb25zLyovam9icy8qfYrT5JMC",
-            "LhIsCgRuYW1lEiRwcm9qZWN0cy8qL2xvY2F0aW9ucy97bG9jYXRpb249Kn0v",
-            "KioSxQEKCExpc3RKb2JzEiQuZ29vZ2xlLmNsb3VkLnJ1bi52Mi5MaXN0Sm9i",
-            "c1JlcXVlc3QaJS5nb29nbGUuY2xvdWQucnVuLnYyLkxpc3RKb2JzUmVzcG9u",
-            "c2UibNpBBnBhcmVudILT5JMCKhIoL3YyL3twYXJlbnQ9cHJvamVjdHMvKi9s",
-            "b2NhdGlvbnMvKn0vam9ic4rT5JMCLRIrCgZwYXJlbnQSIXByb2plY3RzLyov",
-            "bG9jYXRpb25zL3tsb2NhdGlvbj0qfRLYAQoJVXBkYXRlSm9iEiUuZ29vZ2xl",
-            "LmNsb3VkLnJ1bi52Mi5VcGRhdGVKb2JSZXF1ZXN0Gh0uZ29vZ2xlLmxvbmdy",
-            "dW5uaW5nLk9wZXJhdGlvbiKEAcpBCgoDSm9iEgNKb2LaQQNqb2KC0+STAjMy",
-            "LC92Mi97am9iLm5hbWU9cHJvamVjdHMvKi9sb2NhdGlvbnMvKi9qb2JzLyp9",
-            "OgNqb2KK0+STAjISMAoIam9iLm5hbWUSJHByb2plY3RzLyovbG9jYXRpb25z",
-            "L3tsb2NhdGlvbj0qfS8qKhLLAQoJRGVsZXRlSm9iEiUuZ29vZ2xlLmNsb3Vk",
-            "LnJ1bi52Mi5EZWxldGVKb2JSZXF1ZXN0Gh0uZ29vZ2xlLmxvbmdydW5uaW5n",
-            "Lk9wZXJhdGlvbiJ4ykEKCgNKb2ISA0pvYtpBBG5hbWWC0+STAioqKC92Mi97",
-            "bmFtZT1wcm9qZWN0cy8qL2xvY2F0aW9ucy8qL2pvYnMvKn2K0+STAi4SLAoE",
-            "bmFtZRIkcHJvamVjdHMvKi9sb2NhdGlvbnMve2xvY2F0aW9uPSp9LyoqEtkB",
-            "CgZSdW5Kb2ISIi5nb29nbGUuY2xvdWQucnVuLnYyLlJ1bkpvYlJlcXVlc3Qa",
-            "HS5nb29nbGUubG9uZ3J1bm5pbmcuT3BlcmF0aW9uIosBykEWCglFeGVjdXRp",
-            "b24SCUV4ZWN1dGlvbtpBBG5hbWWC0+STAjEiLC92Mi97bmFtZT1wcm9qZWN0",
-            "cy8qL2xvY2F0aW9ucy8qL2pvYnMvKn06cnVuOgEqitPkkwIuEiwKBG5hbWUS",
-            "JHByb2plY3RzLyovbG9jYXRpb25zL3tsb2NhdGlvbj0qfS8qKhKMAQoMR2V0",
-            "SWFtUG9saWN5EiIuZ29vZ2xlLmlhbS52MS5HZXRJYW1Qb2xpY3lSZXF1ZXN0",
-            "GhUuZ29vZ2xlLmlhbS52MS5Qb2xpY3kiQYLT5JMCOxI5L3YyL3tyZXNvdXJj",
-            "ZT1wcm9qZWN0cy8qL2xvY2F0aW9ucy8qL2pvYnMvKn06Z2V0SWFtUG9saWN5",
-            "Eo8BCgxTZXRJYW1Qb2xpY3kSIi5nb29nbGUuaWFtLnYxLlNldElhbVBvbGlj",
-            "eVJlcXVlc3QaFS5nb29nbGUuaWFtLnYxLlBvbGljeSJEgtPkkwI+IjkvdjIv",
-            "e3Jlc291cmNlPXByb2plY3RzLyovbG9jYXRpb25zLyovam9icy8qfTpzZXRJ",
-            "YW1Qb2xpY3k6ASoStQEKElRlc3RJYW1QZXJtaXNzaW9ucxIoLmdvb2dsZS5p",
-            "YW0udjEuVGVzdElhbVBlcm1pc3Npb25zUmVxdWVzdBopLmdvb2dsZS5pYW0u",
-            "djEuVGVzdElhbVBlcm1pc3Npb25zUmVzcG9uc2UiSoLT5JMCRCI/L3YyL3ty",
-            "ZXNvdXJjZT1wcm9qZWN0cy8qL2xvY2F0aW9ucy8qL2pvYnMvKn06dGVzdElh",
-            "bVBlcm1pc3Npb25zOgEqGkbKQRJydW4uZ29vZ2xlYXBpcy5jb23SQS5odHRw",
-            "czovL3d3dy5nb29nbGVhcGlzLmNvbS9hdXRoL2Nsb3VkLXBsYXRmb3JtQlAK",
-            "F2NvbS5nb29nbGUuY2xvdWQucnVuLnYyQghKb2JQcm90b1ABWiljbG91ZC5n",
-            "b29nbGUuY29tL2dvL3J1bi9hcGl2Mi9ydW5wYjtydW5wYmIGcHJvdG8z"));
+            "nQEKEENyZWF0ZUpvYlJlcXVlc3QSLwoGcGFyZW50GAEgASgJQh/iQQEC+kEY",
+            "EhZydW4uZ29vZ2xlYXBpcy5jb20vSm9iEisKA2pvYhgCIAEoCzIYLmdvb2ds",
+            "ZS5jbG91ZC5ydW4udjIuSm9iQgTiQQECEhQKBmpvYl9pZBgDIAEoCUIE4kEB",
+            "ARIVCg12YWxpZGF0ZV9vbmx5GAQgASgIIj4KDUdldEpvYlJlcXVlc3QSLQoE",
+            "bmFtZRgBIAEoCUIf4kEBAvpBGAoWcnVuLmdvb2dsZWFwaXMuY29tL0pvYiJz",
+            "ChBVcGRhdGVKb2JSZXF1ZXN0EisKA2pvYhgBIAEoCzIYLmdvb2dsZS5jbG91",
+            "ZC5ydW4udjIuSm9iQgTiQQECEhUKDXZhbGlkYXRlX29ubHkYAyABKAgSGwoN",
+            "YWxsb3dfbWlzc2luZxgEIAEoCEIE4kEBASJ/Cg9MaXN0Sm9ic1JlcXVlc3QS",
+            "LwoGcGFyZW50GAEgASgJQh/iQQEC+kEYEhZydW4uZ29vZ2xlYXBpcy5jb20v",
+            "Sm9iEhEKCXBhZ2Vfc2l6ZRgCIAEoBRISCgpwYWdlX3Rva2VuGAMgASgJEhQK",
+            "DHNob3dfZGVsZXRlZBgEIAEoCCJTChBMaXN0Sm9ic1Jlc3BvbnNlEiYKBGpv",
+            "YnMYASADKAsyGC5nb29nbGUuY2xvdWQucnVuLnYyLkpvYhIXCg9uZXh0X3Bh",
+            "Z2VfdG9rZW4YAiABKAkiZgoQRGVsZXRlSm9iUmVxdWVzdBItCgRuYW1lGAEg",
+            "ASgJQh/iQQEC+kEYChZydW4uZ29vZ2xlYXBpcy5jb20vSm9iEhUKDXZhbGlk",
+            "YXRlX29ubHkYAyABKAgSDAoEZXRhZxgEIAEoCSKIBAoNUnVuSm9iUmVxdWVz",
+            "dBItCgRuYW1lGAEgASgJQh/iQQEC+kEYChZydW4uZ29vZ2xlYXBpcy5jb20v",
+            "Sm9iEhUKDXZhbGlkYXRlX29ubHkYAiABKAgSDAoEZXRhZxgDIAEoCRI/Cglv",
+            "dmVycmlkZXMYBCABKAsyLC5nb29nbGUuY2xvdWQucnVuLnYyLlJ1bkpvYlJl",
+            "cXVlc3QuT3ZlcnJpZGVzGuECCglPdmVycmlkZXMSWwoTY29udGFpbmVyX292",
+            "ZXJyaWRlcxgBIAMoCzI+Lmdvb2dsZS5jbG91ZC5ydW4udjIuUnVuSm9iUmVx",
+            "dWVzdC5PdmVycmlkZXMuQ29udGFpbmVyT3ZlcnJpZGUSGAoKdGFza19jb3Vu",
+            "dBgCIAEoBUIE4kEBARIqCgd0aW1lb3V0GAQgASgLMhkuZ29vZ2xlLnByb3Rv",
+            "YnVmLkR1cmF0aW9uEiIKD2RlbGF5X2V4ZWN1dGlvbhgGIAEoCEIE4kEBAUgA",
+            "iAEBGnkKEUNvbnRhaW5lck92ZXJyaWRlEgwKBG5hbWUYASABKAkSEgoEYXJn",
+            "cxgCIAMoCUIE4kEBARIoCgNlbnYYAyADKAsyGy5nb29nbGUuY2xvdWQucnVu",
+            "LnYyLkVudlZhchIYCgpjbGVhcl9hcmdzGAQgASgIQgTiQQEBQhIKEF9kZWxh",
+            "eV9leGVjdXRpb24izwoKA0pvYhIMCgRuYW1lGAEgASgJEhEKA3VpZBgCIAEo",
+            "CUIE4kEBAxIYCgpnZW5lcmF0aW9uGAMgASgDQgTiQQEDEjQKBmxhYmVscxgE",
+            "IAMoCzIkLmdvb2dsZS5jbG91ZC5ydW4udjIuSm9iLkxhYmVsc0VudHJ5Ej4K",
+            "C2Fubm90YXRpb25zGAUgAygLMikuZ29vZ2xlLmNsb3VkLnJ1bi52Mi5Kb2Iu",
+            "QW5ub3RhdGlvbnNFbnRyeRI1CgtjcmVhdGVfdGltZRgGIAEoCzIaLmdvb2ds",
+            "ZS5wcm90b2J1Zi5UaW1lc3RhbXBCBOJBAQMSNQoLdXBkYXRlX3RpbWUYByAB",
+            "KAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgTiQQEDEjUKC2RlbGV0",
+            "ZV90aW1lGAggASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEIE4kEB",
+            "AxI1CgtleHBpcmVfdGltZRgJIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1l",
+            "c3RhbXBCBOJBAQMSFQoHY3JlYXRvchgKIAEoCUIE4kEBAxIbCg1sYXN0X21v",
+            "ZGlmaWVyGAsgASgJQgTiQQEDEg4KBmNsaWVudBgMIAEoCRIWCg5jbGllbnRf",
+            "dmVyc2lvbhgNIAEoCRItCgxsYXVuY2hfc3RhZ2UYDiABKA4yFy5nb29nbGUu",
+            "YXBpLkxhdW5jaFN0YWdlEkYKFGJpbmFyeV9hdXRob3JpemF0aW9uGA8gASgL",
+            "MiguZ29vZ2xlLmNsb3VkLnJ1bi52Mi5CaW5hcnlBdXRob3JpemF0aW9uEj4K",
+            "CHRlbXBsYXRlGBAgASgLMiYuZ29vZ2xlLmNsb3VkLnJ1bi52Mi5FeGVjdXRp",
+            "b25UZW1wbGF0ZUIE4kEBAhIhChNvYnNlcnZlZF9nZW5lcmF0aW9uGBEgASgD",
+            "QgTiQQEDEkAKEnRlcm1pbmFsX2NvbmRpdGlvbhgSIAEoCzIeLmdvb2dsZS5j",
+            "bG91ZC5ydW4udjIuQ29uZGl0aW9uQgTiQQEDEjgKCmNvbmRpdGlvbnMYEyAD",
+            "KAsyHi5nb29nbGUuY2xvdWQucnVuLnYyLkNvbmRpdGlvbkIE4kEBAxIdCg9l",
+            "eGVjdXRpb25fY291bnQYFCABKAVCBOJBAQMSTwoYbGF0ZXN0X2NyZWF0ZWRf",
+            "ZXhlY3V0aW9uGBYgASgLMicuZ29vZ2xlLmNsb3VkLnJ1bi52Mi5FeGVjdXRp",
+            "b25SZWZlcmVuY2VCBOJBAQMSGQoLcmVjb25jaWxpbmcYFyABKAhCBOJBAQMS",
+            "GwoNc2F0aXNmaWVzX3B6cxgZIAEoCEIE4kEBAxIfChVzdGFydF9leGVjdXRp",
+            "b25fdG9rZW4YGiABKAlIABIdChNydW5fZXhlY3V0aW9uX3Rva2VuGBsgASgJ",
+            "SAASQgoPZnVuY3Rpb25hbF90eXBlGB8gASgOMiMuZ29vZ2xlLmNsb3VkLnJ1",
+            "bi52Mi5GdW5jdGlvbmFsVHlwZUIE4kEBARISCgRldGFnGGMgASgJQgTiQQEB",
+            "Gi0KC0xhYmVsc0VudHJ5EgsKA2tleRgBIAEoCRINCgV2YWx1ZRgCIAEoCToC",
+            "OAEaMgoQQW5ub3RhdGlvbnNFbnRyeRILCgNrZXkYASABKAkSDQoFdmFsdWUY",
+            "AiABKAk6AjgBOlLqQU8KFnJ1bi5nb29nbGVhcGlzLmNvbS9Kb2ISMnByb2pl",
+            "Y3RzL3twcm9qZWN0fS9sb2NhdGlvbnMve2xvY2F0aW9ufS9qb2JzL3tqb2J9",
+            "UgEBQhIKEGNyZWF0ZV9leGVjdXRpb24i3wMKEkV4ZWN1dGlvblJlZmVyZW5j",
+            "ZRIvCgRuYW1lGAEgASgJQiH6QR4KHHJ1bi5nb29nbGVhcGlzLmNvbS9FeGVj",
+            "dXRpb24SLwoLY3JlYXRlX3RpbWUYAiABKAsyGi5nb29nbGUucHJvdG9idWYu",
+            "VGltZXN0YW1wEjMKD2NvbXBsZXRpb25fdGltZRgDIAEoCzIaLmdvb2dsZS5w",
+            "cm90b2J1Zi5UaW1lc3RhbXASLwoLZGVsZXRlX3RpbWUYBSABKAsyGi5nb29n",
+            "bGUucHJvdG9idWYuVGltZXN0YW1wElMKEWNvbXBsZXRpb25fc3RhdHVzGAQg",
+            "ASgOMjguZ29vZ2xlLmNsb3VkLnJ1bi52Mi5FeGVjdXRpb25SZWZlcmVuY2Uu",
+            "Q29tcGxldGlvblN0YXR1cyKrAQoQQ29tcGxldGlvblN0YXR1cxIhCh1DT01Q",
+            "TEVUSU9OX1NUQVRVU19VTlNQRUNJRklFRBAAEhcKE0VYRUNVVElPTl9TVUND",
+            "RUVERUQQARIUChBFWEVDVVRJT05fRkFJTEVEEAISFQoRRVhFQ1VUSU9OX1JV",
+            "Tk5JTkcQAxIVChFFWEVDVVRJT05fUEVORElORxAEEhcKE0VYRUNVVElPTl9D",
+            "QU5DRUxMRUQQBTLcDgoESm9icxLdAQoJQ3JlYXRlSm9iEiUuZ29vZ2xlLmNs",
+            "b3VkLnJ1bi52Mi5DcmVhdGVKb2JSZXF1ZXN0Gh0uZ29vZ2xlLmxvbmdydW5u",
+            "aW5nLk9wZXJhdGlvbiKJAcpBCgoDSm9iEgNKb2LaQRFwYXJlbnQsam9iLGpv",
+            "Yl9pZILT5JMCLyIoL3YyL3twYXJlbnQ9cHJvamVjdHMvKi9sb2NhdGlvbnMv",
+            "Kn0vam9iczoDam9iitPkkwItEisKBnBhcmVudBIhcHJvamVjdHMvKi9sb2Nh",
+            "dGlvbnMve2xvY2F0aW9uPSp9ErMBCgZHZXRKb2ISIi5nb29nbGUuY2xvdWQu",
+            "cnVuLnYyLkdldEpvYlJlcXVlc3QaGC5nb29nbGUuY2xvdWQucnVuLnYyLkpv",
+            "YiJr2kEEbmFtZYLT5JMCKhIoL3YyL3tuYW1lPXByb2plY3RzLyovbG9jYXRp",
+            "b25zLyovam9icy8qfYrT5JMCLhIsCgRuYW1lEiRwcm9qZWN0cy8qL2xvY2F0",
+            "aW9ucy97bG9jYXRpb249Kn0vKioSxQEKCExpc3RKb2JzEiQuZ29vZ2xlLmNs",
+            "b3VkLnJ1bi52Mi5MaXN0Sm9ic1JlcXVlc3QaJS5nb29nbGUuY2xvdWQucnVu",
+            "LnYyLkxpc3RKb2JzUmVzcG9uc2UibNpBBnBhcmVudILT5JMCKhIoL3YyL3tw",
+            "YXJlbnQ9cHJvamVjdHMvKi9sb2NhdGlvbnMvKn0vam9ic4rT5JMCLRIrCgZw",
+            "YXJlbnQSIXByb2plY3RzLyovbG9jYXRpb25zL3tsb2NhdGlvbj0qfRLYAQoJ",
+            "VXBkYXRlSm9iEiUuZ29vZ2xlLmNsb3VkLnJ1bi52Mi5VcGRhdGVKb2JSZXF1",
+            "ZXN0Gh0uZ29vZ2xlLmxvbmdydW5uaW5nLk9wZXJhdGlvbiKEAcpBCgoDSm9i",
+            "EgNKb2LaQQNqb2KC0+STAjMyLC92Mi97am9iLm5hbWU9cHJvamVjdHMvKi9s",
+            "b2NhdGlvbnMvKi9qb2JzLyp9OgNqb2KK0+STAjISMAoIam9iLm5hbWUSJHBy",
+            "b2plY3RzLyovbG9jYXRpb25zL3tsb2NhdGlvbj0qfS8qKhLLAQoJRGVsZXRl",
+            "Sm9iEiUuZ29vZ2xlLmNsb3VkLnJ1bi52Mi5EZWxldGVKb2JSZXF1ZXN0Gh0u",
+            "Z29vZ2xlLmxvbmdydW5uaW5nLk9wZXJhdGlvbiJ4ykEKCgNKb2ISA0pvYtpB",
+            "BG5hbWWC0+STAioqKC92Mi97bmFtZT1wcm9qZWN0cy8qL2xvY2F0aW9ucy8q",
+            "L2pvYnMvKn2K0+STAi4SLAoEbmFtZRIkcHJvamVjdHMvKi9sb2NhdGlvbnMv",
+            "e2xvY2F0aW9uPSp9LyoqEtkBCgZSdW5Kb2ISIi5nb29nbGUuY2xvdWQucnVu",
+            "LnYyLlJ1bkpvYlJlcXVlc3QaHS5nb29nbGUubG9uZ3J1bm5pbmcuT3BlcmF0",
+            "aW9uIosBykEWCglFeGVjdXRpb24SCUV4ZWN1dGlvbtpBBG5hbWWC0+STAjEi",
+            "LC92Mi97bmFtZT1wcm9qZWN0cy8qL2xvY2F0aW9ucy8qL2pvYnMvKn06cnVu",
+            "OgEqitPkkwIuEiwKBG5hbWUSJHByb2plY3RzLyovbG9jYXRpb25zL3tsb2Nh",
+            "dGlvbj0qfS8qKhKMAQoMR2V0SWFtUG9saWN5EiIuZ29vZ2xlLmlhbS52MS5H",
+            "ZXRJYW1Qb2xpY3lSZXF1ZXN0GhUuZ29vZ2xlLmlhbS52MS5Qb2xpY3kiQYLT",
+            "5JMCOxI5L3YyL3tyZXNvdXJjZT1wcm9qZWN0cy8qL2xvY2F0aW9ucy8qL2pv",
+            "YnMvKn06Z2V0SWFtUG9saWN5Eo8BCgxTZXRJYW1Qb2xpY3kSIi5nb29nbGUu",
+            "aWFtLnYxLlNldElhbVBvbGljeVJlcXVlc3QaFS5nb29nbGUuaWFtLnYxLlBv",
+            "bGljeSJEgtPkkwI+IjkvdjIve3Jlc291cmNlPXByb2plY3RzLyovbG9jYXRp",
+            "b25zLyovam9icy8qfTpzZXRJYW1Qb2xpY3k6ASoStQEKElRlc3RJYW1QZXJt",
+            "aXNzaW9ucxIoLmdvb2dsZS5pYW0udjEuVGVzdElhbVBlcm1pc3Npb25zUmVx",
+            "dWVzdBopLmdvb2dsZS5pYW0udjEuVGVzdElhbVBlcm1pc3Npb25zUmVzcG9u",
+            "c2UiSoLT5JMCRCI/L3YyL3tyZXNvdXJjZT1wcm9qZWN0cy8qL2xvY2F0aW9u",
+            "cy8qL2pvYnMvKn06dGVzdElhbVBlcm1pc3Npb25zOgEqGpcBykEScnVuLmdv",
+            "b2dsZWFwaXMuY29t0kF/aHR0cHM6Ly93d3cuZ29vZ2xlYXBpcy5jb20vYXV0",
+            "aC9jbG91ZC1wbGF0Zm9ybSxodHRwczovL3d3dy5nb29nbGVhcGlzLmNvbS9h",
+            "dXRoL3J1bixodHRwczovL3d3dy5nb29nbGVhcGlzLmNvbS9hdXRoL3J1bi5y",
+            "ZWFkb25seUJQChdjb20uZ29vZ2xlLmNsb3VkLnJ1bi52MkIISm9iUHJvdG9Q",
+            "AVopY2xvdWQuZ29vZ2xlLmNvbS9nby9ydW4vYXBpdjIvcnVucGI7cnVucGJi",
+            "BnByb3RvMw=="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Api.AnnotationsReflection.Descriptor, global::Google.Api.ClientReflection.Descriptor, global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.LaunchStageReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, global::Google.Api.RoutingReflection.Descriptor, global::Google.Cloud.Run.V2.ConditionReflection.Descriptor, global::Google.Cloud.Run.V2.ExecutionReflection.Descriptor, global::Google.Cloud.Run.V2.ExecutionTemplateReflection.Descriptor, global::Google.Cloud.Run.V2.K8SMinReflection.Descriptor, global::Google.Cloud.Run.V2.VendorSettingsReflection.Descriptor, global::Google.Cloud.Iam.V1.IamPolicyReflection.Descriptor, global::Google.Cloud.Iam.V1.PolicyReflection.Descriptor, global::Google.LongRunning.OperationsReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.DurationReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.TimestampReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
@@ -152,8 +158,8 @@ namespace Google.Cloud.Run.V2 {
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Run.V2.ListJobsRequest), global::Google.Cloud.Run.V2.ListJobsRequest.Parser, new[]{ "Parent", "PageSize", "PageToken", "ShowDeleted" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Run.V2.ListJobsResponse), global::Google.Cloud.Run.V2.ListJobsResponse.Parser, new[]{ "Jobs", "NextPageToken" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Run.V2.DeleteJobRequest), global::Google.Cloud.Run.V2.DeleteJobRequest.Parser, new[]{ "Name", "ValidateOnly", "Etag" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Run.V2.RunJobRequest), global::Google.Cloud.Run.V2.RunJobRequest.Parser, new[]{ "Name", "ValidateOnly", "Etag", "Overrides" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Run.V2.RunJobRequest.Types.Overrides), global::Google.Cloud.Run.V2.RunJobRequest.Types.Overrides.Parser, new[]{ "ContainerOverrides", "TaskCount", "Timeout" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Run.V2.RunJobRequest.Types.Overrides.Types.ContainerOverride), global::Google.Cloud.Run.V2.RunJobRequest.Types.Overrides.Types.ContainerOverride.Parser, new[]{ "Name", "Args", "Env", "ClearArgs" }, null, null, null, null)})}),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Run.V2.Job), global::Google.Cloud.Run.V2.Job.Parser, new[]{ "Name", "Uid", "Generation", "Labels", "Annotations", "CreateTime", "UpdateTime", "DeleteTime", "ExpireTime", "Creator", "LastModifier", "Client", "ClientVersion", "LaunchStage", "BinaryAuthorization", "Template", "ObservedGeneration", "TerminalCondition", "Conditions", "ExecutionCount", "LatestCreatedExecution", "Reconciling", "SatisfiesPzs", "StartExecutionToken", "RunExecutionToken", "Etag" }, new[]{ "CreateExecution" }, null, null, new pbr::GeneratedClrTypeInfo[] { null, null, }),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Run.V2.RunJobRequest), global::Google.Cloud.Run.V2.RunJobRequest.Parser, new[]{ "Name", "ValidateOnly", "Etag", "Overrides" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Run.V2.RunJobRequest.Types.Overrides), global::Google.Cloud.Run.V2.RunJobRequest.Types.Overrides.Parser, new[]{ "ContainerOverrides", "TaskCount", "Timeout", "DelayExecution" }, new[]{ "DelayExecution" }, null, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Run.V2.RunJobRequest.Types.Overrides.Types.ContainerOverride), global::Google.Cloud.Run.V2.RunJobRequest.Types.Overrides.Types.ContainerOverride.Parser, new[]{ "Name", "Args", "Env", "ClearArgs" }, null, null, null, null)})}),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Run.V2.Job), global::Google.Cloud.Run.V2.Job.Parser, new[]{ "Name", "Uid", "Generation", "Labels", "Annotations", "CreateTime", "UpdateTime", "DeleteTime", "ExpireTime", "Creator", "LastModifier", "Client", "ClientVersion", "LaunchStage", "BinaryAuthorization", "Template", "ObservedGeneration", "TerminalCondition", "Conditions", "ExecutionCount", "LatestCreatedExecution", "Reconciling", "SatisfiesPzs", "StartExecutionToken", "RunExecutionToken", "FunctionalType", "Etag" }, new[]{ "CreateExecution" }, null, null, new pbr::GeneratedClrTypeInfo[] { null, null, }),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Run.V2.ExecutionReference), global::Google.Cloud.Run.V2.ExecutionReference.Parser, new[]{ "Name", "CreateTime", "CompletionTime", "DeleteTime", "CompletionStatus" }, null, new[]{ typeof(global::Google.Cloud.Run.V2.ExecutionReference.Types.CompletionStatus) }, null, null)
           }));
     }
@@ -248,8 +254,9 @@ namespace Google.Cloud.Run.V2 {
     public const int JobIdFieldNumber = 3;
     private string jobId_ = "";
     /// <summary>
-    /// Required. The unique identifier for the Job. The name of the job becomes
+    /// Optional. The unique identifier for the Job. The name of the job becomes
     /// {parent}/jobs/{job_id}.
+    /// If not provided, the server will generate a unique `job_id`.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -2201,6 +2208,7 @@ namespace Google.Cloud.Run.V2 {
       {
         private static readonly pb::MessageParser<Overrides> _parser = new pb::MessageParser<Overrides>(() => new Overrides());
         private pb::UnknownFieldSet _unknownFields;
+        private int _hasBits0;
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
         public static pb::MessageParser<Overrides> Parser { get { return _parser; } }
@@ -2228,9 +2236,11 @@ namespace Google.Cloud.Run.V2 {
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
         public Overrides(Overrides other) : this() {
+          _hasBits0 = other._hasBits0;
           containerOverrides_ = other.containerOverrides_.Clone();
           taskCount_ = other.taskCount_;
           timeout_ = other.timeout_ != null ? other.timeout_.Clone() : null;
+          delayExecution_ = other.delayExecution_;
           _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
         }
 
@@ -2287,6 +2297,37 @@ namespace Google.Cloud.Run.V2 {
           }
         }
 
+        /// <summary>Field number for the "delay_execution" field.</summary>
+        public const int DelayExecutionFieldNumber = 6;
+        private readonly static bool DelayExecutionDefaultValue = false;
+
+        private bool delayExecution_;
+        /// <summary>
+        /// Optional. If true, the system will start the execution within the next 12
+        /// hours depending on available capacity.
+        /// </summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public bool DelayExecution {
+          get { if ((_hasBits0 & 1) != 0) { return delayExecution_; } else { return DelayExecutionDefaultValue; } }
+          set {
+            _hasBits0 |= 1;
+            delayExecution_ = value;
+          }
+        }
+        /// <summary>Gets whether the "delay_execution" field is set</summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public bool HasDelayExecution {
+          get { return (_hasBits0 & 1) != 0; }
+        }
+        /// <summary>Clears the value of the "delay_execution" field</summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public void ClearDelayExecution() {
+          _hasBits0 &= ~1;
+        }
+
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
         public override bool Equals(object other) {
@@ -2305,6 +2346,7 @@ namespace Google.Cloud.Run.V2 {
           if(!containerOverrides_.Equals(other.containerOverrides_)) return false;
           if (TaskCount != other.TaskCount) return false;
           if (!object.Equals(Timeout, other.Timeout)) return false;
+          if (DelayExecution != other.DelayExecution) return false;
           return Equals(_unknownFields, other._unknownFields);
         }
 
@@ -2315,6 +2357,7 @@ namespace Google.Cloud.Run.V2 {
           hash ^= containerOverrides_.GetHashCode();
           if (TaskCount != 0) hash ^= TaskCount.GetHashCode();
           if (timeout_ != null) hash ^= Timeout.GetHashCode();
+          if (HasDelayExecution) hash ^= DelayExecution.GetHashCode();
           if (_unknownFields != null) {
             hash ^= _unknownFields.GetHashCode();
           }
@@ -2342,6 +2385,10 @@ namespace Google.Cloud.Run.V2 {
             output.WriteRawTag(34);
             output.WriteMessage(Timeout);
           }
+          if (HasDelayExecution) {
+            output.WriteRawTag(48);
+            output.WriteBool(DelayExecution);
+          }
           if (_unknownFields != null) {
             _unknownFields.WriteTo(output);
           }
@@ -2361,6 +2408,10 @@ namespace Google.Cloud.Run.V2 {
             output.WriteRawTag(34);
             output.WriteMessage(Timeout);
           }
+          if (HasDelayExecution) {
+            output.WriteRawTag(48);
+            output.WriteBool(DelayExecution);
+          }
           if (_unknownFields != null) {
             _unknownFields.WriteTo(ref output);
           }
@@ -2377,6 +2428,9 @@ namespace Google.Cloud.Run.V2 {
           }
           if (timeout_ != null) {
             size += 1 + pb::CodedOutputStream.ComputeMessageSize(Timeout);
+          }
+          if (HasDelayExecution) {
+            size += 1 + 1;
           }
           if (_unknownFields != null) {
             size += _unknownFields.CalculateSize();
@@ -2399,6 +2453,9 @@ namespace Google.Cloud.Run.V2 {
               Timeout = new global::Google.Protobuf.WellKnownTypes.Duration();
             }
             Timeout.MergeFrom(other.Timeout);
+          }
+          if (other.HasDelayExecution) {
+            DelayExecution = other.DelayExecution;
           }
           _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
         }
@@ -2434,6 +2491,10 @@ namespace Google.Cloud.Run.V2 {
                 input.ReadMessage(Timeout);
                 break;
               }
+              case 48: {
+                DelayExecution = input.ReadBool();
+                break;
+              }
             }
           }
         #endif
@@ -2466,6 +2527,10 @@ namespace Google.Cloud.Run.V2 {
                   Timeout = new global::Google.Protobuf.WellKnownTypes.Duration();
                 }
                 input.ReadMessage(Timeout);
+                break;
+              }
+              case 48: {
+                DelayExecution = input.ReadBool();
                 break;
               }
             }
@@ -2854,6 +2919,7 @@ namespace Google.Cloud.Run.V2 {
       latestCreatedExecution_ = other.latestCreatedExecution_ != null ? other.latestCreatedExecution_.Clone() : null;
       reconciling_ = other.reconciling_;
       satisfiesPzs_ = other.satisfiesPzs_;
+      functionalType_ = other.functionalType_;
       etag_ = other.etag_;
       switch (other.CreateExecutionCase) {
         case CreateExecutionOneofCase.StartExecutionToken:
@@ -3341,6 +3407,21 @@ namespace Google.Cloud.Run.V2 {
       }
     }
 
+    /// <summary>Field number for the "functional_type" field.</summary>
+    public const int FunctionalTypeFieldNumber = 31;
+    private global::Google.Cloud.Run.V2.FunctionalType functionalType_ = global::Google.Cloud.Run.V2.FunctionalType.Unspecified;
+    /// <summary>
+    /// Optional. The functional type of the Job.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.Run.V2.FunctionalType FunctionalType {
+      get { return functionalType_; }
+      set {
+        functionalType_ = value;
+      }
+    }
+
     /// <summary>Field number for the "etag" field.</summary>
     public const int EtagFieldNumber = 99;
     private string etag_ = "";
@@ -3418,6 +3499,7 @@ namespace Google.Cloud.Run.V2 {
       if (SatisfiesPzs != other.SatisfiesPzs) return false;
       if (StartExecutionToken != other.StartExecutionToken) return false;
       if (RunExecutionToken != other.RunExecutionToken) return false;
+      if (FunctionalType != other.FunctionalType) return false;
       if (Etag != other.Etag) return false;
       if (CreateExecutionCase != other.CreateExecutionCase) return false;
       return Equals(_unknownFields, other._unknownFields);
@@ -3452,6 +3534,7 @@ namespace Google.Cloud.Run.V2 {
       if (SatisfiesPzs != false) hash ^= SatisfiesPzs.GetHashCode();
       if (HasStartExecutionToken) hash ^= StartExecutionToken.GetHashCode();
       if (HasRunExecutionToken) hash ^= RunExecutionToken.GetHashCode();
+      if (FunctionalType != global::Google.Cloud.Run.V2.FunctionalType.Unspecified) hash ^= FunctionalType.GetHashCode();
       if (Etag.Length != 0) hash ^= Etag.GetHashCode();
       hash ^= (int) createExecutionCase_;
       if (_unknownFields != null) {
@@ -3563,6 +3646,10 @@ namespace Google.Cloud.Run.V2 {
         output.WriteRawTag(218, 1);
         output.WriteString(RunExecutionToken);
       }
+      if (FunctionalType != global::Google.Cloud.Run.V2.FunctionalType.Unspecified) {
+        output.WriteRawTag(248, 1);
+        output.WriteEnum((int) FunctionalType);
+      }
       if (Etag.Length != 0) {
         output.WriteRawTag(154, 6);
         output.WriteString(Etag);
@@ -3668,6 +3755,10 @@ namespace Google.Cloud.Run.V2 {
         output.WriteRawTag(218, 1);
         output.WriteString(RunExecutionToken);
       }
+      if (FunctionalType != global::Google.Cloud.Run.V2.FunctionalType.Unspecified) {
+        output.WriteRawTag(248, 1);
+        output.WriteEnum((int) FunctionalType);
+      }
       if (Etag.Length != 0) {
         output.WriteRawTag(154, 6);
         output.WriteString(Etag);
@@ -3750,6 +3841,9 @@ namespace Google.Cloud.Run.V2 {
       }
       if (HasRunExecutionToken) {
         size += 2 + pb::CodedOutputStream.ComputeStringSize(RunExecutionToken);
+      }
+      if (FunctionalType != global::Google.Cloud.Run.V2.FunctionalType.Unspecified) {
+        size += 2 + pb::CodedOutputStream.ComputeEnumSize((int) FunctionalType);
       }
       if (Etag.Length != 0) {
         size += 2 + pb::CodedOutputStream.ComputeStringSize(Etag);
@@ -3852,6 +3946,9 @@ namespace Google.Cloud.Run.V2 {
       }
       if (other.SatisfiesPzs != false) {
         SatisfiesPzs = other.SatisfiesPzs;
+      }
+      if (other.FunctionalType != global::Google.Cloud.Run.V2.FunctionalType.Unspecified) {
+        FunctionalType = other.FunctionalType;
       }
       if (other.Etag.Length != 0) {
         Etag = other.Etag;
@@ -4008,6 +4105,10 @@ namespace Google.Cloud.Run.V2 {
             RunExecutionToken = input.ReadString();
             break;
           }
+          case 248: {
+            FunctionalType = (global::Google.Cloud.Run.V2.FunctionalType) input.ReadEnum();
+            break;
+          }
           case 794: {
             Etag = input.ReadString();
             break;
@@ -4153,6 +4254,10 @@ namespace Google.Cloud.Run.V2 {
           }
           case 218: {
             RunExecutionToken = input.ReadString();
+            break;
+          }
+          case 248: {
+            FunctionalType = (global::Google.Cloud.Run.V2.FunctionalType) input.ReadEnum();
             break;
           }
           case 794: {

@@ -55,10 +55,22 @@
                 "BatchAllowAdReviewCenterAdsAsync"
               ]
             },
+            "BatchApplyAdReviewCenterCustomLabels": {
+              "methods": [
+                "BatchApplyAdReviewCenterCustomLabels",
+                "BatchApplyAdReviewCenterCustomLabelsAsync"
+              ]
+            },
             "BatchBlockAdReviewCenterAds": {
               "methods": [
                 "BatchBlockAdReviewCenterAds",
                 "BatchBlockAdReviewCenterAdsAsync"
+              ]
+            },
+            "FetchAdReviewCenterCustomLabels": {
+              "methods": [
+                "FetchAdReviewCenterCustomLabels",
+                "FetchAdReviewCenterCustomLabelsAsync"
               ]
             },
             "SearchAdReviewCenterAds": {
@@ -305,6 +317,27 @@
         }
       }
     },
+    "AudienceSegmentCategoryService": {
+      "clients": {
+        "grpc": {
+          "libraryClient": "AudienceSegmentCategoryServiceClient",
+          "rpcs": {
+            "GetAudienceSegmentCategory": {
+              "methods": [
+                "GetAudienceSegmentCategory",
+                "GetAudienceSegmentCategoryAsync"
+              ]
+            },
+            "ListAudienceSegmentCategories": {
+              "methods": [
+                "ListAudienceSegmentCategories",
+                "ListAudienceSegmentCategoriesAsync"
+              ]
+            }
+          }
+        }
+      }
+    },
     "AudienceSegmentService": {
       "clients": {
         "grpc": {
@@ -346,6 +379,12 @@
                 "BatchRejectAudienceSegmentsAsync"
               ]
             },
+            "BatchUpdateAudienceSegments": {
+              "methods": [
+                "BatchUpdateAudienceSegments",
+                "BatchUpdateAudienceSegmentsAsync"
+              ]
+            },
             "CreateAudienceSegment": {
               "methods": [
                 "CreateAudienceSegment",
@@ -362,6 +401,12 @@
               "methods": [
                 "ListAudienceSegments",
                 "ListAudienceSegmentsAsync"
+              ]
+            },
+            "UpdateAudienceSegment": {
+              "methods": [
+                "UpdateAudienceSegment",
+                "UpdateAudienceSegmentAsync"
               ]
             }
           }
@@ -527,6 +572,27 @@
               "methods": [
                 "UpdateCdnConfig",
                 "UpdateCdnConfigAsync"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "ChangeEventService": {
+      "clients": {
+        "grpc": {
+          "libraryClient": "ChangeEventServiceClient",
+          "rpcs": {
+            "GetChangeEvent": {
+              "methods": [
+                "GetChangeEvent",
+                "GetChangeEventAsync"
+              ]
+            },
+            "ListChangeEvents": {
+              "methods": [
+                "ListChangeEvents",
+                "ListChangeEventsAsync"
               ]
             }
           }
@@ -827,6 +893,63 @@
               "methods": [
                 "ListContent",
                 "ListContentAsync"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "CreativeService": {
+      "clients": {
+        "grpc": {
+          "libraryClient": "CreativeServiceClient",
+          "rpcs": {
+            "BatchActivateCreatives": {
+              "methods": [
+                "BatchActivateCreatives",
+                "BatchActivateCreativesAsync"
+              ]
+            },
+            "BatchCreateCreatives": {
+              "methods": [
+                "BatchCreateCreatives",
+                "BatchCreateCreativesAsync"
+              ]
+            },
+            "BatchDeactivateCreatives": {
+              "methods": [
+                "BatchDeactivateCreatives",
+                "BatchDeactivateCreativesAsync"
+              ]
+            },
+            "BatchUpdateCreatives": {
+              "methods": [
+                "BatchUpdateCreatives",
+                "BatchUpdateCreativesAsync"
+              ]
+            },
+            "CreateCreative": {
+              "methods": [
+                "CreateCreative",
+                "CreateCreativeAsync"
+              ]
+            },
+            "GetCreative": {
+              "methods": [
+                "GetCreative",
+                "GetCreativeAsync"
+              ]
+            },
+            "ListCreatives": {
+              "methods": [
+                "ListCreatives",
+                "ListCreativesAsync"
+              ]
+            },
+            "UpdateCreative": {
+              "methods": [
+                "UpdateCreative",
+                "UpdateCreativeAsync"
               ]
             }
           }
@@ -1352,6 +1475,96 @@
         }
       }
     },
+    "ForecastAdjustmentService": {
+      "clients": {
+        "grpc": {
+          "libraryClient": "ForecastAdjustmentServiceClient",
+          "rpcs": {
+            "BatchActivateForecastAdjustments": {
+              "methods": [
+                "BatchActivateForecastAdjustments",
+                "BatchActivateForecastAdjustmentsAsync"
+              ]
+            },
+            "BatchCreateForecastAdjustments": {
+              "methods": [
+                "BatchCreateForecastAdjustments",
+                "BatchCreateForecastAdjustmentsAsync"
+              ]
+            },
+            "BatchDeactivateForecastAdjustments": {
+              "methods": [
+                "BatchDeactivateForecastAdjustments",
+                "BatchDeactivateForecastAdjustmentsAsync"
+              ]
+            },
+            "BatchUpdateForecastAdjustments": {
+              "methods": [
+                "BatchUpdateForecastAdjustments",
+                "BatchUpdateForecastAdjustmentsAsync"
+              ]
+            },
+            "CalculateDailyAdOpportunityCounts": {
+              "methods": [
+                "CalculateDailyAdOpportunityCounts",
+                "CalculateDailyAdOpportunityCountsAsync"
+              ]
+            },
+            "CreateForecastAdjustment": {
+              "methods": [
+                "CreateForecastAdjustment",
+                "CreateForecastAdjustmentAsync"
+              ]
+            },
+            "GetForecastAdjustment": {
+              "methods": [
+                "GetForecastAdjustment",
+                "GetForecastAdjustmentAsync"
+              ]
+            },
+            "ListForecastAdjustments": {
+              "methods": [
+                "ListForecastAdjustments",
+                "ListForecastAdjustmentsAsync"
+              ]
+            },
+            "UpdateForecastAdjustment": {
+              "methods": [
+                "UpdateForecastAdjustment",
+                "UpdateForecastAdjustmentAsync"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "ForecastService": {
+      "clients": {
+        "grpc": {
+          "libraryClient": "ForecastServiceClient",
+          "rpcs": {
+            "RunAvailabilityForecast": {
+              "methods": [
+                "RunAvailabilityForecast",
+                "RunAvailabilityForecastAsync"
+              ]
+            },
+            "RunDeliveryForecast": {
+              "methods": [
+                "RunDeliveryForecast",
+                "RunDeliveryForecastAsync"
+              ]
+            },
+            "RunTrafficData": {
+              "methods": [
+                "RunTrafficData",
+                "RunTrafficDataAsync"
+              ]
+            }
+          }
+        }
+      }
+    },
     "GeoTargetService": {
       "clients": {
         "grpc": {
@@ -1430,11 +1643,158 @@
         }
       }
     },
+    "LineItemCreativeAssociationService": {
+      "clients": {
+        "grpc": {
+          "libraryClient": "LineItemCreativeAssociationServiceClient",
+          "rpcs": {
+            "BatchActivateLineItemCreativeAssociations": {
+              "methods": [
+                "BatchActivateLineItemCreativeAssociations",
+                "BatchActivateLineItemCreativeAssociationsAsync"
+              ]
+            },
+            "BatchCreateLineItemCreativeAssociations": {
+              "methods": [
+                "BatchCreateLineItemCreativeAssociations",
+                "BatchCreateLineItemCreativeAssociationsAsync"
+              ]
+            },
+            "BatchDeactivateLineItemCreativeAssociations": {
+              "methods": [
+                "BatchDeactivateLineItemCreativeAssociations",
+                "BatchDeactivateLineItemCreativeAssociationsAsync"
+              ]
+            },
+            "BatchDeleteLineItemCreativeAssociations": {
+              "methods": [
+                "BatchDeleteLineItemCreativeAssociations",
+                "BatchDeleteLineItemCreativeAssociationsAsync"
+              ]
+            },
+            "BatchUpdateLineItemCreativeAssociations": {
+              "methods": [
+                "BatchUpdateLineItemCreativeAssociations",
+                "BatchUpdateLineItemCreativeAssociationsAsync"
+              ]
+            },
+            "CreateLineItemCreativeAssociation": {
+              "methods": [
+                "CreateLineItemCreativeAssociation",
+                "CreateLineItemCreativeAssociationAsync"
+              ]
+            },
+            "GetLineItemCreativeAssociation": {
+              "methods": [
+                "GetLineItemCreativeAssociation",
+                "GetLineItemCreativeAssociationAsync"
+              ]
+            },
+            "ListLineItemCreativeAssociations": {
+              "methods": [
+                "ListLineItemCreativeAssociations",
+                "ListLineItemCreativeAssociationsAsync"
+              ]
+            },
+            "PreviewLineItemCreativeAssociation": {
+              "methods": [
+                "PreviewLineItemCreativeAssociation",
+                "PreviewLineItemCreativeAssociationAsync"
+              ]
+            },
+            "UpdateLineItemCreativeAssociation": {
+              "methods": [
+                "UpdateLineItemCreativeAssociation",
+                "UpdateLineItemCreativeAssociationAsync"
+              ]
+            }
+          }
+        }
+      }
+    },
     "LineItemService": {
       "clients": {
         "grpc": {
           "libraryClient": "LineItemServiceClient",
           "rpcs": {
+            "BatchActivateLineItems": {
+              "methods": [
+                "BatchActivateLineItems",
+                "BatchActivateLineItemsAsync"
+              ]
+            },
+            "BatchArchiveLineItems": {
+              "methods": [
+                "BatchArchiveLineItems",
+                "BatchArchiveLineItemsAsync"
+              ]
+            },
+            "BatchCreateLineItems": {
+              "methods": [
+                "BatchCreateLineItems",
+                "BatchCreateLineItemsAsync"
+              ]
+            },
+            "BatchDeleteLineItems": {
+              "methods": [
+                "BatchDeleteLineItems",
+                "BatchDeleteLineItemsAsync"
+              ]
+            },
+            "BatchPauseLineItems": {
+              "methods": [
+                "BatchPauseLineItems",
+                "BatchPauseLineItemsAsync"
+              ]
+            },
+            "BatchReleaseLineItems": {
+              "methods": [
+                "BatchReleaseLineItems",
+                "BatchReleaseLineItemsAsync"
+              ]
+            },
+            "BatchReserveAndOverbookLineItems": {
+              "methods": [
+                "BatchReserveAndOverbookLineItems",
+                "BatchReserveAndOverbookLineItemsAsync"
+              ]
+            },
+            "BatchReserveLineItems": {
+              "methods": [
+                "BatchReserveLineItems",
+                "BatchReserveLineItemsAsync"
+              ]
+            },
+            "BatchResumeAndOverbookLineItems": {
+              "methods": [
+                "BatchResumeAndOverbookLineItems",
+                "BatchResumeAndOverbookLineItemsAsync"
+              ]
+            },
+            "BatchResumeLineItems": {
+              "methods": [
+                "BatchResumeLineItems",
+                "BatchResumeLineItemsAsync"
+              ]
+            },
+            "BatchUnarchiveLineItems": {
+              "methods": [
+                "BatchUnarchiveLineItems",
+                "BatchUnarchiveLineItemsAsync"
+              ]
+            },
+            "BatchUpdateLineItems": {
+              "methods": [
+                "BatchUpdateLineItems",
+                "BatchUpdateLineItemsAsync"
+              ]
+            },
+            "CreateLineItem": {
+              "methods": [
+                "CreateLineItem",
+                "CreateLineItemAsync"
+              ]
+            },
             "GetLineItem": {
               "methods": [
                 "GetLineItem",
@@ -1445,6 +1805,33 @@
               "methods": [
                 "ListLineItems",
                 "ListLineItemsAsync"
+              ]
+            },
+            "UpdateLineItem": {
+              "methods": [
+                "UpdateLineItem",
+                "UpdateLineItemAsync"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "LineItemTemplateService": {
+      "clients": {
+        "grpc": {
+          "libraryClient": "LineItemTemplateServiceClient",
+          "rpcs": {
+            "GetLineItemTemplate": {
+              "methods": [
+                "GetLineItemTemplate",
+                "GetLineItemTemplateAsync"
+              ]
+            },
+            "ListLineItemTemplates": {
+              "methods": [
+                "ListLineItemTemplates",
+                "ListLineItemTemplatesAsync"
               ]
             }
           }
@@ -1660,6 +2047,12 @@
                 "BatchUpdateNativeStylesAsync"
               ]
             },
+            "CreateNativeStyle": {
+              "methods": [
+                "CreateNativeStyle",
+                "CreateNativeStyleAsync"
+              ]
+            },
             "GetNativeStyle": {
               "methods": [
                 "GetNativeStyle",
@@ -1670,6 +2063,12 @@
               "methods": [
                 "ListNativeStyles",
                 "ListNativeStylesAsync"
+              ]
+            },
+            "UpdateNativeStyle": {
+              "methods": [
+                "UpdateNativeStyle",
+                "UpdateNativeStyleAsync"
               ]
             }
           }
@@ -2069,6 +2468,123 @@
         }
       }
     },
+    "ProposalService": {
+      "clients": {
+        "grpc": {
+          "libraryClient": "ProposalServiceClient",
+          "rpcs": {
+            "BatchArchiveProposals": {
+              "methods": [
+                "BatchArchiveProposals",
+                "BatchArchiveProposalsAsync"
+              ]
+            },
+            "BatchCreateProposals": {
+              "methods": [
+                "BatchCreateProposals",
+                "BatchCreateProposalsAsync"
+              ]
+            },
+            "BatchDiscardDraftProposals": {
+              "methods": [
+                "BatchDiscardDraftProposals",
+                "BatchDiscardDraftProposalsAsync"
+              ]
+            },
+            "BatchPauseProposals": {
+              "methods": [
+                "BatchPauseProposals",
+                "BatchPauseProposalsAsync"
+              ]
+            },
+            "BatchPushToOrderProposals": {
+              "methods": [
+                "BatchPushToOrderProposals",
+                "BatchPushToOrderProposalsAsync"
+              ]
+            },
+            "BatchRedraftProposals": {
+              "methods": [
+                "BatchRedraftProposals",
+                "BatchRedraftProposalsAsync"
+              ]
+            },
+            "BatchRequestBuyerAcceptProposals": {
+              "methods": [
+                "BatchRequestBuyerAcceptProposals",
+                "BatchRequestBuyerAcceptProposalsAsync"
+              ]
+            },
+            "BatchRequestBuyerReviewProposals": {
+              "methods": [
+                "BatchRequestBuyerReviewProposals",
+                "BatchRequestBuyerReviewProposalsAsync"
+              ]
+            },
+            "BatchReserveProposals": {
+              "methods": [
+                "BatchReserveProposals",
+                "BatchReserveProposalsAsync"
+              ]
+            },
+            "BatchResumeProposals": {
+              "methods": [
+                "BatchResumeProposals",
+                "BatchResumeProposalsAsync"
+              ]
+            },
+            "BatchTerminateProposals": {
+              "methods": [
+                "BatchTerminateProposals",
+                "BatchTerminateProposalsAsync"
+              ]
+            },
+            "BatchUnarchiveProposals": {
+              "methods": [
+                "BatchUnarchiveProposals",
+                "BatchUnarchiveProposalsAsync"
+              ]
+            },
+            "BatchUpdateProposals": {
+              "methods": [
+                "BatchUpdateProposals",
+                "BatchUpdateProposalsAsync"
+              ]
+            },
+            "CreateProposal": {
+              "methods": [
+                "CreateProposal",
+                "CreateProposalAsync"
+              ]
+            },
+            "FetchMarketplaceComments": {
+              "methods": [
+                "FetchMarketplaceComments",
+                "FetchMarketplaceCommentsAsync"
+              ]
+            },
+            "GetProposal": {
+              "methods": [
+                "GetProposal",
+                "GetProposalAsync"
+              ]
+            },
+            "ListProposals": {
+              "methods": [
+                "ListProposals",
+                "ListProposalsAsync"
+              ]
+            },
+            "UpdateProposal": {
+              "methods": [
+                "UpdateProposal",
+                "UpdateProposalAsync"
+              ]
+            }
+          }
+        }
+      }
+    },
     "ReportService": {
       "clients": {
         "grpc": {
@@ -2447,15 +2963,102 @@
         }
       }
     },
+    "TrafficForecastSegmentService": {
+      "clients": {
+        "grpc": {
+          "libraryClient": "TrafficForecastSegmentServiceClient",
+          "rpcs": {
+            "BatchCreateTrafficForecastSegments": {
+              "methods": [
+                "BatchCreateTrafficForecastSegments",
+                "BatchCreateTrafficForecastSegmentsAsync"
+              ]
+            },
+            "BatchUpdateTrafficForecastSegments": {
+              "methods": [
+                "BatchUpdateTrafficForecastSegments",
+                "BatchUpdateTrafficForecastSegmentsAsync"
+              ]
+            },
+            "CreateTrafficForecastSegment": {
+              "methods": [
+                "CreateTrafficForecastSegment",
+                "CreateTrafficForecastSegmentAsync"
+              ]
+            },
+            "GetTrafficForecastSegment": {
+              "methods": [
+                "GetTrafficForecastSegment",
+                "GetTrafficForecastSegmentAsync"
+              ]
+            },
+            "ListTrafficForecastSegments": {
+              "methods": [
+                "ListTrafficForecastSegments",
+                "ListTrafficForecastSegmentsAsync"
+              ]
+            },
+            "UpdateTrafficForecastSegment": {
+              "methods": [
+                "UpdateTrafficForecastSegment",
+                "UpdateTrafficForecastSegmentAsync"
+              ]
+            }
+          }
+        }
+      }
+    },
     "UserService": {
       "clients": {
         "grpc": {
           "libraryClient": "UserServiceClient",
           "rpcs": {
+            "BatchActivateUsers": {
+              "methods": [
+                "BatchActivateUsers",
+                "BatchActivateUsersAsync"
+              ]
+            },
+            "BatchCreateUsers": {
+              "methods": [
+                "BatchCreateUsers",
+                "BatchCreateUsersAsync"
+              ]
+            },
+            "BatchDeactivateUsers": {
+              "methods": [
+                "BatchDeactivateUsers",
+                "BatchDeactivateUsersAsync"
+              ]
+            },
+            "BatchUpdateUsers": {
+              "methods": [
+                "BatchUpdateUsers",
+                "BatchUpdateUsersAsync"
+              ]
+            },
+            "CreateUser": {
+              "methods": [
+                "CreateUser",
+                "CreateUserAsync"
+              ]
+            },
             "GetUser": {
               "methods": [
                 "GetUser",
                 "GetUserAsync"
+              ]
+            },
+            "ListUsers": {
+              "methods": [
+                "ListUsers",
+                "ListUsersAsync"
+              ]
+            },
+            "UpdateUser": {
+              "methods": [
+                "UpdateUser",
+                "UpdateUserAsync"
               ]
             }
           }
@@ -2501,6 +3104,90 @@
               "methods": [
                 "UpdateViewabilityProvider",
                 "UpdateViewabilityProviderAsync"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "YieldGroupService": {
+      "clients": {
+        "grpc": {
+          "libraryClient": "YieldGroupServiceClient",
+          "rpcs": {
+            "BatchActivateYieldGroups": {
+              "methods": [
+                "BatchActivateYieldGroups",
+                "BatchActivateYieldGroupsAsync"
+              ]
+            },
+            "BatchArchiveYieldGroups": {
+              "methods": [
+                "BatchArchiveYieldGroups",
+                "BatchArchiveYieldGroupsAsync"
+              ]
+            },
+            "BatchCreateYieldGroups": {
+              "methods": [
+                "BatchCreateYieldGroups",
+                "BatchCreateYieldGroupsAsync"
+              ]
+            },
+            "BatchDeactivateYieldGroups": {
+              "methods": [
+                "BatchDeactivateYieldGroups",
+                "BatchDeactivateYieldGroupsAsync"
+              ]
+            },
+            "BatchUpdateYieldGroups": {
+              "methods": [
+                "BatchUpdateYieldGroups",
+                "BatchUpdateYieldGroupsAsync"
+              ]
+            },
+            "CreateYieldGroup": {
+              "methods": [
+                "CreateYieldGroup",
+                "CreateYieldGroupAsync"
+              ]
+            },
+            "GetYieldGroup": {
+              "methods": [
+                "GetYieldGroup",
+                "GetYieldGroupAsync"
+              ]
+            },
+            "ListYieldGroups": {
+              "methods": [
+                "ListYieldGroups",
+                "ListYieldGroupsAsync"
+              ]
+            },
+            "UpdateYieldGroup": {
+              "methods": [
+                "UpdateYieldGroup",
+                "UpdateYieldGroupAsync"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "YieldPartnerService": {
+      "clients": {
+        "grpc": {
+          "libraryClient": "YieldPartnerServiceClient",
+          "rpcs": {
+            "GetYieldPartner": {
+              "methods": [
+                "GetYieldPartner",
+                "GetYieldPartnerAsync"
+              ]
+            },
+            "ListYieldPartners": {
+              "methods": [
+                "ListYieldPartners",
+                "ListYieldPartnersAsync"
               ]
             }
           }

@@ -29,9 +29,11 @@ namespace Google.Cloud.Spanner.V1
         public virtual SpannerSettings Settings { get; protected set; }
 
         /// <summary>
-        /// Gets the unique client identity used to populate built-in metrics labels.
+        /// The identity used to label built-in metrics recorded for this client. Won't change for the lifetime of this client.
+        /// Defaults to a random identity generated when this client is created. Clients built by <see cref="SpannerClientBuilder"/>
+        /// use the same identity as their metrics interceptor.
         /// </summary>
-        internal SpannerBuiltInMetrics.ClientIdentity ClientIdentity { get; } = SpannerBuiltInMetrics.Labeler.GenerateIdentity();
+        internal SpannerBuiltInMetrics.ClientIdentity ClientIdentity { get; private protected set; } = SpannerBuiltInMetrics.Labeler.GenerateIdentity();
 
         internal void MaybeApplyRouteToLeaderHeader(ref CallSettings settings, TransactionOptions.ModeOneofCase transactionMode)
         {

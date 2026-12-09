@@ -31,381 +31,446 @@ namespace Google.Cloud.ModelArmor.V1 {
             "by5wcm90bxoZZ29vZ2xlL2FwaS9yZXNvdXJjZS5wcm90bxobZ29vZ2xlL3By",
             "b3RvYnVmL2VtcHR5LnByb3RvGiBnb29nbGUvcHJvdG9idWYvZmllbGRfbWFz",
             "ay5wcm90bxofZ29vZ2xlL3Byb3RvYnVmL3RpbWVzdGFtcC5wcm90bxoWZ29v",
-            "Z2xlL3R5cGUvZGF0ZS5wcm90byK0CgoIVGVtcGxhdGUSEQoEbmFtZRgBIAEo",
-            "CUID4EEIEjQKC2NyZWF0ZV90aW1lGAIgASgLMhouZ29vZ2xlLnByb3RvYnVm",
-            "LlRpbWVzdGFtcEID4EEDEjQKC3VwZGF0ZV90aW1lGAMgASgLMhouZ29vZ2xl",
-            "LnByb3RvYnVmLlRpbWVzdGFtcEID4EEDEkUKBmxhYmVscxgEIAMoCzIwLmdv",
-            "b2dsZS5jbG91ZC5tb2RlbGFybW9yLnYxLlRlbXBsYXRlLkxhYmVsc0VudHJ5",
-            "QgPgQQESRAoNZmlsdGVyX2NvbmZpZxgFIAEoCzIoLmdvb2dsZS5jbG91ZC5t",
-            "b2RlbGFybW9yLnYxLkZpbHRlckNvbmZpZ0ID4EECElUKEXRlbXBsYXRlX21l",
-            "dGFkYXRhGAYgASgLMjUuZ29vZ2xlLmNsb3VkLm1vZGVsYXJtb3IudjEuVGVt",
-            "cGxhdGUuVGVtcGxhdGVNZXRhZGF0YUID4EEBGpkGChBUZW1wbGF0ZU1ldGFk",
-            "YXRhEi8KImlnbm9yZV9wYXJ0aWFsX2ludm9jYXRpb25fZmFpbHVyZXMYASAB",
-            "KAhCA+BBARIsCh9jdXN0b21fcHJvbXB0X3NhZmV0eV9lcnJvcl9jb2RlGAIg",
-            "ASgFQgPgQQESLwoiY3VzdG9tX3Byb21wdF9zYWZldHlfZXJyb3JfbWVzc2Fn",
-            "ZRgDIAEoCUID4EEBEjIKJWN1c3RvbV9sbG1fcmVzcG9uc2Vfc2FmZXR5X2Vy",
-            "cm9yX2NvZGUYBCABKAVCA+BBARI1CihjdXN0b21fbGxtX3Jlc3BvbnNlX3Nh",
-            "ZmV0eV9lcnJvcl9tZXNzYWdlGAUgASgJQgPgQQESJAoXbG9nX3RlbXBsYXRl",
-            "X29wZXJhdGlvbnMYBiABKAhCA+BBARIkChdsb2dfc2FuaXRpemVfb3BlcmF0",
-            "aW9ucxgHIAEoCEID4EEBEmQKEGVuZm9yY2VtZW50X3R5cGUYCCABKA4yRS5n",
-            "b29nbGUuY2xvdWQubW9kZWxhcm1vci52MS5UZW1wbGF0ZS5UZW1wbGF0ZU1l",
-            "dGFkYXRhLkVuZm9yY2VtZW50VHlwZUID4EEBEnMKGG11bHRpX2xhbmd1YWdl",
-            "X2RldGVjdGlvbhgJIAEoCzJMLmdvb2dsZS5jbG91ZC5tb2RlbGFybW9yLnYx",
-            "LlRlbXBsYXRlLlRlbXBsYXRlTWV0YWRhdGEuTXVsdGlMYW5ndWFnZURldGVj",
-            "dGlvbkID4EEBEj0KCm1vZGFsaXRpZXMYCyADKA4yJC5nb29nbGUuY2xvdWQu",
-            "bW9kZWxhcm1vci52MS5Nb2RhbGl0eUID4EEBGkYKFk11bHRpTGFuZ3VhZ2VE",
-            "ZXRlY3Rpb24SLAofZW5hYmxlX211bHRpX2xhbmd1YWdlX2RldGVjdGlvbhgB",
-            "IAEoCEID4EECIlwKD0VuZm9yY2VtZW50VHlwZRIgChxFTkZPUkNFTUVOVF9U",
-            "WVBFX1VOU1BFQ0lGSUVEEAASEAoMSU5TUEVDVF9PTkxZEAESFQoRSU5TUEVD",
-            "VF9BTkRfQkxPQ0sQAhotCgtMYWJlbHNFbnRyeRILCgNrZXkYASABKAkSDQoF",
-            "dmFsdWUYAiABKAk6AjgBOnrqQXcKIm1vZGVsYXJtb3IuZ29vZ2xlYXBpcy5j",
-            "b20vVGVtcGxhdGUSPHByb2plY3RzL3twcm9qZWN0fS9sb2NhdGlvbnMve2xv",
-            "Y2F0aW9ufS90ZW1wbGF0ZXMve3RlbXBsYXRlfSoJdGVtcGxhdGVzMgh0ZW1w",
-            "bGF0ZSKLCQoMRmxvb3JTZXR0aW5nEhEKBG5hbWUYASABKAlCA+BBCBI0Cgtj",
-            "cmVhdGVfdGltZRgCIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBC",
-            "A+BBAxI0Cgt1cGRhdGVfdGltZRgDIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5U",
-            "aW1lc3RhbXBCA+BBAxJECg1maWx0ZXJfY29uZmlnGAQgASgLMiguZ29vZ2xl",
-            "LmNsb3VkLm1vZGVsYXJtb3IudjEuRmlsdGVyQ29uZmlnQgPgQQISMgogZW5h",
-            "YmxlX2Zsb29yX3NldHRpbmdfZW5mb3JjZW1lbnQYBSABKAhCA+BBAUgAiAEB",
-            "ElwKE2ludGVncmF0ZWRfc2VydmljZXMYBiADKA4yOi5nb29nbGUuY2xvdWQu",
-            "bW9kZWxhcm1vci52MS5GbG9vclNldHRpbmcuSW50ZWdyYXRlZFNlcnZpY2VC",
-            "A+BBARJfChlhaV9wbGF0Zm9ybV9mbG9vcl9zZXR0aW5nGAcgASgLMjIuZ29v",
-            "Z2xlLmNsb3VkLm1vZGVsYXJtb3IudjEuQWlQbGF0Zm9ybUZsb29yU2V0dGlu",
-            "Z0ID4EEBSAGIAQESYgoWZmxvb3Jfc2V0dGluZ19tZXRhZGF0YRgIIAEoCzI9",
-            "Lmdvb2dsZS5jbG91ZC5tb2RlbGFybW9yLnYxLkZsb29yU2V0dGluZy5GbG9v",
-            "clNldHRpbmdNZXRhZGF0YUID4EEBGtsBChRGbG9vclNldHRpbmdNZXRhZGF0",
-            "YRJ7ChhtdWx0aV9sYW5ndWFnZV9kZXRlY3Rpb24YASABKAsyVC5nb29nbGUu",
+            "Z2xlL3R5cGUvZGF0ZS5wcm90byJ7ChVGaWx0ZXJWZXJzaW9uU2VsZWN0b3IS",
+            "EQoHdmVyc2lvbhgBIAEoCUgAEj8KBWFsaWFzGAIgASgOMi4uZ29vZ2xlLmNs",
+            "b3VkLm1vZGVsYXJtb3IudjEuRmlsdGVyVmVyc2lvbkFsaWFzSABCDgoMdmVy",
+            "c2lvbl9zcGVjIooMCghUZW1wbGF0ZRISCgRuYW1lGAEgASgJQgTiQQEIEjUK",
+            "C2NyZWF0ZV90aW1lGAIgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFt",
+            "cEIE4kEBAxI1Cgt1cGRhdGVfdGltZRgDIAEoCzIaLmdvb2dsZS5wcm90b2J1",
+            "Zi5UaW1lc3RhbXBCBOJBAQMSRgoGbGFiZWxzGAQgAygLMjAuZ29vZ2xlLmNs",
+            "b3VkLm1vZGVsYXJtb3IudjEuVGVtcGxhdGUuTGFiZWxzRW50cnlCBOJBAQES",
+            "RQoNZmlsdGVyX2NvbmZpZxgFIAEoCzIoLmdvb2dsZS5jbG91ZC5tb2RlbGFy",
+            "bW9yLnYxLkZpbHRlckNvbmZpZ0IE4kEBAhJWChF0ZW1wbGF0ZV9tZXRhZGF0",
+            "YRgGIAEoCzI1Lmdvb2dsZS5jbG91ZC5tb2RlbGFybW9yLnYxLlRlbXBsYXRl",
+            "LlRlbXBsYXRlTWV0YWRhdGFCBOJBAQEa6QcKEFRlbXBsYXRlTWV0YWRhdGES",
+            "MAoiaWdub3JlX3BhcnRpYWxfaW52b2NhdGlvbl9mYWlsdXJlcxgBIAEoCEIE",
+            "4kEBARItCh9jdXN0b21fcHJvbXB0X3NhZmV0eV9lcnJvcl9jb2RlGAIgASgF",
+            "QgTiQQEBEjAKImN1c3RvbV9wcm9tcHRfc2FmZXR5X2Vycm9yX21lc3NhZ2UY",
+            "AyABKAlCBOJBAQESMwolY3VzdG9tX2xsbV9yZXNwb25zZV9zYWZldHlfZXJy",
+            "b3JfY29kZRgEIAEoBUIE4kEBARI2CihjdXN0b21fbGxtX3Jlc3BvbnNlX3Nh",
+            "ZmV0eV9lcnJvcl9tZXNzYWdlGAUgASgJQgTiQQEBEiUKF2xvZ190ZW1wbGF0",
+            "ZV9vcGVyYXRpb25zGAYgASgIQgTiQQEBEiUKF2xvZ19zYW5pdGl6ZV9vcGVy",
+            "YXRpb25zGAcgASgIQgTiQQEBEmUKEGVuZm9yY2VtZW50X3R5cGUYCCABKA4y",
+            "RS5nb29nbGUuY2xvdWQubW9kZWxhcm1vci52MS5UZW1wbGF0ZS5UZW1wbGF0",
+            "ZU1ldGFkYXRhLkVuZm9yY2VtZW50VHlwZUIE4kEBARJ0ChhtdWx0aV9sYW5n",
+            "dWFnZV9kZXRlY3Rpb24YCSABKAsyTC5nb29nbGUuY2xvdWQubW9kZWxhcm1v",
+            "ci52MS5UZW1wbGF0ZS5UZW1wbGF0ZU1ldGFkYXRhLk11bHRpTGFuZ3VhZ2VE",
+            "ZXRlY3Rpb25CBOJBAQESXQoXZmlsdGVyX3ZlcnNpb25fc2VsZWN0b3IYCiAB",
+            "KAsyMS5nb29nbGUuY2xvdWQubW9kZWxhcm1vci52MS5GaWx0ZXJWZXJzaW9u",
+            "U2VsZWN0b3JCBOJBAQFIAIgBARI+Cgptb2RhbGl0aWVzGAsgAygOMiQuZ29v",
+            "Z2xlLmNsb3VkLm1vZGVsYXJtb3IudjEuTW9kYWxpdHlCBOJBAQESKwoYZGF0",
+            "YV9yZXNpZGVuY3lfY29tcGxpYW50GAwgASgIQgTiQQEBSAGIAQEaRwoWTXVs",
+            "dGlMYW5ndWFnZURldGVjdGlvbhItCh9lbmFibGVfbXVsdGlfbGFuZ3VhZ2Vf",
+            "ZGV0ZWN0aW9uGAEgASgIQgTiQQECIlwKD0VuZm9yY2VtZW50VHlwZRIgChxF",
+            "TkZPUkNFTUVOVF9UWVBFX1VOU1BFQ0lGSUVEEAASEAoMSU5TUEVDVF9PTkxZ",
+            "EAESFQoRSU5TUEVDVF9BTkRfQkxPQ0sQAkIaChhfZmlsdGVyX3ZlcnNpb25f",
+            "c2VsZWN0b3JCGwoZX2RhdGFfcmVzaWRlbmN5X2NvbXBsaWFudBotCgtMYWJl",
+            "bHNFbnRyeRILCgNrZXkYASABKAkSDQoFdmFsdWUYAiABKAk6AjgBOnrqQXcK",
+            "Im1vZGVsYXJtb3IuZ29vZ2xlYXBpcy5jb20vVGVtcGxhdGUSPHByb2plY3Rz",
+            "L3twcm9qZWN0fS9sb2NhdGlvbnMve2xvY2F0aW9ufS90ZW1wbGF0ZXMve3Rl",
+            "bXBsYXRlfSoJdGVtcGxhdGVzMgh0ZW1wbGF0ZSK3CgoMRmxvb3JTZXR0aW5n",
+            "EhIKBG5hbWUYASABKAlCBOJBAQgSNQoLY3JlYXRlX3RpbWUYAiABKAsyGi5n",
+            "b29nbGUucHJvdG9idWYuVGltZXN0YW1wQgTiQQEDEjUKC3VwZGF0ZV90aW1l",
+            "GAMgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEIE4kEBAxJFCg1m",
+            "aWx0ZXJfY29uZmlnGAQgASgLMiguZ29vZ2xlLmNsb3VkLm1vZGVsYXJtb3Iu",
+            "djEuRmlsdGVyQ29uZmlnQgTiQQECEjMKIGVuYWJsZV9mbG9vcl9zZXR0aW5n",
+            "X2VuZm9yY2VtZW50GAUgASgIQgTiQQEBSACIAQESXQoTaW50ZWdyYXRlZF9z",
+            "ZXJ2aWNlcxgGIAMoDjI6Lmdvb2dsZS5jbG91ZC5tb2RlbGFybW9yLnYxLkZs",
+            "b29yU2V0dGluZy5JbnRlZ3JhdGVkU2VydmljZUIE4kEBARJgChlhaV9wbGF0",
+            "Zm9ybV9mbG9vcl9zZXR0aW5nGAcgASgLMjIuZ29vZ2xlLmNsb3VkLm1vZGVs",
+            "YXJtb3IudjEuQWlQbGF0Zm9ybUZsb29yU2V0dGluZ0IE4kEBAUgBiAEBEmMK",
+            "FmZsb29yX3NldHRpbmdfbWV0YWRhdGEYCCABKAsyPS5nb29nbGUuY2xvdWQu",
+            "bW9kZWxhcm1vci52MS5GbG9vclNldHRpbmcuRmxvb3JTZXR0aW5nTWV0YWRh",
+            "dGFCBOJBAQESZQofZ29vZ2xlX21jcF9zZXJ2ZXJfZmxvb3Jfc2V0dGluZxgJ",
+            "IAEoCzIxLmdvb2dsZS5jbG91ZC5tb2RlbGFybW9yLnYxLk1jcFNlcnZlckZs",
+            "b29yU2V0dGluZ0IE4kEBAUgCiAEBGt0BChRGbG9vclNldHRpbmdNZXRhZGF0",
+            "YRJ8ChhtdWx0aV9sYW5ndWFnZV9kZXRlY3Rpb24YASABKAsyVC5nb29nbGUu",
             "Y2xvdWQubW9kZWxhcm1vci52MS5GbG9vclNldHRpbmcuRmxvb3JTZXR0aW5n",
-            "TWV0YWRhdGEuTXVsdGlMYW5ndWFnZURldGVjdGlvbkID4EEBGkYKFk11bHRp",
-            "TGFuZ3VhZ2VEZXRlY3Rpb24SLAofZW5hYmxlX211bHRpX2xhbmd1YWdlX2Rl",
-            "dGVjdGlvbhgBIAEoCEID4EECIkgKEUludGVncmF0ZWRTZXJ2aWNlEiIKHklO",
-            "VEVHUkFURURfU0VSVklDRV9VTlNQRUNJRklFRBAAEg8KC0FJX1BMQVRGT1JN",
-            "EAE68wHqQe8BCiZtb2RlbGFybW9yLmdvb2dsZWFwaXMuY29tL0Zsb29yU2V0",
-            "dGluZxI0cHJvamVjdHMve3Byb2plY3R9L2xvY2F0aW9ucy97bG9jYXRpb259",
-            "L2Zsb29yU2V0dGluZxIyZm9sZGVycy97Zm9sZGVyfS9sb2NhdGlvbnMve2xv",
-            "Y2F0aW9ufS9mbG9vclNldHRpbmcSPm9yZ2FuaXphdGlvbnMve29yZ2FuaXph",
-            "dGlvbn0vbG9jYXRpb25zL3tsb2NhdGlvbn0vZmxvb3JTZXR0aW5nKg1mbG9v",
-            "clNldHRpbmdzMgxmbG9vclNldHRpbmdCIwohX2VuYWJsZV9mbG9vcl9zZXR0",
-            "aW5nX2VuZm9yY2VtZW50QhwKGl9haV9wbGF0Zm9ybV9mbG9vcl9zZXR0aW5n",
-            "Io4BChZBaVBsYXRmb3JtRmxvb3JTZXR0aW5nEhsKDGluc3BlY3Rfb25seRgB",
-            "IAEoCEID4EEBSAASIAoRaW5zcGVjdF9hbmRfYmxvY2sYAiABKAhCA+BBAUgA",
-            "EiEKFGVuYWJsZV9jbG91ZF9sb2dnaW5nGAMgASgIQgPgQQFCEgoQZW5mb3Jj",
-            "ZW1lbnRfdHlwZSKvAQoUTGlzdFRlbXBsYXRlc1JlcXVlc3QSOgoGcGFyZW50",
-            "GAEgASgJQirgQQL6QSQSIm1vZGVsYXJtb3IuZ29vZ2xlYXBpcy5jb20vVGVt",
-            "cGxhdGUSFgoJcGFnZV9zaXplGAIgASgFQgPgQQESFwoKcGFnZV90b2tlbhgD",
-            "IAEoCUID4EEBEhMKBmZpbHRlchgEIAEoCUID4EEBEhUKCG9yZGVyX2J5GAUg",
-            "ASgJQgPgQQEifgoVTGlzdFRlbXBsYXRlc1Jlc3BvbnNlEjcKCXRlbXBsYXRl",
-            "cxgBIAMoCzIkLmdvb2dsZS5jbG91ZC5tb2RlbGFybW9yLnYxLlRlbXBsYXRl",
-            "EhcKD25leHRfcGFnZV90b2tlbhgCIAEoCRITCgt1bnJlYWNoYWJsZRgDIAMo",
-            "CSJOChJHZXRUZW1wbGF0ZVJlcXVlc3QSOAoEbmFtZRgBIAEoCUIq4EEC+kEk",
-            "CiJtb2RlbGFybW9yLmdvb2dsZWFwaXMuY29tL1RlbXBsYXRlIssBChVDcmVh",
-            "dGVUZW1wbGF0ZVJlcXVlc3QSOgoGcGFyZW50GAEgASgJQirgQQL6QSQSIm1v",
-            "ZGVsYXJtb3IuZ29vZ2xlYXBpcy5jb20vVGVtcGxhdGUSGAoLdGVtcGxhdGVf",
-            "aWQYAiABKAlCA+BBAhI7Cgh0ZW1wbGF0ZRgDIAEoCzIkLmdvb2dsZS5jbG91",
-            "ZC5tb2RlbGFybW9yLnYxLlRlbXBsYXRlQgPgQQISHwoKcmVxdWVzdF9pZBgE",
-            "IAEoCUIL4EEB4ozP1wgCCAEiqwEKFVVwZGF0ZVRlbXBsYXRlUmVxdWVzdBI0",
-            "Cgt1cGRhdGVfbWFzaxgBIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5GaWVsZE1h",
-            "c2tCA+BBAhI7Cgh0ZW1wbGF0ZRgCIAEoCzIkLmdvb2dsZS5jbG91ZC5tb2Rl",
-            "bGFybW9yLnYxLlRlbXBsYXRlQgPgQQISHwoKcmVxdWVzdF9pZBgDIAEoCUIL",
-            "4EEB4ozP1wgCCAEicgoVRGVsZXRlVGVtcGxhdGVSZXF1ZXN0EjgKBG5hbWUY",
-            "ASABKAlCKuBBAvpBJAoibW9kZWxhcm1vci5nb29nbGVhcGlzLmNvbS9UZW1w",
-            "bGF0ZRIfCgpyZXF1ZXN0X2lkGAIgASgJQgvgQQHijM/XCAIIASJWChZHZXRG",
-            "bG9vclNldHRpbmdSZXF1ZXN0EjwKBG5hbWUYASABKAlCLuBBAvpBKAombW9k",
-            "ZWxhcm1vci5nb29nbGVhcGlzLmNvbS9GbG9vclNldHRpbmcilwEKGVVwZGF0",
-            "ZUZsb29yU2V0dGluZ1JlcXVlc3QSRAoNZmxvb3Jfc2V0dGluZxgBIAEoCzIo",
-            "Lmdvb2dsZS5jbG91ZC5tb2RlbGFybW9yLnYxLkZsb29yU2V0dGluZ0ID4EEC",
-            "EjQKC3VwZGF0ZV9tYXNrGAIgASgLMhouZ29vZ2xlLnByb3RvYnVmLkZpZWxk",
-            "TWFza0ID4EEBIu8CCgxGaWx0ZXJDb25maWcSSAoMcmFpX3NldHRpbmdzGAEg",
-            "ASgLMi0uZ29vZ2xlLmNsb3VkLm1vZGVsYXJtb3IudjEuUmFpRmlsdGVyU2V0",
-            "dGluZ3NCA+BBARJICgxzZHBfc2V0dGluZ3MYAiABKAsyLS5nb29nbGUuY2xv",
-            "dWQubW9kZWxhcm1vci52MS5TZHBGaWx0ZXJTZXR0aW5nc0ID4EEBEmcKIHBp",
-            "X2FuZF9qYWlsYnJlYWtfZmlsdGVyX3NldHRpbmdzGAMgASgLMjguZ29vZ2xl",
-            "LmNsb3VkLm1vZGVsYXJtb3IudjEuUGlBbmRKYWlsYnJlYWtGaWx0ZXJTZXR0",
-            "aW5nc0ID4EEBEmIKHW1hbGljaW91c191cmlfZmlsdGVyX3NldHRpbmdzGAQg",
-            "ASgLMjYuZ29vZ2xlLmNsb3VkLm1vZGVsYXJtb3IudjEuTWFsaWNpb3VzVXJp",
-            "RmlsdGVyU2V0dGluZ3NCA+BBASLhAgocUGlBbmRKYWlsYnJlYWtGaWx0ZXJT",
-            "ZXR0aW5ncxJ5ChJmaWx0ZXJfZW5mb3JjZW1lbnQYASABKA4yWC5nb29nbGUu",
-            "Y2xvdWQubW9kZWxhcm1vci52MS5QaUFuZEphaWxicmVha0ZpbHRlclNldHRp",
-            "bmdzLlBpQW5kSmFpbGJyZWFrRmlsdGVyRW5mb3JjZW1lbnRCA+BBARJTChBj",
-            "b25maWRlbmNlX2xldmVsGAMgASgOMjQuZ29vZ2xlLmNsb3VkLm1vZGVsYXJt",
-            "b3IudjEuRGV0ZWN0aW9uQ29uZmlkZW5jZUxldmVsQgPgQQEicQofUGlBbmRK",
-            "YWlsYnJlYWtGaWx0ZXJFbmZvcmNlbWVudBIzCi9QSV9BTkRfSkFJTEJSRUFL",
-            "X0ZJTFRFUl9FTkZPUkNFTUVOVF9VTlNQRUNJRklFRBAAEgsKB0VOQUJMRUQQ",
-            "ARIMCghESVNBQkxFRBACIoECChpNYWxpY2lvdXNVcmlGaWx0ZXJTZXR0aW5n",
-            "cxJ1ChJmaWx0ZXJfZW5mb3JjZW1lbnQYASABKA4yVC5nb29nbGUuY2xvdWQu",
-            "bW9kZWxhcm1vci52MS5NYWxpY2lvdXNVcmlGaWx0ZXJTZXR0aW5ncy5NYWxp",
-            "Y2lvdXNVcmlGaWx0ZXJFbmZvcmNlbWVudEID4EEBImwKHU1hbGljaW91c1Vy",
-            "aUZpbHRlckVuZm9yY2VtZW50EjAKLE1BTElDSU9VU19VUklfRklMVEVSX0VO",
-            "Rk9SQ0VNRU5UX1VOU1BFQ0lGSUVEEAASCwoHRU5BQkxFRBABEgwKCERJU0FC",
-            "TEVEEAIijgIKEVJhaUZpbHRlclNldHRpbmdzElEKC3JhaV9maWx0ZXJzGAEg",
-            "AygLMjcuZ29vZ2xlLmNsb3VkLm1vZGVsYXJtb3IudjEuUmFpRmlsdGVyU2V0",
-            "dGluZ3MuUmFpRmlsdGVyQgPgQQIapQEKCVJhaUZpbHRlchJDCgtmaWx0ZXJf",
-            "dHlwZRgBIAEoDjIpLmdvb2dsZS5jbG91ZC5tb2RlbGFybW9yLnYxLlJhaUZp",
-            "bHRlclR5cGVCA+BBAhJTChBjb25maWRlbmNlX2xldmVsGAIgASgOMjQuZ29v",
-            "Z2xlLmNsb3VkLm1vZGVsYXJtb3IudjEuRGV0ZWN0aW9uQ29uZmlkZW5jZUxl",
-            "dmVsQgPgQQEiwAEKEVNkcEZpbHRlclNldHRpbmdzEkcKDGJhc2ljX2NvbmZp",
-            "ZxgBIAEoCzIqLmdvb2dsZS5jbG91ZC5tb2RlbGFybW9yLnYxLlNkcEJhc2lj",
-            "Q29uZmlnQgPgQQFIABJNCg9hZHZhbmNlZF9jb25maWcYAiABKAsyLS5nb29n",
-            "bGUuY2xvdWQubW9kZWxhcm1vci52MS5TZHBBZHZhbmNlZENvbmZpZ0ID4EEB",
-            "SABCEwoRc2RwX2NvbmZpZ3VyYXRpb24i3QEKDlNkcEJhc2ljQ29uZmlnEmUK",
-            "EmZpbHRlcl9lbmZvcmNlbWVudBgDIAEoDjJELmdvb2dsZS5jbG91ZC5tb2Rl",
-            "bGFybW9yLnYxLlNkcEJhc2ljQ29uZmlnLlNkcEJhc2ljQ29uZmlnRW5mb3Jj",
-            "ZW1lbnRCA+BBASJkChlTZHBCYXNpY0NvbmZpZ0VuZm9yY2VtZW50EiwKKFNE",
-            "UF9CQVNJQ19DT05GSUdfRU5GT1JDRU1FTlRfVU5TUEVDSUZJRUQQABILCgdF",
-            "TkFCTEVEEAESDAoIRElTQUJMRUQQAiJUChFTZHBBZHZhbmNlZENvbmZpZxId",
-            "ChBpbnNwZWN0X3RlbXBsYXRlGAEgASgJQgPgQQESIAoTZGVpZGVudGlmeV90",
-            "ZW1wbGF0ZRgCIAEoCUID4EEBIuYCChlTYW5pdGl6ZVVzZXJQcm9tcHRSZXF1",
-            "ZXN0EjgKBG5hbWUYASABKAlCKuBBAvpBJAoibW9kZWxhcm1vci5nb29nbGVh",
-            "cGlzLmNvbS9UZW1wbGF0ZRJDChB1c2VyX3Byb21wdF9kYXRhGAIgASgLMiQu",
-            "Z29vZ2xlLmNsb3VkLm1vZGVsYXJtb3IudjEuRGF0YUl0ZW1CA+BBAhJqCiFt",
+            "TWV0YWRhdGEuTXVsdGlMYW5ndWFnZURldGVjdGlvbkIE4kEBARpHChZNdWx0",
+            "aUxhbmd1YWdlRGV0ZWN0aW9uEi0KH2VuYWJsZV9tdWx0aV9sYW5ndWFnZV9k",
+            "ZXRlY3Rpb24YASABKAhCBOJBAQIiXwoRSW50ZWdyYXRlZFNlcnZpY2USIgoe",
+            "SU5URUdSQVRFRF9TRVJWSUNFX1VOU1BFQ0lGSUVEEAASDwoLQUlfUExBVEZP",
+            "Uk0QARIVChFHT09HTEVfTUNQX1NFUlZFUhACOvMB6kHvAQombW9kZWxhcm1v",
+            "ci5nb29nbGVhcGlzLmNvbS9GbG9vclNldHRpbmcSNHByb2plY3RzL3twcm9q",
+            "ZWN0fS9sb2NhdGlvbnMve2xvY2F0aW9ufS9mbG9vclNldHRpbmcSMmZvbGRl",
+            "cnMve2ZvbGRlcn0vbG9jYXRpb25zL3tsb2NhdGlvbn0vZmxvb3JTZXR0aW5n",
+            "Ej5vcmdhbml6YXRpb25zL3tvcmdhbml6YXRpb259L2xvY2F0aW9ucy97bG9j",
+            "YXRpb259L2Zsb29yU2V0dGluZyoNZmxvb3JTZXR0aW5nczIMZmxvb3JTZXR0",
+            "aW5nQiMKIV9lbmFibGVfZmxvb3Jfc2V0dGluZ19lbmZvcmNlbWVudEIcChpf",
+            "YWlfcGxhdGZvcm1fZmxvb3Jfc2V0dGluZ0IiCiBfZ29vZ2xlX21jcF9zZXJ2",
+            "ZXJfZmxvb3Jfc2V0dGluZyKQAQoVTWNwU2VydmVyRmxvb3JTZXR0aW5nEhwK",
+            "DGluc3BlY3Rfb25seRgBIAEoCEIE4kEBAUgAEiEKEWluc3BlY3RfYW5kX2Js",
+            "b2NrGAIgASgIQgTiQQEBSAASIgoUZW5hYmxlX2Nsb3VkX2xvZ2dpbmcYAyAB",
+            "KAhCBOJBAQFCEgoQZW5mb3JjZW1lbnRfdHlwZSKRAQoWQWlQbGF0Zm9ybUZs",
+            "b29yU2V0dGluZxIcCgxpbnNwZWN0X29ubHkYASABKAhCBOJBAQFIABIhChFp",
+            "bnNwZWN0X2FuZF9ibG9jaxgCIAEoCEIE4kEBAUgAEiIKFGVuYWJsZV9jbG91",
+            "ZF9sb2dnaW5nGAMgASgIQgTiQQEBQhIKEGVuZm9yY2VtZW50X3R5cGUitAEK",
+            "FExpc3RUZW1wbGF0ZXNSZXF1ZXN0EjsKBnBhcmVudBgBIAEoCUIr4kEBAvpB",
+            "JBIibW9kZWxhcm1vci5nb29nbGVhcGlzLmNvbS9UZW1wbGF0ZRIXCglwYWdl",
+            "X3NpemUYAiABKAVCBOJBAQESGAoKcGFnZV90b2tlbhgDIAEoCUIE4kEBARIU",
+            "CgZmaWx0ZXIYBCABKAlCBOJBAQESFgoIb3JkZXJfYnkYBSABKAlCBOJBAQEi",
+            "fgoVTGlzdFRlbXBsYXRlc1Jlc3BvbnNlEjcKCXRlbXBsYXRlcxgBIAMoCzIk",
+            "Lmdvb2dsZS5jbG91ZC5tb2RlbGFybW9yLnYxLlRlbXBsYXRlEhcKD25leHRf",
+            "cGFnZV90b2tlbhgCIAEoCRITCgt1bnJlYWNoYWJsZRgDIAMoCSJPChJHZXRU",
+            "ZW1wbGF0ZVJlcXVlc3QSOQoEbmFtZRgBIAEoCUIr4kEBAvpBJAoibW9kZWxh",
+            "cm1vci5nb29nbGVhcGlzLmNvbS9UZW1wbGF0ZSLPAQoVQ3JlYXRlVGVtcGxh",
+            "dGVSZXF1ZXN0EjsKBnBhcmVudBgBIAEoCUIr4kEBAvpBJBIibW9kZWxhcm1v",
+            "ci5nb29nbGVhcGlzLmNvbS9UZW1wbGF0ZRIZCgt0ZW1wbGF0ZV9pZBgCIAEo",
+            "CUIE4kEBAhI8Cgh0ZW1wbGF0ZRgDIAEoCzIkLmdvb2dsZS5jbG91ZC5tb2Rl",
+            "bGFybW9yLnYxLlRlbXBsYXRlQgTiQQECEiAKCnJlcXVlc3RfaWQYBCABKAlC",
+            "DOJBAQHijM/XCAIIASKuAQoVVXBkYXRlVGVtcGxhdGVSZXF1ZXN0EjUKC3Vw",
+            "ZGF0ZV9tYXNrGAEgASgLMhouZ29vZ2xlLnByb3RvYnVmLkZpZWxkTWFza0IE",
+            "4kEBAhI8Cgh0ZW1wbGF0ZRgCIAEoCzIkLmdvb2dsZS5jbG91ZC5tb2RlbGFy",
+            "bW9yLnYxLlRlbXBsYXRlQgTiQQECEiAKCnJlcXVlc3RfaWQYAyABKAlCDOJB",
+            "AQHijM/XCAIIASJ0ChVEZWxldGVUZW1wbGF0ZVJlcXVlc3QSOQoEbmFtZRgB",
+            "IAEoCUIr4kEBAvpBJAoibW9kZWxhcm1vci5nb29nbGVhcGlzLmNvbS9UZW1w",
+            "bGF0ZRIgCgpyZXF1ZXN0X2lkGAIgASgJQgziQQEB4ozP1wgCCAEiVwoWR2V0",
+            "Rmxvb3JTZXR0aW5nUmVxdWVzdBI9CgRuYW1lGAEgASgJQi/iQQEC+kEoCiZt",
+            "b2RlbGFybW9yLmdvb2dsZWFwaXMuY29tL0Zsb29yU2V0dGluZyKZAQoZVXBk",
+            "YXRlRmxvb3JTZXR0aW5nUmVxdWVzdBJFCg1mbG9vcl9zZXR0aW5nGAEgASgL",
+            "MiguZ29vZ2xlLmNsb3VkLm1vZGVsYXJtb3IudjEuRmxvb3JTZXR0aW5nQgTi",
+            "QQECEjUKC3VwZGF0ZV9tYXNrGAIgASgLMhouZ29vZ2xlLnByb3RvYnVmLkZp",
+            "ZWxkTWFza0IE4kEBASKbBAoMRmlsdGVyQ29uZmlnEkkKDHJhaV9zZXR0aW5n",
+            "cxgBIAEoCzItLmdvb2dsZS5jbG91ZC5tb2RlbGFybW9yLnYxLlJhaUZpbHRl",
+            "clNldHRpbmdzQgTiQQEBEkkKDHNkcF9zZXR0aW5ncxgCIAEoCzItLmdvb2ds",
+            "ZS5jbG91ZC5tb2RlbGFybW9yLnYxLlNkcEZpbHRlclNldHRpbmdzQgTiQQEB",
+            "EmgKIHBpX2FuZF9qYWlsYnJlYWtfZmlsdGVyX3NldHRpbmdzGAMgASgLMjgu",
+            "Z29vZ2xlLmNsb3VkLm1vZGVsYXJtb3IudjEuUGlBbmRKYWlsYnJlYWtGaWx0",
+            "ZXJTZXR0aW5nc0IE4kEBARJjCh1tYWxpY2lvdXNfdXJpX2ZpbHRlcl9zZXR0",
+            "aW5ncxgEIAEoCzI2Lmdvb2dsZS5jbG91ZC5tb2RlbGFybW9yLnYxLk1hbGlj",
+            "aW91c1VyaUZpbHRlclNldHRpbmdzQgTiQQEBElIKFGZpbHRlcl9ydWxlX3Nl",
+            "dHRpbmdzGAcgASgLMi4uZ29vZ2xlLmNsb3VkLm1vZGVsYXJtb3IudjEuRmls",
+            "dGVyUnVsZVNldHRpbmdzQgTiQQEBElIKFGNzYW1fZmlsdGVyX3NldHRpbmdz",
+            "GAkgASgLMi4uZ29vZ2xlLmNsb3VkLm1vZGVsYXJtb3IudjEuQ3NhbUZpbHRl",
+            "clNldHRpbmdzQgTiQQEBIq8CChJDc2FtRmlsdGVyU2V0dGluZ3MSZgoSZmls",
+            "dGVyX2VuZm9yY2VtZW50GAEgASgOMkQuZ29vZ2xlLmNsb3VkLm1vZGVsYXJt",
+            "b3IudjEuQ3NhbUZpbHRlclNldHRpbmdzLkNzYW1GaWx0ZXJFbmZvcmNlbWVu",
+            "dEIE4kEBARJUChBjb25maWRlbmNlX2xldmVsGAIgASgOMjQuZ29vZ2xlLmNs",
+            "b3VkLm1vZGVsYXJtb3IudjEuRGV0ZWN0aW9uQ29uZmlkZW5jZUxldmVsQgTi",
+            "QQEBIlsKFUNzYW1GaWx0ZXJFbmZvcmNlbWVudBInCiNDU0FNX0ZJTFRFUl9F",
+            "TkZPUkNFTUVOVF9VTlNQRUNJRklFRBAAEgsKB0VOQUJMRUQQARIMCghESVNB",
+            "QkxFRBACIuMCChxQaUFuZEphaWxicmVha0ZpbHRlclNldHRpbmdzEnoKEmZp",
+            "bHRlcl9lbmZvcmNlbWVudBgBIAEoDjJYLmdvb2dsZS5jbG91ZC5tb2RlbGFy",
+            "bW9yLnYxLlBpQW5kSmFpbGJyZWFrRmlsdGVyU2V0dGluZ3MuUGlBbmRKYWls",
+            "YnJlYWtGaWx0ZXJFbmZvcmNlbWVudEIE4kEBARJUChBjb25maWRlbmNlX2xl",
+            "dmVsGAMgASgOMjQuZ29vZ2xlLmNsb3VkLm1vZGVsYXJtb3IudjEuRGV0ZWN0",
+            "aW9uQ29uZmlkZW5jZUxldmVsQgTiQQEBInEKH1BpQW5kSmFpbGJyZWFrRmls",
+            "dGVyRW5mb3JjZW1lbnQSMwovUElfQU5EX0pBSUxCUkVBS19GSUxURVJfRU5G",
+            "T1JDRU1FTlRfVU5TUEVDSUZJRUQQABILCgdFTkFCTEVEEAESDAoIRElTQUJM",
+            "RUQQAiKCAgoaTWFsaWNpb3VzVXJpRmlsdGVyU2V0dGluZ3MSdgoSZmlsdGVy",
+            "X2VuZm9yY2VtZW50GAEgASgOMlQuZ29vZ2xlLmNsb3VkLm1vZGVsYXJtb3Iu",
+            "djEuTWFsaWNpb3VzVXJpRmlsdGVyU2V0dGluZ3MuTWFsaWNpb3VzVXJpRmls",
+            "dGVyRW5mb3JjZW1lbnRCBOJBAQEibAodTWFsaWNpb3VzVXJpRmlsdGVyRW5m",
+            "b3JjZW1lbnQSMAosTUFMSUNJT1VTX1VSSV9GSUxURVJfRU5GT1JDRU1FTlRf",
+            "VU5TUEVDSUZJRUQQABILCgdFTkFCTEVEEAESDAoIRElTQUJMRUQQAiKRAgoR",
+            "UmFpRmlsdGVyU2V0dGluZ3MSUgoLcmFpX2ZpbHRlcnMYASADKAsyNy5nb29n",
+            "bGUuY2xvdWQubW9kZWxhcm1vci52MS5SYWlGaWx0ZXJTZXR0aW5ncy5SYWlG",
+            "aWx0ZXJCBOJBAQIapwEKCVJhaUZpbHRlchJECgtmaWx0ZXJfdHlwZRgBIAEo",
+            "DjIpLmdvb2dsZS5jbG91ZC5tb2RlbGFybW9yLnYxLlJhaUZpbHRlclR5cGVC",
+            "BOJBAQISVAoQY29uZmlkZW5jZV9sZXZlbBgCIAEoDjI0Lmdvb2dsZS5jbG91",
+            "ZC5tb2RlbGFybW9yLnYxLkRldGVjdGlvbkNvbmZpZGVuY2VMZXZlbEIE4kEB",
+            "ASLCAQoRU2RwRmlsdGVyU2V0dGluZ3MSSAoMYmFzaWNfY29uZmlnGAEgASgL",
+            "MiouZ29vZ2xlLmNsb3VkLm1vZGVsYXJtb3IudjEuU2RwQmFzaWNDb25maWdC",
+            "BOJBAQFIABJOCg9hZHZhbmNlZF9jb25maWcYAiABKAsyLS5nb29nbGUuY2xv",
+            "dWQubW9kZWxhcm1vci52MS5TZHBBZHZhbmNlZENvbmZpZ0IE4kEBAUgAQhMK",
+            "EXNkcF9jb25maWd1cmF0aW9uIt4BCg5TZHBCYXNpY0NvbmZpZxJmChJmaWx0",
+            "ZXJfZW5mb3JjZW1lbnQYAyABKA4yRC5nb29nbGUuY2xvdWQubW9kZWxhcm1v",
+            "ci52MS5TZHBCYXNpY0NvbmZpZy5TZHBCYXNpY0NvbmZpZ0VuZm9yY2VtZW50",
+            "QgTiQQEBImQKGVNkcEJhc2ljQ29uZmlnRW5mb3JjZW1lbnQSLAooU0RQX0JB",
+            "U0lDX0NPTkZJR19FTkZPUkNFTUVOVF9VTlNQRUNJRklFRBAAEgsKB0VOQUJM",
+            "RUQQARIMCghESVNBQkxFRBACIlYKEVNkcEFkdmFuY2VkQ29uZmlnEh4KEGlu",
+            "c3BlY3RfdGVtcGxhdGUYASABKAlCBOJBAQESIQoTZGVpZGVudGlmeV90ZW1w",
+            "bGF0ZRgCIAEoCUIE4kEBASLqAgoZU2FuaXRpemVVc2VyUHJvbXB0UmVxdWVz",
+            "dBI5CgRuYW1lGAEgASgJQiviQQEC+kEkCiJtb2RlbGFybW9yLmdvb2dsZWFw",
+            "aXMuY29tL1RlbXBsYXRlEkQKEHVzZXJfcHJvbXB0X2RhdGEYAiABKAsyJC5n",
+            "b29nbGUuY2xvdWQubW9kZWxhcm1vci52MS5EYXRhSXRlbUIE4kEBAhJrCiFt",
             "dWx0aV9sYW5ndWFnZV9kZXRlY3Rpb25fbWV0YWRhdGEYBiABKAsyOi5nb29n",
             "bGUuY2xvdWQubW9kZWxhcm1vci52MS5NdWx0aUxhbmd1YWdlRGV0ZWN0aW9u",
-            "TWV0YWRhdGFCA+BBARJLCg5zdHJlYW1pbmdfbW9kZRgHIAEoDjIpLmdvb2ds",
-            "ZS5jbG91ZC5tb2RlbGFybW9yLnYxLlN0cmVhbWluZ01vZGVCA+BBAUgAiAEB",
-            "QhEKD19zdHJlYW1pbmdfbW9kZSKGAwocU2FuaXRpemVNb2RlbFJlc3BvbnNl",
-            "UmVxdWVzdBI4CgRuYW1lGAEgASgJQirgQQL6QSQKIm1vZGVsYXJtb3IuZ29v",
-            "Z2xlYXBpcy5jb20vVGVtcGxhdGUSRgoTbW9kZWxfcmVzcG9uc2VfZGF0YRgC",
-            "IAEoCzIkLmdvb2dsZS5jbG91ZC5tb2RlbGFybW9yLnYxLkRhdGFJdGVtQgPg",
-            "QQISGAoLdXNlcl9wcm9tcHQYBCABKAlCA+BBARJqCiFtdWx0aV9sYW5ndWFn",
-            "ZV9kZXRlY3Rpb25fbWV0YWRhdGEYByABKAsyOi5nb29nbGUuY2xvdWQubW9k",
-            "ZWxhcm1vci52MS5NdWx0aUxhbmd1YWdlRGV0ZWN0aW9uTWV0YWRhdGFCA+BB",
-            "ARJLCg5zdHJlYW1pbmdfbW9kZRgIIAEoDjIpLmdvb2dsZS5jbG91ZC5tb2Rl",
-            "bGFybW9yLnYxLlN0cmVhbWluZ01vZGVCA+BBAUgAiAEBQhEKD19zdHJlYW1p",
-            "bmdfbW9kZSJuChpTYW5pdGl6ZVVzZXJQcm9tcHRSZXNwb25zZRJQChNzYW5p",
-            "dGl6YXRpb25fcmVzdWx0GAEgASgLMi4uZ29vZ2xlLmNsb3VkLm1vZGVsYXJt",
-            "b3IudjEuU2FuaXRpemF0aW9uUmVzdWx0QgPgQQMicQodU2FuaXRpemVNb2Rl",
-            "bFJlc3BvbnNlUmVzcG9uc2USUAoTc2FuaXRpemF0aW9uX3Jlc3VsdBgBIAEo",
-            "CzIuLmdvb2dsZS5jbG91ZC5tb2RlbGFybW9yLnYxLlNhbml0aXphdGlvblJl",
-            "c3VsdEID4EEDIpUFChJTYW5pdGl6YXRpb25SZXN1bHQSTQoSZmlsdGVyX21h",
-            "dGNoX3N0YXRlGAEgASgOMiwuZ29vZ2xlLmNsb3VkLm1vZGVsYXJtb3IudjEu",
-            "RmlsdGVyTWF0Y2hTdGF0ZUID4EEDEl4KDmZpbHRlcl9yZXN1bHRzGAIgAygL",
-            "MkEuZ29vZ2xlLmNsb3VkLm1vZGVsYXJtb3IudjEuU2FuaXRpemF0aW9uUmVz",
-            "dWx0LkZpbHRlclJlc3VsdHNFbnRyeUID4EEDEkwKEWludm9jYXRpb25fcmVz",
-            "dWx0GAQgASgOMiwuZ29vZ2xlLmNsb3VkLm1vZGVsYXJtb3IudjEuSW52b2Nh",
-            "dGlvblJlc3VsdEID4EEDEmcKFXNhbml0aXphdGlvbl9tZXRhZGF0YRgDIAEo",
-            "CzJDLmdvb2dsZS5jbG91ZC5tb2RlbGFybW9yLnYxLlNhbml0aXphdGlvblJl",
-            "c3VsdC5TYW5pdGl6YXRpb25NZXRhZGF0YUID4EEDGrgBChRTYW5pdGl6YXRp",
-            "b25NZXRhZGF0YRISCgplcnJvcl9jb2RlGAEgASgDEhUKDWVycm9yX21lc3Nh",
-            "Z2UYAiABKAkSKgoiaWdub3JlX3BhcnRpYWxfaW52b2NhdGlvbl9mYWlsdXJl",
-            "cxgDIAEoCBJJChZzdHJlYW1fY2h1bmtfcHJvY2Vzc2VkGAQgASgLMiQuZ29v",
-            "Z2xlLmNsb3VkLm1vZGVsYXJtb3IudjEuRGF0YUl0ZW1CA+BBAxpeChJGaWx0",
-            "ZXJSZXN1bHRzRW50cnkSCwoDa2V5GAEgASgJEjcKBXZhbHVlGAIgASgLMigu",
-            "Z29vZ2xlLmNsb3VkLm1vZGVsYXJtb3IudjEuRmlsdGVyUmVzdWx0OgI4ASJs",
-            "Ch5NdWx0aUxhbmd1YWdlRGV0ZWN0aW9uTWV0YWRhdGESHAoPc291cmNlX2xh",
-            "bmd1YWdlGAEgASgJQgPgQQESLAofZW5hYmxlX211bHRpX2xhbmd1YWdlX2Rl",
-            "dGVjdGlvbhgCIAEoCEID4EEBIpwECgxGaWx0ZXJSZXN1bHQSSAoRcmFpX2Zp",
-            "bHRlcl9yZXN1bHQYASABKAsyKy5nb29nbGUuY2xvdWQubW9kZWxhcm1vci52",
-            "MS5SYWlGaWx0ZXJSZXN1bHRIABJIChFzZHBfZmlsdGVyX3Jlc3VsdBgCIAEo",
-            "CzIrLmdvb2dsZS5jbG91ZC5tb2RlbGFybW9yLnYxLlNkcEZpbHRlclJlc3Vs",
-            "dEgAEmAKHnBpX2FuZF9qYWlsYnJlYWtfZmlsdGVyX3Jlc3VsdBgDIAEoCzI2",
-            "Lmdvb2dsZS5jbG91ZC5tb2RlbGFybW9yLnYxLlBpQW5kSmFpbGJyZWFrRmls",
-            "dGVyUmVzdWx0SAASWwobbWFsaWNpb3VzX3VyaV9maWx0ZXJfcmVzdWx0GAQg",
-            "ASgLMjQuZ29vZ2xlLmNsb3VkLm1vZGVsYXJtb3IudjEuTWFsaWNpb3VzVXJp",
-            "RmlsdGVyUmVzdWx0SAASUQoZY3NhbV9maWx0ZXJfZmlsdGVyX3Jlc3VsdBgF",
-            "IAEoCzIsLmdvb2dsZS5jbG91ZC5tb2RlbGFybW9yLnYxLkNzYW1GaWx0ZXJS",
-            "ZXN1bHRIABJVChh2aXJ1c19zY2FuX2ZpbHRlcl9yZXN1bHQYBiABKAsyMS5n",
-            "b29nbGUuY2xvdWQubW9kZWxhcm1vci52MS5WaXJ1c1NjYW5GaWx0ZXJSZXN1",
-            "bHRIAEIPCg1maWx0ZXJfcmVzdWx0Ir8FCg9SYWlGaWx0ZXJSZXN1bHQSTgoP",
-            "ZXhlY3V0aW9uX3N0YXRlGAEgASgOMjAuZ29vZ2xlLmNsb3VkLm1vZGVsYXJt",
-            "b3IudjEuRmlsdGVyRXhlY3V0aW9uU3RhdGVCA+BBAxI+Cg1tZXNzYWdlX2l0",
-            "ZW1zGAIgAygLMicuZ29vZ2xlLmNsb3VkLm1vZGVsYXJtb3IudjEuTWVzc2Fn",
-            "ZUl0ZW0SRgoLbWF0Y2hfc3RhdGUYAyABKA4yLC5nb29nbGUuY2xvdWQubW9k",
-            "ZWxhcm1vci52MS5GaWx0ZXJNYXRjaFN0YXRlQgPgQQMSZgoXcmFpX2ZpbHRl",
-            "cl90eXBlX3Jlc3VsdHMYBCADKAsyRS5nb29nbGUuY2xvdWQubW9kZWxhcm1v",
-            "ci52MS5SYWlGaWx0ZXJSZXN1bHQuUmFpRmlsdGVyVHlwZVJlc3VsdHNFbnRy",
-            "eRrtAQoTUmFpRmlsdGVyVHlwZVJlc3VsdBI+CgtmaWx0ZXJfdHlwZRgBIAEo",
-            "DjIpLmdvb2dsZS5jbG91ZC5tb2RlbGFybW9yLnYxLlJhaUZpbHRlclR5cGUS",
-            "TgoQY29uZmlkZW5jZV9sZXZlbBgCIAEoDjI0Lmdvb2dsZS5jbG91ZC5tb2Rl",
-            "bGFybW9yLnYxLkRldGVjdGlvbkNvbmZpZGVuY2VMZXZlbBJGCgttYXRjaF9z",
-            "dGF0ZRgDIAEoDjIsLmdvb2dsZS5jbG91ZC5tb2RlbGFybW9yLnYxLkZpbHRl",
-            "ck1hdGNoU3RhdGVCA+BBAxp8ChlSYWlGaWx0ZXJUeXBlUmVzdWx0c0VudHJ5",
-            "EgsKA2tleRgBIAEoCRJOCgV2YWx1ZRgCIAEoCzI/Lmdvb2dsZS5jbG91ZC5t",
-            "b2RlbGFybW9yLnYxLlJhaUZpbHRlclJlc3VsdC5SYWlGaWx0ZXJUeXBlUmVz",
-            "dWx0OgI4ASL3AQoPU2RwRmlsdGVyUmVzdWx0EkYKDmluc3BlY3RfcmVzdWx0",
-            "GAEgASgLMiwuZ29vZ2xlLmNsb3VkLm1vZGVsYXJtb3IudjEuU2RwSW5zcGVj",
-            "dFJlc3VsdEgAEkwKEWRlaWRlbnRpZnlfcmVzdWx0GAIgASgLMi8uZ29vZ2xl",
-            "LmNsb3VkLm1vZGVsYXJtb3IudjEuU2RwRGVpZGVudGlmeVJlc3VsdEgAEkQK",
-            "DXJlZGFjdF9yZXN1bHQYAyABKAsyKy5nb29nbGUuY2xvdWQubW9kZWxhcm1v",
-            "ci52MS5TZHBSZWRhY3RSZXN1bHRIAEIICgZyZXN1bHQi3gIKEFNkcEluc3Bl",
-            "Y3RSZXN1bHQSTgoPZXhlY3V0aW9uX3N0YXRlGAEgASgOMjAuZ29vZ2xlLmNs",
-            "b3VkLm1vZGVsYXJtb3IudjEuRmlsdGVyRXhlY3V0aW9uU3RhdGVCA+BBAxI+",
+            "TWV0YWRhdGFCBOJBAQESTAoOc3RyZWFtaW5nX21vZGUYByABKA4yKS5nb29n",
+            "bGUuY2xvdWQubW9kZWxhcm1vci52MS5TdHJlYW1pbmdNb2RlQgTiQQEBSACI",
+            "AQFCEQoPX3N0cmVhbWluZ19tb2RlIosDChxTYW5pdGl6ZU1vZGVsUmVzcG9u",
+            "c2VSZXF1ZXN0EjkKBG5hbWUYASABKAlCK+JBAQL6QSQKIm1vZGVsYXJtb3Iu",
+            "Z29vZ2xlYXBpcy5jb20vVGVtcGxhdGUSRwoTbW9kZWxfcmVzcG9uc2VfZGF0",
+            "YRgCIAEoCzIkLmdvb2dsZS5jbG91ZC5tb2RlbGFybW9yLnYxLkRhdGFJdGVt",
+            "QgTiQQECEhkKC3VzZXJfcHJvbXB0GAQgASgJQgTiQQEBEmsKIW11bHRpX2xh",
+            "bmd1YWdlX2RldGVjdGlvbl9tZXRhZGF0YRgHIAEoCzI6Lmdvb2dsZS5jbG91",
+            "ZC5tb2RlbGFybW9yLnYxLk11bHRpTGFuZ3VhZ2VEZXRlY3Rpb25NZXRhZGF0",
+            "YUIE4kEBARJMCg5zdHJlYW1pbmdfbW9kZRgIIAEoDjIpLmdvb2dsZS5jbG91",
+            "ZC5tb2RlbGFybW9yLnYxLlN0cmVhbWluZ01vZGVCBOJBAQFIAIgBAUIRCg9f",
+            "c3RyZWFtaW5nX21vZGUibwoaU2FuaXRpemVVc2VyUHJvbXB0UmVzcG9uc2US",
+            "UQoTc2FuaXRpemF0aW9uX3Jlc3VsdBgBIAEoCzIuLmdvb2dsZS5jbG91ZC5t",
+            "b2RlbGFybW9yLnYxLlNhbml0aXphdGlvblJlc3VsdEIE4kEBAyJyCh1TYW5p",
+            "dGl6ZU1vZGVsUmVzcG9uc2VSZXNwb25zZRJRChNzYW5pdGl6YXRpb25fcmVz",
+            "dWx0GAEgASgLMi4uZ29vZ2xlLmNsb3VkLm1vZGVsYXJtb3IudjEuU2FuaXRp",
+            "emF0aW9uUmVzdWx0QgTiQQEDIpEDChNGaWx0ZXJWZXJzaW9uQ29uZmlnEhwK",
+            "DmZpbHRlcl92ZXJzaW9uGAEgASgJQgTiQQEDElcKFGZpbHRlcl92ZXJzaW9u",
+            "X2FsaWFzGAIgASgOMi4uZ29vZ2xlLmNsb3VkLm1vZGVsYXJtb3IudjEuRmls",
+            "dGVyVmVyc2lvbkFsaWFzQgTiQQEDSACIAQESMgoMcmVsZWFzZV9kYXRlGAMg",
+            "ASgLMhEuZ29vZ2xlLnR5cGUuRGF0ZUIE4kEBA0gBiAEBEkAKGnByb2plY3Rl",
+            "ZF9kZXByZWNhdGlvbl9kYXRlGAQgASgLMhEuZ29vZ2xlLnR5cGUuRGF0ZUIE",
+            "4kEBA0gCiAEBEkQKDW1lc3NhZ2VfaXRlbXMYBSADKAsyJy5nb29nbGUuY2xv",
+            "dWQubW9kZWxhcm1vci52MS5NZXNzYWdlSXRlbUIE4kEBA0IXChVfZmlsdGVy",
+            "X3ZlcnNpb25fYWxpYXNCDwoNX3JlbGVhc2VfZGF0ZUIdChtfcHJvamVjdGVk",
+            "X2RlcHJlY2F0aW9uX2RhdGUi8AUKElNhbml0aXphdGlvblJlc3VsdBJOChJm",
+            "aWx0ZXJfbWF0Y2hfc3RhdGUYASABKA4yLC5nb29nbGUuY2xvdWQubW9kZWxh",
+            "cm1vci52MS5GaWx0ZXJNYXRjaFN0YXRlQgTiQQEDEl8KDmZpbHRlcl9yZXN1",
+            "bHRzGAIgAygLMkEuZ29vZ2xlLmNsb3VkLm1vZGVsYXJtb3IudjEuU2FuaXRp",
+            "emF0aW9uUmVzdWx0LkZpbHRlclJlc3VsdHNFbnRyeUIE4kEBAxJNChFpbnZv",
+            "Y2F0aW9uX3Jlc3VsdBgEIAEoDjIsLmdvb2dsZS5jbG91ZC5tb2RlbGFybW9y",
+            "LnYxLkludm9jYXRpb25SZXN1bHRCBOJBAQMSaAoVc2FuaXRpemF0aW9uX21l",
+            "dGFkYXRhGAMgASgLMkMuZ29vZ2xlLmNsb3VkLm1vZGVsYXJtb3IudjEuU2Fu",
+            "aXRpemF0aW9uUmVzdWx0LlNhbml0aXphdGlvbk1ldGFkYXRhQgTiQQEDGo8C",
+            "ChRTYW5pdGl6YXRpb25NZXRhZGF0YRISCgplcnJvcl9jb2RlGAEgASgDEhUK",
+            "DWVycm9yX21lc3NhZ2UYAiABKAkSKgoiaWdub3JlX3BhcnRpYWxfaW52b2Nh",
+            "dGlvbl9mYWlsdXJlcxgDIAEoCBJKChZzdHJlYW1fY2h1bmtfcHJvY2Vzc2Vk",
+            "GAQgASgLMiQuZ29vZ2xlLmNsb3VkLm1vZGVsYXJtb3IudjEuRGF0YUl0ZW1C",
+            "BOJBAQMSVAoVZmlsdGVyX3ZlcnNpb25fY29uZmlnGAYgASgLMi8uZ29vZ2xl",
+            "LmNsb3VkLm1vZGVsYXJtb3IudjEuRmlsdGVyVmVyc2lvbkNvbmZpZ0IE4kEB",
+            "AxpeChJGaWx0ZXJSZXN1bHRzRW50cnkSCwoDa2V5GAEgASgJEjcKBXZhbHVl",
+            "GAIgASgLMiguZ29vZ2xlLmNsb3VkLm1vZGVsYXJtb3IudjEuRmlsdGVyUmVz",
+            "dWx0OgI4ASJuCh5NdWx0aUxhbmd1YWdlRGV0ZWN0aW9uTWV0YWRhdGESHQoP",
+            "c291cmNlX2xhbmd1YWdlGAEgASgJQgTiQQEBEi0KH2VuYWJsZV9tdWx0aV9s",
+            "YW5ndWFnZV9kZXRlY3Rpb24YAiABKAhCBOJBAQEinAQKDEZpbHRlclJlc3Vs",
+            "dBJIChFyYWlfZmlsdGVyX3Jlc3VsdBgBIAEoCzIrLmdvb2dsZS5jbG91ZC5t",
+            "b2RlbGFybW9yLnYxLlJhaUZpbHRlclJlc3VsdEgAEkgKEXNkcF9maWx0ZXJf",
+            "cmVzdWx0GAIgASgLMisuZ29vZ2xlLmNsb3VkLm1vZGVsYXJtb3IudjEuU2Rw",
+            "RmlsdGVyUmVzdWx0SAASYAoecGlfYW5kX2phaWxicmVha19maWx0ZXJfcmVz",
+            "dWx0GAMgASgLMjYuZ29vZ2xlLmNsb3VkLm1vZGVsYXJtb3IudjEuUGlBbmRK",
+            "YWlsYnJlYWtGaWx0ZXJSZXN1bHRIABJbChttYWxpY2lvdXNfdXJpX2ZpbHRl",
+            "cl9yZXN1bHQYBCABKAsyNC5nb29nbGUuY2xvdWQubW9kZWxhcm1vci52MS5N",
+            "YWxpY2lvdXNVcmlGaWx0ZXJSZXN1bHRIABJRChljc2FtX2ZpbHRlcl9maWx0",
+            "ZXJfcmVzdWx0GAUgASgLMiwuZ29vZ2xlLmNsb3VkLm1vZGVsYXJtb3IudjEu",
+            "Q3NhbUZpbHRlclJlc3VsdEgAElUKGHZpcnVzX3NjYW5fZmlsdGVyX3Jlc3Vs",
+            "dBgGIAEoCzIxLmdvb2dsZS5jbG91ZC5tb2RlbGFybW9yLnYxLlZpcnVzU2Nh",
+            "bkZpbHRlclJlc3VsdEgAQg8KDWZpbHRlcl9yZXN1bHQiwgUKD1JhaUZpbHRl",
+            "clJlc3VsdBJPCg9leGVjdXRpb25fc3RhdGUYASABKA4yMC5nb29nbGUuY2xv",
+            "dWQubW9kZWxhcm1vci52MS5GaWx0ZXJFeGVjdXRpb25TdGF0ZUIE4kEBAxI+",
             "Cg1tZXNzYWdlX2l0ZW1zGAIgAygLMicuZ29vZ2xlLmNsb3VkLm1vZGVsYXJt",
-            "b3IudjEuTWVzc2FnZUl0ZW0SRgoLbWF0Y2hfc3RhdGUYAyABKA4yLC5nb29n",
-            "bGUuY2xvdWQubW9kZWxhcm1vci52MS5GaWx0ZXJNYXRjaFN0YXRlQgPgQQMS",
-            "OAoIZmluZGluZ3MYBCADKAsyJi5nb29nbGUuY2xvdWQubW9kZWxhcm1vci52",
-            "MS5TZHBGaW5kaW5nEhoKEmZpbmRpbmdzX3RydW5jYXRlZBgFIAEoCBIcChRl",
-            "eHRyYWN0ZWRfaW1hZ2VfdGV4dBgGIAEoCSJmCghEYXRhSXRlbRIOCgR0ZXh0",
-            "GAEgASgJSAASPQoJYnl0ZV9pdGVtGAIgASgLMiguZ29vZ2xlLmNsb3VkLm1v",
-            "ZGVsYXJtb3IudjEuQnl0ZURhdGFJdGVtSABCCwoJZGF0YV9pdGVtIqUCCgxC",
-            "eXRlRGF0YUl0ZW0SUgoOYnl0ZV9kYXRhX3R5cGUYASABKA4yNS5nb29nbGUu",
-            "Y2xvdWQubW9kZWxhcm1vci52MS5CeXRlRGF0YUl0ZW0uQnl0ZUl0ZW1UeXBl",
-            "QgPgQQISFgoJYnl0ZV9kYXRhGAIgASgMQgPgQQIiqAEKDEJ5dGVJdGVtVHlw",
-            "ZRIeChpCWVRFX0lURU1fVFlQRV9VTlNQRUNJRklFRBAAEhIKDlBMQUlOVEVY",
-            "VF9VVEY4EAESBwoDUERGEAISEQoNV09SRF9ET0NVTUVOVBADEhIKDkVYQ0VM",
-            "X0RPQ1VNRU5UEAQSFwoTUE9XRVJQT0lOVF9ET0NVTUVOVBAFEgcKA1RYVBAG",
-            "EgcKA0NTVhAHEgkKBUlNQUdFEAgi0AIKE1NkcERlaWRlbnRpZnlSZXN1bHQS",
-            "TgoPZXhlY3V0aW9uX3N0YXRlGAEgASgOMjAuZ29vZ2xlLmNsb3VkLm1vZGVs",
-            "YXJtb3IudjEuRmlsdGVyRXhlY3V0aW9uU3RhdGVCA+BBAxI+Cg1tZXNzYWdl",
-            "X2l0ZW1zGAIgAygLMicuZ29vZ2xlLmNsb3VkLm1vZGVsYXJtb3IudjEuTWVz",
-            "c2FnZUl0ZW0SRgoLbWF0Y2hfc3RhdGUYAyABKA4yLC5nb29nbGUuY2xvdWQu",
-            "bW9kZWxhcm1vci52MS5GaWx0ZXJNYXRjaFN0YXRlQgPgQQMSMgoEZGF0YRgE",
-            "IAEoCzIkLmdvb2dsZS5jbG91ZC5tb2RlbGFybW9yLnYxLkRhdGFJdGVtEhkK",
-            "EXRyYW5zZm9ybWVkX2J5dGVzGAUgASgDEhIKCmluZm9fdHlwZXMYBiADKAki",
-            "wQEKF1NkcEltYWdlRmluZGluZ0xvY2F0aW9uEloKDmJvdW5kaW5nX2JveGVz",
-            "GAEgAygLMkIuZ29vZ2xlLmNsb3VkLm1vZGVsYXJtb3IudjEuU2RwSW1hZ2VG",
-            "aW5kaW5nTG9jYXRpb24uU2RwQm91bmRpbmdCb3gaSgoOU2RwQm91bmRpbmdC",
-            "b3gSCwoDdG9wGAEgASgFEgwKBGxlZnQYAiABKAUSDQoFd2lkdGgYAyABKAUS",
-            "DgoGaGVpZ2h0GAQgASgFIo8BChJTZHBDb250ZW50TG9jYXRpb24SVQoWaW1h",
-            "Z2VfZmluZGluZ19sb2NhdGlvbhgCIAEoCzIzLmdvb2dsZS5jbG91ZC5tb2Rl",
-            "bGFybW9yLnYxLlNkcEltYWdlRmluZGluZ0xvY2F0aW9uSAASFgoOY29udGFp",
-            "bmVyX25hbWUYASABKAlCCgoIbG9jYXRpb24ijwMKClNkcEZpbmRpbmcSEQoJ",
-            "aW5mb190eXBlGAEgASgJEkQKCmxpa2VsaWhvb2QYAiABKA4yMC5nb29nbGUu",
-            "Y2xvdWQubW9kZWxhcm1vci52MS5TZHBGaW5kaW5nTGlrZWxpaG9vZBJLCghs",
-            "b2NhdGlvbhgDIAEoCzI5Lmdvb2dsZS5jbG91ZC5tb2RlbGFybW9yLnYxLlNk",
-            "cEZpbmRpbmcuU2RwRmluZGluZ0xvY2F0aW9uGtoBChJTZHBGaW5kaW5nTG9j",
-            "YXRpb24SOQoKYnl0ZV9yYW5nZRgBIAEoCzIlLmdvb2dsZS5jbG91ZC5tb2Rl",
-            "bGFybW9yLnYxLlJhbmdlSW5mbxI+Cg9jb2RlcG9pbnRfcmFuZ2UYAiABKAsy",
-            "JS5nb29nbGUuY2xvdWQubW9kZWxhcm1vci52MS5SYW5nZUluZm8SSQoRY29u",
-            "dGVudF9sb2NhdGlvbnMYAyADKAsyLi5nb29nbGUuY2xvdWQubW9kZWxhcm1v",
-            "ci52MS5TZHBDb250ZW50TG9jYXRpb24i6AIKD1NkcFJlZGFjdFJlc3VsdBJO",
-            "Cg9leGVjdXRpb25fc3RhdGUYASABKA4yMC5nb29nbGUuY2xvdWQubW9kZWxh",
-            "cm1vci52MS5GaWx0ZXJFeGVjdXRpb25TdGF0ZUID4EEDEkMKDW1lc3NhZ2Vf",
-            "aXRlbXMYAiADKAsyJy5nb29nbGUuY2xvdWQubW9kZWxhcm1vci52MS5NZXNz",
-            "YWdlSXRlbUID4EEDEkYKC21hdGNoX3N0YXRlGAMgASgOMiwuZ29vZ2xlLmNs",
-            "b3VkLm1vZGVsYXJtb3IudjEuRmlsdGVyTWF0Y2hTdGF0ZUID4EEDEhsKDnJl",
-            "ZGFjdGVkX2ltYWdlGAQgASgMQgPgQQMSPQoIZmluZGluZ3MYBSADKAsyJi5n",
-            "b29nbGUuY2xvdWQubW9kZWxhcm1vci52MS5TZHBGaW5kaW5nQgPgQQMSHAoU",
-            "ZXh0cmFjdGVkX2ltYWdlX3RleHQYBiABKAkixAIKGlBpQW5kSmFpbGJyZWFr",
-            "RmlsdGVyUmVzdWx0Ek4KD2V4ZWN1dGlvbl9zdGF0ZRgBIAEoDjIwLmdvb2ds",
-            "ZS5jbG91ZC5tb2RlbGFybW9yLnYxLkZpbHRlckV4ZWN1dGlvblN0YXRlQgPg",
-            "QQMSPgoNbWVzc2FnZV9pdGVtcxgCIAMoCzInLmdvb2dsZS5jbG91ZC5tb2Rl",
-            "bGFybW9yLnYxLk1lc3NhZ2VJdGVtEkYKC21hdGNoX3N0YXRlGAMgASgOMiwu",
-            "Z29vZ2xlLmNsb3VkLm1vZGVsYXJtb3IudjEuRmlsdGVyTWF0Y2hTdGF0ZUID",
-            "4EEDEk4KEGNvbmZpZGVuY2VfbGV2ZWwYBSABKA4yNC5nb29nbGUuY2xvdWQu",
-            "bW9kZWxhcm1vci52MS5EZXRlY3Rpb25Db25maWRlbmNlTGV2ZWwixwMKGE1h",
-            "bGljaW91c1VyaUZpbHRlclJlc3VsdBJOCg9leGVjdXRpb25fc3RhdGUYASAB",
+            "b3IudjEuTWVzc2FnZUl0ZW0SRwoLbWF0Y2hfc3RhdGUYAyABKA4yLC5nb29n",
+            "bGUuY2xvdWQubW9kZWxhcm1vci52MS5GaWx0ZXJNYXRjaFN0YXRlQgTiQQED",
+            "EmYKF3JhaV9maWx0ZXJfdHlwZV9yZXN1bHRzGAQgAygLMkUuZ29vZ2xlLmNs",
+            "b3VkLm1vZGVsYXJtb3IudjEuUmFpRmlsdGVyUmVzdWx0LlJhaUZpbHRlclR5",
+            "cGVSZXN1bHRzRW50cnka7gEKE1JhaUZpbHRlclR5cGVSZXN1bHQSPgoLZmls",
+            "dGVyX3R5cGUYASABKA4yKS5nb29nbGUuY2xvdWQubW9kZWxhcm1vci52MS5S",
+            "YWlGaWx0ZXJUeXBlEk4KEGNvbmZpZGVuY2VfbGV2ZWwYAiABKA4yNC5nb29n",
+            "bGUuY2xvdWQubW9kZWxhcm1vci52MS5EZXRlY3Rpb25Db25maWRlbmNlTGV2",
+            "ZWwSRwoLbWF0Y2hfc3RhdGUYAyABKA4yLC5nb29nbGUuY2xvdWQubW9kZWxh",
+            "cm1vci52MS5GaWx0ZXJNYXRjaFN0YXRlQgTiQQEDGnwKGVJhaUZpbHRlclR5",
+            "cGVSZXN1bHRzRW50cnkSCwoDa2V5GAEgASgJEk4KBXZhbHVlGAIgASgLMj8u",
+            "Z29vZ2xlLmNsb3VkLm1vZGVsYXJtb3IudjEuUmFpRmlsdGVyUmVzdWx0LlJh",
+            "aUZpbHRlclR5cGVSZXN1bHQ6AjgBIvcBCg9TZHBGaWx0ZXJSZXN1bHQSRgoO",
+            "aW5zcGVjdF9yZXN1bHQYASABKAsyLC5nb29nbGUuY2xvdWQubW9kZWxhcm1v",
+            "ci52MS5TZHBJbnNwZWN0UmVzdWx0SAASTAoRZGVpZGVudGlmeV9yZXN1bHQY",
+            "AiABKAsyLy5nb29nbGUuY2xvdWQubW9kZWxhcm1vci52MS5TZHBEZWlkZW50",
+            "aWZ5UmVzdWx0SAASRAoNcmVkYWN0X3Jlc3VsdBgDIAEoCzIrLmdvb2dsZS5j",
+            "bG91ZC5tb2RlbGFybW9yLnYxLlNkcFJlZGFjdFJlc3VsdEgAQggKBnJlc3Vs",
+            "dCLgAgoQU2RwSW5zcGVjdFJlc3VsdBJPCg9leGVjdXRpb25fc3RhdGUYASAB",
             "KA4yMC5nb29nbGUuY2xvdWQubW9kZWxhcm1vci52MS5GaWx0ZXJFeGVjdXRp",
-            "b25TdGF0ZUID4EEDEj4KDW1lc3NhZ2VfaXRlbXMYAiADKAsyJy5nb29nbGUu",
-            "Y2xvdWQubW9kZWxhcm1vci52MS5NZXNzYWdlSXRlbRJGCgttYXRjaF9zdGF0",
-            "ZRgDIAEoDjIsLmdvb2dsZS5jbG91ZC5tb2RlbGFybW9yLnYxLkZpbHRlck1h",
-            "dGNoU3RhdGVCA+BBAxJxChttYWxpY2lvdXNfdXJpX21hdGNoZWRfaXRlbXMY",
-            "BCADKAsyTC5nb29nbGUuY2xvdWQubW9kZWxhcm1vci52MS5NYWxpY2lvdXNV",
-            "cmlGaWx0ZXJSZXN1bHQuTWFsaWNpb3VzVXJpTWF0Y2hlZEl0ZW0aYAoXTWFs",
-            "aWNpb3VzVXJpTWF0Y2hlZEl0ZW0SCwoDdXJpGAEgASgJEjgKCWxvY2F0aW9u",
-            "cxgCIAMoCzIlLmdvb2dsZS5jbG91ZC5tb2RlbGFybW9yLnYxLlJhbmdlSW5m",
-            "byKgBAoVVmlydXNTY2FuRmlsdGVyUmVzdWx0Ek4KD2V4ZWN1dGlvbl9zdGF0",
-            "ZRgBIAEoDjIwLmdvb2dsZS5jbG91ZC5tb2RlbGFybW9yLnYxLkZpbHRlckV4",
-            "ZWN1dGlvblN0YXRlQgPgQQMSPgoNbWVzc2FnZV9pdGVtcxgCIAMoCzInLmdv",
-            "b2dsZS5jbG91ZC5tb2RlbGFybW9yLnYxLk1lc3NhZ2VJdGVtEkYKC21hdGNo",
-            "X3N0YXRlGAMgASgOMiwuZ29vZ2xlLmNsb3VkLm1vZGVsYXJtb3IudjEuRmls",
-            "dGVyTWF0Y2hTdGF0ZUID4EEDEmIKFHNjYW5uZWRfY29udGVudF90eXBlGAQg",
-            "ASgOMkQuZ29vZ2xlLmNsb3VkLm1vZGVsYXJtb3IudjEuVmlydXNTY2FuRmls",
-            "dGVyUmVzdWx0LlNjYW5uZWRDb250ZW50VHlwZRIZCgxzY2FubmVkX3NpemUY",
-            "BSABKANIAIgBARI+Cg12aXJ1c19kZXRhaWxzGAYgAygLMicuZ29vZ2xlLmNs",
-            "b3VkLm1vZGVsYXJtb3IudjEuVmlydXNEZXRhaWwiXwoSU2Nhbm5lZENvbnRl",
-            "bnRUeXBlEiQKIFNDQU5ORURfQ09OVEVOVF9UWVBFX1VOU1BFQ0lGSUVEEAAS",
-            "CwoHVU5LTk9XThABEg0KCVBMQUlOVEVYVBACEgcKA1BERhADQg8KDV9zY2Fu",
-            "bmVkX3NpemUimwIKC1ZpcnVzRGV0YWlsEg4KBnZlbmRvchgBIAEoCRINCgVu",
-            "YW1lcxgCIAMoCRJHCgt0aHJlYXRfdHlwZRgDIAEoDjIyLmdvb2dsZS5jbG91",
-            "ZC5tb2RlbGFybW9yLnYxLlZpcnVzRGV0YWlsLlRocmVhdFR5cGUiowEKClRo",
-            "cmVhdFR5cGUSGwoXVEhSRUFUX1RZUEVfVU5TUEVDSUZJRUQQABILCgdVTktO",
-            "T1dOEAESEQoNVklSVVNfT1JfV09STRACEhUKEU1BTElDSU9VU19QUk9HUkFN",
-            "EAMSHwobUE9URU5USUFMTFlfSEFSTUZVTF9DT05URU5UEAQSIAocUE9URU5U",
-            "SUFMTFlfVU5XQU5URURfQ09OVEVOVBAFIuoBChBDc2FtRmlsdGVyUmVzdWx0",
-            "Ek4KD2V4ZWN1dGlvbl9zdGF0ZRgBIAEoDjIwLmdvb2dsZS5jbG91ZC5tb2Rl",
-            "bGFybW9yLnYxLkZpbHRlckV4ZWN1dGlvblN0YXRlQgPgQQMSPgoNbWVzc2Fn",
+            "b25TdGF0ZUIE4kEBAxI+Cg1tZXNzYWdlX2l0ZW1zGAIgAygLMicuZ29vZ2xl",
+            "LmNsb3VkLm1vZGVsYXJtb3IudjEuTWVzc2FnZUl0ZW0SRwoLbWF0Y2hfc3Rh",
+            "dGUYAyABKA4yLC5nb29nbGUuY2xvdWQubW9kZWxhcm1vci52MS5GaWx0ZXJN",
+            "YXRjaFN0YXRlQgTiQQEDEjgKCGZpbmRpbmdzGAQgAygLMiYuZ29vZ2xlLmNs",
+            "b3VkLm1vZGVsYXJtb3IudjEuU2RwRmluZGluZxIaChJmaW5kaW5nc190cnVu",
+            "Y2F0ZWQYBSABKAgSHAoUZXh0cmFjdGVkX2ltYWdlX3RleHQYBiABKAkiZgoI",
+            "RGF0YUl0ZW0SDgoEdGV4dBgBIAEoCUgAEj0KCWJ5dGVfaXRlbRgCIAEoCzIo",
+            "Lmdvb2dsZS5jbG91ZC5tb2RlbGFybW9yLnYxLkJ5dGVEYXRhSXRlbUgAQgsK",
+            "CWRhdGFfaXRlbSLBAgoMQnl0ZURhdGFJdGVtElMKDmJ5dGVfZGF0YV90eXBl",
+            "GAEgASgOMjUuZ29vZ2xlLmNsb3VkLm1vZGVsYXJtb3IudjEuQnl0ZURhdGFJ",
+            "dGVtLkJ5dGVJdGVtVHlwZUIE4kEBAhIXCglieXRlX2RhdGEYAiABKAxCBOJB",
+            "AQISGAoKZmlsZV9sYWJlbBgDIAEoCUIE4kEBASKoAQoMQnl0ZUl0ZW1UeXBl",
+            "Eh4KGkJZVEVfSVRFTV9UWVBFX1VOU1BFQ0lGSUVEEAASEgoOUExBSU5URVhU",
+            "X1VURjgQARIHCgNQREYQAhIRCg1XT1JEX0RPQ1VNRU5UEAMSEgoORVhDRUxf",
+            "RE9DVU1FTlQQBBIXChNQT1dFUlBPSU5UX0RPQ1VNRU5UEAUSBwoDVFhUEAYS",
+            "BwoDQ1NWEAcSCQoFSU1BR0UQCCLSAgoTU2RwRGVpZGVudGlmeVJlc3VsdBJP",
+            "Cg9leGVjdXRpb25fc3RhdGUYASABKA4yMC5nb29nbGUuY2xvdWQubW9kZWxh",
+            "cm1vci52MS5GaWx0ZXJFeGVjdXRpb25TdGF0ZUIE4kEBAxI+Cg1tZXNzYWdl",
+            "X2l0ZW1zGAIgAygLMicuZ29vZ2xlLmNsb3VkLm1vZGVsYXJtb3IudjEuTWVz",
+            "c2FnZUl0ZW0SRwoLbWF0Y2hfc3RhdGUYAyABKA4yLC5nb29nbGUuY2xvdWQu",
+            "bW9kZWxhcm1vci52MS5GaWx0ZXJNYXRjaFN0YXRlQgTiQQEDEjIKBGRhdGEY",
+            "BCABKAsyJC5nb29nbGUuY2xvdWQubW9kZWxhcm1vci52MS5EYXRhSXRlbRIZ",
+            "ChF0cmFuc2Zvcm1lZF9ieXRlcxgFIAEoAxISCgppbmZvX3R5cGVzGAYgAygJ",
+            "IsEBChdTZHBJbWFnZUZpbmRpbmdMb2NhdGlvbhJaCg5ib3VuZGluZ19ib3hl",
+            "cxgBIAMoCzJCLmdvb2dsZS5jbG91ZC5tb2RlbGFybW9yLnYxLlNkcEltYWdl",
+            "RmluZGluZ0xvY2F0aW9uLlNkcEJvdW5kaW5nQm94GkoKDlNkcEJvdW5kaW5n",
+            "Qm94EgsKA3RvcBgBIAEoBRIMCgRsZWZ0GAIgASgFEg0KBXdpZHRoGAMgASgF",
+            "Eg4KBmhlaWdodBgEIAEoBSKPAQoSU2RwQ29udGVudExvY2F0aW9uElUKFmlt",
+            "YWdlX2ZpbmRpbmdfbG9jYXRpb24YAiABKAsyMy5nb29nbGUuY2xvdWQubW9k",
+            "ZWxhcm1vci52MS5TZHBJbWFnZUZpbmRpbmdMb2NhdGlvbkgAEhYKDmNvbnRh",
+            "aW5lcl9uYW1lGAEgASgJQgoKCGxvY2F0aW9uIo8DCgpTZHBGaW5kaW5nEhEK",
+            "CWluZm9fdHlwZRgBIAEoCRJECgpsaWtlbGlob29kGAIgASgOMjAuZ29vZ2xl",
+            "LmNsb3VkLm1vZGVsYXJtb3IudjEuU2RwRmluZGluZ0xpa2VsaWhvb2QSSwoI",
+            "bG9jYXRpb24YAyABKAsyOS5nb29nbGUuY2xvdWQubW9kZWxhcm1vci52MS5T",
+            "ZHBGaW5kaW5nLlNkcEZpbmRpbmdMb2NhdGlvbhraAQoSU2RwRmluZGluZ0xv",
+            "Y2F0aW9uEjkKCmJ5dGVfcmFuZ2UYASABKAsyJS5nb29nbGUuY2xvdWQubW9k",
+            "ZWxhcm1vci52MS5SYW5nZUluZm8SPgoPY29kZXBvaW50X3JhbmdlGAIgASgL",
+            "MiUuZ29vZ2xlLmNsb3VkLm1vZGVsYXJtb3IudjEuUmFuZ2VJbmZvEkkKEWNv",
+            "bnRlbnRfbG9jYXRpb25zGAMgAygLMi4uZ29vZ2xlLmNsb3VkLm1vZGVsYXJt",
+            "b3IudjEuU2RwQ29udGVudExvY2F0aW9uIu0CCg9TZHBSZWRhY3RSZXN1bHQS",
+            "TwoPZXhlY3V0aW9uX3N0YXRlGAEgASgOMjAuZ29vZ2xlLmNsb3VkLm1vZGVs",
+            "YXJtb3IudjEuRmlsdGVyRXhlY3V0aW9uU3RhdGVCBOJBAQMSRAoNbWVzc2Fn",
             "ZV9pdGVtcxgCIAMoCzInLmdvb2dsZS5jbG91ZC5tb2RlbGFybW9yLnYxLk1l",
-            "c3NhZ2VJdGVtEkYKC21hdGNoX3N0YXRlGAMgASgOMiwuZ29vZ2xlLmNsb3Vk",
-            "Lm1vZGVsYXJtb3IudjEuRmlsdGVyTWF0Y2hTdGF0ZUID4EEDIrgBCgtNZXNz",
-            "YWdlSXRlbRJJCgxtZXNzYWdlX3R5cGUYASABKA4yMy5nb29nbGUuY2xvdWQu",
-            "bW9kZWxhcm1vci52MS5NZXNzYWdlSXRlbS5NZXNzYWdlVHlwZRIPCgdtZXNz",
-            "YWdlGAIgASgJIk0KC01lc3NhZ2VUeXBlEhwKGE1FU1NBR0VfVFlQRV9VTlNQ",
-            "RUNJRklFRBAAEggKBElORk8QARILCgdXQVJOSU5HEAISCQoFRVJST1IQAyJD",
-            "CglSYW5nZUluZm8SEgoFc3RhcnQYASABKANIAIgBARIQCgNlbmQYAiABKANI",
-            "AYgBAUIICgZfc3RhcnRCBgoEX2VuZCpbChBGaWx0ZXJNYXRjaFN0YXRlEiIK",
-            "HkZJTFRFUl9NQVRDSF9TVEFURV9VTlNQRUNJRklFRBAAEhIKDk5PX01BVENI",
-            "X0ZPVU5EEAESDwoLTUFUQ0hfRk9VTkQQAipsChRGaWx0ZXJFeGVjdXRpb25T",
-            "dGF0ZRImCiJGSUxURVJfRVhFQ1VUSU9OX1NUQVRFX1VOU1BFQ0lGSUVEEAAS",
-            "FQoRRVhFQ1VUSU9OX1NVQ0NFU1MQARIVChFFWEVDVVRJT05fU0tJUFBFRBAC",
-            "KncKDVJhaUZpbHRlclR5cGUSHwobUkFJX0ZJTFRFUl9UWVBFX1VOU1BFQ0lG",
-            "SUVEEAASFQoRU0VYVUFMTFlfRVhQTElDSVQQAhIPCgtIQVRFX1NQRUVDSBAD",
-            "Eg4KCkhBUkFTU01FTlQQBhINCglEQU5HRVJPVVMQESp5ChhEZXRlY3Rpb25D",
-            "b25maWRlbmNlTGV2ZWwSKgomREVURUNUSU9OX0NPTkZJREVOQ0VfTEVWRUxf",
-            "VU5TUEVDSUZJRUQQABIRCg1MT1dfQU5EX0FCT1ZFEAESFAoQTUVESVVNX0FO",
-            "RF9BQk9WRRACEggKBEhJR0gQAyqKAQoUU2RwRmluZGluZ0xpa2VsaWhvb2QS",
-            "JgoiU0RQX0ZJTkRJTkdfTElLRUxJSE9PRF9VTlNQRUNJRklFRBAAEhEKDVZF",
-            "UllfVU5MSUtFTFkQARIMCghVTkxJS0VMWRACEgwKCFBPU1NJQkxFEAMSCgoG",
-            "TElLRUxZEAQSDwoLVkVSWV9MSUtFTFkQBSpcChBJbnZvY2F0aW9uUmVzdWx0",
-            "EiEKHUlOVk9DQVRJT05fUkVTVUxUX1VOU1BFQ0lGSUVEEAASCwoHU1VDQ0VT",
-            "UxABEgsKB1BBUlRJQUwQAhILCgdGQUlMVVJFEAMqaQoNU3RyZWFtaW5nTW9k",
-            "ZRIeChpTVFJFQU1JTkdfTU9ERV9VTlNQRUNJRklFRBAAEhsKF1NUUkVBTUlO",
-            "R19NT0RFX0JVRkZFUkVEEAESGwoXU1RSRUFNSU5HX01PREVfUkVBTFRJTUUQ",
-            "AipLCghNb2RhbGl0eRIYChRNT0RBTElUWV9VTlNQRUNJRklFRBAAEhEKDU1P",
-            "REFMSVRZX1RFWFQQARISCg5NT0RBTElUWV9JTUFHRRACMvESCgpNb2RlbEFy",
-            "bW9yErQBCg1MaXN0VGVtcGxhdGVzEjAuZ29vZ2xlLmNsb3VkLm1vZGVsYXJt",
-            "b3IudjEuTGlzdFRlbXBsYXRlc1JlcXVlc3QaMS5nb29nbGUuY2xvdWQubW9k",
-            "ZWxhcm1vci52MS5MaXN0VGVtcGxhdGVzUmVzcG9uc2UiPtpBBnBhcmVudILT",
-            "5JMCLxItL3YxL3twYXJlbnQ9cHJvamVjdHMvKi9sb2NhdGlvbnMvKn0vdGVt",
-            "cGxhdGVzEqEBCgtHZXRUZW1wbGF0ZRIuLmdvb2dsZS5jbG91ZC5tb2RlbGFy",
-            "bW9yLnYxLkdldFRlbXBsYXRlUmVxdWVzdBokLmdvb2dsZS5jbG91ZC5tb2Rl",
-            "bGFybW9yLnYxLlRlbXBsYXRlIjzaQQRuYW1lgtPkkwIvEi0vdjEve25hbWU9",
-            "cHJvamVjdHMvKi9sb2NhdGlvbnMvKi90ZW1wbGF0ZXMvKn0SyAEKDkNyZWF0",
-            "ZVRlbXBsYXRlEjEuZ29vZ2xlLmNsb3VkLm1vZGVsYXJtb3IudjEuQ3JlYXRl",
+            "c3NhZ2VJdGVtQgTiQQEDEkcKC21hdGNoX3N0YXRlGAMgASgOMiwuZ29vZ2xl",
+            "LmNsb3VkLm1vZGVsYXJtb3IudjEuRmlsdGVyTWF0Y2hTdGF0ZUIE4kEBAxIc",
+            "Cg5yZWRhY3RlZF9pbWFnZRgEIAEoDEIE4kEBAxI+CghmaW5kaW5ncxgFIAMo",
+            "CzImLmdvb2dsZS5jbG91ZC5tb2RlbGFybW9yLnYxLlNkcEZpbmRpbmdCBOJB",
+            "AQMSHAoUZXh0cmFjdGVkX2ltYWdlX3RleHQYBiABKAkiHwoIV29yZExpc3QS",
+            "EwoFd29yZHMYASADKAlCBOJBAQIiUQoKRGljdGlvbmFyeRI5Cgl3b3JkX2xp",
+            "c3QYASABKAsyJC5nb29nbGUuY2xvdWQubW9kZWxhcm1vci52MS5Xb3JkTGlz",
+            "dEgAQggKBnNvdXJjZSIeCgVSZWdleBIVCgdwYXR0ZXJuGAEgASgJQgTiQQEC",
+            "IuoBCg1FeGNsdXNpb25SdWxlEjwKCmRpY3Rpb25hcnkYASABKAsyJi5nb29n",
+            "bGUuY2xvdWQubW9kZWxhcm1vci52MS5EaWN0aW9uYXJ5SAASMgoFcmVnZXgY",
+            "AiABKAsyIS5nb29nbGUuY2xvdWQubW9kZWxhcm1vci52MS5SZWdleEgAEkwK",
+            "Dm1hdGNoaW5nX3Njb3BlGAMgASgOMikuZ29vZ2xlLmNsb3VkLm1vZGVsYXJt",
+            "b3IudjEuTWF0Y2hpbmdTY29wZUIE4kEBAUgBiAEBQgYKBHR5cGVCEQoPX21h",
+            "dGNoaW5nX3Njb3BlIlkKCkZpbHRlclJ1bGUSQwoOZXhjbHVzaW9uX3J1bGUY",
+            "ASABKAsyKS5nb29nbGUuY2xvdWQubW9kZWxhcm1vci52MS5FeGNsdXNpb25S",
+            "dWxlSABCBgoEdHlwZSKUAQoNRmlsdGVyUnVsZVNldBJGCgxmaWx0ZXJfdHlw",
+            "ZXMYASADKA4yKi5nb29nbGUuY2xvdWQubW9kZWxhcm1vci52MS5SdWxlRmls",
+            "dGVyVHlwZUIE4kEBAhI7CgVydWxlcxgCIAMoCzImLmdvb2dsZS5jbG91ZC5t",
+            "b2RlbGFybW9yLnYxLkZpbHRlclJ1bGVCBOJBAQIiWAoSRmlsdGVyUnVsZVNl",
+            "dHRpbmdzEkIKCXJ1bGVfc2V0cxgBIAMoCzIpLmdvb2dsZS5jbG91ZC5tb2Rl",
+            "bGFybW9yLnYxLkZpbHRlclJ1bGVTZXRCBOJBAQEixgIKGlBpQW5kSmFpbGJy",
+            "ZWFrRmlsdGVyUmVzdWx0Ek8KD2V4ZWN1dGlvbl9zdGF0ZRgBIAEoDjIwLmdv",
+            "b2dsZS5jbG91ZC5tb2RlbGFybW9yLnYxLkZpbHRlckV4ZWN1dGlvblN0YXRl",
+            "QgTiQQEDEj4KDW1lc3NhZ2VfaXRlbXMYAiADKAsyJy5nb29nbGUuY2xvdWQu",
+            "bW9kZWxhcm1vci52MS5NZXNzYWdlSXRlbRJHCgttYXRjaF9zdGF0ZRgDIAEo",
+            "DjIsLmdvb2dsZS5jbG91ZC5tb2RlbGFybW9yLnYxLkZpbHRlck1hdGNoU3Rh",
+            "dGVCBOJBAQMSTgoQY29uZmlkZW5jZV9sZXZlbBgFIAEoDjI0Lmdvb2dsZS5j",
+            "bG91ZC5tb2RlbGFybW9yLnYxLkRldGVjdGlvbkNvbmZpZGVuY2VMZXZlbCLJ",
+            "AwoYTWFsaWNpb3VzVXJpRmlsdGVyUmVzdWx0Ek8KD2V4ZWN1dGlvbl9zdGF0",
+            "ZRgBIAEoDjIwLmdvb2dsZS5jbG91ZC5tb2RlbGFybW9yLnYxLkZpbHRlckV4",
+            "ZWN1dGlvblN0YXRlQgTiQQEDEj4KDW1lc3NhZ2VfaXRlbXMYAiADKAsyJy5n",
+            "b29nbGUuY2xvdWQubW9kZWxhcm1vci52MS5NZXNzYWdlSXRlbRJHCgttYXRj",
+            "aF9zdGF0ZRgDIAEoDjIsLmdvb2dsZS5jbG91ZC5tb2RlbGFybW9yLnYxLkZp",
+            "bHRlck1hdGNoU3RhdGVCBOJBAQMScQobbWFsaWNpb3VzX3VyaV9tYXRjaGVk",
+            "X2l0ZW1zGAQgAygLMkwuZ29vZ2xlLmNsb3VkLm1vZGVsYXJtb3IudjEuTWFs",
+            "aWNpb3VzVXJpRmlsdGVyUmVzdWx0Lk1hbGljaW91c1VyaU1hdGNoZWRJdGVt",
+            "GmAKF01hbGljaW91c1VyaU1hdGNoZWRJdGVtEgsKA3VyaRgBIAEoCRI4Cgls",
+            "b2NhdGlvbnMYAiADKAsyJS5nb29nbGUuY2xvdWQubW9kZWxhcm1vci52MS5S",
+            "YW5nZUluZm8iogQKFVZpcnVzU2NhbkZpbHRlclJlc3VsdBJPCg9leGVjdXRp",
+            "b25fc3RhdGUYASABKA4yMC5nb29nbGUuY2xvdWQubW9kZWxhcm1vci52MS5G",
+            "aWx0ZXJFeGVjdXRpb25TdGF0ZUIE4kEBAxI+Cg1tZXNzYWdlX2l0ZW1zGAIg",
+            "AygLMicuZ29vZ2xlLmNsb3VkLm1vZGVsYXJtb3IudjEuTWVzc2FnZUl0ZW0S",
+            "RwoLbWF0Y2hfc3RhdGUYAyABKA4yLC5nb29nbGUuY2xvdWQubW9kZWxhcm1v",
+            "ci52MS5GaWx0ZXJNYXRjaFN0YXRlQgTiQQEDEmIKFHNjYW5uZWRfY29udGVu",
+            "dF90eXBlGAQgASgOMkQuZ29vZ2xlLmNsb3VkLm1vZGVsYXJtb3IudjEuVmly",
+            "dXNTY2FuRmlsdGVyUmVzdWx0LlNjYW5uZWRDb250ZW50VHlwZRIZCgxzY2Fu",
+            "bmVkX3NpemUYBSABKANIAIgBARI+Cg12aXJ1c19kZXRhaWxzGAYgAygLMicu",
+            "Z29vZ2xlLmNsb3VkLm1vZGVsYXJtb3IudjEuVmlydXNEZXRhaWwiXwoSU2Nh",
+            "bm5lZENvbnRlbnRUeXBlEiQKIFNDQU5ORURfQ09OVEVOVF9UWVBFX1VOU1BF",
+            "Q0lGSUVEEAASCwoHVU5LTk9XThABEg0KCVBMQUlOVEVYVBACEgcKA1BERhAD",
+            "Qg8KDV9zY2FubmVkX3NpemUimwIKC1ZpcnVzRGV0YWlsEg4KBnZlbmRvchgB",
+            "IAEoCRINCgVuYW1lcxgCIAMoCRJHCgt0aHJlYXRfdHlwZRgDIAEoDjIyLmdv",
+            "b2dsZS5jbG91ZC5tb2RlbGFybW9yLnYxLlZpcnVzRGV0YWlsLlRocmVhdFR5",
+            "cGUiowEKClRocmVhdFR5cGUSGwoXVEhSRUFUX1RZUEVfVU5TUEVDSUZJRUQQ",
+            "ABILCgdVTktOT1dOEAESEQoNVklSVVNfT1JfV09STRACEhUKEU1BTElDSU9V",
+            "U19QUk9HUkFNEAMSHwobUE9URU5USUFMTFlfSEFSTUZVTF9DT05URU5UEAQS",
+            "IAocUE9URU5USUFMTFlfVU5XQU5URURfQ09OVEVOVBAFIuwBChBDc2FtRmls",
+            "dGVyUmVzdWx0Ek8KD2V4ZWN1dGlvbl9zdGF0ZRgBIAEoDjIwLmdvb2dsZS5j",
+            "bG91ZC5tb2RlbGFybW9yLnYxLkZpbHRlckV4ZWN1dGlvblN0YXRlQgTiQQED",
+            "Ej4KDW1lc3NhZ2VfaXRlbXMYAiADKAsyJy5nb29nbGUuY2xvdWQubW9kZWxh",
+            "cm1vci52MS5NZXNzYWdlSXRlbRJHCgttYXRjaF9zdGF0ZRgDIAEoDjIsLmdv",
+            "b2dsZS5jbG91ZC5tb2RlbGFybW9yLnYxLkZpbHRlck1hdGNoU3RhdGVCBOJB",
+            "AQMiuAEKC01lc3NhZ2VJdGVtEkkKDG1lc3NhZ2VfdHlwZRgBIAEoDjIzLmdv",
+            "b2dsZS5jbG91ZC5tb2RlbGFybW9yLnYxLk1lc3NhZ2VJdGVtLk1lc3NhZ2VU",
+            "eXBlEg8KB21lc3NhZ2UYAiABKAkiTQoLTWVzc2FnZVR5cGUSHAoYTUVTU0FH",
+            "RV9UWVBFX1VOU1BFQ0lGSUVEEAASCAoESU5GTxABEgsKB1dBUk5JTkcQAhIJ",
+            "CgVFUlJPUhADIkMKCVJhbmdlSW5mbxISCgVzdGFydBgBIAEoA0gAiAEBEhAK",
+            "A2VuZBgCIAEoA0gBiAEBQggKBl9zdGFydEIGCgRfZW5kKlsKEEZpbHRlck1h",
+            "dGNoU3RhdGUSIgoeRklMVEVSX01BVENIX1NUQVRFX1VOU1BFQ0lGSUVEEAAS",
+            "EgoOTk9fTUFUQ0hfRk9VTkQQARIPCgtNQVRDSF9GT1VORBACKmwKFEZpbHRl",
+            "ckV4ZWN1dGlvblN0YXRlEiYKIkZJTFRFUl9FWEVDVVRJT05fU1RBVEVfVU5T",
+            "UEVDSUZJRUQQABIVChFFWEVDVVRJT05fU1VDQ0VTUxABEhUKEUVYRUNVVElP",
+            "Tl9TS0lQUEVEEAIqdwoNUmFpRmlsdGVyVHlwZRIfChtSQUlfRklMVEVSX1RZ",
+            "UEVfVU5TUEVDSUZJRUQQABIVChFTRVhVQUxMWV9FWFBMSUNJVBACEg8KC0hB",
+            "VEVfU1BFRUNIEAMSDgoKSEFSQVNTTUVOVBAGEg0KCURBTkdFUk9VUxARKnkK",
+            "GERldGVjdGlvbkNvbmZpZGVuY2VMZXZlbBIqCiZERVRFQ1RJT05fQ09ORklE",
+            "RU5DRV9MRVZFTF9VTlNQRUNJRklFRBAAEhEKDUxPV19BTkRfQUJPVkUQARIU",
+            "ChBNRURJVU1fQU5EX0FCT1ZFEAISCAoESElHSBADKooBChRTZHBGaW5kaW5n",
+            "TGlrZWxpaG9vZBImCiJTRFBfRklORElOR19MSUtFTElIT09EX1VOU1BFQ0lG",
+            "SUVEEAASEQoNVkVSWV9VTkxJS0VMWRABEgwKCFVOTElLRUxZEAISDAoIUE9T",
+            "U0lCTEUQAxIKCgZMSUtFTFkQBBIPCgtWRVJZX0xJS0VMWRAFKlwKEEludm9j",
+            "YXRpb25SZXN1bHQSIQodSU5WT0NBVElPTl9SRVNVTFRfVU5TUEVDSUZJRUQQ",
+            "ABILCgdTVUNDRVNTEAESCwoHUEFSVElBTBACEgsKB0ZBSUxVUkUQAyppCg1T",
+            "dHJlYW1pbmdNb2RlEh4KGlNUUkVBTUlOR19NT0RFX1VOU1BFQ0lGSUVEEAAS",
+            "GwoXU1RSRUFNSU5HX01PREVfQlVGRkVSRUQQARIbChdTVFJFQU1JTkdfTU9E",
+            "RV9SRUFMVElNRRACKksKCE1vZGFsaXR5EhgKFE1PREFMSVRZX1VOU1BFQ0lG",
+            "SUVEEAASEQoNTU9EQUxJVFlfVEVYVBABEhIKDk1PREFMSVRZX0lNQUdFEAIq",
+            "vwEKEkZpbHRlclZlcnNpb25BbGlhcxIkCiBGSUxURVJfVkVSU0lPTl9BTElB",
+            "U19VTlNQRUNJRklFRBAAEh8KG0ZJTFRFUl9WRVJTSU9OX0FMSUFTX1NUQUJM",
+            "RRABEh8KG0ZJTFRFUl9WRVJTSU9OX0FMSUFTX0xBVEVTVBACEh8KG0ZJTFRF",
+            "Ul9WRVJTSU9OX0FMSUFTX0xFR0FDWRADEiAKHEZJTFRFUl9WRVJTSU9OX0FM",
+            "SUFTX1JFVElSRUQQBCpwCg1NYXRjaGluZ1Njb3BlEh4KGk1BVENISU5HX1ND",
+            "T1BFX1VOU1BFQ0lGSUVEEAASHQoZTUFUQ0hJTkdfU0NPUEVfRlVMTF9NQVRD",
+            "SBABEiAKHE1BVENISU5HX1NDT1BFX1BBUlRJQUxfTUFUQ0gQAipqCg5SdWxl",
+            "RmlsdGVyVHlwZRIgChxSVUxFX0ZJTFRFUl9UWVBFX1VOU1BFQ0lGSUVEEAAS",
+            "IgoeUFJPTVBUX0lOSkVDVElPTl9BTkRfSkFJTEJSRUFLEAESEgoOUkVTUE9O",
+            "U0lCTEVfQUkQAjLxEgoKTW9kZWxBcm1vchK0AQoNTGlzdFRlbXBsYXRlcxIw",
+            "Lmdvb2dsZS5jbG91ZC5tb2RlbGFybW9yLnYxLkxpc3RUZW1wbGF0ZXNSZXF1",
+            "ZXN0GjEuZ29vZ2xlLmNsb3VkLm1vZGVsYXJtb3IudjEuTGlzdFRlbXBsYXRl",
+            "c1Jlc3BvbnNlIj7aQQZwYXJlbnSC0+STAi8SLS92MS97cGFyZW50PXByb2pl",
+            "Y3RzLyovbG9jYXRpb25zLyp9L3RlbXBsYXRlcxKhAQoLR2V0VGVtcGxhdGUS",
+            "Li5nb29nbGUuY2xvdWQubW9kZWxhcm1vci52MS5HZXRUZW1wbGF0ZVJlcXVl",
+            "c3QaJC5nb29nbGUuY2xvdWQubW9kZWxhcm1vci52MS5UZW1wbGF0ZSI82kEE",
+            "bmFtZYLT5JMCLxItL3YxL3tuYW1lPXByb2plY3RzLyovbG9jYXRpb25zLyov",
+            "dGVtcGxhdGVzLyp9EsgBCg5DcmVhdGVUZW1wbGF0ZRIxLmdvb2dsZS5jbG91",
+            "ZC5tb2RlbGFybW9yLnYxLkNyZWF0ZVRlbXBsYXRlUmVxdWVzdBokLmdvb2ds",
+            "ZS5jbG91ZC5tb2RlbGFybW9yLnYxLlRlbXBsYXRlIl3aQRtwYXJlbnQsdGVt",
+            "cGxhdGUsdGVtcGxhdGVfaWSC0+STAjkiLS92MS97cGFyZW50PXByb2plY3Rz",
+            "LyovbG9jYXRpb25zLyp9L3RlbXBsYXRlczoIdGVtcGxhdGUSygEKDlVwZGF0",
+            "ZVRlbXBsYXRlEjEuZ29vZ2xlLmNsb3VkLm1vZGVsYXJtb3IudjEuVXBkYXRl",
             "VGVtcGxhdGVSZXF1ZXN0GiQuZ29vZ2xlLmNsb3VkLm1vZGVsYXJtb3IudjEu",
-            "VGVtcGxhdGUiXdpBG3BhcmVudCx0ZW1wbGF0ZSx0ZW1wbGF0ZV9pZILT5JMC",
-            "OSItL3YxL3twYXJlbnQ9cHJvamVjdHMvKi9sb2NhdGlvbnMvKn0vdGVtcGxh",
-            "dGVzOgh0ZW1wbGF0ZRLKAQoOVXBkYXRlVGVtcGxhdGUSMS5nb29nbGUuY2xv",
-            "dWQubW9kZWxhcm1vci52MS5VcGRhdGVUZW1wbGF0ZVJlcXVlc3QaJC5nb29n",
-            "bGUuY2xvdWQubW9kZWxhcm1vci52MS5UZW1wbGF0ZSJf2kEUdGVtcGxhdGUs",
-            "dXBkYXRlX21hc2uC0+STAkIyNi92MS97dGVtcGxhdGUubmFtZT1wcm9qZWN0",
-            "cy8qL2xvY2F0aW9ucy8qL3RlbXBsYXRlcy8qfToIdGVtcGxhdGUSmQEKDkRl",
-            "bGV0ZVRlbXBsYXRlEjEuZ29vZ2xlLmNsb3VkLm1vZGVsYXJtb3IudjEuRGVs",
-            "ZXRlVGVtcGxhdGVSZXF1ZXN0GhYuZ29vZ2xlLnByb3RvYnVmLkVtcHR5Ijza",
-            "QQRuYW1lgtPkkwIvKi0vdjEve25hbWU9cHJvamVjdHMvKi9sb2NhdGlvbnMv",
-            "Ki90ZW1wbGF0ZXMvKn0SmAIKD0dldEZsb29yU2V0dGluZxIyLmdvb2dsZS5j",
-            "bG91ZC5tb2RlbGFybW9yLnYxLkdldEZsb29yU2V0dGluZ1JlcXVlc3QaKC5n",
-            "b29nbGUuY2xvdWQubW9kZWxhcm1vci52MS5GbG9vclNldHRpbmcipgHaQQRu",
-            "YW1lgtPkkwKYARIuL3YxL3tuYW1lPXByb2plY3RzLyovbG9jYXRpb25zLyov",
-            "Zmxvb3JTZXR0aW5nfVovEi0vdjEve25hbWU9Zm9sZGVycy8qL2xvY2F0aW9u",
-            "cy8qL2Zsb29yU2V0dGluZ31aNRIzL3YxL3tuYW1lPW9yZ2FuaXphdGlvbnMv",
-            "Ki9sb2NhdGlvbnMvKi9mbG9vclNldHRpbmd9EooDChJVcGRhdGVGbG9vclNl",
-            "dHRpbmcSNS5nb29nbGUuY2xvdWQubW9kZWxhcm1vci52MS5VcGRhdGVGbG9v",
-            "clNldHRpbmdSZXF1ZXN0GiguZ29vZ2xlLmNsb3VkLm1vZGVsYXJtb3IudjEu",
-            "Rmxvb3JTZXR0aW5nIpIC2kEZZmxvb3Jfc2V0dGluZyx1cGRhdGVfbWFza4LT",
-            "5JMC7wEyPC92MS97Zmxvb3Jfc2V0dGluZy5uYW1lPXByb2plY3RzLyovbG9j",
-            "YXRpb25zLyovZmxvb3JTZXR0aW5nfToNZmxvb3Jfc2V0dGluZ1pMMjsvdjEv",
-            "e2Zsb29yX3NldHRpbmcubmFtZT1mb2xkZXJzLyovbG9jYXRpb25zLyovZmxv",
-            "b3JTZXR0aW5nfToNZmxvb3Jfc2V0dGluZ1pSMkEvdjEve2Zsb29yX3NldHRp",
-            "bmcubmFtZT1vcmdhbml6YXRpb25zLyovbG9jYXRpb25zLyovZmxvb3JTZXR0",
-            "aW5nfToNZmxvb3Jfc2V0dGluZxLQAQoSU2FuaXRpemVVc2VyUHJvbXB0EjUu",
-            "Z29vZ2xlLmNsb3VkLm1vZGVsYXJtb3IudjEuU2FuaXRpemVVc2VyUHJvbXB0",
-            "UmVxdWVzdBo2Lmdvb2dsZS5jbG91ZC5tb2RlbGFybW9yLnYxLlNhbml0aXpl",
-            "VXNlclByb21wdFJlc3BvbnNlIkuC0+STAkUiQC92MS97bmFtZT1wcm9qZWN0",
-            "cy8qL2xvY2F0aW9ucy8qL3RlbXBsYXRlcy8qfTpzYW5pdGl6ZVVzZXJQcm9t",
-            "cHQ6ASoS3AEKFVNhbml0aXplTW9kZWxSZXNwb25zZRI4Lmdvb2dsZS5jbG91",
-            "ZC5tb2RlbGFybW9yLnYxLlNhbml0aXplTW9kZWxSZXNwb25zZVJlcXVlc3Qa",
-            "OS5nb29nbGUuY2xvdWQubW9kZWxhcm1vci52MS5TYW5pdGl6ZU1vZGVsUmVz",
-            "cG9uc2VSZXNwb25zZSJOgtPkkwJIIkMvdjEve25hbWU9cHJvamVjdHMvKi9s",
-            "b2NhdGlvbnMvKi90ZW1wbGF0ZXMvKn06c2FuaXRpemVNb2RlbFJlc3BvbnNl",
-            "OgEqEo8BChhTdHJlYW1TYW5pdGl6ZVVzZXJQcm9tcHQSNS5nb29nbGUuY2xv",
-            "dWQubW9kZWxhcm1vci52MS5TYW5pdGl6ZVVzZXJQcm9tcHRSZXF1ZXN0GjYu",
-            "Z29vZ2xlLmNsb3VkLm1vZGVsYXJtb3IudjEuU2FuaXRpemVVc2VyUHJvbXB0",
-            "UmVzcG9uc2UiACgBMAESmAEKG1N0cmVhbVNhbml0aXplTW9kZWxSZXNwb25z",
-            "ZRI4Lmdvb2dsZS5jbG91ZC5tb2RlbGFybW9yLnYxLlNhbml0aXplTW9kZWxS",
-            "ZXNwb25zZVJlcXVlc3QaOS5nb29nbGUuY2xvdWQubW9kZWxhcm1vci52MS5T",
-            "YW5pdGl6ZU1vZGVsUmVzcG9uc2VSZXNwb25zZSIAKAEwARpNykEZbW9kZWxh",
-            "cm1vci5nb29nbGVhcGlzLmNvbdJBLmh0dHBzOi8vd3d3Lmdvb2dsZWFwaXMu",
-            "Y29tL2F1dGgvY2xvdWQtcGxhdGZvcm1CqQEKHmNvbS5nb29nbGUuY2xvdWQu",
-            "bW9kZWxhcm1vci52MUILVjFtYWluUHJvdG9QAVo+Y2xvdWQuZ29vZ2xlLmNv",
-            "bS9nby9tb2RlbGFybW9yL2FwaXYxL21vZGVsYXJtb3JwYjttb2RlbGFybW9y",
-            "cGKqAhpHb29nbGUuQ2xvdWQuTW9kZWxBcm1vci5WMcoCGkdvb2dsZVxDbG91",
-            "ZFxNb2RlbEFybW9yXFYxYgZwcm90bzM="));
+            "VGVtcGxhdGUiX9pBFHRlbXBsYXRlLHVwZGF0ZV9tYXNrgtPkkwJCMjYvdjEv",
+            "e3RlbXBsYXRlLm5hbWU9cHJvamVjdHMvKi9sb2NhdGlvbnMvKi90ZW1wbGF0",
+            "ZXMvKn06CHRlbXBsYXRlEpkBCg5EZWxldGVUZW1wbGF0ZRIxLmdvb2dsZS5j",
+            "bG91ZC5tb2RlbGFybW9yLnYxLkRlbGV0ZVRlbXBsYXRlUmVxdWVzdBoWLmdv",
+            "b2dsZS5wcm90b2J1Zi5FbXB0eSI82kEEbmFtZYLT5JMCLyotL3YxL3tuYW1l",
+            "PXByb2plY3RzLyovbG9jYXRpb25zLyovdGVtcGxhdGVzLyp9EpgCCg9HZXRG",
+            "bG9vclNldHRpbmcSMi5nb29nbGUuY2xvdWQubW9kZWxhcm1vci52MS5HZXRG",
+            "bG9vclNldHRpbmdSZXF1ZXN0GiguZ29vZ2xlLmNsb3VkLm1vZGVsYXJtb3Iu",
+            "djEuRmxvb3JTZXR0aW5nIqYB2kEEbmFtZYLT5JMCmAESLi92MS97bmFtZT1w",
+            "cm9qZWN0cy8qL2xvY2F0aW9ucy8qL2Zsb29yU2V0dGluZ31aLxItL3YxL3tu",
+            "YW1lPWZvbGRlcnMvKi9sb2NhdGlvbnMvKi9mbG9vclNldHRpbmd9WjUSMy92",
+            "MS97bmFtZT1vcmdhbml6YXRpb25zLyovbG9jYXRpb25zLyovZmxvb3JTZXR0",
+            "aW5nfRKKAwoSVXBkYXRlRmxvb3JTZXR0aW5nEjUuZ29vZ2xlLmNsb3VkLm1v",
+            "ZGVsYXJtb3IudjEuVXBkYXRlRmxvb3JTZXR0aW5nUmVxdWVzdBooLmdvb2ds",
+            "ZS5jbG91ZC5tb2RlbGFybW9yLnYxLkZsb29yU2V0dGluZyKSAtpBGWZsb29y",
+            "X3NldHRpbmcsdXBkYXRlX21hc2uC0+STAu8BMjwvdjEve2Zsb29yX3NldHRp",
+            "bmcubmFtZT1wcm9qZWN0cy8qL2xvY2F0aW9ucy8qL2Zsb29yU2V0dGluZ306",
+            "DWZsb29yX3NldHRpbmdaTDI7L3YxL3tmbG9vcl9zZXR0aW5nLm5hbWU9Zm9s",
+            "ZGVycy8qL2xvY2F0aW9ucy8qL2Zsb29yU2V0dGluZ306DWZsb29yX3NldHRp",
+            "bmdaUjJBL3YxL3tmbG9vcl9zZXR0aW5nLm5hbWU9b3JnYW5pemF0aW9ucy8q",
+            "L2xvY2F0aW9ucy8qL2Zsb29yU2V0dGluZ306DWZsb29yX3NldHRpbmcS0AEK",
+            "ElNhbml0aXplVXNlclByb21wdBI1Lmdvb2dsZS5jbG91ZC5tb2RlbGFybW9y",
+            "LnYxLlNhbml0aXplVXNlclByb21wdFJlcXVlc3QaNi5nb29nbGUuY2xvdWQu",
+            "bW9kZWxhcm1vci52MS5TYW5pdGl6ZVVzZXJQcm9tcHRSZXNwb25zZSJLgtPk",
+            "kwJFIkAvdjEve25hbWU9cHJvamVjdHMvKi9sb2NhdGlvbnMvKi90ZW1wbGF0",
+            "ZXMvKn06c2FuaXRpemVVc2VyUHJvbXB0OgEqEtwBChVTYW5pdGl6ZU1vZGVs",
+            "UmVzcG9uc2USOC5nb29nbGUuY2xvdWQubW9kZWxhcm1vci52MS5TYW5pdGl6",
+            "ZU1vZGVsUmVzcG9uc2VSZXF1ZXN0GjkuZ29vZ2xlLmNsb3VkLm1vZGVsYXJt",
+            "b3IudjEuU2FuaXRpemVNb2RlbFJlc3BvbnNlUmVzcG9uc2UiToLT5JMCSCJD",
+            "L3YxL3tuYW1lPXByb2plY3RzLyovbG9jYXRpb25zLyovdGVtcGxhdGVzLyp9",
+            "OnNhbml0aXplTW9kZWxSZXNwb25zZToBKhKPAQoYU3RyZWFtU2FuaXRpemVV",
+            "c2VyUHJvbXB0EjUuZ29vZ2xlLmNsb3VkLm1vZGVsYXJtb3IudjEuU2FuaXRp",
+            "emVVc2VyUHJvbXB0UmVxdWVzdBo2Lmdvb2dsZS5jbG91ZC5tb2RlbGFybW9y",
+            "LnYxLlNhbml0aXplVXNlclByb21wdFJlc3BvbnNlIgAoATABEpgBChtTdHJl",
+            "YW1TYW5pdGl6ZU1vZGVsUmVzcG9uc2USOC5nb29nbGUuY2xvdWQubW9kZWxh",
+            "cm1vci52MS5TYW5pdGl6ZU1vZGVsUmVzcG9uc2VSZXF1ZXN0GjkuZ29vZ2xl",
+            "LmNsb3VkLm1vZGVsYXJtb3IudjEuU2FuaXRpemVNb2RlbFJlc3BvbnNlUmVz",
+            "cG9uc2UiACgBMAEaTcpBGW1vZGVsYXJtb3IuZ29vZ2xlYXBpcy5jb23SQS5o",
+            "dHRwczovL3d3dy5nb29nbGVhcGlzLmNvbS9hdXRoL2Nsb3VkLXBsYXRmb3Jt",
+            "QqkBCh5jb20uZ29vZ2xlLmNsb3VkLm1vZGVsYXJtb3IudjFCC1YxbWFpblBy",
+            "b3RvUAFaPmNsb3VkLmdvb2dsZS5jb20vZ28vbW9kZWxhcm1vci9hcGl2MS9t",
+            "b2RlbGFybW9ycGI7bW9kZWxhcm1vcnBiqgIaR29vZ2xlLkNsb3VkLk1vZGVs",
+            "QXJtb3IuVjHKAhpHb29nbGVcQ2xvdWRcTW9kZWxBcm1vclxWMWIGcHJvdG8z"));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Api.AnnotationsReflection.Descriptor, global::Google.Api.ClientReflection.Descriptor, global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.FieldInfoReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.EmptyReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.FieldMaskReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.TimestampReflection.Descriptor, global::Google.Type.DateReflection.Descriptor, },
-          new pbr::GeneratedClrTypeInfo(new[] {typeof(global::Google.Cloud.ModelArmor.V1.FilterMatchState), typeof(global::Google.Cloud.ModelArmor.V1.FilterExecutionState), typeof(global::Google.Cloud.ModelArmor.V1.RaiFilterType), typeof(global::Google.Cloud.ModelArmor.V1.DetectionConfidenceLevel), typeof(global::Google.Cloud.ModelArmor.V1.SdpFindingLikelihood), typeof(global::Google.Cloud.ModelArmor.V1.InvocationResult), typeof(global::Google.Cloud.ModelArmor.V1.StreamingMode), typeof(global::Google.Cloud.ModelArmor.V1.Modality), }, null, new pbr::GeneratedClrTypeInfo[] {
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.Template), global::Google.Cloud.ModelArmor.V1.Template.Parser, new[]{ "Name", "CreateTime", "UpdateTime", "Labels", "FilterConfig", "TemplateMetadata" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.Template.Types.TemplateMetadata), global::Google.Cloud.ModelArmor.V1.Template.Types.TemplateMetadata.Parser, new[]{ "IgnorePartialInvocationFailures", "CustomPromptSafetyErrorCode", "CustomPromptSafetyErrorMessage", "CustomLlmResponseSafetyErrorCode", "CustomLlmResponseSafetyErrorMessage", "LogTemplateOperations", "LogSanitizeOperations", "EnforcementType", "MultiLanguageDetection", "Modalities" }, null, new[]{ typeof(global::Google.Cloud.ModelArmor.V1.Template.Types.TemplateMetadata.Types.EnforcementType) }, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.Template.Types.TemplateMetadata.Types.MultiLanguageDetection), global::Google.Cloud.ModelArmor.V1.Template.Types.TemplateMetadata.Types.MultiLanguageDetection.Parser, new[]{ "EnableMultiLanguageDetection" }, null, null, null, null)}),
+          new pbr::GeneratedClrTypeInfo(new[] {typeof(global::Google.Cloud.ModelArmor.V1.FilterMatchState), typeof(global::Google.Cloud.ModelArmor.V1.FilterExecutionState), typeof(global::Google.Cloud.ModelArmor.V1.RaiFilterType), typeof(global::Google.Cloud.ModelArmor.V1.DetectionConfidenceLevel), typeof(global::Google.Cloud.ModelArmor.V1.SdpFindingLikelihood), typeof(global::Google.Cloud.ModelArmor.V1.InvocationResult), typeof(global::Google.Cloud.ModelArmor.V1.StreamingMode), typeof(global::Google.Cloud.ModelArmor.V1.Modality), typeof(global::Google.Cloud.ModelArmor.V1.FilterVersionAlias), typeof(global::Google.Cloud.ModelArmor.V1.MatchingScope), typeof(global::Google.Cloud.ModelArmor.V1.RuleFilterType), }, null, new pbr::GeneratedClrTypeInfo[] {
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.FilterVersionSelector), global::Google.Cloud.ModelArmor.V1.FilterVersionSelector.Parser, new[]{ "Version", "Alias" }, new[]{ "VersionSpec" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.Template), global::Google.Cloud.ModelArmor.V1.Template.Parser, new[]{ "Name", "CreateTime", "UpdateTime", "Labels", "FilterConfig", "TemplateMetadata" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.Template.Types.TemplateMetadata), global::Google.Cloud.ModelArmor.V1.Template.Types.TemplateMetadata.Parser, new[]{ "IgnorePartialInvocationFailures", "CustomPromptSafetyErrorCode", "CustomPromptSafetyErrorMessage", "CustomLlmResponseSafetyErrorCode", "CustomLlmResponseSafetyErrorMessage", "LogTemplateOperations", "LogSanitizeOperations", "EnforcementType", "MultiLanguageDetection", "FilterVersionSelector", "Modalities", "DataResidencyCompliant" }, new[]{ "FilterVersionSelector", "DataResidencyCompliant" }, new[]{ typeof(global::Google.Cloud.ModelArmor.V1.Template.Types.TemplateMetadata.Types.EnforcementType) }, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.Template.Types.TemplateMetadata.Types.MultiLanguageDetection), global::Google.Cloud.ModelArmor.V1.Template.Types.TemplateMetadata.Types.MultiLanguageDetection.Parser, new[]{ "EnableMultiLanguageDetection" }, null, null, null, null)}),
             null, }),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.FloorSetting), global::Google.Cloud.ModelArmor.V1.FloorSetting.Parser, new[]{ "Name", "CreateTime", "UpdateTime", "FilterConfig", "EnableFloorSettingEnforcement", "IntegratedServices", "AiPlatformFloorSetting", "FloorSettingMetadata" }, new[]{ "EnableFloorSettingEnforcement", "AiPlatformFloorSetting" }, new[]{ typeof(global::Google.Cloud.ModelArmor.V1.FloorSetting.Types.IntegratedService) }, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.FloorSetting.Types.FloorSettingMetadata), global::Google.Cloud.ModelArmor.V1.FloorSetting.Types.FloorSettingMetadata.Parser, new[]{ "MultiLanguageDetection" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.FloorSetting.Types.FloorSettingMetadata.Types.MultiLanguageDetection), global::Google.Cloud.ModelArmor.V1.FloorSetting.Types.FloorSettingMetadata.Types.MultiLanguageDetection.Parser, new[]{ "EnableMultiLanguageDetection" }, null, null, null, null)})}),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.FloorSetting), global::Google.Cloud.ModelArmor.V1.FloorSetting.Parser, new[]{ "Name", "CreateTime", "UpdateTime", "FilterConfig", "EnableFloorSettingEnforcement", "IntegratedServices", "AiPlatformFloorSetting", "FloorSettingMetadata", "GoogleMcpServerFloorSetting" }, new[]{ "EnableFloorSettingEnforcement", "AiPlatformFloorSetting", "GoogleMcpServerFloorSetting" }, new[]{ typeof(global::Google.Cloud.ModelArmor.V1.FloorSetting.Types.IntegratedService) }, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.FloorSetting.Types.FloorSettingMetadata), global::Google.Cloud.ModelArmor.V1.FloorSetting.Types.FloorSettingMetadata.Parser, new[]{ "MultiLanguageDetection" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.FloorSetting.Types.FloorSettingMetadata.Types.MultiLanguageDetection), global::Google.Cloud.ModelArmor.V1.FloorSetting.Types.FloorSettingMetadata.Types.MultiLanguageDetection.Parser, new[]{ "EnableMultiLanguageDetection" }, null, null, null, null)})}),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.McpServerFloorSetting), global::Google.Cloud.ModelArmor.V1.McpServerFloorSetting.Parser, new[]{ "InspectOnly", "InspectAndBlock", "EnableCloudLogging" }, new[]{ "EnforcementType" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.AiPlatformFloorSetting), global::Google.Cloud.ModelArmor.V1.AiPlatformFloorSetting.Parser, new[]{ "InspectOnly", "InspectAndBlock", "EnableCloudLogging" }, new[]{ "EnforcementType" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.ListTemplatesRequest), global::Google.Cloud.ModelArmor.V1.ListTemplatesRequest.Parser, new[]{ "Parent", "PageSize", "PageToken", "Filter", "OrderBy" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.ListTemplatesResponse), global::Google.Cloud.ModelArmor.V1.ListTemplatesResponse.Parser, new[]{ "Templates", "NextPageToken", "Unreachable" }, null, null, null, null),
@@ -415,7 +480,8 @@ namespace Google.Cloud.ModelArmor.V1 {
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.DeleteTemplateRequest), global::Google.Cloud.ModelArmor.V1.DeleteTemplateRequest.Parser, new[]{ "Name", "RequestId" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.GetFloorSettingRequest), global::Google.Cloud.ModelArmor.V1.GetFloorSettingRequest.Parser, new[]{ "Name" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.UpdateFloorSettingRequest), global::Google.Cloud.ModelArmor.V1.UpdateFloorSettingRequest.Parser, new[]{ "FloorSetting", "UpdateMask" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.FilterConfig), global::Google.Cloud.ModelArmor.V1.FilterConfig.Parser, new[]{ "RaiSettings", "SdpSettings", "PiAndJailbreakFilterSettings", "MaliciousUriFilterSettings" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.FilterConfig), global::Google.Cloud.ModelArmor.V1.FilterConfig.Parser, new[]{ "RaiSettings", "SdpSettings", "PiAndJailbreakFilterSettings", "MaliciousUriFilterSettings", "FilterRuleSettings", "CsamFilterSettings" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.CsamFilterSettings), global::Google.Cloud.ModelArmor.V1.CsamFilterSettings.Parser, new[]{ "FilterEnforcement", "ConfidenceLevel" }, null, new[]{ typeof(global::Google.Cloud.ModelArmor.V1.CsamFilterSettings.Types.CsamFilterEnforcement) }, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.PiAndJailbreakFilterSettings), global::Google.Cloud.ModelArmor.V1.PiAndJailbreakFilterSettings.Parser, new[]{ "FilterEnforcement", "ConfidenceLevel" }, null, new[]{ typeof(global::Google.Cloud.ModelArmor.V1.PiAndJailbreakFilterSettings.Types.PiAndJailbreakFilterEnforcement) }, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.MaliciousUriFilterSettings), global::Google.Cloud.ModelArmor.V1.MaliciousUriFilterSettings.Parser, new[]{ "FilterEnforcement" }, null, new[]{ typeof(global::Google.Cloud.ModelArmor.V1.MaliciousUriFilterSettings.Types.MaliciousUriFilterEnforcement) }, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.RaiFilterSettings), global::Google.Cloud.ModelArmor.V1.RaiFilterSettings.Parser, new[]{ "RaiFilters" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.RaiFilterSettings.Types.RaiFilter), global::Google.Cloud.ModelArmor.V1.RaiFilterSettings.Types.RaiFilter.Parser, new[]{ "FilterType", "ConfidenceLevel" }, null, null, null, null)}),
@@ -426,7 +492,8 @@ namespace Google.Cloud.ModelArmor.V1 {
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.SanitizeModelResponseRequest), global::Google.Cloud.ModelArmor.V1.SanitizeModelResponseRequest.Parser, new[]{ "Name", "ModelResponseData", "UserPrompt", "MultiLanguageDetectionMetadata", "StreamingMode" }, new[]{ "StreamingMode" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.SanitizeUserPromptResponse), global::Google.Cloud.ModelArmor.V1.SanitizeUserPromptResponse.Parser, new[]{ "SanitizationResult" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.SanitizeModelResponseResponse), global::Google.Cloud.ModelArmor.V1.SanitizeModelResponseResponse.Parser, new[]{ "SanitizationResult" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.SanitizationResult), global::Google.Cloud.ModelArmor.V1.SanitizationResult.Parser, new[]{ "FilterMatchState", "FilterResults", "InvocationResult", "SanitizationMetadata" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.SanitizationResult.Types.SanitizationMetadata), global::Google.Cloud.ModelArmor.V1.SanitizationResult.Types.SanitizationMetadata.Parser, new[]{ "ErrorCode", "ErrorMessage", "IgnorePartialInvocationFailures", "StreamChunkProcessed" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.FilterVersionConfig), global::Google.Cloud.ModelArmor.V1.FilterVersionConfig.Parser, new[]{ "FilterVersion", "FilterVersionAlias", "ReleaseDate", "ProjectedDeprecationDate", "MessageItems" }, new[]{ "FilterVersionAlias", "ReleaseDate", "ProjectedDeprecationDate" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.SanitizationResult), global::Google.Cloud.ModelArmor.V1.SanitizationResult.Parser, new[]{ "FilterMatchState", "FilterResults", "InvocationResult", "SanitizationMetadata" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.SanitizationResult.Types.SanitizationMetadata), global::Google.Cloud.ModelArmor.V1.SanitizationResult.Types.SanitizationMetadata.Parser, new[]{ "ErrorCode", "ErrorMessage", "IgnorePartialInvocationFailures", "StreamChunkProcessed", "FilterVersionConfig" }, null, null, null, null),
             null, }),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.MultiLanguageDetectionMetadata), global::Google.Cloud.ModelArmor.V1.MultiLanguageDetectionMetadata.Parser, new[]{ "SourceLanguage", "EnableMultiLanguageDetection" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.FilterResult), global::Google.Cloud.ModelArmor.V1.FilterResult.Parser, new[]{ "RaiFilterResult", "SdpFilterResult", "PiAndJailbreakFilterResult", "MaliciousUriFilterResult", "CsamFilterFilterResult", "VirusScanFilterResult" }, new[]{ "FilterResult" }, null, null, null),
@@ -435,12 +502,19 @@ namespace Google.Cloud.ModelArmor.V1 {
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.SdpFilterResult), global::Google.Cloud.ModelArmor.V1.SdpFilterResult.Parser, new[]{ "InspectResult", "DeidentifyResult", "RedactResult" }, new[]{ "Result" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.SdpInspectResult), global::Google.Cloud.ModelArmor.V1.SdpInspectResult.Parser, new[]{ "ExecutionState", "MessageItems", "MatchState", "Findings", "FindingsTruncated", "ExtractedImageText" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.DataItem), global::Google.Cloud.ModelArmor.V1.DataItem.Parser, new[]{ "Text", "ByteItem" }, new[]{ "DataItem" }, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.ByteDataItem), global::Google.Cloud.ModelArmor.V1.ByteDataItem.Parser, new[]{ "ByteDataType", "ByteData" }, null, new[]{ typeof(global::Google.Cloud.ModelArmor.V1.ByteDataItem.Types.ByteItemType) }, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.ByteDataItem), global::Google.Cloud.ModelArmor.V1.ByteDataItem.Parser, new[]{ "ByteDataType", "ByteData", "FileLabel" }, null, new[]{ typeof(global::Google.Cloud.ModelArmor.V1.ByteDataItem.Types.ByteItemType) }, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.SdpDeidentifyResult), global::Google.Cloud.ModelArmor.V1.SdpDeidentifyResult.Parser, new[]{ "ExecutionState", "MessageItems", "MatchState", "Data", "TransformedBytes", "InfoTypes" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.SdpImageFindingLocation), global::Google.Cloud.ModelArmor.V1.SdpImageFindingLocation.Parser, new[]{ "BoundingBoxes" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.SdpImageFindingLocation.Types.SdpBoundingBox), global::Google.Cloud.ModelArmor.V1.SdpImageFindingLocation.Types.SdpBoundingBox.Parser, new[]{ "Top", "Left", "Width", "Height" }, null, null, null, null)}),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.SdpContentLocation), global::Google.Cloud.ModelArmor.V1.SdpContentLocation.Parser, new[]{ "ImageFindingLocation", "ContainerName" }, new[]{ "Location" }, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.SdpFinding), global::Google.Cloud.ModelArmor.V1.SdpFinding.Parser, new[]{ "InfoType", "Likelihood", "Location" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.SdpFinding.Types.SdpFindingLocation), global::Google.Cloud.ModelArmor.V1.SdpFinding.Types.SdpFindingLocation.Parser, new[]{ "ByteRange", "CodepointRange", "ContentLocations" }, null, null, null, null)}),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.SdpRedactResult), global::Google.Cloud.ModelArmor.V1.SdpRedactResult.Parser, new[]{ "ExecutionState", "MessageItems", "MatchState", "RedactedImage", "Findings", "ExtractedImageText" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.WordList), global::Google.Cloud.ModelArmor.V1.WordList.Parser, new[]{ "Words" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.Dictionary), global::Google.Cloud.ModelArmor.V1.Dictionary.Parser, new[]{ "WordList" }, new[]{ "Source" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.Regex), global::Google.Cloud.ModelArmor.V1.Regex.Parser, new[]{ "Pattern" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.ExclusionRule), global::Google.Cloud.ModelArmor.V1.ExclusionRule.Parser, new[]{ "Dictionary", "Regex", "MatchingScope" }, new[]{ "Type", "MatchingScope" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.FilterRule), global::Google.Cloud.ModelArmor.V1.FilterRule.Parser, new[]{ "ExclusionRule" }, new[]{ "Type" }, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.FilterRuleSet), global::Google.Cloud.ModelArmor.V1.FilterRuleSet.Parser, new[]{ "FilterTypes", "Rules" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.FilterRuleSettings), global::Google.Cloud.ModelArmor.V1.FilterRuleSettings.Parser, new[]{ "RuleSets" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.PiAndJailbreakFilterResult), global::Google.Cloud.ModelArmor.V1.PiAndJailbreakFilterResult.Parser, new[]{ "ExecutionState", "MessageItems", "MatchState", "ConfidenceLevel" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.MaliciousUriFilterResult), global::Google.Cloud.ModelArmor.V1.MaliciousUriFilterResult.Parser, new[]{ "ExecutionState", "MessageItems", "MatchState", "MaliciousUriMatchedItems" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.MaliciousUriFilterResult.Types.MaliciousUriMatchedItem), global::Google.Cloud.ModelArmor.V1.MaliciousUriFilterResult.Types.MaliciousUriMatchedItem.Parser, new[]{ "Uri", "Locations" }, null, null, null, null)}),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.ModelArmor.V1.VirusScanFilterResult), global::Google.Cloud.ModelArmor.V1.VirusScanFilterResult.Parser, new[]{ "ExecutionState", "MessageItems", "MatchState", "ScannedContentType", "ScannedSize", "VirusDetails" }, new[]{ "ScannedSize" }, new[]{ typeof(global::Google.Cloud.ModelArmor.V1.VirusScanFilterResult.Types.ScannedContentType) }, null, null),
@@ -614,8 +688,8 @@ namespace Google.Cloud.ModelArmor.V1 {
   }
 
   /// <summary>
-  /// This enum is used in the TemplateMetadata message to indicate the modality
-  /// supported for sanitize API calls.
+  /// This enum is used in the TemplateMetadata and FloorSettingMetadata messages
+  /// to indicate the modality supported for sanitize API calls.
   /// </summary>
   public enum Modality {
     /// <summary>
@@ -636,9 +710,407 @@ namespace Google.Cloud.ModelArmor.V1 {
     [pbr::OriginalName("MODALITY_IMAGE")] Image = 2,
   }
 
+  /// <summary>
+  /// Enum for Filter Version Aliases.
+  /// These aliases provide a way to always point to a specific track
+  /// without needing to update the version in templates.
+  /// </summary>
+  public enum FilterVersionAlias {
+    /// <summary>
+    /// The default value. If used, it will resolve to the `STABLE` alias.
+    /// </summary>
+    [pbr::OriginalName("FILTER_VERSION_ALIAS_UNSPECIFIED")] Unspecified = 0,
+    /// <summary>
+    /// `STABLE` alias points to the most recent stable model version.
+    /// Using this alias means no code changes are required when a new model
+    /// becomes the stable version.
+    /// </summary>
+    [pbr::OriginalName("FILTER_VERSION_ALIAS_STABLE")] Stable = 1,
+    /// <summary>
+    /// `LATEST` alias points to the newest model version available.
+    /// This version is subject to frequent revisions and offers SLO guarantees
+    /// but does not assure stability, providing the most current security
+    /// protections.
+    /// </summary>
+    [pbr::OriginalName("FILTER_VERSION_ALIAS_LATEST")] Latest = 2,
+    /// <summary>
+    /// `LEGACY` alias could be used for sanitization operations for a
+    /// transition period. New templates cannot be created with this version.
+    /// </summary>
+    [pbr::OriginalName("FILTER_VERSION_ALIAS_LEGACY")] Legacy = 3,
+    /// <summary>
+    /// `RETIRED` alias could be used for versions that are no longer available
+    /// to be used. While new templates cannot be created with this alias, any
+    /// existing template or request using `RETIRED` version will fall back to
+    /// the current `STABLE` version for sanitization operations.
+    /// </summary>
+    [pbr::OriginalName("FILTER_VERSION_ALIAS_RETIRED")] Retired = 4,
+  }
+
+  /// <summary>
+  /// Defines the scope of the match for a rule.
+  ///
+  /// Additional values may be added to this enum in the future.
+  /// </summary>
+  public enum MatchingScope {
+    /// <summary>
+    /// Unspecified matching scope.
+    /// </summary>
+    [pbr::OriginalName("MATCHING_SCOPE_UNSPECIFIED")] Unspecified = 0,
+    /// <summary>
+    /// Full match.
+    ///
+    /// - Dictionary: the dictionary match covers the entire input content
+    /// - Regular expression: the regular expression pattern matches the entire
+    /// input content
+    /// </summary>
+    [pbr::OriginalName("MATCHING_SCOPE_FULL_MATCH")] FullMatch = 1,
+    /// <summary>
+    /// Partial match.
+    ///
+    /// - Dictionary: at least one of the tokens in the input content matches
+    /// - Regular expression: substring of the input content matches the regular
+    /// expression pattern
+    /// </summary>
+    [pbr::OriginalName("MATCHING_SCOPE_PARTIAL_MATCH")] PartialMatch = 2,
+  }
+
+  /// <summary>
+  /// Model Armor Filter types supported for rules.
+  /// </summary>
+  public enum RuleFilterType {
+    /// <summary>
+    /// Unspecified filter type.
+    /// </summary>
+    [pbr::OriginalName("RULE_FILTER_TYPE_UNSPECIFIED")] Unspecified = 0,
+    /// <summary>
+    /// Prompt injection and jailbreak filter.
+    /// </summary>
+    [pbr::OriginalName("PROMPT_INJECTION_AND_JAILBREAK")] PromptInjectionAndJailbreak = 1,
+    /// <summary>
+    /// Responsible AI filter.
+    /// </summary>
+    [pbr::OriginalName("RESPONSIBLE_AI")] ResponsibleAi = 2,
+  }
+
   #endregion
 
   #region Messages
+  /// <summary>
+  /// Represents the configuration for selecting a Filter Version.
+  /// Allows customers to choose to use either a specific version or a predefined
+  /// alias.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class FilterVersionSelector : pb::IMessage<FilterVersionSelector>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<FilterVersionSelector> _parser = new pb::MessageParser<FilterVersionSelector>(() => new FilterVersionSelector());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<FilterVersionSelector> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[0]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public FilterVersionSelector() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public FilterVersionSelector(FilterVersionSelector other) : this() {
+      switch (other.VersionSpecCase) {
+        case VersionSpecOneofCase.Version:
+          Version = other.Version;
+          break;
+        case VersionSpecOneofCase.Alias:
+          Alias = other.Alias;
+          break;
+      }
+
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public FilterVersionSelector Clone() {
+      return new FilterVersionSelector(this);
+    }
+
+    /// <summary>Field number for the "version" field.</summary>
+    public const int VersionFieldNumber = 1;
+    /// <summary>
+    /// Allows customers to pin to a specific, immutable Filter Version.
+    /// This provides stability, as this will not change after a version upgrade.
+    /// Expected format is a case-sensitive string, e.g., "v1", "v2".
+    /// Requests providing an invalid or non-existent version string will be
+    /// rejected with an `INVALID_ARGUMENT` error.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Version {
+      get { return HasVersion ? (string) versionSpec_ : ""; }
+      set {
+        versionSpec_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+        versionSpecCase_ = VersionSpecOneofCase.Version;
+      }
+    }
+    /// <summary>Gets whether the "version" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasVersion {
+      get { return versionSpecCase_ == VersionSpecOneofCase.Version; }
+    }
+    /// <summary> Clears the value of the oneof if it's currently set to "version" </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearVersion() {
+      if (HasVersion) {
+        ClearVersionSpec();
+      }
+    }
+
+    /// <summary>Field number for the "alias" field.</summary>
+    public const int AliasFieldNumber = 2;
+    /// <summary>
+    /// Allows customers to use a predefined alias that dynamically
+    /// points to a specific version based on internal upgrades.
+    /// This offers flexibility and reduces the need for template updates.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.ModelArmor.V1.FilterVersionAlias Alias {
+      get { return HasAlias ? (global::Google.Cloud.ModelArmor.V1.FilterVersionAlias) versionSpec_ : global::Google.Cloud.ModelArmor.V1.FilterVersionAlias.Unspecified; }
+      set {
+        versionSpec_ = value;
+        versionSpecCase_ = VersionSpecOneofCase.Alias;
+      }
+    }
+    /// <summary>Gets whether the "alias" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasAlias {
+      get { return versionSpecCase_ == VersionSpecOneofCase.Alias; }
+    }
+    /// <summary> Clears the value of the oneof if it's currently set to "alias" </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearAlias() {
+      if (HasAlias) {
+        ClearVersionSpec();
+      }
+    }
+
+    private object versionSpec_;
+    /// <summary>Enum of possible cases for the "version_spec" oneof.</summary>
+    public enum VersionSpecOneofCase {
+      None = 0,
+      Version = 1,
+      Alias = 2,
+    }
+    private VersionSpecOneofCase versionSpecCase_ = VersionSpecOneofCase.None;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public VersionSpecOneofCase VersionSpecCase {
+      get { return versionSpecCase_; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearVersionSpec() {
+      versionSpecCase_ = VersionSpecOneofCase.None;
+      versionSpec_ = null;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as FilterVersionSelector);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(FilterVersionSelector other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Version != other.Version) return false;
+      if (Alias != other.Alias) return false;
+      if (VersionSpecCase != other.VersionSpecCase) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (HasVersion) hash ^= Version.GetHashCode();
+      if (HasAlias) hash ^= Alias.GetHashCode();
+      hash ^= (int) versionSpecCase_;
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (HasVersion) {
+        output.WriteRawTag(10);
+        output.WriteString(Version);
+      }
+      if (HasAlias) {
+        output.WriteRawTag(16);
+        output.WriteEnum((int) Alias);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (HasVersion) {
+        output.WriteRawTag(10);
+        output.WriteString(Version);
+      }
+      if (HasAlias) {
+        output.WriteRawTag(16);
+        output.WriteEnum((int) Alias);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (HasVersion) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Version);
+      }
+      if (HasAlias) {
+        size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) Alias);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(FilterVersionSelector other) {
+      if (other == null) {
+        return;
+      }
+      switch (other.VersionSpecCase) {
+        case VersionSpecOneofCase.Version:
+          Version = other.Version;
+          break;
+        case VersionSpecOneofCase.Alias:
+          Alias = other.Alias;
+          break;
+      }
+
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Version = input.ReadString();
+            break;
+          }
+          case 16: {
+            versionSpec_ = input.ReadEnum();
+            versionSpecCase_ = VersionSpecOneofCase.Alias;
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Version = input.ReadString();
+            break;
+          }
+          case 16: {
+            versionSpec_ = input.ReadEnum();
+            versionSpecCase_ = VersionSpecOneofCase.Alias;
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
   /// <summary>
   /// Message describing Template resource
   /// </summary>
@@ -657,7 +1129,7 @@ namespace Google.Cloud.ModelArmor.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[0]; }
+      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[1]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -1082,6 +1554,7 @@ namespace Google.Cloud.ModelArmor.V1 {
       {
         private static readonly pb::MessageParser<TemplateMetadata> _parser = new pb::MessageParser<TemplateMetadata>(() => new TemplateMetadata());
         private pb::UnknownFieldSet _unknownFields;
+        private int _hasBits0;
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
         public static pb::MessageParser<TemplateMetadata> Parser { get { return _parser; } }
@@ -1109,6 +1582,7 @@ namespace Google.Cloud.ModelArmor.V1 {
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
         public TemplateMetadata(TemplateMetadata other) : this() {
+          _hasBits0 = other._hasBits0;
           ignorePartialInvocationFailures_ = other.ignorePartialInvocationFailures_;
           customPromptSafetyErrorCode_ = other.customPromptSafetyErrorCode_;
           customPromptSafetyErrorMessage_ = other.customPromptSafetyErrorMessage_;
@@ -1118,7 +1592,9 @@ namespace Google.Cloud.ModelArmor.V1 {
           logSanitizeOperations_ = other.logSanitizeOperations_;
           enforcementType_ = other.enforcementType_;
           multiLanguageDetection_ = other.multiLanguageDetection_ != null ? other.multiLanguageDetection_.Clone() : null;
+          filterVersionSelector_ = other.filterVersionSelector_ != null ? other.filterVersionSelector_.Clone() : null;
           modalities_ = other.modalities_.Clone();
+          dataResidencyCompliant_ = other.dataResidencyCompliant_;
           _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
         }
 
@@ -1268,6 +1744,24 @@ namespace Google.Cloud.ModelArmor.V1 {
           }
         }
 
+        /// <summary>Field number for the "filter_version_selector" field.</summary>
+        public const int FilterVersionSelectorFieldNumber = 10;
+        private global::Google.Cloud.ModelArmor.V1.FilterVersionSelector filterVersionSelector_;
+        /// <summary>
+        /// Optional. Specifies the configuration for the Filter version to be used.
+        /// If this field is populated, it takes precedence over any values set in
+        /// the deprecated `filter_version` fields within `RaiFilterSettings`,
+        /// `PiAndJailbreakFilterSettings`.
+        /// </summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public global::Google.Cloud.ModelArmor.V1.FilterVersionSelector FilterVersionSelector {
+          get { return filterVersionSelector_; }
+          set {
+            filterVersionSelector_ = value;
+          }
+        }
+
         /// <summary>Field number for the "modalities" field.</summary>
         public const int ModalitiesFieldNumber = 11;
         private static readonly pb::FieldCodec<global::Google.Cloud.ModelArmor.V1.Modality> _repeated_modalities_codec
@@ -1275,12 +1769,45 @@ namespace Google.Cloud.ModelArmor.V1 {
         private readonly pbc::RepeatedField<global::Google.Cloud.ModelArmor.V1.Modality> modalities_ = new pbc::RepeatedField<global::Google.Cloud.ModelArmor.V1.Modality>();
         /// <summary>
         /// Optional. Specifies the modalities to scan.
-        /// If empty, only text modality will be scanned.
+        /// If not specified or empty, only text modality will be scanned.
         /// </summary>
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
         public pbc::RepeatedField<global::Google.Cloud.ModelArmor.V1.Modality> Modalities {
           get { return modalities_; }
+        }
+
+        /// <summary>Field number for the "data_residency_compliant" field.</summary>
+        public const int DataResidencyCompliantFieldNumber = 12;
+        private readonly static bool DataResidencyCompliantDefaultValue = false;
+
+        private bool dataResidencyCompliant_;
+        /// <summary>
+        /// Optional. Indicates whether the template is subject to data residency
+        /// compliance. If true (default for new templates), the template is subject
+        /// to data residency compliance. If false, the template bypasses data
+        /// residency compliance checks.
+        /// </summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public bool DataResidencyCompliant {
+          get { if ((_hasBits0 & 1) != 0) { return dataResidencyCompliant_; } else { return DataResidencyCompliantDefaultValue; } }
+          set {
+            _hasBits0 |= 1;
+            dataResidencyCompliant_ = value;
+          }
+        }
+        /// <summary>Gets whether the "data_residency_compliant" field is set</summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public bool HasDataResidencyCompliant {
+          get { return (_hasBits0 & 1) != 0; }
+        }
+        /// <summary>Clears the value of the "data_residency_compliant" field</summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public void ClearDataResidencyCompliant() {
+          _hasBits0 &= ~1;
         }
 
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -1307,7 +1834,9 @@ namespace Google.Cloud.ModelArmor.V1 {
           if (LogSanitizeOperations != other.LogSanitizeOperations) return false;
           if (EnforcementType != other.EnforcementType) return false;
           if (!object.Equals(MultiLanguageDetection, other.MultiLanguageDetection)) return false;
+          if (!object.Equals(FilterVersionSelector, other.FilterVersionSelector)) return false;
           if(!modalities_.Equals(other.modalities_)) return false;
+          if (DataResidencyCompliant != other.DataResidencyCompliant) return false;
           return Equals(_unknownFields, other._unknownFields);
         }
 
@@ -1324,7 +1853,9 @@ namespace Google.Cloud.ModelArmor.V1 {
           if (LogSanitizeOperations != false) hash ^= LogSanitizeOperations.GetHashCode();
           if (EnforcementType != global::Google.Cloud.ModelArmor.V1.Template.Types.TemplateMetadata.Types.EnforcementType.Unspecified) hash ^= EnforcementType.GetHashCode();
           if (multiLanguageDetection_ != null) hash ^= MultiLanguageDetection.GetHashCode();
+          if (filterVersionSelector_ != null) hash ^= FilterVersionSelector.GetHashCode();
           hash ^= modalities_.GetHashCode();
+          if (HasDataResidencyCompliant) hash ^= DataResidencyCompliant.GetHashCode();
           if (_unknownFields != null) {
             hash ^= _unknownFields.GetHashCode();
           }
@@ -1379,7 +1910,15 @@ namespace Google.Cloud.ModelArmor.V1 {
             output.WriteRawTag(74);
             output.WriteMessage(MultiLanguageDetection);
           }
+          if (filterVersionSelector_ != null) {
+            output.WriteRawTag(82);
+            output.WriteMessage(FilterVersionSelector);
+          }
           modalities_.WriteTo(output, _repeated_modalities_codec);
+          if (HasDataResidencyCompliant) {
+            output.WriteRawTag(96);
+            output.WriteBool(DataResidencyCompliant);
+          }
           if (_unknownFields != null) {
             _unknownFields.WriteTo(output);
           }
@@ -1426,7 +1965,15 @@ namespace Google.Cloud.ModelArmor.V1 {
             output.WriteRawTag(74);
             output.WriteMessage(MultiLanguageDetection);
           }
+          if (filterVersionSelector_ != null) {
+            output.WriteRawTag(82);
+            output.WriteMessage(FilterVersionSelector);
+          }
           modalities_.WriteTo(ref output, _repeated_modalities_codec);
+          if (HasDataResidencyCompliant) {
+            output.WriteRawTag(96);
+            output.WriteBool(DataResidencyCompliant);
+          }
           if (_unknownFields != null) {
             _unknownFields.WriteTo(ref output);
           }
@@ -1464,7 +2011,13 @@ namespace Google.Cloud.ModelArmor.V1 {
           if (multiLanguageDetection_ != null) {
             size += 1 + pb::CodedOutputStream.ComputeMessageSize(MultiLanguageDetection);
           }
+          if (filterVersionSelector_ != null) {
+            size += 1 + pb::CodedOutputStream.ComputeMessageSize(FilterVersionSelector);
+          }
           size += modalities_.CalculateSize(_repeated_modalities_codec);
+          if (HasDataResidencyCompliant) {
+            size += 1 + 1;
+          }
           if (_unknownFields != null) {
             size += _unknownFields.CalculateSize();
           }
@@ -1507,7 +2060,16 @@ namespace Google.Cloud.ModelArmor.V1 {
             }
             MultiLanguageDetection.MergeFrom(other.MultiLanguageDetection);
           }
+          if (other.filterVersionSelector_ != null) {
+            if (filterVersionSelector_ == null) {
+              FilterVersionSelector = new global::Google.Cloud.ModelArmor.V1.FilterVersionSelector();
+            }
+            FilterVersionSelector.MergeFrom(other.FilterVersionSelector);
+          }
           modalities_.Add(other.modalities_);
+          if (other.HasDataResidencyCompliant) {
+            DataResidencyCompliant = other.DataResidencyCompliant;
+          }
           _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
         }
 
@@ -1566,9 +2128,20 @@ namespace Google.Cloud.ModelArmor.V1 {
                 input.ReadMessage(MultiLanguageDetection);
                 break;
               }
+              case 82: {
+                if (filterVersionSelector_ == null) {
+                  FilterVersionSelector = new global::Google.Cloud.ModelArmor.V1.FilterVersionSelector();
+                }
+                input.ReadMessage(FilterVersionSelector);
+                break;
+              }
               case 90:
               case 88: {
                 modalities_.AddEntriesFrom(input, _repeated_modalities_codec);
+                break;
+              }
+              case 96: {
+                DataResidencyCompliant = input.ReadBool();
                 break;
               }
             }
@@ -1629,9 +2202,20 @@ namespace Google.Cloud.ModelArmor.V1 {
                 input.ReadMessage(MultiLanguageDetection);
                 break;
               }
+              case 82: {
+                if (filterVersionSelector_ == null) {
+                  FilterVersionSelector = new global::Google.Cloud.ModelArmor.V1.FilterVersionSelector();
+                }
+                input.ReadMessage(FilterVersionSelector);
+                break;
+              }
               case 90:
               case 88: {
                 modalities_.AddEntriesFrom(ref input, _repeated_modalities_codec);
+                break;
+              }
+              case 96: {
+                DataResidencyCompliant = input.ReadBool();
                 break;
               }
             }
@@ -1897,7 +2481,7 @@ namespace Google.Cloud.ModelArmor.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[1]; }
+      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[2]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -1926,6 +2510,7 @@ namespace Google.Cloud.ModelArmor.V1 {
       integratedServices_ = other.integratedServices_.Clone();
       aiPlatformFloorSetting_ = other.aiPlatformFloorSetting_ != null ? other.aiPlatformFloorSetting_.Clone() : null;
       floorSettingMetadata_ = other.floorSettingMetadata_ != null ? other.floorSettingMetadata_.Clone() : null;
+      googleMcpServerFloorSetting_ = other.googleMcpServerFloorSetting_ != null ? other.googleMcpServerFloorSetting_.Clone() : null;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -2070,6 +2655,21 @@ namespace Google.Cloud.ModelArmor.V1 {
       }
     }
 
+    /// <summary>Field number for the "google_mcp_server_floor_setting" field.</summary>
+    public const int GoogleMcpServerFloorSettingFieldNumber = 9;
+    private global::Google.Cloud.ModelArmor.V1.McpServerFloorSetting googleMcpServerFloorSetting_;
+    /// <summary>
+    /// Optional. Google MCP Server floor setting.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.ModelArmor.V1.McpServerFloorSetting GoogleMcpServerFloorSetting {
+      get { return googleMcpServerFloorSetting_; }
+      set {
+        googleMcpServerFloorSetting_ = value;
+      }
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -2093,6 +2693,7 @@ namespace Google.Cloud.ModelArmor.V1 {
       if(!integratedServices_.Equals(other.integratedServices_)) return false;
       if (!object.Equals(AiPlatformFloorSetting, other.AiPlatformFloorSetting)) return false;
       if (!object.Equals(FloorSettingMetadata, other.FloorSettingMetadata)) return false;
+      if (!object.Equals(GoogleMcpServerFloorSetting, other.GoogleMcpServerFloorSetting)) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -2108,6 +2709,7 @@ namespace Google.Cloud.ModelArmor.V1 {
       hash ^= integratedServices_.GetHashCode();
       if (aiPlatformFloorSetting_ != null) hash ^= AiPlatformFloorSetting.GetHashCode();
       if (floorSettingMetadata_ != null) hash ^= FloorSettingMetadata.GetHashCode();
+      if (googleMcpServerFloorSetting_ != null) hash ^= GoogleMcpServerFloorSetting.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -2155,6 +2757,10 @@ namespace Google.Cloud.ModelArmor.V1 {
         output.WriteRawTag(66);
         output.WriteMessage(FloorSettingMetadata);
       }
+      if (googleMcpServerFloorSetting_ != null) {
+        output.WriteRawTag(74);
+        output.WriteMessage(GoogleMcpServerFloorSetting);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -2194,6 +2800,10 @@ namespace Google.Cloud.ModelArmor.V1 {
         output.WriteRawTag(66);
         output.WriteMessage(FloorSettingMetadata);
       }
+      if (googleMcpServerFloorSetting_ != null) {
+        output.WriteRawTag(74);
+        output.WriteMessage(GoogleMcpServerFloorSetting);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -2225,6 +2835,9 @@ namespace Google.Cloud.ModelArmor.V1 {
       }
       if (floorSettingMetadata_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(FloorSettingMetadata);
+      }
+      if (googleMcpServerFloorSetting_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(GoogleMcpServerFloorSetting);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -2274,6 +2887,12 @@ namespace Google.Cloud.ModelArmor.V1 {
           FloorSettingMetadata = new global::Google.Cloud.ModelArmor.V1.FloorSetting.Types.FloorSettingMetadata();
         }
         FloorSettingMetadata.MergeFrom(other.FloorSettingMetadata);
+      }
+      if (other.googleMcpServerFloorSetting_ != null) {
+        if (googleMcpServerFloorSetting_ == null) {
+          GoogleMcpServerFloorSetting = new global::Google.Cloud.ModelArmor.V1.McpServerFloorSetting();
+        }
+        GoogleMcpServerFloorSetting.MergeFrom(other.GoogleMcpServerFloorSetting);
       }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
@@ -2340,6 +2959,13 @@ namespace Google.Cloud.ModelArmor.V1 {
               FloorSettingMetadata = new global::Google.Cloud.ModelArmor.V1.FloorSetting.Types.FloorSettingMetadata();
             }
             input.ReadMessage(FloorSettingMetadata);
+            break;
+          }
+          case 74: {
+            if (googleMcpServerFloorSetting_ == null) {
+              GoogleMcpServerFloorSetting = new global::Google.Cloud.ModelArmor.V1.McpServerFloorSetting();
+            }
+            input.ReadMessage(GoogleMcpServerFloorSetting);
             break;
           }
         }
@@ -2409,6 +3035,13 @@ namespace Google.Cloud.ModelArmor.V1 {
             input.ReadMessage(FloorSettingMetadata);
             break;
           }
+          case 74: {
+            if (googleMcpServerFloorSetting_ == null) {
+              GoogleMcpServerFloorSetting = new global::Google.Cloud.ModelArmor.V1.McpServerFloorSetting();
+            }
+            input.ReadMessage(GoogleMcpServerFloorSetting);
+            break;
+          }
         }
       }
     }
@@ -2431,6 +3064,10 @@ namespace Google.Cloud.ModelArmor.V1 {
         /// AI Platform.
         /// </summary>
         [pbr::OriginalName("AI_PLATFORM")] AiPlatform = 1,
+        /// <summary>
+        /// Google MCP Server (via Shim Service Extension)
+        /// </summary>
+        [pbr::OriginalName("GOOGLE_MCP_SERVER")] GoogleMcpServer = 2,
       }
 
       /// <summary>
@@ -2864,6 +3501,353 @@ namespace Google.Cloud.ModelArmor.V1 {
   }
 
   /// <summary>
+  /// Message describing MCP Server Floor Setting.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class McpServerFloorSetting : pb::IMessage<McpServerFloorSetting>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<McpServerFloorSetting> _parser = new pb::MessageParser<McpServerFloorSetting>(() => new McpServerFloorSetting());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<McpServerFloorSetting> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[3]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public McpServerFloorSetting() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public McpServerFloorSetting(McpServerFloorSetting other) : this() {
+      enableCloudLogging_ = other.enableCloudLogging_;
+      switch (other.EnforcementTypeCase) {
+        case EnforcementTypeOneofCase.InspectOnly:
+          InspectOnly = other.InspectOnly;
+          break;
+        case EnforcementTypeOneofCase.InspectAndBlock:
+          InspectAndBlock = other.InspectAndBlock;
+          break;
+      }
+
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public McpServerFloorSetting Clone() {
+      return new McpServerFloorSetting(this);
+    }
+
+    /// <summary>Field number for the "inspect_only" field.</summary>
+    public const int InspectOnlyFieldNumber = 1;
+    /// <summary>
+    /// Optional. If true, Model Armor filters will be run in inspect only mode.
+    /// No action will be taken on the request.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool InspectOnly {
+      get { return HasInspectOnly ? (bool) enforcementType_ : false; }
+      set {
+        enforcementType_ = value;
+        enforcementTypeCase_ = EnforcementTypeOneofCase.InspectOnly;
+      }
+    }
+    /// <summary>Gets whether the "inspect_only" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasInspectOnly {
+      get { return enforcementTypeCase_ == EnforcementTypeOneofCase.InspectOnly; }
+    }
+    /// <summary> Clears the value of the oneof if it's currently set to "inspect_only" </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearInspectOnly() {
+      if (HasInspectOnly) {
+        ClearEnforcementType();
+      }
+    }
+
+    /// <summary>Field number for the "inspect_and_block" field.</summary>
+    public const int InspectAndBlockFieldNumber = 2;
+    /// <summary>
+    /// Optional. If true, Model Armor filters will be run in inspect and block
+    /// mode. Requests that trip Model Armor filters will be blocked.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool InspectAndBlock {
+      get { return HasInspectAndBlock ? (bool) enforcementType_ : false; }
+      set {
+        enforcementType_ = value;
+        enforcementTypeCase_ = EnforcementTypeOneofCase.InspectAndBlock;
+      }
+    }
+    /// <summary>Gets whether the "inspect_and_block" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasInspectAndBlock {
+      get { return enforcementTypeCase_ == EnforcementTypeOneofCase.InspectAndBlock; }
+    }
+    /// <summary> Clears the value of the oneof if it's currently set to "inspect_and_block" </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearInspectAndBlock() {
+      if (HasInspectAndBlock) {
+        ClearEnforcementType();
+      }
+    }
+
+    /// <summary>Field number for the "enable_cloud_logging" field.</summary>
+    public const int EnableCloudLoggingFieldNumber = 3;
+    private bool enableCloudLogging_;
+    /// <summary>
+    /// Optional. If true, log Model Armor filter results to Cloud Logging.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool EnableCloudLogging {
+      get { return enableCloudLogging_; }
+      set {
+        enableCloudLogging_ = value;
+      }
+    }
+
+    private object enforcementType_;
+    /// <summary>Enum of possible cases for the "enforcement_type" oneof.</summary>
+    public enum EnforcementTypeOneofCase {
+      None = 0,
+      InspectOnly = 1,
+      InspectAndBlock = 2,
+    }
+    private EnforcementTypeOneofCase enforcementTypeCase_ = EnforcementTypeOneofCase.None;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public EnforcementTypeOneofCase EnforcementTypeCase {
+      get { return enforcementTypeCase_; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearEnforcementType() {
+      enforcementTypeCase_ = EnforcementTypeOneofCase.None;
+      enforcementType_ = null;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as McpServerFloorSetting);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(McpServerFloorSetting other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (InspectOnly != other.InspectOnly) return false;
+      if (InspectAndBlock != other.InspectAndBlock) return false;
+      if (EnableCloudLogging != other.EnableCloudLogging) return false;
+      if (EnforcementTypeCase != other.EnforcementTypeCase) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (HasInspectOnly) hash ^= InspectOnly.GetHashCode();
+      if (HasInspectAndBlock) hash ^= InspectAndBlock.GetHashCode();
+      if (EnableCloudLogging != false) hash ^= EnableCloudLogging.GetHashCode();
+      hash ^= (int) enforcementTypeCase_;
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (HasInspectOnly) {
+        output.WriteRawTag(8);
+        output.WriteBool(InspectOnly);
+      }
+      if (HasInspectAndBlock) {
+        output.WriteRawTag(16);
+        output.WriteBool(InspectAndBlock);
+      }
+      if (EnableCloudLogging != false) {
+        output.WriteRawTag(24);
+        output.WriteBool(EnableCloudLogging);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (HasInspectOnly) {
+        output.WriteRawTag(8);
+        output.WriteBool(InspectOnly);
+      }
+      if (HasInspectAndBlock) {
+        output.WriteRawTag(16);
+        output.WriteBool(InspectAndBlock);
+      }
+      if (EnableCloudLogging != false) {
+        output.WriteRawTag(24);
+        output.WriteBool(EnableCloudLogging);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (HasInspectOnly) {
+        size += 1 + 1;
+      }
+      if (HasInspectAndBlock) {
+        size += 1 + 1;
+      }
+      if (EnableCloudLogging != false) {
+        size += 1 + 1;
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(McpServerFloorSetting other) {
+      if (other == null) {
+        return;
+      }
+      if (other.EnableCloudLogging != false) {
+        EnableCloudLogging = other.EnableCloudLogging;
+      }
+      switch (other.EnforcementTypeCase) {
+        case EnforcementTypeOneofCase.InspectOnly:
+          InspectOnly = other.InspectOnly;
+          break;
+        case EnforcementTypeOneofCase.InspectAndBlock:
+          InspectAndBlock = other.InspectAndBlock;
+          break;
+      }
+
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 8: {
+            InspectOnly = input.ReadBool();
+            break;
+          }
+          case 16: {
+            InspectAndBlock = input.ReadBool();
+            break;
+          }
+          case 24: {
+            EnableCloudLogging = input.ReadBool();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 8: {
+            InspectOnly = input.ReadBool();
+            break;
+          }
+          case 16: {
+            InspectAndBlock = input.ReadBool();
+            break;
+          }
+          case 24: {
+            EnableCloudLogging = input.ReadBool();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
   /// message describing AiPlatformFloorSetting
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
@@ -2881,7 +3865,7 @@ namespace Google.Cloud.ModelArmor.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[2]; }
+      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[4]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -3228,7 +4212,7 @@ namespace Google.Cloud.ModelArmor.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[3]; }
+      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[5]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -3593,7 +4577,7 @@ namespace Google.Cloud.ModelArmor.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[4]; }
+      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[6]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -3855,7 +4839,7 @@ namespace Google.Cloud.ModelArmor.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[5]; }
+      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[7]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -4059,7 +5043,7 @@ namespace Google.Cloud.ModelArmor.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[6]; }
+      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[8]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -4406,7 +5390,7 @@ namespace Google.Cloud.ModelArmor.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[7]; }
+      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[9]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -4724,7 +5708,7 @@ namespace Google.Cloud.ModelArmor.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[8]; }
+      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[10]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -4980,7 +5964,7 @@ namespace Google.Cloud.ModelArmor.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[9]; }
+      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[11]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -5185,7 +6169,7 @@ namespace Google.Cloud.ModelArmor.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[10]; }
+      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[12]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -5451,7 +6435,7 @@ namespace Google.Cloud.ModelArmor.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[11]; }
+      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[13]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -5475,6 +6459,8 @@ namespace Google.Cloud.ModelArmor.V1 {
       sdpSettings_ = other.sdpSettings_ != null ? other.sdpSettings_.Clone() : null;
       piAndJailbreakFilterSettings_ = other.piAndJailbreakFilterSettings_ != null ? other.piAndJailbreakFilterSettings_.Clone() : null;
       maliciousUriFilterSettings_ = other.maliciousUriFilterSettings_ != null ? other.maliciousUriFilterSettings_.Clone() : null;
+      filterRuleSettings_ = other.filterRuleSettings_ != null ? other.filterRuleSettings_.Clone() : null;
+      csamFilterSettings_ = other.csamFilterSettings_ != null ? other.csamFilterSettings_.Clone() : null;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -5544,6 +6530,37 @@ namespace Google.Cloud.ModelArmor.V1 {
       }
     }
 
+    /// <summary>Field number for the "filter_rule_settings" field.</summary>
+    public const int FilterRuleSettingsFieldNumber = 7;
+    private global::Google.Cloud.ModelArmor.V1.FilterRuleSettings filterRuleSettings_;
+    /// <summary>
+    /// Optional. Settings for customizing filter rules.
+    /// Note: This field is not supported in FloorSetting.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.ModelArmor.V1.FilterRuleSettings FilterRuleSettings {
+      get { return filterRuleSettings_; }
+      set {
+        filterRuleSettings_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "csam_filter_settings" field.</summary>
+    public const int CsamFilterSettingsFieldNumber = 9;
+    private global::Google.Cloud.ModelArmor.V1.CsamFilterSettings csamFilterSettings_;
+    /// <summary>
+    /// Optional. Child sexual abuse material (CSAM) filter settings.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.ModelArmor.V1.CsamFilterSettings CsamFilterSettings {
+      get { return csamFilterSettings_; }
+      set {
+        csamFilterSettings_ = value;
+      }
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -5563,6 +6580,8 @@ namespace Google.Cloud.ModelArmor.V1 {
       if (!object.Equals(SdpSettings, other.SdpSettings)) return false;
       if (!object.Equals(PiAndJailbreakFilterSettings, other.PiAndJailbreakFilterSettings)) return false;
       if (!object.Equals(MaliciousUriFilterSettings, other.MaliciousUriFilterSettings)) return false;
+      if (!object.Equals(FilterRuleSettings, other.FilterRuleSettings)) return false;
+      if (!object.Equals(CsamFilterSettings, other.CsamFilterSettings)) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -5574,6 +6593,8 @@ namespace Google.Cloud.ModelArmor.V1 {
       if (sdpSettings_ != null) hash ^= SdpSettings.GetHashCode();
       if (piAndJailbreakFilterSettings_ != null) hash ^= PiAndJailbreakFilterSettings.GetHashCode();
       if (maliciousUriFilterSettings_ != null) hash ^= MaliciousUriFilterSettings.GetHashCode();
+      if (filterRuleSettings_ != null) hash ^= FilterRuleSettings.GetHashCode();
+      if (csamFilterSettings_ != null) hash ^= CsamFilterSettings.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -5608,6 +6629,14 @@ namespace Google.Cloud.ModelArmor.V1 {
         output.WriteRawTag(34);
         output.WriteMessage(MaliciousUriFilterSettings);
       }
+      if (filterRuleSettings_ != null) {
+        output.WriteRawTag(58);
+        output.WriteMessage(FilterRuleSettings);
+      }
+      if (csamFilterSettings_ != null) {
+        output.WriteRawTag(74);
+        output.WriteMessage(CsamFilterSettings);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -5634,6 +6663,14 @@ namespace Google.Cloud.ModelArmor.V1 {
         output.WriteRawTag(34);
         output.WriteMessage(MaliciousUriFilterSettings);
       }
+      if (filterRuleSettings_ != null) {
+        output.WriteRawTag(58);
+        output.WriteMessage(FilterRuleSettings);
+      }
+      if (csamFilterSettings_ != null) {
+        output.WriteRawTag(74);
+        output.WriteMessage(CsamFilterSettings);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -5655,6 +6692,12 @@ namespace Google.Cloud.ModelArmor.V1 {
       }
       if (maliciousUriFilterSettings_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(MaliciousUriFilterSettings);
+      }
+      if (filterRuleSettings_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(FilterRuleSettings);
+      }
+      if (csamFilterSettings_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(CsamFilterSettings);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -5691,6 +6734,18 @@ namespace Google.Cloud.ModelArmor.V1 {
           MaliciousUriFilterSettings = new global::Google.Cloud.ModelArmor.V1.MaliciousUriFilterSettings();
         }
         MaliciousUriFilterSettings.MergeFrom(other.MaliciousUriFilterSettings);
+      }
+      if (other.filterRuleSettings_ != null) {
+        if (filterRuleSettings_ == null) {
+          FilterRuleSettings = new global::Google.Cloud.ModelArmor.V1.FilterRuleSettings();
+        }
+        FilterRuleSettings.MergeFrom(other.FilterRuleSettings);
+      }
+      if (other.csamFilterSettings_ != null) {
+        if (csamFilterSettings_ == null) {
+          CsamFilterSettings = new global::Google.Cloud.ModelArmor.V1.CsamFilterSettings();
+        }
+        CsamFilterSettings.MergeFrom(other.CsamFilterSettings);
       }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
@@ -5737,6 +6792,20 @@ namespace Google.Cloud.ModelArmor.V1 {
               MaliciousUriFilterSettings = new global::Google.Cloud.ModelArmor.V1.MaliciousUriFilterSettings();
             }
             input.ReadMessage(MaliciousUriFilterSettings);
+            break;
+          }
+          case 58: {
+            if (filterRuleSettings_ == null) {
+              FilterRuleSettings = new global::Google.Cloud.ModelArmor.V1.FilterRuleSettings();
+            }
+            input.ReadMessage(FilterRuleSettings);
+            break;
+          }
+          case 74: {
+            if (csamFilterSettings_ == null) {
+              CsamFilterSettings = new global::Google.Cloud.ModelArmor.V1.CsamFilterSettings();
+            }
+            input.ReadMessage(CsamFilterSettings);
             break;
           }
         }
@@ -5786,10 +6855,301 @@ namespace Google.Cloud.ModelArmor.V1 {
             input.ReadMessage(MaliciousUriFilterSettings);
             break;
           }
+          case 58: {
+            if (filterRuleSettings_ == null) {
+              FilterRuleSettings = new global::Google.Cloud.ModelArmor.V1.FilterRuleSettings();
+            }
+            input.ReadMessage(FilterRuleSettings);
+            break;
+          }
+          case 74: {
+            if (csamFilterSettings_ == null) {
+              CsamFilterSettings = new global::Google.Cloud.ModelArmor.V1.CsamFilterSettings();
+            }
+            input.ReadMessage(CsamFilterSettings);
+            break;
+          }
         }
       }
     }
     #endif
+
+  }
+
+  /// <summary>
+  /// Child sexual abuse material (CSAM) filter settings.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class CsamFilterSettings : pb::IMessage<CsamFilterSettings>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<CsamFilterSettings> _parser = new pb::MessageParser<CsamFilterSettings>(() => new CsamFilterSettings());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<CsamFilterSettings> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[14]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CsamFilterSettings() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CsamFilterSettings(CsamFilterSettings other) : this() {
+      filterEnforcement_ = other.filterEnforcement_;
+      confidenceLevel_ = other.confidenceLevel_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public CsamFilterSettings Clone() {
+      return new CsamFilterSettings(this);
+    }
+
+    /// <summary>Field number for the "filter_enforcement" field.</summary>
+    public const int FilterEnforcementFieldNumber = 1;
+    private global::Google.Cloud.ModelArmor.V1.CsamFilterSettings.Types.CsamFilterEnforcement filterEnforcement_ = global::Google.Cloud.ModelArmor.V1.CsamFilterSettings.Types.CsamFilterEnforcement.Unspecified;
+    /// <summary>
+    /// Optional. Specifies whether the CSAM filter is enabled or disabled.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.ModelArmor.V1.CsamFilterSettings.Types.CsamFilterEnforcement FilterEnforcement {
+      get { return filterEnforcement_; }
+      set {
+        filterEnforcement_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "confidence_level" field.</summary>
+    public const int ConfidenceLevelFieldNumber = 2;
+    private global::Google.Cloud.ModelArmor.V1.DetectionConfidenceLevel confidenceLevel_ = global::Google.Cloud.ModelArmor.V1.DetectionConfidenceLevel.Unspecified;
+    /// <summary>
+    /// Optional. Confidence level for this CSAM filter.
+    /// This field is used to determine the threshold for the filter. If
+    /// detection confidence is greater than or equal to the specified level, a
+    /// positive match is reported. Confidence level will only be used if the
+    /// filter is enabled.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.ModelArmor.V1.DetectionConfidenceLevel ConfidenceLevel {
+      get { return confidenceLevel_; }
+      set {
+        confidenceLevel_ = value;
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as CsamFilterSettings);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(CsamFilterSettings other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (FilterEnforcement != other.FilterEnforcement) return false;
+      if (ConfidenceLevel != other.ConfidenceLevel) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (FilterEnforcement != global::Google.Cloud.ModelArmor.V1.CsamFilterSettings.Types.CsamFilterEnforcement.Unspecified) hash ^= FilterEnforcement.GetHashCode();
+      if (ConfidenceLevel != global::Google.Cloud.ModelArmor.V1.DetectionConfidenceLevel.Unspecified) hash ^= ConfidenceLevel.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (FilterEnforcement != global::Google.Cloud.ModelArmor.V1.CsamFilterSettings.Types.CsamFilterEnforcement.Unspecified) {
+        output.WriteRawTag(8);
+        output.WriteEnum((int) FilterEnforcement);
+      }
+      if (ConfidenceLevel != global::Google.Cloud.ModelArmor.V1.DetectionConfidenceLevel.Unspecified) {
+        output.WriteRawTag(16);
+        output.WriteEnum((int) ConfidenceLevel);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (FilterEnforcement != global::Google.Cloud.ModelArmor.V1.CsamFilterSettings.Types.CsamFilterEnforcement.Unspecified) {
+        output.WriteRawTag(8);
+        output.WriteEnum((int) FilterEnforcement);
+      }
+      if (ConfidenceLevel != global::Google.Cloud.ModelArmor.V1.DetectionConfidenceLevel.Unspecified) {
+        output.WriteRawTag(16);
+        output.WriteEnum((int) ConfidenceLevel);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (FilterEnforcement != global::Google.Cloud.ModelArmor.V1.CsamFilterSettings.Types.CsamFilterEnforcement.Unspecified) {
+        size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) FilterEnforcement);
+      }
+      if (ConfidenceLevel != global::Google.Cloud.ModelArmor.V1.DetectionConfidenceLevel.Unspecified) {
+        size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) ConfidenceLevel);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(CsamFilterSettings other) {
+      if (other == null) {
+        return;
+      }
+      if (other.FilterEnforcement != global::Google.Cloud.ModelArmor.V1.CsamFilterSettings.Types.CsamFilterEnforcement.Unspecified) {
+        FilterEnforcement = other.FilterEnforcement;
+      }
+      if (other.ConfidenceLevel != global::Google.Cloud.ModelArmor.V1.DetectionConfidenceLevel.Unspecified) {
+        ConfidenceLevel = other.ConfidenceLevel;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 8: {
+            FilterEnforcement = (global::Google.Cloud.ModelArmor.V1.CsamFilterSettings.Types.CsamFilterEnforcement) input.ReadEnum();
+            break;
+          }
+          case 16: {
+            ConfidenceLevel = (global::Google.Cloud.ModelArmor.V1.DetectionConfidenceLevel) input.ReadEnum();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 8: {
+            FilterEnforcement = (global::Google.Cloud.ModelArmor.V1.CsamFilterSettings.Types.CsamFilterEnforcement) input.ReadEnum();
+            break;
+          }
+          case 16: {
+            ConfidenceLevel = (global::Google.Cloud.ModelArmor.V1.DetectionConfidenceLevel) input.ReadEnum();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+    #region Nested types
+    /// <summary>Container for nested types declared in the CsamFilterSettings message type.</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static partial class Types {
+      /// <summary>
+      /// Option to specify the enforcement state for the CSAM filter.
+      /// </summary>
+      public enum CsamFilterEnforcement {
+        /// <summary>
+        /// Unused. Default value. If unspecified, defaults to ENABLED (with HIGH
+        /// confidence), except for Data Residency (DRZ) compliant resources in
+        /// regions where CSAM detection is unsupported, where it defaults to
+        /// DISABLED.
+        /// </summary>
+        [pbr::OriginalName("CSAM_FILTER_ENFORCEMENT_UNSPECIFIED")] Unspecified = 0,
+        /// <summary>
+        /// Enables CSAM detection filtering for user prompts and model responses.
+        /// </summary>
+        [pbr::OriginalName("ENABLED")] Enabled = 1,
+        /// <summary>
+        /// Disables CSAM detection filtering for user prompts and model responses.
+        /// </summary>
+        [pbr::OriginalName("DISABLED")] Disabled = 2,
+      }
+
+    }
+    #endregion
 
   }
 
@@ -5811,7 +7171,7 @@ namespace Google.Cloud.ModelArmor.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[12]; }
+      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[15]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -6087,7 +7447,7 @@ namespace Google.Cloud.ModelArmor.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[13]; }
+      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[16]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -6317,7 +7677,7 @@ namespace Google.Cloud.ModelArmor.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[14]; }
+      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[17]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -6766,7 +8126,7 @@ namespace Google.Cloud.ModelArmor.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[15]; }
+      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[18]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -7075,7 +8435,7 @@ namespace Google.Cloud.ModelArmor.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[16]; }
+      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[19]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -7307,7 +8667,7 @@ namespace Google.Cloud.ModelArmor.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[17]; }
+      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[20]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -7570,7 +8930,7 @@ namespace Google.Cloud.ModelArmor.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[18]; }
+      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[21]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -7930,7 +9290,7 @@ namespace Google.Cloud.ModelArmor.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[19]; }
+      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[22]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -8329,7 +9689,7 @@ namespace Google.Cloud.ModelArmor.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[20]; }
+      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[23]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -8542,7 +9902,7 @@ namespace Google.Cloud.ModelArmor.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[21]; }
+      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[24]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -8738,6 +10098,397 @@ namespace Google.Cloud.ModelArmor.V1 {
   }
 
   /// <summary>
+  /// Message describing a Filter Version Configuration.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class FilterVersionConfig : pb::IMessage<FilterVersionConfig>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<FilterVersionConfig> _parser = new pb::MessageParser<FilterVersionConfig>(() => new FilterVersionConfig());
+    private pb::UnknownFieldSet _unknownFields;
+    private int _hasBits0;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<FilterVersionConfig> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[25]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public FilterVersionConfig() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public FilterVersionConfig(FilterVersionConfig other) : this() {
+      _hasBits0 = other._hasBits0;
+      filterVersion_ = other.filterVersion_;
+      filterVersionAlias_ = other.filterVersionAlias_;
+      releaseDate_ = other.releaseDate_ != null ? other.releaseDate_.Clone() : null;
+      projectedDeprecationDate_ = other.projectedDeprecationDate_ != null ? other.projectedDeprecationDate_.Clone() : null;
+      messageItems_ = other.messageItems_.Clone();
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public FilterVersionConfig Clone() {
+      return new FilterVersionConfig(this);
+    }
+
+    /// <summary>Field number for the "filter_version" field.</summary>
+    public const int FilterVersionFieldNumber = 1;
+    private string filterVersion_ = "";
+    /// <summary>
+    /// Output only. The identifier for this specific version.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string FilterVersion {
+      get { return filterVersion_; }
+      set {
+        filterVersion_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "filter_version_alias" field.</summary>
+    public const int FilterVersionAliasFieldNumber = 2;
+    private readonly static global::Google.Cloud.ModelArmor.V1.FilterVersionAlias FilterVersionAliasDefaultValue = global::Google.Cloud.ModelArmor.V1.FilterVersionAlias.Unspecified;
+
+    private global::Google.Cloud.ModelArmor.V1.FilterVersionAlias filterVersionAlias_;
+    /// <summary>
+    /// Output only. The alias associated with this version, if any (e.g.,
+    /// "STABLE", "LATEST"). This will be populated if this version is currently
+    /// mapped to an alias.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.ModelArmor.V1.FilterVersionAlias FilterVersionAlias {
+      get { if ((_hasBits0 & 1) != 0) { return filterVersionAlias_; } else { return FilterVersionAliasDefaultValue; } }
+      set {
+        _hasBits0 |= 1;
+        filterVersionAlias_ = value;
+      }
+    }
+    /// <summary>Gets whether the "filter_version_alias" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasFilterVersionAlias {
+      get { return (_hasBits0 & 1) != 0; }
+    }
+    /// <summary>Clears the value of the "filter_version_alias" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearFilterVersionAlias() {
+      _hasBits0 &= ~1;
+    }
+
+    /// <summary>Field number for the "release_date" field.</summary>
+    public const int ReleaseDateFieldNumber = 3;
+    private global::Google.Type.Date releaseDate_;
+    /// <summary>
+    /// Output only. The date when this version was released.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Type.Date ReleaseDate {
+      get { return releaseDate_; }
+      set {
+        releaseDate_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "projected_deprecation_date" field.</summary>
+    public const int ProjectedDeprecationDateFieldNumber = 4;
+    private global::Google.Type.Date projectedDeprecationDate_;
+    /// <summary>
+    /// Output only. The estimated date when this version is projected to be
+    /// deprecated.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Type.Date ProjectedDeprecationDate {
+      get { return projectedDeprecationDate_; }
+      set {
+        projectedDeprecationDate_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "message_items" field.</summary>
+    public const int MessageItemsFieldNumber = 5;
+    private static readonly pb::FieldCodec<global::Google.Cloud.ModelArmor.V1.MessageItem> _repeated_messageItems_codec
+        = pb::FieldCodec.ForMessage(42, global::Google.Cloud.ModelArmor.V1.MessageItem.Parser);
+    private readonly pbc::RepeatedField<global::Google.Cloud.ModelArmor.V1.MessageItem> messageItems_ = new pbc::RepeatedField<global::Google.Cloud.ModelArmor.V1.MessageItem>();
+    /// <summary>
+    /// Output only. Extra information regarding this filter version
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<global::Google.Cloud.ModelArmor.V1.MessageItem> MessageItems {
+      get { return messageItems_; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as FilterVersionConfig);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(FilterVersionConfig other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (FilterVersion != other.FilterVersion) return false;
+      if (FilterVersionAlias != other.FilterVersionAlias) return false;
+      if (!object.Equals(ReleaseDate, other.ReleaseDate)) return false;
+      if (!object.Equals(ProjectedDeprecationDate, other.ProjectedDeprecationDate)) return false;
+      if(!messageItems_.Equals(other.messageItems_)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (FilterVersion.Length != 0) hash ^= FilterVersion.GetHashCode();
+      if (HasFilterVersionAlias) hash ^= FilterVersionAlias.GetHashCode();
+      if (releaseDate_ != null) hash ^= ReleaseDate.GetHashCode();
+      if (projectedDeprecationDate_ != null) hash ^= ProjectedDeprecationDate.GetHashCode();
+      hash ^= messageItems_.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (FilterVersion.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(FilterVersion);
+      }
+      if (HasFilterVersionAlias) {
+        output.WriteRawTag(16);
+        output.WriteEnum((int) FilterVersionAlias);
+      }
+      if (releaseDate_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(ReleaseDate);
+      }
+      if (projectedDeprecationDate_ != null) {
+        output.WriteRawTag(34);
+        output.WriteMessage(ProjectedDeprecationDate);
+      }
+      messageItems_.WriteTo(output, _repeated_messageItems_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (FilterVersion.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(FilterVersion);
+      }
+      if (HasFilterVersionAlias) {
+        output.WriteRawTag(16);
+        output.WriteEnum((int) FilterVersionAlias);
+      }
+      if (releaseDate_ != null) {
+        output.WriteRawTag(26);
+        output.WriteMessage(ReleaseDate);
+      }
+      if (projectedDeprecationDate_ != null) {
+        output.WriteRawTag(34);
+        output.WriteMessage(ProjectedDeprecationDate);
+      }
+      messageItems_.WriteTo(ref output, _repeated_messageItems_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (FilterVersion.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(FilterVersion);
+      }
+      if (HasFilterVersionAlias) {
+        size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) FilterVersionAlias);
+      }
+      if (releaseDate_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(ReleaseDate);
+      }
+      if (projectedDeprecationDate_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(ProjectedDeprecationDate);
+      }
+      size += messageItems_.CalculateSize(_repeated_messageItems_codec);
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(FilterVersionConfig other) {
+      if (other == null) {
+        return;
+      }
+      if (other.FilterVersion.Length != 0) {
+        FilterVersion = other.FilterVersion;
+      }
+      if (other.HasFilterVersionAlias) {
+        FilterVersionAlias = other.FilterVersionAlias;
+      }
+      if (other.releaseDate_ != null) {
+        if (releaseDate_ == null) {
+          ReleaseDate = new global::Google.Type.Date();
+        }
+        ReleaseDate.MergeFrom(other.ReleaseDate);
+      }
+      if (other.projectedDeprecationDate_ != null) {
+        if (projectedDeprecationDate_ == null) {
+          ProjectedDeprecationDate = new global::Google.Type.Date();
+        }
+        ProjectedDeprecationDate.MergeFrom(other.ProjectedDeprecationDate);
+      }
+      messageItems_.Add(other.messageItems_);
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            FilterVersion = input.ReadString();
+            break;
+          }
+          case 16: {
+            FilterVersionAlias = (global::Google.Cloud.ModelArmor.V1.FilterVersionAlias) input.ReadEnum();
+            break;
+          }
+          case 26: {
+            if (releaseDate_ == null) {
+              ReleaseDate = new global::Google.Type.Date();
+            }
+            input.ReadMessage(ReleaseDate);
+            break;
+          }
+          case 34: {
+            if (projectedDeprecationDate_ == null) {
+              ProjectedDeprecationDate = new global::Google.Type.Date();
+            }
+            input.ReadMessage(ProjectedDeprecationDate);
+            break;
+          }
+          case 42: {
+            messageItems_.AddEntriesFrom(input, _repeated_messageItems_codec);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            FilterVersion = input.ReadString();
+            break;
+          }
+          case 16: {
+            FilterVersionAlias = (global::Google.Cloud.ModelArmor.V1.FilterVersionAlias) input.ReadEnum();
+            break;
+          }
+          case 26: {
+            if (releaseDate_ == null) {
+              ReleaseDate = new global::Google.Type.Date();
+            }
+            input.ReadMessage(ReleaseDate);
+            break;
+          }
+          case 34: {
+            if (projectedDeprecationDate_ == null) {
+              ProjectedDeprecationDate = new global::Google.Type.Date();
+            }
+            input.ReadMessage(ProjectedDeprecationDate);
+            break;
+          }
+          case 42: {
+            messageItems_.AddEntriesFrom(ref input, _repeated_messageItems_codec);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
   /// Sanitization result after applying all the filters on input content.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
@@ -8755,7 +10506,7 @@ namespace Google.Cloud.ModelArmor.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[22]; }
+      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[26]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -8817,7 +10568,7 @@ namespace Google.Cloud.ModelArmor.V1 {
     private readonly pbc::MapField<string, global::Google.Cloud.ModelArmor.V1.FilterResult> filterResults_ = new pbc::MapField<string, global::Google.Cloud.ModelArmor.V1.FilterResult>();
     /// <summary>
     /// Output only. Results for all filters where the key is the filter name -
-    /// either of "csam", "malicious_uris", "rai", "pi_and_jailbreak" ,"sdp".
+    /// either of "csam", "malicious_uris", "rai", "pi_and_jailbreak", "sdp".
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -9115,6 +10866,7 @@ namespace Google.Cloud.ModelArmor.V1 {
           errorMessage_ = other.errorMessage_;
           ignorePartialInvocationFailures_ = other.ignorePartialInvocationFailures_;
           streamChunkProcessed_ = other.streamChunkProcessed_ != null ? other.streamChunkProcessed_.Clone() : null;
+          filterVersionConfig_ = other.filterVersionConfig_ != null ? other.filterVersionConfig_.Clone() : null;
           _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
         }
 
@@ -9185,6 +10937,22 @@ namespace Google.Cloud.ModelArmor.V1 {
           }
         }
 
+        /// <summary>Field number for the "filter_version_config" field.</summary>
+        public const int FilterVersionConfigFieldNumber = 6;
+        private global::Google.Cloud.ModelArmor.V1.FilterVersionConfig filterVersionConfig_;
+        /// <summary>
+        /// Output only. Provides details about the Filter Version configuration used
+        /// to sanitize this request.
+        /// </summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public global::Google.Cloud.ModelArmor.V1.FilterVersionConfig FilterVersionConfig {
+          get { return filterVersionConfig_; }
+          set {
+            filterVersionConfig_ = value;
+          }
+        }
+
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
         [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
         public override bool Equals(object other) {
@@ -9204,6 +10972,7 @@ namespace Google.Cloud.ModelArmor.V1 {
           if (ErrorMessage != other.ErrorMessage) return false;
           if (IgnorePartialInvocationFailures != other.IgnorePartialInvocationFailures) return false;
           if (!object.Equals(StreamChunkProcessed, other.StreamChunkProcessed)) return false;
+          if (!object.Equals(FilterVersionConfig, other.FilterVersionConfig)) return false;
           return Equals(_unknownFields, other._unknownFields);
         }
 
@@ -9215,6 +10984,7 @@ namespace Google.Cloud.ModelArmor.V1 {
           if (ErrorMessage.Length != 0) hash ^= ErrorMessage.GetHashCode();
           if (IgnorePartialInvocationFailures != false) hash ^= IgnorePartialInvocationFailures.GetHashCode();
           if (streamChunkProcessed_ != null) hash ^= StreamChunkProcessed.GetHashCode();
+          if (filterVersionConfig_ != null) hash ^= FilterVersionConfig.GetHashCode();
           if (_unknownFields != null) {
             hash ^= _unknownFields.GetHashCode();
           }
@@ -9249,6 +11019,10 @@ namespace Google.Cloud.ModelArmor.V1 {
             output.WriteRawTag(34);
             output.WriteMessage(StreamChunkProcessed);
           }
+          if (filterVersionConfig_ != null) {
+            output.WriteRawTag(50);
+            output.WriteMessage(FilterVersionConfig);
+          }
           if (_unknownFields != null) {
             _unknownFields.WriteTo(output);
           }
@@ -9275,6 +11049,10 @@ namespace Google.Cloud.ModelArmor.V1 {
             output.WriteRawTag(34);
             output.WriteMessage(StreamChunkProcessed);
           }
+          if (filterVersionConfig_ != null) {
+            output.WriteRawTag(50);
+            output.WriteMessage(FilterVersionConfig);
+          }
           if (_unknownFields != null) {
             _unknownFields.WriteTo(ref output);
           }
@@ -9296,6 +11074,9 @@ namespace Google.Cloud.ModelArmor.V1 {
           }
           if (streamChunkProcessed_ != null) {
             size += 1 + pb::CodedOutputStream.ComputeMessageSize(StreamChunkProcessed);
+          }
+          if (filterVersionConfig_ != null) {
+            size += 1 + pb::CodedOutputStream.ComputeMessageSize(FilterVersionConfig);
           }
           if (_unknownFields != null) {
             size += _unknownFields.CalculateSize();
@@ -9323,6 +11104,12 @@ namespace Google.Cloud.ModelArmor.V1 {
               StreamChunkProcessed = new global::Google.Cloud.ModelArmor.V1.DataItem();
             }
             StreamChunkProcessed.MergeFrom(other.StreamChunkProcessed);
+          }
+          if (other.filterVersionConfig_ != null) {
+            if (filterVersionConfig_ == null) {
+              FilterVersionConfig = new global::Google.Cloud.ModelArmor.V1.FilterVersionConfig();
+            }
+            FilterVersionConfig.MergeFrom(other.FilterVersionConfig);
           }
           _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
         }
@@ -9360,6 +11147,13 @@ namespace Google.Cloud.ModelArmor.V1 {
                   StreamChunkProcessed = new global::Google.Cloud.ModelArmor.V1.DataItem();
                 }
                 input.ReadMessage(StreamChunkProcessed);
+                break;
+              }
+              case 50: {
+                if (filterVersionConfig_ == null) {
+                  FilterVersionConfig = new global::Google.Cloud.ModelArmor.V1.FilterVersionConfig();
+                }
+                input.ReadMessage(FilterVersionConfig);
                 break;
               }
             }
@@ -9400,6 +11194,13 @@ namespace Google.Cloud.ModelArmor.V1 {
                 input.ReadMessage(StreamChunkProcessed);
                 break;
               }
+              case 50: {
+                if (filterVersionConfig_ == null) {
+                  FilterVersionConfig = new global::Google.Cloud.ModelArmor.V1.FilterVersionConfig();
+                }
+                input.ReadMessage(FilterVersionConfig);
+                break;
+              }
             }
           }
         }
@@ -9430,7 +11231,7 @@ namespace Google.Cloud.ModelArmor.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[23]; }
+      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[27]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -9467,8 +11268,18 @@ namespace Google.Cloud.ModelArmor.V1 {
     /// <summary>
     /// Optional. Optional Source language of the user prompt.
     ///
-    /// If multi-language detection is enabled but language is not set in that case
-    /// we would automatically detect the source language.
+    /// If multi-language detection is enabled and this field is not set, the
+    /// source language will be automatically detected. When a source language is
+    /// provided, Model Armor uses it to sanitize the input. In that case the
+    /// system does not perform auto-detection and relies solely on the specified
+    /// language.
+    ///
+    /// This string field accepts a language code from the ISO-639 standard.
+    /// For a list of languages supported by Model Armor, see
+    /// [Model Armor supported languages]
+    /// (https://cloud.google.com/security-command-center/docs/model-armor-overview#languages-supported).
+    /// For a comprehensive list of language codes, see
+    /// [ISO-639](https://cloud.google.com/translate/docs/languages#nmt).
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -9677,7 +11488,7 @@ namespace Google.Cloud.ModelArmor.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[24]; }
+      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[28]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -10204,7 +12015,7 @@ namespace Google.Cloud.ModelArmor.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[25]; }
+      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[29]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -10293,9 +12104,9 @@ namespace Google.Cloud.ModelArmor.V1 {
         = new pbc::MapField<string, global::Google.Cloud.ModelArmor.V1.RaiFilterResult.Types.RaiFilterTypeResult>.Codec(pb::FieldCodec.ForString(10, ""), pb::FieldCodec.ForMessage(18, global::Google.Cloud.ModelArmor.V1.RaiFilterResult.Types.RaiFilterTypeResult.Parser), 34);
     private readonly pbc::MapField<string, global::Google.Cloud.ModelArmor.V1.RaiFilterResult.Types.RaiFilterTypeResult> raiFilterTypeResults_ = new pbc::MapField<string, global::Google.Cloud.ModelArmor.V1.RaiFilterResult.Types.RaiFilterTypeResult>();
     /// <summary>
-    /// The map of RAI filter results where key is RAI filter type - either of
-    /// "sexually_explicit", "hate_speech", "harassment", "dangerous", "violence",
-    /// "sexually_suggestive".
+    /// The map of RAI filter results where the key is the RAI filter type and the
+    /// value is the RAI filter's result. Allowed keys are "sexually_explicit",
+    /// "hate_speech", "harassment", and "dangerous".
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
@@ -10806,7 +12617,7 @@ namespace Google.Cloud.ModelArmor.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[26]; }
+      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[30]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -11167,7 +12978,7 @@ namespace Google.Cloud.ModelArmor.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[27]; }
+      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[31]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -11559,7 +13370,7 @@ namespace Google.Cloud.ModelArmor.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[28]; }
+      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[32]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -11863,7 +13674,7 @@ namespace Google.Cloud.ModelArmor.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[29]; }
+      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[33]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -11885,6 +13696,7 @@ namespace Google.Cloud.ModelArmor.V1 {
     public ByteDataItem(ByteDataItem other) : this() {
       byteDataType_ = other.byteDataType_;
       byteData_ = other.byteData_;
+      fileLabel_ = other.fileLabel_;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -11924,6 +13736,22 @@ namespace Google.Cloud.ModelArmor.V1 {
       }
     }
 
+    /// <summary>Field number for the "file_label" field.</summary>
+    public const int FileLabelFieldNumber = 3;
+    private string fileLabel_ = "";
+    /// <summary>
+    /// Optional. Label of the file. This is used to identify the file in the
+    /// response.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string FileLabel {
+      get { return fileLabel_; }
+      set {
+        fileLabel_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -11941,6 +13769,7 @@ namespace Google.Cloud.ModelArmor.V1 {
       }
       if (ByteDataType != other.ByteDataType) return false;
       if (ByteData != other.ByteData) return false;
+      if (FileLabel != other.FileLabel) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -11950,6 +13779,7 @@ namespace Google.Cloud.ModelArmor.V1 {
       int hash = 1;
       if (ByteDataType != global::Google.Cloud.ModelArmor.V1.ByteDataItem.Types.ByteItemType.Unspecified) hash ^= ByteDataType.GetHashCode();
       if (ByteData.Length != 0) hash ^= ByteData.GetHashCode();
+      if (FileLabel.Length != 0) hash ^= FileLabel.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -11976,6 +13806,10 @@ namespace Google.Cloud.ModelArmor.V1 {
         output.WriteRawTag(18);
         output.WriteBytes(ByteData);
       }
+      if (FileLabel.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(FileLabel);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -11994,6 +13828,10 @@ namespace Google.Cloud.ModelArmor.V1 {
         output.WriteRawTag(18);
         output.WriteBytes(ByteData);
       }
+      if (FileLabel.Length != 0) {
+        output.WriteRawTag(26);
+        output.WriteString(FileLabel);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -12009,6 +13847,9 @@ namespace Google.Cloud.ModelArmor.V1 {
       }
       if (ByteData.Length != 0) {
         size += 1 + pb::CodedOutputStream.ComputeBytesSize(ByteData);
+      }
+      if (FileLabel.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(FileLabel);
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -12027,6 +13868,9 @@ namespace Google.Cloud.ModelArmor.V1 {
       }
       if (other.ByteData.Length != 0) {
         ByteData = other.ByteData;
+      }
+      if (other.FileLabel.Length != 0) {
+        FileLabel = other.FileLabel;
       }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
@@ -12055,6 +13899,10 @@ namespace Google.Cloud.ModelArmor.V1 {
             ByteData = input.ReadBytes();
             break;
           }
+          case 26: {
+            FileLabel = input.ReadString();
+            break;
+          }
         }
       }
     #endif
@@ -12080,6 +13928,10 @@ namespace Google.Cloud.ModelArmor.V1 {
           }
           case 18: {
             ByteData = input.ReadBytes();
+            break;
+          }
+          case 26: {
+            FileLabel = input.ReadString();
             break;
           }
         }
@@ -12157,7 +14009,7 @@ namespace Google.Cloud.ModelArmor.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[30]; }
+      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[34]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -12553,7 +14405,7 @@ namespace Google.Cloud.ModelArmor.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[31]; }
+      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[35]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -13079,7 +14931,7 @@ namespace Google.Cloud.ModelArmor.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[32]; }
+      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[36]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -13370,7 +15222,7 @@ namespace Google.Cloud.ModelArmor.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[33]; }
+      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[37]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -13976,7 +15828,7 @@ namespace Google.Cloud.ModelArmor.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[34]; }
+      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[38]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -14348,6 +16200,1698 @@ namespace Google.Cloud.ModelArmor.V1 {
   }
 
   /// <summary>
+  /// Message defining a list of words or phrases.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class WordList : pb::IMessage<WordList>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<WordList> _parser = new pb::MessageParser<WordList>(() => new WordList());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<WordList> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[39]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public WordList() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public WordList(WordList other) : this() {
+      words_ = other.words_.Clone();
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public WordList Clone() {
+      return new WordList(this);
+    }
+
+    /// <summary>Field number for the "words" field.</summary>
+    public const int WordsFieldNumber = 1;
+    private static readonly pb::FieldCodec<string> _repeated_words_codec
+        = pb::FieldCodec.ForString(10);
+    private readonly pbc::RepeatedField<string> words_ = new pbc::RepeatedField<string>();
+    /// <summary>
+    /// Required. Words or phrases defining the dictionary. The dictionary must
+    /// contain at least one phrase and every phrase must contain at least two
+    /// characters that are letters or digits.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<string> Words {
+      get { return words_; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as WordList);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(WordList other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if(!words_.Equals(other.words_)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      hash ^= words_.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      words_.WriteTo(output, _repeated_words_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      words_.WriteTo(ref output, _repeated_words_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      size += words_.CalculateSize(_repeated_words_codec);
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(WordList other) {
+      if (other == null) {
+        return;
+      }
+      words_.Add(other.words_);
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            words_.AddEntriesFrom(input, _repeated_words_codec);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            words_.AddEntriesFrom(ref input, _repeated_words_codec);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// Message defining a custom dictionary of words or phrases for syntactic match.
+  ///
+  /// Dictionary words are case-insensitive and all characters other than letters
+  /// and digits in the unicode [Basic Multilingual
+  /// Plane](https://en.wikipedia.org/wiki/Plane_%28Unicode%29#Basic_Multilingual_Plane)
+  /// will be replaced with whitespace when scanning for matches. For example, the
+  /// dictionary phrase `Sam Johnson` will match all three phrases `sam johnson`,
+  /// `Sam, Johnson`, and `Sam (Johnson)`. Additionally, the characters
+  /// surrounding any match must be of a different type than the adjacent
+  /// characters within the word, so letters must be next to non-letters and
+  /// digits must be next to non-digits. For example, the dictionary word `jen`
+  /// will match the first three letters of the text `jen123` but will return no
+  /// matches for `jennifer`.
+  ///
+  /// Dictionary words containing a large number of characters that are not
+  /// letters or digits may result in unexpected matches because such characters
+  /// are treated as whitespace. For details about the size limits of dictionaries,
+  /// see [Quotas and
+  /// limits](https://docs.cloud.google.com/model-armor/quotas).
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class Dictionary : pb::IMessage<Dictionary>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<Dictionary> _parser = new pb::MessageParser<Dictionary>(() => new Dictionary());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<Dictionary> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[40]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public Dictionary() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public Dictionary(Dictionary other) : this() {
+      switch (other.SourceCase) {
+        case SourceOneofCase.WordList:
+          WordList = other.WordList.Clone();
+          break;
+      }
+
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public Dictionary Clone() {
+      return new Dictionary(this);
+    }
+
+    /// <summary>Field number for the "word_list" field.</summary>
+    public const int WordListFieldNumber = 1;
+    /// <summary>
+    /// Message defining a list of words or phrases.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.ModelArmor.V1.WordList WordList {
+      get { return sourceCase_ == SourceOneofCase.WordList ? (global::Google.Cloud.ModelArmor.V1.WordList) source_ : null; }
+      set {
+        source_ = value;
+        sourceCase_ = value == null ? SourceOneofCase.None : SourceOneofCase.WordList;
+      }
+    }
+
+    private object source_;
+    /// <summary>Enum of possible cases for the "source" oneof.</summary>
+    public enum SourceOneofCase {
+      None = 0,
+      WordList = 1,
+    }
+    private SourceOneofCase sourceCase_ = SourceOneofCase.None;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public SourceOneofCase SourceCase {
+      get { return sourceCase_; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearSource() {
+      sourceCase_ = SourceOneofCase.None;
+      source_ = null;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as Dictionary);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(Dictionary other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (!object.Equals(WordList, other.WordList)) return false;
+      if (SourceCase != other.SourceCase) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (sourceCase_ == SourceOneofCase.WordList) hash ^= WordList.GetHashCode();
+      hash ^= (int) sourceCase_;
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (sourceCase_ == SourceOneofCase.WordList) {
+        output.WriteRawTag(10);
+        output.WriteMessage(WordList);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (sourceCase_ == SourceOneofCase.WordList) {
+        output.WriteRawTag(10);
+        output.WriteMessage(WordList);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (sourceCase_ == SourceOneofCase.WordList) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(WordList);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(Dictionary other) {
+      if (other == null) {
+        return;
+      }
+      switch (other.SourceCase) {
+        case SourceOneofCase.WordList:
+          if (WordList == null) {
+            WordList = new global::Google.Cloud.ModelArmor.V1.WordList();
+          }
+          WordList.MergeFrom(other.WordList);
+          break;
+      }
+
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            global::Google.Cloud.ModelArmor.V1.WordList subBuilder = new global::Google.Cloud.ModelArmor.V1.WordList();
+            if (sourceCase_ == SourceOneofCase.WordList) {
+              subBuilder.MergeFrom(WordList);
+            }
+            input.ReadMessage(subBuilder);
+            WordList = subBuilder;
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            global::Google.Cloud.ModelArmor.V1.WordList subBuilder = new global::Google.Cloud.ModelArmor.V1.WordList();
+            if (sourceCase_ == SourceOneofCase.WordList) {
+              subBuilder.MergeFrom(WordList);
+            }
+            input.ReadMessage(subBuilder);
+            WordList = subBuilder;
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// Message defining a custom regular expression.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class Regex : pb::IMessage<Regex>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<Regex> _parser = new pb::MessageParser<Regex>(() => new Regex());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<Regex> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[41]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public Regex() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public Regex(Regex other) : this() {
+      pattern_ = other.pattern_;
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public Regex Clone() {
+      return new Regex(this);
+    }
+
+    /// <summary>Field number for the "pattern" field.</summary>
+    public const int PatternFieldNumber = 1;
+    private string pattern_ = "";
+    /// <summary>
+    /// Required. The regular expression pattern.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Pattern {
+      get { return pattern_; }
+      set {
+        pattern_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as Regex);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(Regex other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (Pattern != other.Pattern) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (Pattern.Length != 0) hash ^= Pattern.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (Pattern.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Pattern);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (Pattern.Length != 0) {
+        output.WriteRawTag(10);
+        output.WriteString(Pattern);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (Pattern.Length != 0) {
+        size += 1 + pb::CodedOutputStream.ComputeStringSize(Pattern);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(Regex other) {
+      if (other == null) {
+        return;
+      }
+      if (other.Pattern.Length != 0) {
+        Pattern = other.Pattern;
+      }
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            Pattern = input.ReadString();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            Pattern = input.ReadString();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// The rule that specifies conditions when filter detections are excluded from
+  /// results.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class ExclusionRule : pb::IMessage<ExclusionRule>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<ExclusionRule> _parser = new pb::MessageParser<ExclusionRule>(() => new ExclusionRule());
+    private pb::UnknownFieldSet _unknownFields;
+    private int _hasBits0;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<ExclusionRule> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[42]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public ExclusionRule() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public ExclusionRule(ExclusionRule other) : this() {
+      _hasBits0 = other._hasBits0;
+      matchingScope_ = other.matchingScope_;
+      switch (other.TypeCase) {
+        case TypeOneofCase.Dictionary:
+          Dictionary = other.Dictionary.Clone();
+          break;
+        case TypeOneofCase.Regex:
+          Regex = other.Regex.Clone();
+          break;
+      }
+
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public ExclusionRule Clone() {
+      return new ExclusionRule(this);
+    }
+
+    /// <summary>Field number for the "dictionary" field.</summary>
+    public const int DictionaryFieldNumber = 1;
+    /// <summary>
+    /// Dictionary which defines the rule.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.ModelArmor.V1.Dictionary Dictionary {
+      get { return typeCase_ == TypeOneofCase.Dictionary ? (global::Google.Cloud.ModelArmor.V1.Dictionary) type_ : null; }
+      set {
+        type_ = value;
+        typeCase_ = value == null ? TypeOneofCase.None : TypeOneofCase.Dictionary;
+      }
+    }
+
+    /// <summary>Field number for the "regex" field.</summary>
+    public const int RegexFieldNumber = 2;
+    /// <summary>
+    /// Regular expression which defines the rule.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.ModelArmor.V1.Regex Regex {
+      get { return typeCase_ == TypeOneofCase.Regex ? (global::Google.Cloud.ModelArmor.V1.Regex) type_ : null; }
+      set {
+        type_ = value;
+        typeCase_ = value == null ? TypeOneofCase.None : TypeOneofCase.Regex;
+      }
+    }
+
+    /// <summary>Field number for the "matching_scope" field.</summary>
+    public const int MatchingScopeFieldNumber = 3;
+    private readonly static global::Google.Cloud.ModelArmor.V1.MatchingScope MatchingScopeDefaultValue = global::Google.Cloud.ModelArmor.V1.MatchingScope.Unspecified;
+
+    private global::Google.Cloud.ModelArmor.V1.MatchingScope matchingScope_;
+    /// <summary>
+    /// Optional. Specifies the scope of the input that should be matched against
+    /// the exclusion rule. If unspecified, defaults to
+    /// MATCHING_SCOPE_PARTIAL_MATCH.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.ModelArmor.V1.MatchingScope MatchingScope {
+      get { if ((_hasBits0 & 1) != 0) { return matchingScope_; } else { return MatchingScopeDefaultValue; } }
+      set {
+        _hasBits0 |= 1;
+        matchingScope_ = value;
+      }
+    }
+    /// <summary>Gets whether the "matching_scope" field is set</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool HasMatchingScope {
+      get { return (_hasBits0 & 1) != 0; }
+    }
+    /// <summary>Clears the value of the "matching_scope" field</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearMatchingScope() {
+      _hasBits0 &= ~1;
+    }
+
+    private object type_;
+    /// <summary>Enum of possible cases for the "type" oneof.</summary>
+    public enum TypeOneofCase {
+      None = 0,
+      Dictionary = 1,
+      Regex = 2,
+    }
+    private TypeOneofCase typeCase_ = TypeOneofCase.None;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public TypeOneofCase TypeCase {
+      get { return typeCase_; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearType() {
+      typeCase_ = TypeOneofCase.None;
+      type_ = null;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as ExclusionRule);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(ExclusionRule other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (!object.Equals(Dictionary, other.Dictionary)) return false;
+      if (!object.Equals(Regex, other.Regex)) return false;
+      if (MatchingScope != other.MatchingScope) return false;
+      if (TypeCase != other.TypeCase) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (typeCase_ == TypeOneofCase.Dictionary) hash ^= Dictionary.GetHashCode();
+      if (typeCase_ == TypeOneofCase.Regex) hash ^= Regex.GetHashCode();
+      if (HasMatchingScope) hash ^= MatchingScope.GetHashCode();
+      hash ^= (int) typeCase_;
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (typeCase_ == TypeOneofCase.Dictionary) {
+        output.WriteRawTag(10);
+        output.WriteMessage(Dictionary);
+      }
+      if (typeCase_ == TypeOneofCase.Regex) {
+        output.WriteRawTag(18);
+        output.WriteMessage(Regex);
+      }
+      if (HasMatchingScope) {
+        output.WriteRawTag(24);
+        output.WriteEnum((int) MatchingScope);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (typeCase_ == TypeOneofCase.Dictionary) {
+        output.WriteRawTag(10);
+        output.WriteMessage(Dictionary);
+      }
+      if (typeCase_ == TypeOneofCase.Regex) {
+        output.WriteRawTag(18);
+        output.WriteMessage(Regex);
+      }
+      if (HasMatchingScope) {
+        output.WriteRawTag(24);
+        output.WriteEnum((int) MatchingScope);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (typeCase_ == TypeOneofCase.Dictionary) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(Dictionary);
+      }
+      if (typeCase_ == TypeOneofCase.Regex) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(Regex);
+      }
+      if (HasMatchingScope) {
+        size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) MatchingScope);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(ExclusionRule other) {
+      if (other == null) {
+        return;
+      }
+      if (other.HasMatchingScope) {
+        MatchingScope = other.MatchingScope;
+      }
+      switch (other.TypeCase) {
+        case TypeOneofCase.Dictionary:
+          if (Dictionary == null) {
+            Dictionary = new global::Google.Cloud.ModelArmor.V1.Dictionary();
+          }
+          Dictionary.MergeFrom(other.Dictionary);
+          break;
+        case TypeOneofCase.Regex:
+          if (Regex == null) {
+            Regex = new global::Google.Cloud.ModelArmor.V1.Regex();
+          }
+          Regex.MergeFrom(other.Regex);
+          break;
+      }
+
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            global::Google.Cloud.ModelArmor.V1.Dictionary subBuilder = new global::Google.Cloud.ModelArmor.V1.Dictionary();
+            if (typeCase_ == TypeOneofCase.Dictionary) {
+              subBuilder.MergeFrom(Dictionary);
+            }
+            input.ReadMessage(subBuilder);
+            Dictionary = subBuilder;
+            break;
+          }
+          case 18: {
+            global::Google.Cloud.ModelArmor.V1.Regex subBuilder = new global::Google.Cloud.ModelArmor.V1.Regex();
+            if (typeCase_ == TypeOneofCase.Regex) {
+              subBuilder.MergeFrom(Regex);
+            }
+            input.ReadMessage(subBuilder);
+            Regex = subBuilder;
+            break;
+          }
+          case 24: {
+            MatchingScope = (global::Google.Cloud.ModelArmor.V1.MatchingScope) input.ReadEnum();
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            global::Google.Cloud.ModelArmor.V1.Dictionary subBuilder = new global::Google.Cloud.ModelArmor.V1.Dictionary();
+            if (typeCase_ == TypeOneofCase.Dictionary) {
+              subBuilder.MergeFrom(Dictionary);
+            }
+            input.ReadMessage(subBuilder);
+            Dictionary = subBuilder;
+            break;
+          }
+          case 18: {
+            global::Google.Cloud.ModelArmor.V1.Regex subBuilder = new global::Google.Cloud.ModelArmor.V1.Regex();
+            if (typeCase_ == TypeOneofCase.Regex) {
+              subBuilder.MergeFrom(Regex);
+            }
+            input.ReadMessage(subBuilder);
+            Regex = subBuilder;
+            break;
+          }
+          case 24: {
+            MatchingScope = (global::Google.Cloud.ModelArmor.V1.MatchingScope) input.ReadEnum();
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// A single rule to be applied to filters, specified in `FilterRuleSet`.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class FilterRule : pb::IMessage<FilterRule>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<FilterRule> _parser = new pb::MessageParser<FilterRule>(() => new FilterRule());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<FilterRule> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[43]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public FilterRule() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public FilterRule(FilterRule other) : this() {
+      switch (other.TypeCase) {
+        case TypeOneofCase.ExclusionRule:
+          ExclusionRule = other.ExclusionRule.Clone();
+          break;
+      }
+
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public FilterRule Clone() {
+      return new FilterRule(this);
+    }
+
+    /// <summary>Field number for the "exclusion_rule" field.</summary>
+    public const int ExclusionRuleFieldNumber = 1;
+    /// <summary>
+    /// Exclusion rule.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.ModelArmor.V1.ExclusionRule ExclusionRule {
+      get { return typeCase_ == TypeOneofCase.ExclusionRule ? (global::Google.Cloud.ModelArmor.V1.ExclusionRule) type_ : null; }
+      set {
+        type_ = value;
+        typeCase_ = value == null ? TypeOneofCase.None : TypeOneofCase.ExclusionRule;
+      }
+    }
+
+    private object type_;
+    /// <summary>Enum of possible cases for the "type" oneof.</summary>
+    public enum TypeOneofCase {
+      None = 0,
+      ExclusionRule = 1,
+    }
+    private TypeOneofCase typeCase_ = TypeOneofCase.None;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public TypeOneofCase TypeCase {
+      get { return typeCase_; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void ClearType() {
+      typeCase_ = TypeOneofCase.None;
+      type_ = null;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as FilterRule);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(FilterRule other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if (!object.Equals(ExclusionRule, other.ExclusionRule)) return false;
+      if (TypeCase != other.TypeCase) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      if (typeCase_ == TypeOneofCase.ExclusionRule) hash ^= ExclusionRule.GetHashCode();
+      hash ^= (int) typeCase_;
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      if (typeCase_ == TypeOneofCase.ExclusionRule) {
+        output.WriteRawTag(10);
+        output.WriteMessage(ExclusionRule);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      if (typeCase_ == TypeOneofCase.ExclusionRule) {
+        output.WriteRawTag(10);
+        output.WriteMessage(ExclusionRule);
+      }
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      if (typeCase_ == TypeOneofCase.ExclusionRule) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(ExclusionRule);
+      }
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(FilterRule other) {
+      if (other == null) {
+        return;
+      }
+      switch (other.TypeCase) {
+        case TypeOneofCase.ExclusionRule:
+          if (ExclusionRule == null) {
+            ExclusionRule = new global::Google.Cloud.ModelArmor.V1.ExclusionRule();
+          }
+          ExclusionRule.MergeFrom(other.ExclusionRule);
+          break;
+      }
+
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            global::Google.Cloud.ModelArmor.V1.ExclusionRule subBuilder = new global::Google.Cloud.ModelArmor.V1.ExclusionRule();
+            if (typeCase_ == TypeOneofCase.ExclusionRule) {
+              subBuilder.MergeFrom(ExclusionRule);
+            }
+            input.ReadMessage(subBuilder);
+            ExclusionRule = subBuilder;
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            global::Google.Cloud.ModelArmor.V1.ExclusionRule subBuilder = new global::Google.Cloud.ModelArmor.V1.ExclusionRule();
+            if (typeCase_ == TypeOneofCase.ExclusionRule) {
+              subBuilder.MergeFrom(ExclusionRule);
+            }
+            input.ReadMessage(subBuilder);
+            ExclusionRule = subBuilder;
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// A set of rules that modifies the behavior of specific filters based on the
+  /// rules defined within the set.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class FilterRuleSet : pb::IMessage<FilterRuleSet>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<FilterRuleSet> _parser = new pb::MessageParser<FilterRuleSet>(() => new FilterRuleSet());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<FilterRuleSet> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[44]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public FilterRuleSet() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public FilterRuleSet(FilterRuleSet other) : this() {
+      filterTypes_ = other.filterTypes_.Clone();
+      rules_ = other.rules_.Clone();
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public FilterRuleSet Clone() {
+      return new FilterRuleSet(this);
+    }
+
+    /// <summary>Field number for the "filter_types" field.</summary>
+    public const int FilterTypesFieldNumber = 1;
+    private static readonly pb::FieldCodec<global::Google.Cloud.ModelArmor.V1.RuleFilterType> _repeated_filterTypes_codec
+        = pb::FieldCodec.ForEnum(10, x => (int) x, x => (global::Google.Cloud.ModelArmor.V1.RuleFilterType) x);
+    private readonly pbc::RepeatedField<global::Google.Cloud.ModelArmor.V1.RuleFilterType> filterTypes_ = new pbc::RepeatedField<global::Google.Cloud.ModelArmor.V1.RuleFilterType>();
+    /// <summary>
+    /// Required. List of filters this rule set is applied to.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<global::Google.Cloud.ModelArmor.V1.RuleFilterType> FilterTypes {
+      get { return filterTypes_; }
+    }
+
+    /// <summary>Field number for the "rules" field.</summary>
+    public const int RulesFieldNumber = 2;
+    private static readonly pb::FieldCodec<global::Google.Cloud.ModelArmor.V1.FilterRule> _repeated_rules_codec
+        = pb::FieldCodec.ForMessage(18, global::Google.Cloud.ModelArmor.V1.FilterRule.Parser);
+    private readonly pbc::RepeatedField<global::Google.Cloud.ModelArmor.V1.FilterRule> rules_ = new pbc::RepeatedField<global::Google.Cloud.ModelArmor.V1.FilterRule>();
+    /// <summary>
+    /// Required. Set of rules to be applied to filterTypes.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<global::Google.Cloud.ModelArmor.V1.FilterRule> Rules {
+      get { return rules_; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as FilterRuleSet);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(FilterRuleSet other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if(!filterTypes_.Equals(other.filterTypes_)) return false;
+      if(!rules_.Equals(other.rules_)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      hash ^= filterTypes_.GetHashCode();
+      hash ^= rules_.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      filterTypes_.WriteTo(output, _repeated_filterTypes_codec);
+      rules_.WriteTo(output, _repeated_rules_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      filterTypes_.WriteTo(ref output, _repeated_filterTypes_codec);
+      rules_.WriteTo(ref output, _repeated_rules_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      size += filterTypes_.CalculateSize(_repeated_filterTypes_codec);
+      size += rules_.CalculateSize(_repeated_rules_codec);
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(FilterRuleSet other) {
+      if (other == null) {
+        return;
+      }
+      filterTypes_.Add(other.filterTypes_);
+      rules_.Add(other.rules_);
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10:
+          case 8: {
+            filterTypes_.AddEntriesFrom(input, _repeated_filterTypes_codec);
+            break;
+          }
+          case 18: {
+            rules_.AddEntriesFrom(input, _repeated_rules_codec);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10:
+          case 8: {
+            filterTypes_.AddEntriesFrom(ref input, _repeated_filterTypes_codec);
+            break;
+          }
+          case 18: {
+            rules_.AddEntriesFrom(ref input, _repeated_rules_codec);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
+  /// Settings for customizing filter rules.
+  /// </summary>
+  [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+  public sealed partial class FilterRuleSettings : pb::IMessage<FilterRuleSettings>
+  #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      , pb::IBufferMessage
+  #endif
+  {
+    private static readonly pb::MessageParser<FilterRuleSettings> _parser = new pb::MessageParser<FilterRuleSettings>(() => new FilterRuleSettings());
+    private pb::UnknownFieldSet _unknownFields;
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pb::MessageParser<FilterRuleSettings> Parser { get { return _parser; } }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static pbr::MessageDescriptor Descriptor {
+      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[45]; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    pbr::MessageDescriptor pb::IMessage.Descriptor {
+      get { return Descriptor; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public FilterRuleSettings() {
+      OnConstruction();
+    }
+
+    partial void OnConstruction();
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public FilterRuleSettings(FilterRuleSettings other) : this() {
+      ruleSets_ = other.ruleSets_.Clone();
+      _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public FilterRuleSettings Clone() {
+      return new FilterRuleSettings(this);
+    }
+
+    /// <summary>Field number for the "rule_sets" field.</summary>
+    public const int RuleSetsFieldNumber = 1;
+    private static readonly pb::FieldCodec<global::Google.Cloud.ModelArmor.V1.FilterRuleSet> _repeated_ruleSets_codec
+        = pb::FieldCodec.ForMessage(10, global::Google.Cloud.ModelArmor.V1.FilterRuleSet.Parser);
+    private readonly pbc::RepeatedField<global::Google.Cloud.ModelArmor.V1.FilterRuleSet> ruleSets_ = new pbc::RepeatedField<global::Google.Cloud.ModelArmor.V1.FilterRuleSet>();
+    /// <summary>
+    /// Optional. List of rule sets to be applied to filters.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public pbc::RepeatedField<global::Google.Cloud.ModelArmor.V1.FilterRuleSet> RuleSets {
+      get { return ruleSets_; }
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override bool Equals(object other) {
+      return Equals(other as FilterRuleSettings);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool Equals(FilterRuleSettings other) {
+      if (ReferenceEquals(other, null)) {
+        return false;
+      }
+      if (ReferenceEquals(other, this)) {
+        return true;
+      }
+      if(!ruleSets_.Equals(other.ruleSets_)) return false;
+      return Equals(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override int GetHashCode() {
+      int hash = 1;
+      hash ^= ruleSets_.GetHashCode();
+      if (_unknownFields != null) {
+        hash ^= _unknownFields.GetHashCode();
+      }
+      return hash;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public override string ToString() {
+      return pb::JsonFormatter.ToDiagnosticString(this);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void WriteTo(pb::CodedOutputStream output) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      output.WriteRawMessage(this);
+    #else
+      ruleSets_.WriteTo(output, _repeated_ruleSets_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(output);
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+      ruleSets_.WriteTo(ref output, _repeated_ruleSets_codec);
+      if (_unknownFields != null) {
+        _unknownFields.WriteTo(ref output);
+      }
+    }
+    #endif
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public int CalculateSize() {
+      int size = 0;
+      size += ruleSets_.CalculateSize(_repeated_ruleSets_codec);
+      if (_unknownFields != null) {
+        size += _unknownFields.CalculateSize();
+      }
+      return size;
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(FilterRuleSettings other) {
+      if (other == null) {
+        return;
+      }
+      ruleSets_.Add(other.ruleSets_);
+      _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+    }
+
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public void MergeFrom(pb::CodedInputStream input) {
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+      input.ReadRawMessage(this);
+    #else
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+            break;
+          case 10: {
+            ruleSets_.AddEntriesFrom(input, _repeated_ruleSets_codec);
+            break;
+          }
+        }
+      }
+    #endif
+    }
+
+    #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+      uint tag;
+      while ((tag = input.ReadTag()) != 0) {
+      if ((tag & 7) == 4) {
+        // Abort on any end group tag.
+        return;
+      }
+      switch(tag) {
+          default:
+            _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+            break;
+          case 10: {
+            ruleSets_.AddEntriesFrom(ref input, _repeated_ruleSets_codec);
+            break;
+          }
+        }
+      }
+    }
+    #endif
+
+  }
+
+  /// <summary>
   /// Prompt injection and Jailbreak Filter Result.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
@@ -14365,7 +17909,7 @@ namespace Google.Cloud.ModelArmor.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[35]; }
+      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[46]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -14682,7 +18226,7 @@ namespace Google.Cloud.ModelArmor.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[36]; }
+      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[47]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -15234,7 +18778,7 @@ namespace Google.Cloud.ModelArmor.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[37]; }
+      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[48]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -15668,7 +19212,7 @@ namespace Google.Cloud.ModelArmor.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[38]; }
+      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[49]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -15979,7 +19523,7 @@ namespace Google.Cloud.ModelArmor.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[39]; }
+      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[50]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -16256,7 +19800,7 @@ namespace Google.Cloud.ModelArmor.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[40]; }
+      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[51]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -16531,7 +20075,7 @@ namespace Google.Cloud.ModelArmor.V1 {
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public static pbr::MessageDescriptor Descriptor {
-      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[41]; }
+      get { return global::Google.Cloud.ModelArmor.V1.ServiceReflection.Descriptor.MessageTypes[52]; }
     }
 
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]

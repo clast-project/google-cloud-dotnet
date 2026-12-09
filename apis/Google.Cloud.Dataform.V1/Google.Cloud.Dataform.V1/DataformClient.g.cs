@@ -84,6 +84,8 @@ namespace Google.Cloud.Dataform.V1
             ListWorkspacesSettings = existing.ListWorkspacesSettings;
             GetWorkspaceSettings = existing.GetWorkspaceSettings;
             CreateWorkspaceSettings = existing.CreateWorkspaceSettings;
+            CreateWorkspaceLongRunningSettings = existing.CreateWorkspaceLongRunningSettings;
+            CreateWorkspaceLongRunningOperationsSettings = existing.CreateWorkspaceLongRunningOperationsSettings.Clone();
             DeleteWorkspaceSettings = existing.DeleteWorkspaceSettings;
             InstallNpmPackagesSettings = existing.InstallNpmPackagesSettings;
             PullGitCommitsSettings = existing.PullGitCommitsSettings;
@@ -110,6 +112,8 @@ namespace Google.Cloud.Dataform.V1
             ListCompilationResultsSettings = existing.ListCompilationResultsSettings;
             GetCompilationResultSettings = existing.GetCompilationResultSettings;
             CreateCompilationResultSettings = existing.CreateCompilationResultSettings;
+            CreateCompilationResultLongRunningSettings = existing.CreateCompilationResultLongRunningSettings;
+            CreateCompilationResultLongRunningOperationsSettings = existing.CreateCompilationResultLongRunningOperationsSettings.Clone();
             QueryCompilationResultActionsSettings = existing.QueryCompilationResultActionsSettings;
             ListWorkflowConfigsSettings = existing.ListWorkflowConfigsSettings;
             GetWorkflowConfigSettings = existing.GetWorkflowConfigSettings;
@@ -570,6 +574,36 @@ namespace Google.Cloud.Dataform.V1
 
         /// <summary>
         /// <see cref="gaxgrpc::CallSettings"/> for synchronous and asynchronous calls to
+        /// <c>DataformClient.CreateWorkspaceLongRunning</c> and <c>DataformClient.CreateWorkspaceLongRunningAsync</c>.
+        /// </summary>
+        /// <remarks>
+        /// <list type="bullet">
+        /// <item><description>This call will not be retried.</description></item>
+        /// <item><description>No timeout is applied.</description></item>
+        /// </list>
+        /// </remarks>
+        public gaxgrpc::CallSettings CreateWorkspaceLongRunningSettings { get; set; } = gaxgrpc::CallSettings.FromExpiration(gax::Expiration.None);
+
+        /// <summary>
+        /// Long Running Operation settings for calls to <c>DataformClient.CreateWorkspaceLongRunning</c> and
+        /// <c>DataformClient.CreateWorkspaceLongRunningAsync</c>.
+        /// </summary>
+        /// <remarks>
+        /// Uses default <see cref="gax::PollSettings"/> of:
+        /// <list type="bullet">
+        /// <item><description>Initial delay: 20 seconds.</description></item>
+        /// <item><description>Delay multiplier: 1.5</description></item>
+        /// <item><description>Maximum delay: 45 seconds.</description></item>
+        /// <item><description>Total timeout: 24 hours.</description></item>
+        /// </list>
+        /// </remarks>
+        public lro::OperationsSettings CreateWorkspaceLongRunningOperationsSettings { get; set; } = new lro::OperationsSettings
+        {
+            DefaultPollSettings = new gax::PollSettings(gax::Expiration.FromTimeout(sys::TimeSpan.FromHours(24)), sys::TimeSpan.FromSeconds(20), 1.5, sys::TimeSpan.FromSeconds(45)),
+        };
+
+        /// <summary>
+        /// <see cref="gaxgrpc::CallSettings"/> for synchronous and asynchronous calls to
         /// <c>DataformClient.DeleteWorkspace</c> and <c>DataformClient.DeleteWorkspaceAsync</c>.
         /// </summary>
         /// <remarks>
@@ -879,6 +913,37 @@ namespace Google.Cloud.Dataform.V1
         /// </list>
         /// </remarks>
         public gaxgrpc::CallSettings CreateCompilationResultSettings { get; set; } = gaxgrpc::CallSettings.FromExpiration(gax::Expiration.None);
+
+        /// <summary>
+        /// <see cref="gaxgrpc::CallSettings"/> for synchronous and asynchronous calls to
+        /// <c>DataformClient.CreateCompilationResultLongRunning</c> and
+        /// <c>DataformClient.CreateCompilationResultLongRunningAsync</c>.
+        /// </summary>
+        /// <remarks>
+        /// <list type="bullet">
+        /// <item><description>This call will not be retried.</description></item>
+        /// <item><description>No timeout is applied.</description></item>
+        /// </list>
+        /// </remarks>
+        public gaxgrpc::CallSettings CreateCompilationResultLongRunningSettings { get; set; } = gaxgrpc::CallSettings.FromExpiration(gax::Expiration.None);
+
+        /// <summary>
+        /// Long Running Operation settings for calls to <c>DataformClient.CreateCompilationResultLongRunning</c> and
+        /// <c>DataformClient.CreateCompilationResultLongRunningAsync</c>.
+        /// </summary>
+        /// <remarks>
+        /// Uses default <see cref="gax::PollSettings"/> of:
+        /// <list type="bullet">
+        /// <item><description>Initial delay: 20 seconds.</description></item>
+        /// <item><description>Delay multiplier: 1.5</description></item>
+        /// <item><description>Maximum delay: 45 seconds.</description></item>
+        /// <item><description>Total timeout: 24 hours.</description></item>
+        /// </list>
+        /// </remarks>
+        public lro::OperationsSettings CreateCompilationResultLongRunningOperationsSettings { get; set; } = new lro::OperationsSettings
+        {
+            DefaultPollSettings = new gax::PollSettings(gax::Expiration.FromTimeout(sys::TimeSpan.FromHours(24)), sys::TimeSpan.FromSeconds(20), 1.5, sys::TimeSpan.FromSeconds(45)),
+        };
 
         /// <summary>
         /// <see cref="gaxgrpc::CallSettings"/> for synchronous and asynchronous calls to
@@ -4617,6 +4682,194 @@ namespace Google.Cloud.Dataform.V1
             CreateWorkspaceAsync(parent, workspace, workspaceId, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
 
         /// <summary>
+        /// Creates a new Workspace in a given Repository asynchronously.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual lro::Operation<Workspace, CreateWorkspaceMetadata> CreateWorkspaceLongRunning(CreateWorkspaceRequest request, gaxgrpc::CallSettings callSettings = null) =>
+            throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// Creates a new Workspace in a given Repository asynchronously.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<lro::Operation<Workspace, CreateWorkspaceMetadata>> CreateWorkspaceLongRunningAsync(CreateWorkspaceRequest request, gaxgrpc::CallSettings callSettings = null) =>
+            throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// Creates a new Workspace in a given Repository asynchronously.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<lro::Operation<Workspace, CreateWorkspaceMetadata>> CreateWorkspaceLongRunningAsync(CreateWorkspaceRequest request, st::CancellationToken cancellationToken) =>
+            CreateWorkspaceLongRunningAsync(request, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>The long-running operations client for <c>CreateWorkspaceLongRunning</c>.</summary>
+        public virtual lro::OperationsClient CreateWorkspaceLongRunningOperationsClient => throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// Poll an operation once, using an <c>operationName</c> from a previous invocation of
+        /// <c>CreateWorkspaceLongRunning</c>.
+        /// </summary>
+        /// <param name="operationName">
+        /// The name of a previously invoked operation. Must not be <c>null</c> or empty.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The result of polling the operation.</returns>
+        public virtual lro::Operation<Workspace, CreateWorkspaceMetadata> PollOnceCreateWorkspaceLongRunning(string operationName, gaxgrpc::CallSettings callSettings = null) =>
+            lro::Operation<Workspace, CreateWorkspaceMetadata>.PollOnceFromName(gax::GaxPreconditions.CheckNotNullOrEmpty(operationName, nameof(operationName)), CreateWorkspaceLongRunningOperationsClient, callSettings);
+
+        /// <summary>
+        /// Asynchronously poll an operation once, using an <c>operationName</c> from a previous invocation of
+        /// <c>CreateWorkspaceLongRunning</c>.
+        /// </summary>
+        /// <param name="operationName">
+        /// The name of a previously invoked operation. Must not be <c>null</c> or empty.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A task representing the result of polling the operation.</returns>
+        public virtual stt::Task<lro::Operation<Workspace, CreateWorkspaceMetadata>> PollOnceCreateWorkspaceLongRunningAsync(string operationName, gaxgrpc::CallSettings callSettings = null) =>
+            lro::Operation<Workspace, CreateWorkspaceMetadata>.PollOnceFromNameAsync(gax::GaxPreconditions.CheckNotNullOrEmpty(operationName, nameof(operationName)), CreateWorkspaceLongRunningOperationsClient, callSettings);
+
+        /// <summary>
+        /// Creates a new Workspace in a given Repository asynchronously.
+        /// </summary>
+        /// <param name="parent">
+        /// Required. The repository in which to create the workspace. Must be in the
+        /// format `projects/*/locations/*/repositories/*`.
+        /// </param>
+        /// <param name="workspace">
+        /// Required. The workspace to create.
+        /// </param>
+        /// <param name="workspaceId">
+        /// Required. The ID to use for the workspace, which will become the final
+        /// component of the workspace's resource name.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual lro::Operation<Workspace, CreateWorkspaceMetadata> CreateWorkspaceLongRunning(string parent, Workspace workspace, string workspaceId, gaxgrpc::CallSettings callSettings = null) =>
+            CreateWorkspaceLongRunning(new CreateWorkspaceRequest
+            {
+                Parent = gax::GaxPreconditions.CheckNotNullOrEmpty(parent, nameof(parent)),
+                Workspace = gax::GaxPreconditions.CheckNotNull(workspace, nameof(workspace)),
+                WorkspaceId = gax::GaxPreconditions.CheckNotNullOrEmpty(workspaceId, nameof(workspaceId)),
+            }, callSettings);
+
+        /// <summary>
+        /// Creates a new Workspace in a given Repository asynchronously.
+        /// </summary>
+        /// <param name="parent">
+        /// Required. The repository in which to create the workspace. Must be in the
+        /// format `projects/*/locations/*/repositories/*`.
+        /// </param>
+        /// <param name="workspace">
+        /// Required. The workspace to create.
+        /// </param>
+        /// <param name="workspaceId">
+        /// Required. The ID to use for the workspace, which will become the final
+        /// component of the workspace's resource name.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<lro::Operation<Workspace, CreateWorkspaceMetadata>> CreateWorkspaceLongRunningAsync(string parent, Workspace workspace, string workspaceId, gaxgrpc::CallSettings callSettings = null) =>
+            CreateWorkspaceLongRunningAsync(new CreateWorkspaceRequest
+            {
+                Parent = gax::GaxPreconditions.CheckNotNullOrEmpty(parent, nameof(parent)),
+                Workspace = gax::GaxPreconditions.CheckNotNull(workspace, nameof(workspace)),
+                WorkspaceId = gax::GaxPreconditions.CheckNotNullOrEmpty(workspaceId, nameof(workspaceId)),
+            }, callSettings);
+
+        /// <summary>
+        /// Creates a new Workspace in a given Repository asynchronously.
+        /// </summary>
+        /// <param name="parent">
+        /// Required. The repository in which to create the workspace. Must be in the
+        /// format `projects/*/locations/*/repositories/*`.
+        /// </param>
+        /// <param name="workspace">
+        /// Required. The workspace to create.
+        /// </param>
+        /// <param name="workspaceId">
+        /// Required. The ID to use for the workspace, which will become the final
+        /// component of the workspace's resource name.
+        /// </param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<lro::Operation<Workspace, CreateWorkspaceMetadata>> CreateWorkspaceLongRunningAsync(string parent, Workspace workspace, string workspaceId, st::CancellationToken cancellationToken) =>
+            CreateWorkspaceLongRunningAsync(parent, workspace, workspaceId, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>
+        /// Creates a new Workspace in a given Repository asynchronously.
+        /// </summary>
+        /// <param name="parent">
+        /// Required. The repository in which to create the workspace. Must be in the
+        /// format `projects/*/locations/*/repositories/*`.
+        /// </param>
+        /// <param name="workspace">
+        /// Required. The workspace to create.
+        /// </param>
+        /// <param name="workspaceId">
+        /// Required. The ID to use for the workspace, which will become the final
+        /// component of the workspace's resource name.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual lro::Operation<Workspace, CreateWorkspaceMetadata> CreateWorkspaceLongRunning(RepositoryName parent, Workspace workspace, string workspaceId, gaxgrpc::CallSettings callSettings = null) =>
+            CreateWorkspaceLongRunning(new CreateWorkspaceRequest
+            {
+                ParentAsRepositoryName = gax::GaxPreconditions.CheckNotNull(parent, nameof(parent)),
+                Workspace = gax::GaxPreconditions.CheckNotNull(workspace, nameof(workspace)),
+                WorkspaceId = gax::GaxPreconditions.CheckNotNullOrEmpty(workspaceId, nameof(workspaceId)),
+            }, callSettings);
+
+        /// <summary>
+        /// Creates a new Workspace in a given Repository asynchronously.
+        /// </summary>
+        /// <param name="parent">
+        /// Required. The repository in which to create the workspace. Must be in the
+        /// format `projects/*/locations/*/repositories/*`.
+        /// </param>
+        /// <param name="workspace">
+        /// Required. The workspace to create.
+        /// </param>
+        /// <param name="workspaceId">
+        /// Required. The ID to use for the workspace, which will become the final
+        /// component of the workspace's resource name.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<lro::Operation<Workspace, CreateWorkspaceMetadata>> CreateWorkspaceLongRunningAsync(RepositoryName parent, Workspace workspace, string workspaceId, gaxgrpc::CallSettings callSettings = null) =>
+            CreateWorkspaceLongRunningAsync(new CreateWorkspaceRequest
+            {
+                ParentAsRepositoryName = gax::GaxPreconditions.CheckNotNull(parent, nameof(parent)),
+                Workspace = gax::GaxPreconditions.CheckNotNull(workspace, nameof(workspace)),
+                WorkspaceId = gax::GaxPreconditions.CheckNotNullOrEmpty(workspaceId, nameof(workspaceId)),
+            }, callSettings);
+
+        /// <summary>
+        /// Creates a new Workspace in a given Repository asynchronously.
+        /// </summary>
+        /// <param name="parent">
+        /// Required. The repository in which to create the workspace. Must be in the
+        /// format `projects/*/locations/*/repositories/*`.
+        /// </param>
+        /// <param name="workspace">
+        /// Required. The workspace to create.
+        /// </param>
+        /// <param name="workspaceId">
+        /// Required. The ID to use for the workspace, which will become the final
+        /// component of the workspace's resource name.
+        /// </param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<lro::Operation<Workspace, CreateWorkspaceMetadata>> CreateWorkspaceLongRunningAsync(RepositoryName parent, Workspace workspace, string workspaceId, st::CancellationToken cancellationToken) =>
+            CreateWorkspaceLongRunningAsync(parent, workspace, workspaceId, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>
         /// Deletes a single Workspace.
         /// </summary>
         /// <param name="request">The request object containing all of the parameters for the API call.</param>
@@ -6191,6 +6444,175 @@ namespace Google.Cloud.Dataform.V1
         /// <returns>A Task containing the RPC response.</returns>
         public virtual stt::Task<CompilationResult> CreateCompilationResultAsync(RepositoryName parent, CompilationResult compilationResult, st::CancellationToken cancellationToken) =>
             CreateCompilationResultAsync(parent, compilationResult, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>
+        /// Creates a new CompilationResult in a given project and location
+        /// asynchronously.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual lro::Operation<CompilationResult, CreateCompilationResultMetadata> CreateCompilationResultLongRunning(CreateCompilationResultRequest request, gaxgrpc::CallSettings callSettings = null) =>
+            throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// Creates a new CompilationResult in a given project and location
+        /// asynchronously.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<lro::Operation<CompilationResult, CreateCompilationResultMetadata>> CreateCompilationResultLongRunningAsync(CreateCompilationResultRequest request, gaxgrpc::CallSettings callSettings = null) =>
+            throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// Creates a new CompilationResult in a given project and location
+        /// asynchronously.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<lro::Operation<CompilationResult, CreateCompilationResultMetadata>> CreateCompilationResultLongRunningAsync(CreateCompilationResultRequest request, st::CancellationToken cancellationToken) =>
+            CreateCompilationResultLongRunningAsync(request, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>The long-running operations client for <c>CreateCompilationResultLongRunning</c>.</summary>
+        public virtual lro::OperationsClient CreateCompilationResultLongRunningOperationsClient => throw new sys::NotImplementedException();
+
+        /// <summary>
+        /// Poll an operation once, using an <c>operationName</c> from a previous invocation of
+        /// <c>CreateCompilationResultLongRunning</c>.
+        /// </summary>
+        /// <param name="operationName">
+        /// The name of a previously invoked operation. Must not be <c>null</c> or empty.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The result of polling the operation.</returns>
+        public virtual lro::Operation<CompilationResult, CreateCompilationResultMetadata> PollOnceCreateCompilationResultLongRunning(string operationName, gaxgrpc::CallSettings callSettings = null) =>
+            lro::Operation<CompilationResult, CreateCompilationResultMetadata>.PollOnceFromName(gax::GaxPreconditions.CheckNotNullOrEmpty(operationName, nameof(operationName)), CreateCompilationResultLongRunningOperationsClient, callSettings);
+
+        /// <summary>
+        /// Asynchronously poll an operation once, using an <c>operationName</c> from a previous invocation of
+        /// <c>CreateCompilationResultLongRunning</c>.
+        /// </summary>
+        /// <param name="operationName">
+        /// The name of a previously invoked operation. Must not be <c>null</c> or empty.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A task representing the result of polling the operation.</returns>
+        public virtual stt::Task<lro::Operation<CompilationResult, CreateCompilationResultMetadata>> PollOnceCreateCompilationResultLongRunningAsync(string operationName, gaxgrpc::CallSettings callSettings = null) =>
+            lro::Operation<CompilationResult, CreateCompilationResultMetadata>.PollOnceFromNameAsync(gax::GaxPreconditions.CheckNotNullOrEmpty(operationName, nameof(operationName)), CreateCompilationResultLongRunningOperationsClient, callSettings);
+
+        /// <summary>
+        /// Creates a new CompilationResult in a given project and location
+        /// asynchronously.
+        /// </summary>
+        /// <param name="parent">
+        /// Required. The repository in which to create the compilation result. Must be
+        /// in the format `projects/*/locations/*/repositories/*`.
+        /// </param>
+        /// <param name="compilationResult">
+        /// Required. The compilation result to create.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual lro::Operation<CompilationResult, CreateCompilationResultMetadata> CreateCompilationResultLongRunning(string parent, CompilationResult compilationResult, gaxgrpc::CallSettings callSettings = null) =>
+            CreateCompilationResultLongRunning(new CreateCompilationResultRequest
+            {
+                Parent = gax::GaxPreconditions.CheckNotNullOrEmpty(parent, nameof(parent)),
+                CompilationResult = gax::GaxPreconditions.CheckNotNull(compilationResult, nameof(compilationResult)),
+            }, callSettings);
+
+        /// <summary>
+        /// Creates a new CompilationResult in a given project and location
+        /// asynchronously.
+        /// </summary>
+        /// <param name="parent">
+        /// Required. The repository in which to create the compilation result. Must be
+        /// in the format `projects/*/locations/*/repositories/*`.
+        /// </param>
+        /// <param name="compilationResult">
+        /// Required. The compilation result to create.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<lro::Operation<CompilationResult, CreateCompilationResultMetadata>> CreateCompilationResultLongRunningAsync(string parent, CompilationResult compilationResult, gaxgrpc::CallSettings callSettings = null) =>
+            CreateCompilationResultLongRunningAsync(new CreateCompilationResultRequest
+            {
+                Parent = gax::GaxPreconditions.CheckNotNullOrEmpty(parent, nameof(parent)),
+                CompilationResult = gax::GaxPreconditions.CheckNotNull(compilationResult, nameof(compilationResult)),
+            }, callSettings);
+
+        /// <summary>
+        /// Creates a new CompilationResult in a given project and location
+        /// asynchronously.
+        /// </summary>
+        /// <param name="parent">
+        /// Required. The repository in which to create the compilation result. Must be
+        /// in the format `projects/*/locations/*/repositories/*`.
+        /// </param>
+        /// <param name="compilationResult">
+        /// Required. The compilation result to create.
+        /// </param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<lro::Operation<CompilationResult, CreateCompilationResultMetadata>> CreateCompilationResultLongRunningAsync(string parent, CompilationResult compilationResult, st::CancellationToken cancellationToken) =>
+            CreateCompilationResultLongRunningAsync(parent, compilationResult, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
+
+        /// <summary>
+        /// Creates a new CompilationResult in a given project and location
+        /// asynchronously.
+        /// </summary>
+        /// <param name="parent">
+        /// Required. The repository in which to create the compilation result. Must be
+        /// in the format `projects/*/locations/*/repositories/*`.
+        /// </param>
+        /// <param name="compilationResult">
+        /// Required. The compilation result to create.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public virtual lro::Operation<CompilationResult, CreateCompilationResultMetadata> CreateCompilationResultLongRunning(RepositoryName parent, CompilationResult compilationResult, gaxgrpc::CallSettings callSettings = null) =>
+            CreateCompilationResultLongRunning(new CreateCompilationResultRequest
+            {
+                ParentAsRepositoryName = gax::GaxPreconditions.CheckNotNull(parent, nameof(parent)),
+                CompilationResult = gax::GaxPreconditions.CheckNotNull(compilationResult, nameof(compilationResult)),
+            }, callSettings);
+
+        /// <summary>
+        /// Creates a new CompilationResult in a given project and location
+        /// asynchronously.
+        /// </summary>
+        /// <param name="parent">
+        /// Required. The repository in which to create the compilation result. Must be
+        /// in the format `projects/*/locations/*/repositories/*`.
+        /// </param>
+        /// <param name="compilationResult">
+        /// Required. The compilation result to create.
+        /// </param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<lro::Operation<CompilationResult, CreateCompilationResultMetadata>> CreateCompilationResultLongRunningAsync(RepositoryName parent, CompilationResult compilationResult, gaxgrpc::CallSettings callSettings = null) =>
+            CreateCompilationResultLongRunningAsync(new CreateCompilationResultRequest
+            {
+                ParentAsRepositoryName = gax::GaxPreconditions.CheckNotNull(parent, nameof(parent)),
+                CompilationResult = gax::GaxPreconditions.CheckNotNull(compilationResult, nameof(compilationResult)),
+            }, callSettings);
+
+        /// <summary>
+        /// Creates a new CompilationResult in a given project and location
+        /// asynchronously.
+        /// </summary>
+        /// <param name="parent">
+        /// Required. The repository in which to create the compilation result. Must be
+        /// in the format `projects/*/locations/*/repositories/*`.
+        /// </param>
+        /// <param name="compilationResult">
+        /// Required. The compilation result to create.
+        /// </param>
+        /// <param name="cancellationToken">A <see cref="st::CancellationToken"/> to use for this RPC.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public virtual stt::Task<lro::Operation<CompilationResult, CreateCompilationResultMetadata>> CreateCompilationResultLongRunningAsync(RepositoryName parent, CompilationResult compilationResult, st::CancellationToken cancellationToken) =>
+            CreateCompilationResultLongRunningAsync(parent, compilationResult, gaxgrpc::CallSettings.FromCancellationToken(cancellationToken));
 
         /// <summary>
         /// Returns CompilationResultActions in a given CompilationResult.
@@ -7877,6 +8299,8 @@ namespace Google.Cloud.Dataform.V1
 
         private readonly gaxgrpc::ApiCall<CreateWorkspaceRequest, Workspace> _callCreateWorkspace;
 
+        private readonly gaxgrpc::ApiCall<CreateWorkspaceRequest, lro::Operation> _callCreateWorkspaceLongRunning;
+
         private readonly gaxgrpc::ApiCall<DeleteWorkspaceRequest, wkt::Empty> _callDeleteWorkspace;
 
         private readonly gaxgrpc::ApiCall<InstallNpmPackagesRequest, InstallNpmPackagesResponse> _callInstallNpmPackages;
@@ -7928,6 +8352,8 @@ namespace Google.Cloud.Dataform.V1
         private readonly gaxgrpc::ApiCall<GetCompilationResultRequest, CompilationResult> _callGetCompilationResult;
 
         private readonly gaxgrpc::ApiCall<CreateCompilationResultRequest, CompilationResult> _callCreateCompilationResult;
+
+        private readonly gaxgrpc::ApiCall<CreateCompilationResultRequest, lro::Operation> _callCreateCompilationResultLongRunning;
 
         private readonly gaxgrpc::ApiCall<QueryCompilationResultActionsRequest, QueryCompilationResultActionsResponse> _callQueryCompilationResultActions;
 
@@ -7982,6 +8408,8 @@ namespace Google.Cloud.Dataform.V1
             DeleteFolderTreeOperationsClient = new lro::OperationsClientImpl(grpcClient.CreateOperationsClient(), effectiveSettings.DeleteFolderTreeOperationsSettings, logger);
             MoveFolderOperationsClient = new lro::OperationsClientImpl(grpcClient.CreateOperationsClient(), effectiveSettings.MoveFolderOperationsSettings, logger);
             MoveRepositoryOperationsClient = new lro::OperationsClientImpl(grpcClient.CreateOperationsClient(), effectiveSettings.MoveRepositoryOperationsSettings, logger);
+            CreateWorkspaceLongRunningOperationsClient = new lro::OperationsClientImpl(grpcClient.CreateOperationsClient(), effectiveSettings.CreateWorkspaceLongRunningOperationsSettings, logger);
+            CreateCompilationResultLongRunningOperationsClient = new lro::OperationsClientImpl(grpcClient.CreateOperationsClient(), effectiveSettings.CreateCompilationResultLongRunningOperationsSettings, logger);
             LocationsClient = new gcl::LocationsClientImpl(grpcClient.CreateLocationsClient(), effectiveSettings.LocationsSettings, logger);
             IAMPolicyClient = new gciv::IAMPolicyClientImpl(grpcClient.CreateIAMPolicyClient(), effectiveSettings.IAMPolicySettings, logger);
             _callGetTeamFolder = clientHelper.BuildApiCall<GetTeamFolderRequest, TeamFolder>("GetTeamFolder", grpcClient.GetTeamFolderAsync, grpcClient.GetTeamFolder, effectiveSettings.GetTeamFolderSettings).WithGoogleRequestParam("name", request => request.Name);
@@ -8074,6 +8502,9 @@ namespace Google.Cloud.Dataform.V1
             _callCreateWorkspace = clientHelper.BuildApiCall<CreateWorkspaceRequest, Workspace>("CreateWorkspace", grpcClient.CreateWorkspaceAsync, grpcClient.CreateWorkspace, effectiveSettings.CreateWorkspaceSettings).WithGoogleRequestParam("parent", request => request.Parent);
             Modify_ApiCall(ref _callCreateWorkspace);
             Modify_CreateWorkspaceApiCall(ref _callCreateWorkspace);
+            _callCreateWorkspaceLongRunning = clientHelper.BuildApiCall<CreateWorkspaceRequest, lro::Operation>("CreateWorkspaceLongRunning", grpcClient.CreateWorkspaceLongRunningAsync, grpcClient.CreateWorkspaceLongRunning, effectiveSettings.CreateWorkspaceLongRunningSettings).WithGoogleRequestParam("parent", request => request.Parent);
+            Modify_ApiCall(ref _callCreateWorkspaceLongRunning);
+            Modify_CreateWorkspaceLongRunningApiCall(ref _callCreateWorkspaceLongRunning);
             _callDeleteWorkspace = clientHelper.BuildApiCall<DeleteWorkspaceRequest, wkt::Empty>("DeleteWorkspace", grpcClient.DeleteWorkspaceAsync, grpcClient.DeleteWorkspace, effectiveSettings.DeleteWorkspaceSettings).WithGoogleRequestParam("name", request => request.Name);
             Modify_ApiCall(ref _callDeleteWorkspace);
             Modify_DeleteWorkspaceApiCall(ref _callDeleteWorkspace);
@@ -8152,6 +8583,9 @@ namespace Google.Cloud.Dataform.V1
             _callCreateCompilationResult = clientHelper.BuildApiCall<CreateCompilationResultRequest, CompilationResult>("CreateCompilationResult", grpcClient.CreateCompilationResultAsync, grpcClient.CreateCompilationResult, effectiveSettings.CreateCompilationResultSettings).WithGoogleRequestParam("parent", request => request.Parent);
             Modify_ApiCall(ref _callCreateCompilationResult);
             Modify_CreateCompilationResultApiCall(ref _callCreateCompilationResult);
+            _callCreateCompilationResultLongRunning = clientHelper.BuildApiCall<CreateCompilationResultRequest, lro::Operation>("CreateCompilationResultLongRunning", grpcClient.CreateCompilationResultLongRunningAsync, grpcClient.CreateCompilationResultLongRunning, effectiveSettings.CreateCompilationResultLongRunningSettings).WithGoogleRequestParam("parent", request => request.Parent);
+            Modify_ApiCall(ref _callCreateCompilationResultLongRunning);
+            Modify_CreateCompilationResultLongRunningApiCall(ref _callCreateCompilationResultLongRunning);
             _callQueryCompilationResultActions = clientHelper.BuildApiCall<QueryCompilationResultActionsRequest, QueryCompilationResultActionsResponse>("QueryCompilationResultActions", grpcClient.QueryCompilationResultActionsAsync, grpcClient.QueryCompilationResultActions, effectiveSettings.QueryCompilationResultActionsSettings).WithGoogleRequestParam("name", request => request.Name);
             Modify_ApiCall(ref _callQueryCompilationResultActions);
             Modify_QueryCompilationResultActionsApiCall(ref _callQueryCompilationResultActions);
@@ -8268,6 +8702,8 @@ namespace Google.Cloud.Dataform.V1
 
         partial void Modify_CreateWorkspaceApiCall(ref gaxgrpc::ApiCall<CreateWorkspaceRequest, Workspace> call);
 
+        partial void Modify_CreateWorkspaceLongRunningApiCall(ref gaxgrpc::ApiCall<CreateWorkspaceRequest, lro::Operation> call);
+
         partial void Modify_DeleteWorkspaceApiCall(ref gaxgrpc::ApiCall<DeleteWorkspaceRequest, wkt::Empty> call);
 
         partial void Modify_InstallNpmPackagesApiCall(ref gaxgrpc::ApiCall<InstallNpmPackagesRequest, InstallNpmPackagesResponse> call);
@@ -8319,6 +8755,8 @@ namespace Google.Cloud.Dataform.V1
         partial void Modify_GetCompilationResultApiCall(ref gaxgrpc::ApiCall<GetCompilationResultRequest, CompilationResult> call);
 
         partial void Modify_CreateCompilationResultApiCall(ref gaxgrpc::ApiCall<CreateCompilationResultRequest, CompilationResult> call);
+
+        partial void Modify_CreateCompilationResultLongRunningApiCall(ref gaxgrpc::ApiCall<CreateCompilationResultRequest, lro::Operation> call);
 
         partial void Modify_QueryCompilationResultActionsApiCall(ref gaxgrpc::ApiCall<QueryCompilationResultActionsRequest, QueryCompilationResultActionsResponse> call);
 
@@ -9298,6 +9736,33 @@ namespace Google.Cloud.Dataform.V1
             return _callCreateWorkspace.Async(request, callSettings);
         }
 
+        /// <summary>The long-running operations client for <c>CreateWorkspaceLongRunning</c>.</summary>
+        public override lro::OperationsClient CreateWorkspaceLongRunningOperationsClient { get; }
+
+        /// <summary>
+        /// Creates a new Workspace in a given Repository asynchronously.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public override lro::Operation<Workspace, CreateWorkspaceMetadata> CreateWorkspaceLongRunning(CreateWorkspaceRequest request, gaxgrpc::CallSettings callSettings = null)
+        {
+            Modify_CreateWorkspaceRequest(ref request, ref callSettings);
+            return new lro::Operation<Workspace, CreateWorkspaceMetadata>(_callCreateWorkspaceLongRunning.Sync(request, callSettings), CreateWorkspaceLongRunningOperationsClient);
+        }
+
+        /// <summary>
+        /// Creates a new Workspace in a given Repository asynchronously.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public override async stt::Task<lro::Operation<Workspace, CreateWorkspaceMetadata>> CreateWorkspaceLongRunningAsync(CreateWorkspaceRequest request, gaxgrpc::CallSettings callSettings = null)
+        {
+            Modify_CreateWorkspaceRequest(ref request, ref callSettings);
+            return new lro::Operation<Workspace, CreateWorkspaceMetadata>(await _callCreateWorkspaceLongRunning.Async(request, callSettings).ConfigureAwait(false), CreateWorkspaceLongRunningOperationsClient);
+        }
+
         /// <summary>
         /// Deletes a single Workspace.
         /// </summary>
@@ -9932,6 +10397,35 @@ namespace Google.Cloud.Dataform.V1
         {
             Modify_CreateCompilationResultRequest(ref request, ref callSettings);
             return _callCreateCompilationResult.Async(request, callSettings);
+        }
+
+        /// <summary>The long-running operations client for <c>CreateCompilationResultLongRunning</c>.</summary>
+        public override lro::OperationsClient CreateCompilationResultLongRunningOperationsClient { get; }
+
+        /// <summary>
+        /// Creates a new CompilationResult in a given project and location
+        /// asynchronously.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>The RPC response.</returns>
+        public override lro::Operation<CompilationResult, CreateCompilationResultMetadata> CreateCompilationResultLongRunning(CreateCompilationResultRequest request, gaxgrpc::CallSettings callSettings = null)
+        {
+            Modify_CreateCompilationResultRequest(ref request, ref callSettings);
+            return new lro::Operation<CompilationResult, CreateCompilationResultMetadata>(_callCreateCompilationResultLongRunning.Sync(request, callSettings), CreateCompilationResultLongRunningOperationsClient);
+        }
+
+        /// <summary>
+        /// Creates a new CompilationResult in a given project and location
+        /// asynchronously.
+        /// </summary>
+        /// <param name="request">The request object containing all of the parameters for the API call.</param>
+        /// <param name="callSettings">If not null, applies overrides to this RPC call.</param>
+        /// <returns>A Task containing the RPC response.</returns>
+        public override async stt::Task<lro::Operation<CompilationResult, CreateCompilationResultMetadata>> CreateCompilationResultLongRunningAsync(CreateCompilationResultRequest request, gaxgrpc::CallSettings callSettings = null)
+        {
+            Modify_CreateCompilationResultRequest(ref request, ref callSettings);
+            return new lro::Operation<CompilationResult, CreateCompilationResultMetadata>(await _callCreateCompilationResultLongRunning.Async(request, callSettings).ConfigureAwait(false), CreateCompilationResultLongRunningOperationsClient);
         }
 
         /// <summary>

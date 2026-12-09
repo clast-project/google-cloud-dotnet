@@ -41,7 +41,18 @@ namespace GoogleCSharpSnippets
                 GcsUri = "",
                 ReportFormat = GenerateAuditReportRequest.Types.AuditReportFormat.Unspecified,
                 ComplianceFramework = "",
+                ParameterOverrides =
+                {
+                    {
+                        "",
+                        new ParameterOverrides()
+                    },
+                },
                 ValidateOnly = false,
+                ReportExportFormats =
+                {
+                    ReportExportFormat.Unspecified,
+                },
             };
             // Make the request
             Operation<AuditReport, OperationMetadata> response = auditManagerClient.GenerateAuditReport(request);

@@ -1,5 +1,23 @@
 # Version history
 
+## Version 3.1.0, released 2026-12-03
+
+### New features
+
+- Add SecretOperationsService for creating, managing, and restoring secret backups
+- Add Backup resource and OperationMetadata message definitions
+- Add State enum and state field to Secret resource
+
+## Version 3.0.0, released 2026-11-02
+
+### New features
+
+- Add top-level `CloudSqlSingleUserCredentials` message in `resources.proto` for Cloud SQL single-user managed rotation
+
+### Bug fixes
+
+- Update `EnableManagedRotationRequest` in `service.proto` to reference top-level `CloudSqlSingleUserCredentials` and rename `oneof credentials` to `oneof credential`
+
 ## Version 2.8.0, released 2026-07-13
 
 ### New features

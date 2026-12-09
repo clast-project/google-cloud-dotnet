@@ -1,5 +1,33 @@
 # Version history
 
+## Version 1.0.0-beta18, released 2026-12-03
+
+### New features
+
+- Expose `CompilationResultAction.PropertyGraph` (`property_graph`) and `InvocationConfig.LineageEmissionMode` (`lineage_emission_mode`, `effective_lineage_emission_mode`) in the public API
+
+## Version 1.0.0-beta17, released 2026-11-17
+
+### New features
+
+- API regeneration: 20261112T170133Z (#16101)
+- Added method `CreateWorkspaceLongRunning` and message `CreateWorkspaceMetadata` to service `Dataform` to create workspaces asynchronously
+
+## Version 1.0.0-beta16, released 2026-11-09
+
+### New features
+
+- Added method `FetchWorkspaceHistory` and messages `FetchWorkspaceHistoryRequest`, `FetchWorkspaceHistoryResponse` to service `Dataform`
+- Added method `CreateCompilationResultLongRunning` and message `CreateCompilationResultMetadata` to service `Dataform`
+- Added support for Developer Connect `AccountConnector` in `Repository.GitRemoteSettings`
+- Added support for BigQuery unit tests with `BigQueryUnitTest` in `CompilationResultAction` and `BigQueryUnitTestAction` in `WorkflowInvocationAction`
+- Added fields `concurrent_actions_limit` and `execution_mode` to message `.google.cloud.dataform.v1beta1.InvocationConfig`
+- Added state `QUEUED` to enum `.google.cloud.dataform.v1beta1.WorkflowInvocationAction.State`
+
+### Documentation improvements
+
+- Updated documentation and field descriptions in `FileSearchResult` and `InvocationConfig`
+
 ## Version 1.0.0-beta15, released 2026-09-28
 
 ### New features

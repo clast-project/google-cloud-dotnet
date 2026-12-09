@@ -1283,6 +1283,48 @@ namespace Google.Cloud.PubSub.V1.Tests
             }
         }
 
+        [Fact]
+        public void KeepAliveMonitor_NoUnobservedTaskExceptionOnStreamClose()
+        {
+            var unobserved = new List<Exception>();
+            EventHandler<UnobservedTaskExceptionEventArgs> handler = (_, args) =>
+            {
+                args.SetObserved();
+                lock (unobserved)
+                {
+                    unobserved.Add(args.Exception);
+                }
+            };
+            TaskScheduler.UnobservedTaskException += handler;
+            try
+            {
+                var unavailable = new RpcException(new Status(StatusCode.Unavailable, "Stream closed normally."));
+                var msgs1 = new[] { ServerAction.Data(TimeSpan.Zero, new[] { "msg" }), ServerAction.BadMoveNext(TimeSpan.FromSeconds(1), unavailable) };
+                var msgs2 = new[] { ServerAction.Inf() };
+                using var fake = Fake.Create(new[] { msgs1, msgs2 }, streamPongPeriod: TimeSpan.FromSeconds(15));
+                fake.Scheduler.Run(async () =>
+                {
+                    var task = fake.Subscriber.StartAsync((msg, ct) => Task.FromResult(SubscriberClient.Reply.Ack));
+                    await fake.TaskHelper.ConfigureAwait(fake.Scheduler.Delay(TimeSpan.FromSeconds(5), CancellationToken.None));
+                    await fake.TaskHelper.ConfigureAwait(fake.Subscriber.StopAsync(new ShutdownOptions { Mode = ShutdownMode.WaitForProcessing }));
+                    await fake.TaskHelper.ConfigureAwait(task);
+                });
+
+                for (int i = 0; i < 3; i++)
+                {
+                    GC.Collect();
+                    GC.WaitForPendingFinalizers();
+                    GC.Collect();
+                }
+
+                Assert.Empty(unobserved);
+            }
+            finally
+            {
+                TaskScheduler.UnobservedTaskException -= handler;
+            }
+        }
+
         [Theory, PairwiseData]
         public void OrderingKeysManyMsgs(
             [CombinatorialValues(73, 100, 404, 1409, 5402)] int msgCount,

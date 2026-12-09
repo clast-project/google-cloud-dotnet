@@ -2,7 +2,7 @@
   "apis": [
     {
       "id": "Google.Ads.AdManager.V1",
-      "version": "1.0.0-beta12",
+      "version": "1.0.0-beta15",
       "type": "grpc",
       "productName": "Google Ad Manager",
       "productUrl": "https://developers.google.com/ad-manager/api/beta",
@@ -24,7 +24,7 @@
     },
     {
       "id": "Google.Ads.DataManager.V1",
-      "version": "1.0.0-beta11",
+      "version": "1.0.0-beta12",
       "type": "grpc",
       "productName": "Ads Data Manager",
       "productUrl": "https://developers.google.com/data-manager",
@@ -241,7 +241,7 @@
     },
     {
       "id": "Google.Apps.Script.Type",
-      "version": "2.4.0",
+      "version": "2.5.0",
       "type": "other",
       "description": "Version-agnostic types for Apps Script APIs.",
       "tags": [
@@ -252,24 +252,6 @@
       },
       "generator": "proto",
       "protoPath": "google/apps/script/type"
-    },
-    {
-      "id": "Google.Area120.Tables.V1Alpha1",
-      "version": "2.0.0-alpha19",
-      "type": "grpc",
-      "productName": "Google Area 120 Tables",
-      "description": "Recommended Google client library to access the Area 120 Tables API",
-      "tags": [
-        "tables"
-      ],
-      "dependencies": {},
-      "generator": "micro",
-      "protoPath": "google/area120/tables/v1alpha1",
-      "shortName": "area120tables",
-      "serviceConfigFile": "area120tables_v1alpha1.yaml",
-      "restNumericEnums": true,
-      "transport": "grpc+rest",
-      "includeCommonResourcesProto": true
     },
     {
       "id": "Google.Backstory",
@@ -327,13 +309,14 @@
     },
     {
       "id": "Google.Cloud.AgentRegistry.V1",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "type": "grpc",
       "productName": "Agent Registry",
       "productUrl": "https://docs.cloud.google.com/agent-registry/overview",
       "description": "Agent Registry is a centralized, unified catalog that lets you store, discover, and govern Model Context Protocol (MCP) servers, tools, and AI agents within Google Cloud.",
       "tags": [],
       "dependencies": {
+        "Google.Cloud.AppHub.V1": "1.4.0",
         "Google.Cloud.Location": "2.4.0",
         "Google.LongRunning": "3.5.0"
       },
@@ -346,8 +329,27 @@
       "restNumericEnums": true
     },
     {
+      "id": "Google.Cloud.AgentRegistryEndpoint.V1",
+      "version": "1.0.0-beta01",
+      "type": "grpc",
+      "productName": "Agent Registry Endpoint",
+      "productUrl": "https://docs.cloud.google.com/agent-registry/reference/agentregistryendpoint/rest",
+      "description": "Agent Registry Endpoint is the localized dataplane API for Agent Registry.",
+      "tags": [],
+      "dependencies": {
+        "Google.Cloud.AgentRegistry.V1": "1.0.0"
+      },
+      "generator": "micro",
+      "protoPath": "google/cloud/agentregistryendpoint/v1",
+      "includeCommonResourcesProto": true,
+      "shortName": "agentregistryendpoint",
+      "serviceConfigFile": "agentregistryendpoint_v1.yaml",
+      "transport": "grpc+rest",
+      "restNumericEnums": true
+    },
+    {
       "id": "Google.Cloud.AlloyDb.V1",
-      "version": "1.15.0",
+      "version": "1.16.0",
       "type": "grpc",
       "productName": "AlloyDB",
       "productUrl": "https://cloud.google.com/alloydb/docs",
@@ -372,7 +374,7 @@
     },
     {
       "id": "Google.Cloud.AlloyDb.V1Alpha",
-      "version": "1.0.0-alpha18",
+      "version": "1.0.0-alpha19",
       "type": "grpc",
       "productName": "AlloyDB",
       "productUrl": "https://cloud.google.com/alloydb/docs",
@@ -397,7 +399,7 @@
     },
     {
       "id": "Google.Cloud.AlloyDb.V1Beta",
-      "version": "1.0.0-beta18",
+      "version": "1.0.0-beta19",
       "type": "grpc",
       "productName": "AlloyDB",
       "productUrl": "https://cloud.google.com/alloydb/docs",
@@ -444,7 +446,7 @@
     },
     {
       "id": "Google.Cloud.AIPlatform.V1Beta1",
-      "version": "1.0.0-beta85",
+      "version": "1.0.0-beta88",
       "type": "grpc",
       "productName": "Vertex AI",
       "productUrl": "https://cloud.google.com/vertex-ai/docs",
@@ -468,7 +470,7 @@
     },
     {
       "id": "Google.Cloud.AIPlatform.V1",
-      "version": "3.77.0",
+      "version": "3.80.0",
       "type": "grpc",
       "productName": "Vertex AI",
       "productUrl": "https://cloud.google.com/vertex-ai/docs",
@@ -495,7 +497,7 @@
     },
     {
       "id": "Google.Cloud.ApiHub.V1",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "type": "grpc",
       "productName": "API hub",
       "productUrl": "https://cloud.google.com/apigee/docs/apihub/what-is-api-hub",
@@ -643,7 +645,7 @@
     },
     {
       "id": "Google.Cloud.AppHub.V1",
-      "version": "1.2.0",
+      "version": "1.4.0",
       "type": "grpc",
       "productName": "App Hub",
       "productUrl": "https://cloud.google.com/app-hub/docs/overview",
@@ -687,7 +689,7 @@
     },
     {
       "id": "Google.Cloud.AppTopology.V1",
-      "version": "1.0.0-beta01",
+      "version": "1.0.0-beta02",
       "type": "grpc",
       "productName": "App Topology",
       "productUrl": "https://docs.cloud.google.com/app-topology",
@@ -844,7 +846,7 @@
     },
     {
       "id": "Google.Cloud.AuditManager.V1",
-      "version": "1.3.0",
+      "version": "1.5.0",
       "type": "grpc",
       "productName": "Audit Manager",
       "productUrl": "https://cloud.google.com/audit-manager/docs",
@@ -864,7 +866,7 @@
     },
     {
       "id": "Google.Cloud.BackupDR.V1",
-      "version": "2.9.0",
+      "version": "2.11.0",
       "type": "grpc",
       "productName": "Backup and DR Service",
       "productUrl": "https://cloud.google.com/backup-disaster-recovery/docs/concepts/backup-dr",
@@ -888,7 +890,7 @@
     },
     {
       "id": "Google.Cloud.BackupDR.V1Beta",
-      "version": "1.0.0-beta01",
+      "version": "1.0.0-beta03",
       "type": "grpc",
       "productName": "Backup and DR Service",
       "productUrl": "https://cloud.google.com/backup-disaster-recovery/docs/reference/rpc",
@@ -933,7 +935,7 @@
     },
     {
       "id": "Google.Cloud.Batch.V1",
-      "version": "2.16.0",
+      "version": "2.18.0",
       "type": "grpc",
       "productName": "Batch",
       "productUrl": "https://cloud.google.com/batch/docs/",
@@ -956,7 +958,7 @@
     },
     {
       "id": "Google.Cloud.Batch.V1Alpha",
-      "version": "1.0.0-alpha35",
+      "version": "1.0.0-alpha36",
       "type": "grpc",
       "productName": "Batch",
       "productUrl": "https://cloud.google.com/batch/docs/",
@@ -975,94 +977,6 @@
       "serviceConfigFile": "batch_v1alpha.yaml",
       "restNumericEnums": true,
       "transport": "grpc+rest",
-      "includeCommonResourcesProto": true
-    },
-    {
-      "id": "Google.Cloud.BeyondCorp.AppConnections.V1",
-      "version": "1.5.0",
-      "type": "grpc",
-      "productName": "BeyondCorp AppConnections",
-      "productUrl": "https://cloud.google.com/beyondcorp-enterprise",
-      "description": "Recommended Google client library to access the BeyondCorp Enterprise AppConnections API.",
-      "tags": [
-        "beyondcorp"
-      ],
-      "dependencies": {
-        "Google.Cloud.Iam.V1": "3.5.0",
-        "Google.Cloud.Location": "2.4.0",
-        "Google.LongRunning": "3.5.0"
-      },
-      "generator": "micro",
-      "protoPath": "google/cloud/beyondcorp/appconnections/v1",
-      "shortName": "beyondcorp",
-      "serviceConfigFile": "beyondcorp_v1.yaml",
-      "restNumericEnums": true,
-      "includeCommonResourcesProto": true
-    },
-    {
-      "id": "Google.Cloud.BeyondCorp.AppConnectors.V1",
-      "version": "1.4.0",
-      "type": "grpc",
-      "productName": "BeyondCorp AppConnectors",
-      "productUrl": "https://cloud.google.com/beyondcorp-enterprise",
-      "description": "Recommended Google client library to access the BeyondCorp Enterprise AppConnectors API.",
-      "tags": [
-        "beyondcorp"
-      ],
-      "dependencies": {
-        "Google.Cloud.Iam.V1": "3.5.0",
-        "Google.Cloud.Location": "2.4.0",
-        "Google.LongRunning": "3.5.0"
-      },
-      "generator": "micro",
-      "protoPath": "google/cloud/beyondcorp/appconnectors/v1",
-      "shortName": "beyondcorp",
-      "serviceConfigFile": "beyondcorp_v1.yaml",
-      "restNumericEnums": true,
-      "includeCommonResourcesProto": true
-    },
-    {
-      "id": "Google.Cloud.BeyondCorp.AppGateways.V1",
-      "version": "1.4.0",
-      "type": "grpc",
-      "productName": "BeyondCorp AppGateways",
-      "productUrl": "https://cloud.google.com/beyondcorp-enterprise",
-      "description": "Recommended Google client library to access the BeyondCorp Enterprise AppGateways API.",
-      "tags": [
-        "beyondcorp"
-      ],
-      "dependencies": {
-        "Google.Cloud.Iam.V1": "3.5.0",
-        "Google.Cloud.Location": "2.4.0",
-        "Google.LongRunning": "3.5.0"
-      },
-      "generator": "micro",
-      "protoPath": "google/cloud/beyondcorp/appgateways/v1",
-      "shortName": "beyondcorp",
-      "serviceConfigFile": "beyondcorp_v1.yaml",
-      "restNumericEnums": true,
-      "includeCommonResourcesProto": true
-    },
-    {
-      "id": "Google.Cloud.BeyondCorp.ClientGateways.V1",
-      "version": "1.4.0",
-      "type": "grpc",
-      "productName": "BeyondCorp Client Gateways",
-      "productUrl": "https://cloud.google.com/beyondcorp-enterprise",
-      "description": "Recommended Google client library to access the BeyondCorp Enterprise Client Gateways API.",
-      "tags": [
-        "beyondcorp"
-      ],
-      "dependencies": {
-        "Google.Cloud.Iam.V1": "3.5.0",
-        "Google.Cloud.Location": "2.4.0",
-        "Google.LongRunning": "3.5.0"
-      },
-      "generator": "micro",
-      "protoPath": "google/cloud/beyondcorp/clientgateways/v1",
-      "shortName": "beyondcorp",
-      "serviceConfigFile": "beyondcorp_v1.yaml",
-      "restNumericEnums": true,
       "includeCommonResourcesProto": true
     },
     {
@@ -1304,7 +1218,7 @@
       "protoPath": "google/bigtable/admin/v2",
       "productName": "Google Cloud Bigtable Administration",
       "productUrl": "https://cloud.google.com/bigtable/",
-      "version": "3.36.0",
+      "version": "4.1.0",
       "commonResourcesConfig": "tweaks/Google.Cloud.Bigtable.Common.V2/CommonResourcesConfig.json",
       "type": "grpc",
       "description": "Recommended Google client library to access the Google Cloud Bigtable Instance and Table Admin APIs.",
@@ -1347,7 +1261,7 @@
       "protoPath": "google/bigtable/v2",
       "productName": "Google Bigtable",
       "productUrl": "https://cloud.google.com/bigtable/",
-      "version": "3.32.0",
+      "version": "3.33.0",
       "commonResourcesConfig": "tweaks/Google.Cloud.Bigtable.Common.V2/CommonResourcesConfig.json",
       "type": "grpc",
       "metadataType": "GAPIC_COMBO",
@@ -1506,7 +1420,7 @@
     },
     {
       "id": "Google.Cloud.CertificateManager.V1",
-      "version": "2.9.0",
+      "version": "2.10.0",
       "type": "grpc",
       "productName": "Certificate Manager",
       "productUrl": "https://cloud.google.com/certificate-manager/docs",
@@ -1530,7 +1444,7 @@
     },
     {
       "id": "Google.Cloud.Ces.V1",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "type": "grpc",
       "productName": "Gemini Enterprise for Customer Experience",
       "productUrl": "https://docs.cloud.google.com/customer-engagement-ai/conversational-agents/ps",
@@ -1550,7 +1464,7 @@
     },
     {
       "id": "Google.Cloud.Ces.V1Beta",
-      "version": "1.0.0-beta09",
+      "version": "1.0.0-beta10",
       "type": "grpc",
       "productName": "Gemini Enterprise for Customer Experience",
       "productUrl": "https://docs.cloud.google.com/customer-engagement-ai/conversational-agents/ps",
@@ -1592,7 +1506,7 @@
     },
     {
       "id": "Google.Cloud.Chronicle.V1",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "type": "grpc",
       "productName": "Chronicle",
       "productUrl": "https://cloud.google.com/chronicle/docs/secops/secops-overview",
@@ -1614,7 +1528,7 @@
     },
     {
       "id": "Google.Cloud.CloudBuild.V1",
-      "version": "2.20.0",
+      "version": "2.24.0",
       "type": "grpc",
       "productName": "Cloud Build",
       "productUrl": "https://cloud.google.com/cloud-build",
@@ -1624,6 +1538,8 @@
         "cloudbuild"
       ],
       "dependencies": {
+        "Google.Cloud.Iam.V1": "3.5.0",
+        "Google.Cloud.Location": "2.4.0",
         "Google.LongRunning": "3.5.0"
       },
       "generator": "micro",
@@ -1805,7 +1721,7 @@
     },
     {
       "id": "Google.Cloud.CommerceProducer.V1Beta",
-      "version": "1.0.0-beta02",
+      "version": "1.0.0-beta03",
       "type": "grpc",
       "productName": "Cloud Commerce Producer",
       "productUrl": "https://docs.cloud.google.com/marketplace/docs/partners/commerce-producer-api/reference",
@@ -1837,7 +1753,7 @@
     },
     {
       "id": "Google.Cloud.Compute.V1",
-      "version": "3.32.0",
+      "version": "4.3.0",
       "type": "regapic",
       "productName": "Compute Engine",
       "productUrl": "https://cloud.google.com/compute",
@@ -1999,7 +1915,7 @@
     },
     {
       "id": "Google.Cloud.ContactCenterInsights.V1",
-      "version": "2.20.0",
+      "version": "2.21.0",
       "type": "grpc",
       "productName": "Contact Center AI Insights",
       "productUrl": "https://cloud.google.com/contact-center/insights/docs",
@@ -2061,7 +1977,7 @@
     },
     {
       "id": "Google.Cloud.DataCatalog.Lineage.V1",
-      "version": "1.6.0",
+      "version": "1.7.0",
       "type": "grpc",
       "productName": "Data Lineage",
       "productUrl": "https://cloud.google.com/data-catalog/docs/concepts/about-data-lineage",
@@ -2165,7 +2081,7 @@
     },
     {
       "id": "Google.Cloud.Dataform.V1",
-      "version": "1.2.0",
+      "version": "1.4.0",
       "type": "grpc",
       "productName": "Dataform",
       "productUrl": "https://cloud.google.com/dataform/docs/overview",
@@ -2193,7 +2109,7 @@
     },
     {
       "id": "Google.Cloud.Dataform.V1Beta1",
-      "version": "1.0.0-beta15",
+      "version": "1.0.0-beta18",
       "type": "grpc",
       "productName": "Dataform",
       "productUrl": "https://cloud.google.com/dataform",
@@ -2219,7 +2135,7 @@
     },
     {
       "id": "Google.Cloud.Dataplex.V1",
-      "version": "3.15.0",
+      "version": "3.16.0",
       "type": "grpc",
       "productName": "Cloud Dataplex",
       "productUrl": "https://cloud.google.com/dataplex/docs",
@@ -2247,7 +2163,7 @@
       "protoPath": "google/cloud/dataproc/v1",
       "productName": "Google Cloud Dataproc",
       "productUrl": "https://cloud.google.com/dataproc/docs/concepts/overview",
-      "version": "5.28.0",
+      "version": "5.31.0",
       "type": "grpc",
       "description": "Recommended Google client library to access the Google Cloud Dataproc API, which manages Hadoop-based clusters and jobs on Google Cloud Platform.",
       "tags": [
@@ -2291,7 +2207,7 @@
       "protoPath": "google/datastore/v1",
       "productName": "Google Cloud Datastore",
       "productUrl": "https://cloud.google.com/datastore/docs/concepts/overview",
-      "version": "5.2.0",
+      "version": "5.4.0",
       "type": "grpc",
       "metadataType": "GAPIC_COMBO",
       "description": "Recommended Google client library to access the Google Cloud Datastore API, which accesses the schemaless NoSQL database to provide fully managed, robust, scalable storage for your application.",
@@ -2320,7 +2236,7 @@
     },
     {
       "id": "Google.Cloud.Datastream.V1",
-      "version": "2.12.0",
+      "version": "2.13.0",
       "type": "grpc",
       "productName": "DataStream",
       "productUrl": "https://cloud.google.com/datastream/docs",
@@ -2393,6 +2309,29 @@
       "includeCommonResourcesProto": true
     },
     {
+      "id": "Google.Cloud.DesignCenter.V1",
+      "version": "1.0.0-beta01",
+      "type": "grpc",
+      "productName": "Design Center",
+      "productUrl": "https://cloud.google.com/application-design-center/docs",
+      "description": "Design and share deployable application architectures.",
+      "tags": [],
+      "dependencies": {
+        "Google.Cloud.AppHub.V1": "1.3.0",
+        "Google.Cloud.Config.V1": "1.13.0",
+        "Google.Cloud.Iam.V1": "3.5.0",
+        "Google.Cloud.Location": "2.4.0",
+        "Google.LongRunning": "3.5.0"
+      },
+      "generator": "micro",
+      "protoPath": "google/cloud/designcenter/v1",
+      "includeCommonResourcesProto": true,
+      "shortName": "designcenter",
+      "serviceConfigFile": "designcenter_v1.yaml",
+      "transport": "grpc+rest",
+      "restNumericEnums": true
+    },
+    {
       "id": "Google.Cloud.DevTools.Common",
       "version": "3.3.0",
       "type": "other",
@@ -2434,7 +2373,7 @@
     },
     {
       "id": "Google.Cloud.DeveloperConnect.V1",
-      "version": "1.0.0-beta04",
+      "version": "1.0.0-beta05",
       "type": "grpc",
       "productName": "Developer Connect",
       "productUrl": "https://cloud.google.com/developer-connect/docs/overview",
@@ -2541,7 +2480,7 @@
     },
     {
       "id": "Google.Cloud.Dialogflow.Cx.V3",
-      "version": "3.1.0",
+      "version": "3.2.0",
       "type": "grpc",
       "productName": "Dialogflow",
       "productUrl": "https://cloud.google.com/dialogflow/cx/docs",
@@ -2569,7 +2508,7 @@
       "protoPath": "google/cloud/dialogflow/v2",
       "productName": "Google Cloud Dialogflow",
       "productUrl": "https://cloud.google.com/dialogflow-enterprise/",
-      "version": "4.32.0",
+      "version": "4.34.0",
       "type": "grpc",
       "description": "Recommended Google client library to access the Google Dialogflow API (v2).",
       "tags": [
@@ -2591,7 +2530,7 @@
     },
     {
       "id": "Google.Cloud.Dialogflow.V2Beta1",
-      "version": "1.0.0-beta32",
+      "version": "1.0.0-beta33",
       "type": "grpc",
       "productName": "Google Cloud Dialogflow",
       "productUrl": "https://cloud.google.com/dialogflow-enterprise/",
@@ -2611,7 +2550,7 @@
     },
     {
       "id": "Google.Cloud.DiscoveryEngine.V1",
-      "version": "1.16.0",
+      "version": "1.19.0",
       "type": "grpc",
       "productName": "Discovery Engine",
       "productUrl": "https://cloud.google.com/discovery-engine/docs",
@@ -2621,6 +2560,7 @@
         "media"
       ],
       "dependencies": {
+        "Google.Cloud.Iam.V1": "3.5.0",
         "Google.Cloud.Location": "2.4.0",
         "Google.LongRunning": "3.5.0"
       },
@@ -2634,7 +2574,7 @@
     },
     {
       "id": "Google.Cloud.DiscoveryEngine.V1Beta",
-      "version": "1.0.0-beta25",
+      "version": "1.0.0-beta26",
       "type": "grpc",
       "productName": "Discovery Engine",
       "productUrl": "https://cloud.google.com/discovery-engine/docs",
@@ -2709,7 +2649,7 @@
     },
     {
       "id": "Google.Cloud.DocumentAI.V1Beta3",
-      "version": "2.0.0-beta30",
+      "version": "2.0.0-beta31",
       "type": "grpc",
       "productName": "Cloud Document AI",
       "productUrl": "https://cloud.google.com/solutions/document-ai",
@@ -2981,7 +2921,7 @@
       "productName": "Firestore",
       "productUrl": "https://firebase.google.com/docs/firestore/",
       "listingDescription": "Firestore high-level library",
-      "version": "4.4.0",
+      "version": "4.7.0",
       "type": "other",
       "metadataType": "GAPIC_MANUAL",
       "description": "Recommended Google client library to access the Firestore API.",
@@ -3020,7 +2960,7 @@
       "productName": "Firestore",
       "productUrl": "https://firebase.google.com",
       "listingDescription": "Firestore low-level API access",
-      "version": "4.4.0",
+      "version": "4.7.0",
       "type": "grpc",
       "description": "Low-level Google client library to access the Firestore API. Users are recommended to use the Google.Cloud.Firestore package instead.",
       "tags": [
@@ -3132,7 +3072,7 @@
     },
     {
       "id": "Google.Cloud.GSuiteAddOns.V1",
-      "version": "2.5.0",
+      "version": "2.6.0",
       "type": "grpc",
       "productName": "Google Workspace Add-ons",
       "productUrl": "https://developers.google.com/gsuite/add-ons/overview",
@@ -3178,7 +3118,7 @@
     },
     {
       "id": "Google.Cloud.GeminiDataAnalytics.V1",
-      "version": "2.0.0",
+      "version": "2.2.0",
       "type": "grpc",
       "productName": "Data Analytics API with Gemini",
       "productUrl": "https://cloud.google.com/gemini/docs/conversational-analytics-api/overview",
@@ -3199,7 +3139,7 @@
     },
     {
       "id": "Google.Cloud.GeminiDataAnalytics.V1Beta",
-      "version": "1.0.0-beta12",
+      "version": "1.0.0-beta14",
       "type": "grpc",
       "productName": "Data Analytics API with Gemini",
       "productUrl": "https://cloud.google.com/gemini/docs/conversational-analytics-api/overview",
@@ -3386,7 +3326,7 @@
     },
     {
       "id": "Google.Cloud.HypercomputeCluster.V1Beta",
-      "version": "1.0.0-beta01",
+      "version": "1.0.0-beta02",
       "type": "grpc",
       "productName": "Cluster Director",
       "productUrl": "https://cloud.google.com/cluster-director/docs",
@@ -3406,7 +3346,7 @@
     },
     {
       "id": "Google.Cloud.Iam.Admin.V1",
-      "version": "2.5.0",
+      "version": "2.6.0",
       "type": "grpc",
       "productName": "Identity and Access Management (IAM)",
       "productUrl": "https://cloud.google.com/iam/docs",
@@ -3621,7 +3561,7 @@
       "protoPath": "google/cloud/kms/v1",
       "productName": "Google Cloud Key Management Service",
       "productUrl": "https://cloud.google.com/kms/",
-      "version": "3.27.0",
+      "version": "3.28.0",
       "type": "grpc",
       "description": "Recommended Google client library to access the Google Key Management Service API, which manages encryption for your cloud services the same way you do on-premises. You can generate, use, rotate, and destroy AES256 encryption keys.",
       "tags": [
@@ -3767,7 +3707,7 @@
     },
     {
       "id": "Google.Cloud.Logging.Log4Net",
-      "version": "5.0.0",
+      "version": "5.1.0",
       "type": "other",
       "metadataType": "INTEGRATION",
       "description": "Log4Net client library for the Google Cloud Logging API.",
@@ -3816,7 +3756,7 @@
     },
     {
       "id": "Google.Cloud.Logging.NLog",
-      "version": "6.1.0",
+      "version": "6.2.0",
       "type": "other",
       "metadataType": "INTEGRATION",
       "description": "NLog target for the Google Cloud Logging API.",
@@ -4057,7 +3997,7 @@
     },
     {
       "id": "Google.Cloud.Memorystore.V1",
-      "version": "1.0.0",
+      "version": "1.3.0",
       "type": "grpc",
       "productName": "Memorystore",
       "productUrl": "https://cloud.google.com/memorystore/docs/valkey",
@@ -4081,7 +4021,7 @@
     },
     {
       "id": "Google.Cloud.Memorystore.V1Beta",
-      "version": "1.0.0-beta06",
+      "version": "1.0.0-beta09",
       "type": "grpc",
       "productName": "Memorystore",
       "productUrl": "https://cloud.google.com/memorystore/docs/valkey",
@@ -4194,7 +4134,7 @@
     },
     {
       "id": "Google.Cloud.ModelArmor.V1",
-      "version": "1.0.0",
+      "version": "1.3.0",
       "type": "grpc",
       "productName": "Model Armor",
       "productUrl": "https://cloud.google.com/security-command-center/docs/model-armor-overview",
@@ -4263,7 +4203,7 @@
     },
     {
       "id": "Google.Cloud.NetApp.V1",
-      "version": "1.16.0",
+      "version": "1.17.0",
       "type": "grpc",
       "productName": "NetApp",
       "productUrl": "https://cloud.google.com/netapp/volumes/docs/discover/overview",
@@ -4287,7 +4227,7 @@
     },
     {
       "id": "Google.Cloud.NetworkConnectivity.V1",
-      "version": "2.14.0",
+      "version": "2.15.0",
       "type": "grpc",
       "productName": "Network Connectivity",
       "productUrl": "https://cloud.google.com/network-connectivity/docs/",
@@ -4352,7 +4292,7 @@
     },
     {
       "id": "Google.Cloud.NetworkManagement.V1",
-      "version": "2.21.0",
+      "version": "2.22.0",
       "type": "grpc",
       "productName": "Network Management",
       "productUrl": "https://cloud.google.com/network-intelligence-center/docs/",
@@ -4543,6 +4483,26 @@
       "includeCommonResourcesProto": true
     },
     {
+      "id": "Google.Cloud.Observability.V1",
+      "version": "1.0.0-beta01",
+      "type": "grpc",
+      "productName": "Observability",
+      "productUrl": "https://cloud.google.com/stackdriver/docs/",
+      "description": "Provides functionality for configuring the observability scope, which controls the log, metric, and trace data that you can view.",
+      "tags": [],
+      "dependencies": {
+        "Google.Cloud.Location": "2.4.0",
+        "Google.LongRunning": "3.5.0"
+      },
+      "generator": "micro",
+      "protoPath": "google/cloud/observability/v1",
+      "includeCommonResourcesProto": true,
+      "shortName": "observability",
+      "serviceConfigFile": "observability_v1.yaml",
+      "transport": "grpc+rest",
+      "restNumericEnums": true
+    },
+    {
       "id": "Google.Cloud.Optimization.V1",
       "version": "2.7.0",
       "type": "grpc",
@@ -4564,7 +4524,7 @@
     },
     {
       "id": "Google.Cloud.OracleDatabase.V1",
-      "version": "1.8.0",
+      "version": "1.10.0",
       "type": "grpc",
       "productName": "Oracle Database@Google Cloud",
       "productUrl": "https://cloud.google.com/oracle/database/docs",
@@ -4756,51 +4716,6 @@
       "restNumericEnums": true,
       "transport": "grpc+rest",
       "includeCommonResourcesProto": true
-    },
-    {
-      "id": "Google.Cloud.Parallelstore.V1",
-      "version": "1.3.0",
-      "type": "grpc",
-      "productName": "Parallelstore",
-      "productUrl": "https://cloud.google.com/parallelstore?hl=en",
-      "description": "Recommended Google client library for Parallelstore: a fully managed, low-latency distributed file system designed to meet the demands of high performance computing (HPC) and data-intensive applications.",
-      "tags": [
-        "storage",
-        "performance"
-      ],
-      "dependencies": {
-        "Google.Cloud.Location": "2.4.0",
-        "Google.LongRunning": "3.5.0"
-      },
-      "generator": "micro",
-      "protoPath": "google/cloud/parallelstore/v1",
-      "includeCommonResourcesProto": true,
-      "shortName": "parallelstore",
-      "serviceConfigFile": "parallelstore_v1.yaml",
-      "transport": "grpc+rest",
-      "restNumericEnums": true
-    },
-    {
-      "id": "Google.Cloud.Parallelstore.V1Beta",
-      "version": "1.0.0-beta09",
-      "type": "grpc",
-      "productName": "Parallelstore",
-      "productUrl": "http://cloud/parallelstore?hl=en",
-      "description": "Recommended Google client library to manage the Parallelstore high performance, managed parallel file service.",
-      "tags": [
-        "performance"
-      ],
-      "dependencies": {
-        "Google.Cloud.Location": "2.4.0",
-        "Google.LongRunning": "3.5.0"
-      },
-      "generator": "micro",
-      "protoPath": "google/cloud/parallelstore/v1beta",
-      "includeCommonResourcesProto": true,
-      "shortName": "parallelstore",
-      "serviceConfigFile": "parallelstore_v1beta.yaml",
-      "transport": "grpc+rest",
-      "restNumericEnums": true
     },
     {
       "id": "Google.Cloud.ParameterManager.V1",
@@ -5003,7 +4918,7 @@
       "protoPath": "google/pubsub/v1",
       "productName": "Cloud Pub/Sub",
       "productUrl": "https://cloud.google.com/pubsub/",
-      "version": "3.38.0",
+      "version": "3.40.0",
       "type": "grpc",
       "metadataType": "GAPIC_COMBO",
       "description": "Recommended Google client library to access the Google Cloud Pub/Sub API, which provides reliable, many-to-many, asynchronous messaging between applications.",
@@ -5031,27 +4946,6 @@
         "OrderingKeyTester",
         "Tests"
       ]
-    },
-    {
-      "id": "Google.Cloud.RapidMigrationAssessment.V1",
-      "version": "1.3.0",
-      "type": "grpc",
-      "productName": "Rapid Migration Assessment",
-      "productUrl": "https://cloud.google.com/migration-center/docs",
-      "description": "Recommended Google client library to access the Google Cloud Rapid Migration Assessment API.",
-      "tags": [
-        "migration"
-      ],
-      "dependencies": {
-        "Google.Cloud.Location": "2.4.0",
-        "Google.LongRunning": "3.5.0"
-      },
-      "generator": "micro",
-      "protoPath": "google/cloud/rapidmigrationassessment/v1",
-      "shortName": "rapidmigrationassessment",
-      "serviceConfigFile": "rapidmigrationassessment_v1.yaml",
-      "restNumericEnums": true,
-      "includeCommonResourcesProto": true
     },
     {
       "id": "Google.Cloud.RecaptchaEnterprise.V1",
@@ -5133,7 +5027,7 @@
     },
     {
       "id": "Google.Cloud.Redis.Cluster.V1",
-      "version": "1.8.0",
+      "version": "1.11.0",
       "type": "grpc",
       "productName": "Google Cloud Memorystore for Redis (cluster management)",
       "productUrl": "https://cloud.google.com/memorystore/docs/redis",
@@ -5247,7 +5141,7 @@
     },
     {
       "id": "Google.Cloud.Run.V2",
-      "version": "2.19.0",
+      "version": "2.21.0",
       "type": "grpc",
       "productName": "Cloud Run Admin",
       "productUrl": "https://cloud.google.com/run/docs",
@@ -5268,6 +5162,26 @@
       "restNumericEnums": true,
       "transport": "grpc+rest",
       "includeCommonResourcesProto": true
+    },
+    {
+      "id": "Google.Cloud.SaasPlatform.SaasServiceMgmt.V1",
+      "version": "1.0.0-beta01",
+      "type": "grpc",
+      "productName": "App Lifecycle Manager",
+      "productUrl": "https://docs.cloud.google.com/app-lifecycle-manager",
+      "description": "Model, deploy, and operate your SaaS at scale.",
+      "tags": [],
+      "dependencies": {
+        "Google.Cloud.Location": "2.4.0",
+        "Google.LongRunning": "3.5.0"
+      },
+      "generator": "micro",
+      "protoPath": "google/cloud/saasplatform/saasservicemgmt/v1",
+      "includeCommonResourcesProto": true,
+      "shortName": "saasservicemgmt",
+      "serviceConfigFile": "saasservicemgmt_v1.yaml",
+      "transport": "grpc+rest",
+      "restNumericEnums": true
     },
     {
       "id": "Google.Cloud.SaasPlatform.SaasServiceMgmt.V1Beta1",
@@ -5318,12 +5232,13 @@
       "protoPath": "google/cloud/secretmanager/v1",
       "productName": "Secret Manager",
       "productUrl": "https://cloud.google.com/secret-manager",
-      "version": "2.8.0",
+      "version": "3.1.0",
       "type": "grpc",
       "description": "Recommended Google client library to access the Secret Manager API (v1).",
       "dependencies": {
         "Google.Cloud.Iam.V1": "3.5.0",
-        "Google.Cloud.Location": "2.4.0"
+        "Google.Cloud.Location": "2.4.0",
+        "Google.LongRunning": "3.5.0"
       },
       "tags": [
         "secret",
@@ -5480,7 +5395,7 @@
       "protoPath": "google/cloud/securitycenter/v1",
       "productName": "Google Cloud Security Command Center",
       "productUrl": "https://cloud.google.com/security-command-center/",
-      "version": "3.27.0",
+      "version": "3.28.0",
       "type": "grpc",
       "description": "Recommended Google client library to access the Google Cloud Security Command Center API (v1), which helps security teams gather data, identify threats, and act on them before they result in business damage or loss.",
       "dependencies": {
@@ -5522,7 +5437,7 @@
     },
     {
       "id": "Google.Cloud.SecurityCenter.V2",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "type": "grpc",
       "productName": "Security Command Center",
       "productUrl": "https://cloud.google.com/security-command-center/docs/reference/rest",
@@ -5726,7 +5641,7 @@
       "protoPath": "google/spanner/admin/database/v1",
       "productName": "Google Cloud Spanner Database Administration",
       "productUrl": "https://cloud.google.com/spanner/",
-      "version": "5.13.0-beta11",
+      "version": "5.13.0-beta16",
       "commonResourcesConfig": "tweaks/Google.Cloud.Spanner.Common.V1/CommonResourcesConfig.json",
       "type": "grpc",
       "description": "Recommended Google client library to access the Google Cloud Spanner Database Admin API.",
@@ -5755,7 +5670,7 @@
       "protoPath": "google/spanner/admin/instance/v1",
       "productName": "Google Cloud Spanner Instance Administration",
       "productUrl": "https://cloud.google.com/spanner/",
-      "version": "5.13.0-beta11",
+      "version": "5.13.0-beta16",
       "commonResourcesConfig": "tweaks/Google.Cloud.Spanner.Common.V1/CommonResourcesConfig.json",
       "type": "grpc",
       "description": "Recommended Google client library to access the Google Cloud Spanner Instance Admin API.",
@@ -5781,7 +5696,7 @@
     {
       "id": "Google.Cloud.Spanner.Data",
       "targetFrameworks": "netstandard2.1;net462",
-      "version": "5.13.0-beta11",
+      "version": "5.13.0-beta16",
       "type": "other",
       "metadataType": "INTEGRATION",
       "shortName": "spanner",
@@ -5818,7 +5733,7 @@
     {
       "id": "Google.Cloud.Spanner.Common.V1",
       "type": "other",
-      "version": "5.13.0-beta11",
+      "version": "5.13.0-beta16",
       "description": "Common resource names used by all Spanner V1 APIs",
       "shortName": "spanner",
       "tags": [
@@ -5835,7 +5750,7 @@
       "protoPath": "google/spanner/v1",
       "productName": "Google Cloud Spanner",
       "productUrl": "https://cloud.google.com/spanner/",
-      "version": "5.13.0-beta11",
+      "version": "5.13.0-beta16",
       "commonResourcesConfig": "tweaks/Google.Cloud.Spanner.Common.V1/CommonResourcesConfig.json",
       "type": "grpc",
       "metadataType": "GAPIC_COMBO",
@@ -5931,6 +5846,46 @@
       "includeCommonResourcesProto": true
     },
     {
+      "id": "Google.Cloud.Sql.V1",
+      "version": "1.0.0-beta00",
+      "type": "grpc",
+      "productName": "Cloud SQL Admin",
+      "productUrl": "https://cloud.google.com/sql/docs/",
+      "description": "Cloud SQL Admin API",
+      "tags": [],
+      "dependencies": {
+        "Google.Cloud.Location": "2.4.0",
+        "Google.LongRunning": "3.5.0"
+      },
+      "generator": "micro",
+      "protoPath": "google/cloud/sql/v1",
+      "includeCommonResourcesProto": true,
+      "shortName": "sqladmin",
+      "serviceConfigFile": "sqladmin_v1.yaml",
+      "transport": "grpc+rest",
+      "restNumericEnums": true
+    },
+    {
+      "id": "Google.Cloud.Sql.V1Beta4",
+      "version": "1.0.0-beta00",
+      "type": "grpc",
+      "productName": "Cloud SQL Admin",
+      "productUrl": "https://cloud.google.com/sql/docs/",
+      "description": "Cloud SQL Admin API",
+      "tags": [],
+      "dependencies": {
+        "Google.Cloud.Location": "2.4.0",
+        "Google.LongRunning": "3.5.0"
+      },
+      "generator": "micro",
+      "protoPath": "google/cloud/sql/v1beta4",
+      "includeCommonResourcesProto": true,
+      "shortName": "sqladmin",
+      "serviceConfigFile": "sqladmin_v1beta4.yaml",
+      "transport": "grpc+rest",
+      "restNumericEnums": true
+    },
+    {
       "id": "Google.Cloud.Storage.Control.V2",
       "version": "1.11.0",
       "type": "grpc",
@@ -5960,7 +5915,7 @@
       "id": "Google.Cloud.Storage.V1",
       "productName": "Google Cloud Storage",
       "productUrl": "https://cloud.google.com/storage/",
-      "version": "5.0.0",
+      "version": "5.1.0",
       "type": "rest",
       "description": "Recommended Google client library to access the Google Cloud Storage API. It wraps the Google.Apis.Storage.v1 client library, making common operations simpler in client code. Google Cloud Storage stores and retrieves potentially large, immutable data objects.",
       "dependencies": {
@@ -6365,8 +6320,27 @@
       ]
     },
     {
+      "id": "Google.Cloud.UniversalLedger.V1",
+      "version": "1.0.0-beta01",
+      "type": "grpc",
+      "productName": "Universal Ledger",
+      "productUrl": "https://docs.cloud.google.com/universal-ledger/overview",
+      "description": "Universal Ledger API.",
+      "tags": [],
+      "dependencies": {
+        "Google.Cloud.Location": "2.4.0"
+      },
+      "generator": "micro",
+      "protoPath": "google/cloud/universalledger/v1",
+      "includeCommonResourcesProto": true,
+      "shortName": "universalledger",
+      "serviceConfigFile": "universalledger_v1.yaml",
+      "transport": "grpc+rest",
+      "restNumericEnums": true
+    },
+    {
       "id": "Google.Cloud.VectorSearch.V1",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "type": "grpc",
       "productName": "Vector Search",
       "productUrl": "https://docs.cloud.google.com/vertex-ai/docs/vector-search-2/overview",
@@ -6386,7 +6360,7 @@
     },
     {
       "id": "Google.Cloud.VertexAI.Extensions",
-      "version": "1.0.0-beta08",
+      "version": "1.0.0-beta10",
       "type": "other",
       "metadataType": "INTEGRATION",
       "description": "Vertex AI implementation of Microsoft.Extensions.AI.",
@@ -6890,7 +6864,7 @@
     },
     {
       "id": "Google.DevicesAndServices.Health.V4",
-      "version": "1.0.0-beta04",
+      "version": "1.0.0-beta05",
       "type": "grpc",
       "productName": "Google Health",
       "productUrl": "https://developers.google.com/health/api",
@@ -6904,6 +6878,25 @@
       "includeCommonResourcesProto": true,
       "shortName": "health",
       "serviceConfigFile": "health_v4.yaml",
+      "transport": "grpc+rest",
+      "restNumericEnums": true
+    },
+    {
+      "id": "Google.DevicesAndServices.Health.V4Beta",
+      "version": "1.0.0-beta04",
+      "type": "grpc",
+      "productName": "Google Health",
+      "productUrl": "https://developers.google.com/health/api",
+      "description": "The Google Health API lets you view and manage health and fitness metrics and measurement data.",
+      "tags": [],
+      "dependencies": {
+        "Google.LongRunning": "3.5.0"
+      },
+      "generator": "micro",
+      "protoPath": "google/devicesandservices/health/v4beta",
+      "includeCommonResourcesProto": true,
+      "shortName": "health",
+      "serviceConfigFile": "health_v4beta.yaml",
       "transport": "grpc+rest",
       "restNumericEnums": true
     },
@@ -7209,7 +7202,7 @@
     },
     {
       "id": "Google.Maps.RouteOptimization.V1",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "type": "grpc",
       "productName": "Route Optimization",
       "productUrl": "https://developers.google.com/maps/documentation/route-optimization",
@@ -7297,28 +7290,6 @@
       "restNumericEnums": true
     },
     {
-      "id": "Google.Shopping.Merchant.Accounts.V1Beta",
-      "version": "1.0.0-beta11",
-      "type": "grpc",
-      "productName": "Merchant",
-      "productUrl": "https://developers.google.com/merchant/api",
-      "description": "Recommended Google client library to access the Merchant Accounts API (v1beta) which allows developers to programmatically manage conversion sources.",
-      "tags": [
-        "shopping",
-        "accounts"
-      ],
-      "dependencies": {
-        "Google.Shopping.Type": "1.0.0"
-      },
-      "generator": "micro",
-      "protoPath": "google/shopping/merchant/accounts/v1beta",
-      "includeCommonResourcesProto": true,
-      "shortName": "merchantapi",
-      "serviceConfigFile": "merchantapi_v1beta.yaml",
-      "transport": "grpc+rest",
-      "restNumericEnums": true
-    },
-    {
       "id": "Google.Shopping.Merchant.Conversions.V1",
       "version": "1.1.0",
       "type": "grpc",
@@ -7335,26 +7306,6 @@
       "includeCommonResourcesProto": true,
       "shortName": "merchantapi",
       "serviceConfigFile": "merchantapi_v1.yaml",
-      "transport": "grpc+rest",
-      "restNumericEnums": true
-    },
-    {
-      "id": "Google.Shopping.Merchant.Conversions.V1Beta",
-      "version": "1.0.0-beta03",
-      "type": "grpc",
-      "productName": "Merchant",
-      "productUrl": "https://developers.google.com/merchant/api",
-      "description": "Recommended Google client library to access the Merchant Conversions API (v1beta) which allows developers to programmatically manage conversion sources.",
-      "tags": [
-        "shopping",
-        "conversions"
-      ],
-      "dependencies": {},
-      "generator": "micro",
-      "protoPath": "google/shopping/merchant/conversions/v1beta",
-      "includeCommonResourcesProto": true,
-      "shortName": "merchantapi",
-      "serviceConfigFile": "merchantapi_v1beta.yaml",
       "transport": "grpc+rest",
       "restNumericEnums": true
     },
@@ -7382,29 +7333,6 @@
       "restNumericEnums": true
     },
     {
-      "id": "Google.Shopping.Merchant.DataSources.V1Beta",
-      "version": "1.0.0-beta06",
-      "type": "grpc",
-      "productName": "Merchant",
-      "productUrl": "https://developers.google.com/merchant/api",
-      "description": "Recommended Google client library to access the Merchant Data Sources API (v1beta) which allows developers to programmatically manage data sources.",
-      "tags": [
-        "shopping",
-        "sources",
-        "datasources"
-      ],
-      "dependencies": {
-        "Google.Shopping.Type": "1.0.0"
-      },
-      "generator": "micro",
-      "protoPath": "google/shopping/merchant/datasources/v1beta",
-      "includeCommonResourcesProto": true,
-      "shortName": "merchantapi",
-      "serviceConfigFile": "merchantapi_v1beta.yaml",
-      "transport": "grpc+rest",
-      "restNumericEnums": true
-    },
-    {
       "id": "Google.Shopping.Merchant.Inventories.V1",
       "version": "1.4.0",
       "type": "grpc",
@@ -7425,28 +7353,6 @@
       "serviceConfigFile": "merchantapi_v1.yaml",
       "transport": "grpc+rest",
       "restNumericEnums": true
-    },
-    {
-      "id": "Google.Shopping.Merchant.Inventories.V1Beta",
-      "version": "1.0.0-beta08",
-      "type": "grpc",
-      "productName": "Merchant Inventories",
-      "productUrl": "https://developers.google.com/merchant/api",
-      "description": "Recommended Google client library to access the Merchant Inventories API (v1beta) which allows developers to programmatically showcase products with local (in-store) or regional availability for free on Google.",
-      "tags": [
-        "shopping",
-        "inventory"
-      ],
-      "dependencies": {
-        "Google.Shopping.Type": "1.0.0"
-      },
-      "generator": "micro",
-      "protoPath": "google/shopping/merchant/inventories/v1beta",
-      "shortName": "merchantapi",
-      "serviceConfigFile": "merchantapi_v1beta.yaml",
-      "restNumericEnums": true,
-      "includeCommonResourcesProto": true,
-      "transport": "grpc+rest"
     },
     {
       "id": "Google.Shopping.Merchant.IssueResolution.V1",
@@ -7471,28 +7377,6 @@
       "restNumericEnums": true
     },
     {
-      "id": "Google.Shopping.Merchant.IssueResolution.V1Beta",
-      "version": "1.0.0-beta05",
-      "type": "grpc",
-      "productName": "Merchant",
-      "productUrl": "https://developers.google.com/merchant/api",
-      "description": "Recommended Google client library to access the Merchant Issue Resolution API (v1beta).",
-      "tags": [
-        "shopping",
-        "issues"
-      ],
-      "dependencies": {
-        "Google.Shopping.Type": "1.0.0"
-      },
-      "generator": "micro",
-      "protoPath": "google/shopping/merchant/issueresolution/v1beta",
-      "includeCommonResourcesProto": true,
-      "shortName": "merchantapi",
-      "serviceConfigFile": "merchantapi_v1beta.yaml",
-      "transport": "grpc+rest",
-      "restNumericEnums": true
-    },
-    {
       "id": "Google.Shopping.Merchant.Lfp.V1",
       "version": "1.1.0",
       "type": "grpc",
@@ -7513,30 +7397,6 @@
       "includeCommonResourcesProto": true,
       "shortName": "merchantapi",
       "serviceConfigFile": "merchantapi_v1.yaml",
-      "transport": "grpc+rest",
-      "restNumericEnums": true
-    },
-    {
-      "id": "Google.Shopping.Merchant.Lfp.V1Beta",
-      "version": "1.0.0-beta04",
-      "type": "grpc",
-      "productName": "Merchant",
-      "productUrl": "https://developers.google.com/merchant/api",
-      "description": "Recommended Google client library to access the Merchant Local Feeds Partnership (LFP) API (v1beta), which allows developers to programmatically manage their LFP resources.",
-      "tags": [
-        "shopping",
-        "local",
-        "feeds",
-        "partnership"
-      ],
-      "dependencies": {
-        "Google.Shopping.Type": "1.0.0"
-      },
-      "generator": "micro",
-      "protoPath": "google/shopping/merchant/lfp/v1beta",
-      "includeCommonResourcesProto": true,
-      "shortName": "merchantapi",
-      "serviceConfigFile": "merchantapi_v1beta.yaml",
       "transport": "grpc+rest",
       "restNumericEnums": true
     },
@@ -7578,28 +7438,6 @@
       "restNumericEnums": true
     },
     {
-      "id": "Google.Shopping.Merchant.Notifications.V1Beta",
-      "version": "1.0.0-beta03",
-      "type": "grpc",
-      "productName": "Merchant",
-      "productUrl": "https://developers.google.com/merchant/api",
-      "description": "Recommended Google client library to access the Merchant Notifications API (v1beta) which allows developers to programmatically manage their Merchant Center notifications.",
-      "tags": [
-        "shopping",
-        "notifications"
-      ],
-      "dependencies": {
-        "Google.Shopping.Type": "1.0.0"
-      },
-      "generator": "micro",
-      "protoPath": "google/shopping/merchant/notifications/v1beta",
-      "includeCommonResourcesProto": true,
-      "shortName": "merchantapi",
-      "serviceConfigFile": "merchantapi_v1beta.yaml",
-      "transport": "grpc+rest",
-      "restNumericEnums": true
-    },
-    {
       "id": "Google.Shopping.Merchant.OrderTracking.V1",
       "version": "1.1.0",
       "type": "grpc",
@@ -7623,31 +7461,8 @@
       "restNumericEnums": true
     },
     {
-      "id": "Google.Shopping.Merchant.OrderTracking.V1Beta",
-      "version": "1.0.0-beta03",
-      "type": "grpc",
-      "productName": "Merchant",
-      "productUrl": "https://developers.google.com/merchant/api",
-      "description": "Recommended Google client library to access the Merchant Order Tracking API (v1beta).",
-      "tags": [
-        "shopping",
-        "orders",
-        "tracking"
-      ],
-      "dependencies": {
-        "Google.Shopping.Type": "1.0.0"
-      },
-      "generator": "micro",
-      "protoPath": "google/shopping/merchant/ordertracking/v1beta",
-      "includeCommonResourcesProto": true,
-      "shortName": "merchantapi",
-      "serviceConfigFile": "merchantapi_v1beta.yaml",
-      "transport": "grpc+rest",
-      "restNumericEnums": true
-    },
-    {
       "id": "Google.Shopping.Merchant.Products.V1",
-      "version": "1.7.0",
+      "version": "1.8.0",
       "type": "grpc",
       "productName": "Merchant",
       "productUrl": "https://developers.google.com/merchant/api",
@@ -7664,28 +7479,6 @@
       "includeCommonResourcesProto": true,
       "shortName": "merchantapi",
       "serviceConfigFile": "merchantapi_v1.yaml",
-      "transport": "grpc+rest",
-      "restNumericEnums": true
-    },
-    {
-      "id": "Google.Shopping.Merchant.Products.V1Beta",
-      "version": "1.0.0-beta07",
-      "type": "grpc",
-      "productName": "Merchant",
-      "productUrl": "https://developers.google.com/merchant/api",
-      "description": "Recommended Google client library to access the Merchant Products API (v1beta) which allows you to programmatically manage your Merchant Center accounts.",
-      "tags": [
-        "shopping",
-        "products"
-      ],
-      "dependencies": {
-        "Google.Shopping.Type": "1.0.0"
-      },
-      "generator": "micro",
-      "protoPath": "google/shopping/merchant/products/v1beta",
-      "includeCommonResourcesProto": true,
-      "shortName": "merchantapi",
-      "serviceConfigFile": "merchantapi_v1beta.yaml",
       "transport": "grpc+rest",
       "restNumericEnums": true
     },
@@ -7712,30 +7505,8 @@
       "restNumericEnums": true
     },
     {
-      "id": "Google.Shopping.Merchant.Promotions.V1Beta",
-      "version": "1.0.0-beta02",
-      "type": "grpc",
-      "productName": "Merchant",
-      "productUrl": "https://developers.google.com/merchant/api",
-      "description": "Recommended Google client library to access the Merchant Promotions API (v1beta) which allows you to programmatically manage your Merchant Center accounts.",
-      "tags": [
-        "shopping",
-        "promotions"
-      ],
-      "dependencies": {
-        "Google.Shopping.Type": "1.0.0"
-      },
-      "generator": "micro",
-      "protoPath": "google/shopping/merchant/promotions/v1beta",
-      "includeCommonResourcesProto": true,
-      "shortName": "merchantapi",
-      "serviceConfigFile": "merchantapi_v1beta.yaml",
-      "transport": "grpc+rest",
-      "restNumericEnums": true
-    },
-    {
       "id": "Google.Shopping.Merchant.Quota.V1",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "type": "grpc",
       "productName": "Merchant",
       "productUrl": "https://developers.google.com/merchant/api",
@@ -7750,26 +7521,6 @@
       "includeCommonResourcesProto": true,
       "shortName": "merchantapi",
       "serviceConfigFile": "merchantapi_v1.yaml",
-      "transport": "grpc+rest",
-      "restNumericEnums": true
-    },
-    {
-      "id": "Google.Shopping.Merchant.Quota.V1Beta",
-      "version": "1.0.0-beta04",
-      "type": "grpc",
-      "productName": "Merchant",
-      "productUrl": "https://developers.google.com/merchant/api",
-      "description": "Recommended Google client library to access the Merchant Quota API (v1beta) which allows you to programmatically manage your Merchant Center accounts.",
-      "tags": [
-        "shopping",
-        "quota"
-      ],
-      "dependencies": {},
-      "generator": "micro",
-      "protoPath": "google/shopping/merchant/quota/v1beta",
-      "includeCommonResourcesProto": true,
-      "shortName": "merchantapi",
-      "serviceConfigFile": "merchantapi_v1beta.yaml",
       "transport": "grpc+rest",
       "restNumericEnums": true
     },
@@ -7793,46 +7544,21 @@
       "restNumericEnums": true
     },
     {
-      "id": "Google.Shopping.Merchant.Reports.V1Beta",
-      "version": "1.0.0-beta04",
+      "id": "Google.Shopping.Merchant.Reviews.V1",
+      "version": "1.0.0-beta01",
       "type": "grpc",
       "productName": "Merchant",
       "productUrl": "https://developers.google.com/merchant/api",
-      "description": "Recommended Google client library to access the Merchant Reports API (v1beta) which allows you to programmatically manage your Merchant Center accounts.",
-      "tags": [
-        "shopping",
-        "reports"
-      ],
+      "description": "Programmatically manage your Merchant Center Accounts.",
+      "tags": [],
       "dependencies": {
-        "Google.Shopping.Type": "1.0.0"
+        "Google.Shopping.Type": "1.1.0"
       },
       "generator": "micro",
-      "protoPath": "google/shopping/merchant/reports/v1beta",
+      "protoPath": "google/shopping/merchant/reviews/v1",
       "includeCommonResourcesProto": true,
       "shortName": "merchantapi",
-      "serviceConfigFile": "merchantapi_v1beta.yaml",
-      "restNumericEnums": true,
-      "transport": "grpc+rest"
-    },
-    {
-      "id": "Google.Shopping.Merchant.Reviews.V1Beta",
-      "version": "1.0.0-beta04",
-      "type": "grpc",
-      "productName": "Merchant",
-      "productUrl": "https://developers.google.com/merchant/api",
-      "description": "Recommended Google client library to access the Merchant Reviews API (v1beta) which allows you to programmatically manage your Merchant Center accounts.",
-      "tags": [
-        "shopping",
-        "reviews"
-      ],
-      "dependencies": {
-        "Google.Shopping.Type": "1.0.0"
-      },
-      "generator": "micro",
-      "protoPath": "google/shopping/merchant/reviews/v1beta",
-      "includeCommonResourcesProto": true,
-      "shortName": "merchantapi",
-      "serviceConfigFile": "merchantapi_v1beta.yaml",
+      "serviceConfigFile": "merchantapi_v1.yaml",
       "transport": "grpc+rest",
       "restNumericEnums": true
     },

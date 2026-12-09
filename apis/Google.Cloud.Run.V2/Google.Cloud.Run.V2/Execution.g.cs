@@ -31,69 +31,73 @@ namespace Google.Cloud.Run.V2 {
             "b29nbGUvYXBpL3Jlc291cmNlLnByb3RvGiNnb29nbGUvY2xvdWQvcnVuL3Yy",
             "L2NvbmRpdGlvbi5wcm90bxonZ29vZ2xlL2Nsb3VkL3J1bi92Mi90YXNrX3Rl",
             "bXBsYXRlLnByb3RvGiNnb29nbGUvbG9uZ3J1bm5pbmcvb3BlcmF0aW9ucy5w",
-            "cm90bxofZ29vZ2xlL3Byb3RvYnVmL3RpbWVzdGFtcC5wcm90byJJChNHZXRF",
-            "eGVjdXRpb25SZXF1ZXN0EjIKBG5hbWUYASABKAlCJOBBAvpBHgoccnVuLmdv",
-            "b2dsZWFwaXMuY29tL0V4ZWN1dGlvbiKKAQoVTGlzdEV4ZWN1dGlvbnNSZXF1",
-            "ZXN0EjQKBnBhcmVudBgBIAEoCUIk4EEC+kEeEhxydW4uZ29vZ2xlYXBpcy5j",
-            "b20vRXhlY3V0aW9uEhEKCXBhZ2Vfc2l6ZRgCIAEoBRISCgpwYWdlX3Rva2Vu",
-            "GAMgASgJEhQKDHNob3dfZGVsZXRlZBgEIAEoCCJlChZMaXN0RXhlY3V0aW9u",
-            "c1Jlc3BvbnNlEjIKCmV4ZWN1dGlvbnMYASADKAsyHi5nb29nbGUuY2xvdWQu",
-            "cnVuLnYyLkV4ZWN1dGlvbhIXCg9uZXh0X3BhZ2VfdG9rZW4YAiABKAkicQoW",
-            "RGVsZXRlRXhlY3V0aW9uUmVxdWVzdBIyCgRuYW1lGAEgASgJQiTgQQL6QR4K",
-            "HHJ1bi5nb29nbGVhcGlzLmNvbS9FeGVjdXRpb24SFQoNdmFsaWRhdGVfb25s",
-            "eRgCIAEoCBIMCgRldGFnGAMgASgJInEKFkNhbmNlbEV4ZWN1dGlvblJlcXVl",
-            "c3QSMgoEbmFtZRgBIAEoCUIk4EEC+kEeChxydW4uZ29vZ2xlYXBpcy5jb20v",
-            "RXhlY3V0aW9uEhUKDXZhbGlkYXRlX29ubHkYAiABKAgSDAoEZXRhZxgDIAEo",
-            "CSKYCgoJRXhlY3V0aW9uEhEKBG5hbWUYASABKAlCA+BBAxIQCgN1aWQYAiAB",
-            "KAlCA+BBAxIUCgdjcmVhdG9yGCAgASgJQgPgQQMSFwoKZ2VuZXJhdGlvbhgD",
-            "IAEoA0ID4EEDEj8KBmxhYmVscxgEIAMoCzIqLmdvb2dsZS5jbG91ZC5ydW4u",
-            "djIuRXhlY3V0aW9uLkxhYmVsc0VudHJ5QgPgQQMSSQoLYW5ub3RhdGlvbnMY",
-            "BSADKAsyLy5nb29nbGUuY2xvdWQucnVuLnYyLkV4ZWN1dGlvbi5Bbm5vdGF0",
-            "aW9uc0VudHJ5QgPgQQMSNAoLY3JlYXRlX3RpbWUYBiABKAsyGi5nb29nbGUu",
-            "cHJvdG9idWYuVGltZXN0YW1wQgPgQQMSMwoKc3RhcnRfdGltZRgWIAEoCzIa",
-            "Lmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCA+BBAxI4Cg9jb21wbGV0aW9u",
-            "X3RpbWUYByABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgPgQQMS",
-            "NAoLdXBkYXRlX3RpbWUYCCABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0",
-            "YW1wQgPgQQMSNAoLZGVsZXRlX3RpbWUYCSABKAsyGi5nb29nbGUucHJvdG9i",
-            "dWYuVGltZXN0YW1wQgPgQQMSNAoLZXhwaXJlX3RpbWUYCiABKAsyGi5nb29n",
-            "bGUucHJvdG9idWYuVGltZXN0YW1wQgPgQQMSLQoMbGF1bmNoX3N0YWdlGAsg",
-            "ASgOMhcuZ29vZ2xlLmFwaS5MYXVuY2hTdGFnZRIrCgNqb2IYDCABKAlCHuBB",
-            "A/pBGAoWcnVuLmdvb2dsZWFwaXMuY29tL0pvYhIYCgtwYXJhbGxlbGlzbRgN",
-            "IAEoBUID4EEDEhcKCnRhc2tfY291bnQYDiABKAVCA+BBAxI4Cgh0ZW1wbGF0",
-            "ZRgPIAEoCzIhLmdvb2dsZS5jbG91ZC5ydW4udjIuVGFza1RlbXBsYXRlQgPg",
-            "QQMSGAoLcmVjb25jaWxpbmcYECABKAhCA+BBAxI3Cgpjb25kaXRpb25zGBEg",
-            "AygLMh4uZ29vZ2xlLmNsb3VkLnJ1bi52Mi5Db25kaXRpb25CA+BBAxIgChNv",
-            "YnNlcnZlZF9nZW5lcmF0aW9uGBIgASgDQgPgQQMSGgoNcnVubmluZ19jb3Vu",
-            "dBgTIAEoBUID4EEDEhwKD3N1Y2NlZWRlZF9jb3VudBgUIAEoBUID4EEDEhkK",
-            "DGZhaWxlZF9jb3VudBgVIAEoBUID4EEDEhwKD2NhbmNlbGxlZF9jb3VudBgY",
-            "IAEoBUID4EEDEhoKDXJldHJpZWRfY291bnQYGSABKAVCA+BBAxIUCgdsb2df",
-            "dXJpGBogASgJQgPgQQMSGgoNc2F0aXNmaWVzX3B6cxgbIAEoCEID4EEDEhEK",
-            "BGV0YWcYYyABKAlCA+BBAxotCgtMYWJlbHNFbnRyeRILCgNrZXkYASABKAkS",
-            "DQoFdmFsdWUYAiABKAk6AjgBGjIKEEFubm90YXRpb25zRW50cnkSCwoDa2V5",
-            "GAEgASgJEg0KBXZhbHVlGAIgASgJOgI4ATpv6kFsChxydW4uZ29vZ2xlYXBp",
-            "cy5jb20vRXhlY3V0aW9uEklwcm9qZWN0cy97cHJvamVjdH0vbG9jYXRpb25z",
-            "L3tsb2NhdGlvbn0vam9icy97am9ifS9leGVjdXRpb25zL3tleGVjdXRpb259",
-            "UgEBMrEGCgpFeGVjdXRpb25zEp4BCgxHZXRFeGVjdXRpb24SKC5nb29nbGUu",
-            "Y2xvdWQucnVuLnYyLkdldEV4ZWN1dGlvblJlcXVlc3QaHi5nb29nbGUuY2xv",
-            "dWQucnVuLnYyLkV4ZWN1dGlvbiJE2kEEbmFtZYLT5JMCNxI1L3YyL3tuYW1l",
-            "PXByb2plY3RzLyovbG9jYXRpb25zLyovam9icy8qL2V4ZWN1dGlvbnMvKn0S",
-            "sQEKDkxpc3RFeGVjdXRpb25zEiouZ29vZ2xlLmNsb3VkLnJ1bi52Mi5MaXN0",
-            "RXhlY3V0aW9uc1JlcXVlc3QaKy5nb29nbGUuY2xvdWQucnVuLnYyLkxpc3RF",
-            "eGVjdXRpb25zUmVzcG9uc2UiRtpBBnBhcmVudILT5JMCNxI1L3YyL3twYXJl",
-            "bnQ9cHJvamVjdHMvKi9sb2NhdGlvbnMvKi9qb2JzLyp9L2V4ZWN1dGlvbnMS",
-            "vAEKD0RlbGV0ZUV4ZWN1dGlvbhIrLmdvb2dsZS5jbG91ZC5ydW4udjIuRGVs",
-            "ZXRlRXhlY3V0aW9uUmVxdWVzdBodLmdvb2dsZS5sb25ncnVubmluZy5PcGVy",
-            "YXRpb24iXcpBFgoJRXhlY3V0aW9uEglFeGVjdXRpb27aQQRuYW1lgtPkkwI3",
-            "KjUvdjIve25hbWU9cHJvamVjdHMvKi9sb2NhdGlvbnMvKi9qb2JzLyovZXhl",
-            "Y3V0aW9ucy8qfRLGAQoPQ2FuY2VsRXhlY3V0aW9uEisuZ29vZ2xlLmNsb3Vk",
-            "LnJ1bi52Mi5DYW5jZWxFeGVjdXRpb25SZXF1ZXN0Gh0uZ29vZ2xlLmxvbmdy",
-            "dW5uaW5nLk9wZXJhdGlvbiJnykEWCglFeGVjdXRpb24SCUV4ZWN1dGlvbtpB",
-            "BG5hbWWC0+STAkEiPC92Mi97bmFtZT1wcm9qZWN0cy8qL2xvY2F0aW9ucy8q",
-            "L2pvYnMvKi9leGVjdXRpb25zLyp9OmNhbmNlbDoBKhpGykEScnVuLmdvb2ds",
-            "ZWFwaXMuY29t0kEuaHR0cHM6Ly93d3cuZ29vZ2xlYXBpcy5jb20vYXV0aC9j",
-            "bG91ZC1wbGF0Zm9ybUJWChdjb20uZ29vZ2xlLmNsb3VkLnJ1bi52MkIORXhl",
-            "Y3V0aW9uUHJvdG9QAVopY2xvdWQuZ29vZ2xlLmNvbS9nby9ydW4vYXBpdjIv",
-            "cnVucGI7cnVucGJiBnByb3RvMw=="));
+            "cm90bxofZ29vZ2xlL3Byb3RvYnVmL3RpbWVzdGFtcC5wcm90byJKChNHZXRF",
+            "eGVjdXRpb25SZXF1ZXN0EjMKBG5hbWUYASABKAlCJeJBAQL6QR4KHHJ1bi5n",
+            "b29nbGVhcGlzLmNvbS9FeGVjdXRpb24iiwEKFUxpc3RFeGVjdXRpb25zUmVx",
+            "dWVzdBI1CgZwYXJlbnQYASABKAlCJeJBAQL6QR4SHHJ1bi5nb29nbGVhcGlz",
+            "LmNvbS9FeGVjdXRpb24SEQoJcGFnZV9zaXplGAIgASgFEhIKCnBhZ2VfdG9r",
+            "ZW4YAyABKAkSFAoMc2hvd19kZWxldGVkGAQgASgIImUKFkxpc3RFeGVjdXRp",
+            "b25zUmVzcG9uc2USMgoKZXhlY3V0aW9ucxgBIAMoCzIeLmdvb2dsZS5jbG91",
+            "ZC5ydW4udjIuRXhlY3V0aW9uEhcKD25leHRfcGFnZV90b2tlbhgCIAEoCSJy",
+            "ChZEZWxldGVFeGVjdXRpb25SZXF1ZXN0EjMKBG5hbWUYASABKAlCJeJBAQL6",
+            "QR4KHHJ1bi5nb29nbGVhcGlzLmNvbS9FeGVjdXRpb24SFQoNdmFsaWRhdGVf",
+            "b25seRgCIAEoCBIMCgRldGFnGAMgASgJInIKFkNhbmNlbEV4ZWN1dGlvblJl",
+            "cXVlc3QSMwoEbmFtZRgBIAEoCUIl4kEBAvpBHgoccnVuLmdvb2dsZWFwaXMu",
+            "Y29tL0V4ZWN1dGlvbhIVCg12YWxpZGF0ZV9vbmx5GAIgASgIEgwKBGV0YWcY",
+            "AyABKAki5woKCUV4ZWN1dGlvbhISCgRuYW1lGAEgASgJQgTiQQEDEhEKA3Vp",
+            "ZBgCIAEoCUIE4kEBAxIVCgdjcmVhdG9yGCAgASgJQgTiQQEDEhgKCmdlbmVy",
+            "YXRpb24YAyABKANCBOJBAQMSQAoGbGFiZWxzGAQgAygLMiouZ29vZ2xlLmNs",
+            "b3VkLnJ1bi52Mi5FeGVjdXRpb24uTGFiZWxzRW50cnlCBOJBAQMSSgoLYW5u",
+            "b3RhdGlvbnMYBSADKAsyLy5nb29nbGUuY2xvdWQucnVuLnYyLkV4ZWN1dGlv",
+            "bi5Bbm5vdGF0aW9uc0VudHJ5QgTiQQEDEjUKC2NyZWF0ZV90aW1lGAYgASgL",
+            "MhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEIE4kEBAxI0CgpzdGFydF90",
+            "aW1lGBYgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEIE4kEBAxI5",
+            "Cg9jb21wbGV0aW9uX3RpbWUYByABKAsyGi5nb29nbGUucHJvdG9idWYuVGlt",
+            "ZXN0YW1wQgTiQQEDEjUKC3VwZGF0ZV90aW1lGAggASgLMhouZ29vZ2xlLnBy",
+            "b3RvYnVmLlRpbWVzdGFtcEIE4kEBAxI1CgtkZWxldGVfdGltZRgJIAEoCzIa",
+            "Lmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCBOJBAQMSNQoLZXhwaXJlX3Rp",
+            "bWUYCiABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgTiQQEDEi0K",
+            "DGxhdW5jaF9zdGFnZRgLIAEoDjIXLmdvb2dsZS5hcGkuTGF1bmNoU3RhZ2US",
+            "LAoDam9iGAwgASgJQh/iQQED+kEYChZydW4uZ29vZ2xlYXBpcy5jb20vSm9i",
+            "EhkKC3BhcmFsbGVsaXNtGA0gASgFQgTiQQEDEhgKCnRhc2tfY291bnQYDiAB",
+            "KAVCBOJBAQMSOQoIdGVtcGxhdGUYDyABKAsyIS5nb29nbGUuY2xvdWQucnVu",
+            "LnYyLlRhc2tUZW1wbGF0ZUIE4kEBAxIZCgtyZWNvbmNpbGluZxgQIAEoCEIE",
+            "4kEBAxI4Cgpjb25kaXRpb25zGBEgAygLMh4uZ29vZ2xlLmNsb3VkLnJ1bi52",
+            "Mi5Db25kaXRpb25CBOJBAQMSIQoTb2JzZXJ2ZWRfZ2VuZXJhdGlvbhgSIAEo",
+            "A0IE4kEBAxIbCg1ydW5uaW5nX2NvdW50GBMgASgFQgTiQQEDEh0KD3N1Y2Nl",
+            "ZWRlZF9jb3VudBgUIAEoBUIE4kEBAxIaCgxmYWlsZWRfY291bnQYFSABKAVC",
+            "BOJBAQMSHQoPY2FuY2VsbGVkX2NvdW50GBggASgFQgTiQQEDEhsKDXJldHJp",
+            "ZWRfY291bnQYGSABKAVCBOJBAQMSFQoHbG9nX3VyaRgaIAEoCUIE4kEBAxIb",
+            "Cg1zYXRpc2ZpZXNfcHpzGBsgASgIQgTiQQEDEhQKBmNsaWVudBghIAEoCUIE",
+            "4kEBAxIcCg5jbGllbnRfdmVyc2lvbhgiIAEoCUIE4kEBAxISCgRldGFnGGMg",
+            "ASgJQgTiQQEDGi0KC0xhYmVsc0VudHJ5EgsKA2tleRgBIAEoCRINCgV2YWx1",
+            "ZRgCIAEoCToCOAEaMgoQQW5ub3RhdGlvbnNFbnRyeRILCgNrZXkYASABKAkS",
+            "DQoFdmFsdWUYAiABKAk6AjgBOm/qQWwKHHJ1bi5nb29nbGVhcGlzLmNvbS9F",
+            "eGVjdXRpb24SSXByb2plY3RzL3twcm9qZWN0fS9sb2NhdGlvbnMve2xvY2F0",
+            "aW9ufS9qb2JzL3tqb2J9L2V4ZWN1dGlvbnMve2V4ZWN1dGlvbn1SAQEygwcK",
+            "CkV4ZWN1dGlvbnMSngEKDEdldEV4ZWN1dGlvbhIoLmdvb2dsZS5jbG91ZC5y",
+            "dW4udjIuR2V0RXhlY3V0aW9uUmVxdWVzdBoeLmdvb2dsZS5jbG91ZC5ydW4u",
+            "djIuRXhlY3V0aW9uIkTaQQRuYW1lgtPkkwI3EjUvdjIve25hbWU9cHJvamVj",
+            "dHMvKi9sb2NhdGlvbnMvKi9qb2JzLyovZXhlY3V0aW9ucy8qfRKxAQoOTGlz",
+            "dEV4ZWN1dGlvbnMSKi5nb29nbGUuY2xvdWQucnVuLnYyLkxpc3RFeGVjdXRp",
+            "b25zUmVxdWVzdBorLmdvb2dsZS5jbG91ZC5ydW4udjIuTGlzdEV4ZWN1dGlv",
+            "bnNSZXNwb25zZSJG2kEGcGFyZW50gtPkkwI3EjUvdjIve3BhcmVudD1wcm9q",
+            "ZWN0cy8qL2xvY2F0aW9ucy8qL2pvYnMvKn0vZXhlY3V0aW9ucxK8AQoPRGVs",
+            "ZXRlRXhlY3V0aW9uEisuZ29vZ2xlLmNsb3VkLnJ1bi52Mi5EZWxldGVFeGVj",
+            "dXRpb25SZXF1ZXN0Gh0uZ29vZ2xlLmxvbmdydW5uaW5nLk9wZXJhdGlvbiJd",
+            "ykEWCglFeGVjdXRpb24SCUV4ZWN1dGlvbtpBBG5hbWWC0+STAjcqNS92Mi97",
+            "bmFtZT1wcm9qZWN0cy8qL2xvY2F0aW9ucy8qL2pvYnMvKi9leGVjdXRpb25z",
+            "Lyp9EsYBCg9DYW5jZWxFeGVjdXRpb24SKy5nb29nbGUuY2xvdWQucnVuLnYy",
+            "LkNhbmNlbEV4ZWN1dGlvblJlcXVlc3QaHS5nb29nbGUubG9uZ3J1bm5pbmcu",
+            "T3BlcmF0aW9uImfKQRYKCUV4ZWN1dGlvbhIJRXhlY3V0aW9u2kEEbmFtZYLT",
+            "5JMCQSI8L3YyL3tuYW1lPXByb2plY3RzLyovbG9jYXRpb25zLyovam9icy8q",
+            "L2V4ZWN1dGlvbnMvKn06Y2FuY2VsOgEqGpcBykEScnVuLmdvb2dsZWFwaXMu",
+            "Y29t0kF/aHR0cHM6Ly93d3cuZ29vZ2xlYXBpcy5jb20vYXV0aC9jbG91ZC1w",
+            "bGF0Zm9ybSxodHRwczovL3d3dy5nb29nbGVhcGlzLmNvbS9hdXRoL3J1bixo",
+            "dHRwczovL3d3dy5nb29nbGVhcGlzLmNvbS9hdXRoL3J1bi5yZWFkb25seUJW",
+            "Chdjb20uZ29vZ2xlLmNsb3VkLnJ1bi52MkIORXhlY3V0aW9uUHJvdG9QAVop",
+            "Y2xvdWQuZ29vZ2xlLmNvbS9nby9ydW4vYXBpdjIvcnVucGI7cnVucGJiBnBy",
+            "b3RvMw=="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Api.AnnotationsReflection.Descriptor, global::Google.Api.ClientReflection.Descriptor, global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.LaunchStageReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, global::Google.Cloud.Run.V2.ConditionReflection.Descriptor, global::Google.Cloud.Run.V2.TaskTemplateReflection.Descriptor, global::Google.LongRunning.OperationsReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.TimestampReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
@@ -102,7 +106,7 @@ namespace Google.Cloud.Run.V2 {
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Run.V2.ListExecutionsResponse), global::Google.Cloud.Run.V2.ListExecutionsResponse.Parser, new[]{ "Executions", "NextPageToken" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Run.V2.DeleteExecutionRequest), global::Google.Cloud.Run.V2.DeleteExecutionRequest.Parser, new[]{ "Name", "ValidateOnly", "Etag" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Run.V2.CancelExecutionRequest), global::Google.Cloud.Run.V2.CancelExecutionRequest.Parser, new[]{ "Name", "ValidateOnly", "Etag" }, null, null, null, null),
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Run.V2.Execution), global::Google.Cloud.Run.V2.Execution.Parser, new[]{ "Name", "Uid", "Creator", "Generation", "Labels", "Annotations", "CreateTime", "StartTime", "CompletionTime", "UpdateTime", "DeleteTime", "ExpireTime", "LaunchStage", "Job", "Parallelism", "TaskCount", "Template", "Reconciling", "Conditions", "ObservedGeneration", "RunningCount", "SucceededCount", "FailedCount", "CancelledCount", "RetriedCount", "LogUri", "SatisfiesPzs", "Etag" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { null, null, })
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.Run.V2.Execution), global::Google.Cloud.Run.V2.Execution.Parser, new[]{ "Name", "Uid", "Creator", "Generation", "Labels", "Annotations", "CreateTime", "StartTime", "CompletionTime", "UpdateTime", "DeleteTime", "ExpireTime", "LaunchStage", "Job", "Parallelism", "TaskCount", "Template", "Reconciling", "Conditions", "ObservedGeneration", "RunningCount", "SucceededCount", "FailedCount", "CancelledCount", "RetriedCount", "LogUri", "SatisfiesPzs", "Client", "ClientVersion", "Etag" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { null, null, })
           }));
     }
     #endregion
@@ -1523,6 +1527,8 @@ namespace Google.Cloud.Run.V2 {
       retriedCount_ = other.retriedCount_;
       logUri_ = other.logUri_;
       satisfiesPzs_ = other.satisfiesPzs_;
+      client_ = other.client_;
+      clientVersion_ = other.clientVersion_;
       etag_ = other.etag_;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
@@ -1741,7 +1747,7 @@ namespace Google.Cloud.Run.V2 {
     ///
     /// Note that this value might not be what was used
     /// as input. For example, if ALPHA was provided as input in the parent
-    /// resource, but only BETA and GA-level features are were, this field will be
+    /// resource, but only BETA and GA-level features are used, this field will be
     /// BETA.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
@@ -1975,6 +1981,36 @@ namespace Google.Cloud.Run.V2 {
       }
     }
 
+    /// <summary>Field number for the "client" field.</summary>
+    public const int ClientFieldNumber = 33;
+    private string client_ = "";
+    /// <summary>
+    /// Output only. Arbitrary identifier for the API client.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string Client {
+      get { return client_; }
+      set {
+        client_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
+    /// <summary>Field number for the "client_version" field.</summary>
+    public const int ClientVersionFieldNumber = 34;
+    private string clientVersion_ = "";
+    /// <summary>
+    /// Output only. Arbitrary version identifier for the API client.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public string ClientVersion {
+      get { return clientVersion_; }
+      set {
+        clientVersion_ = pb::ProtoPreconditions.CheckNotNull(value, "value");
+      }
+    }
+
     /// <summary>Field number for the "etag" field.</summary>
     public const int EtagFieldNumber = 99;
     private string etag_ = "";
@@ -2033,6 +2069,8 @@ namespace Google.Cloud.Run.V2 {
       if (RetriedCount != other.RetriedCount) return false;
       if (LogUri != other.LogUri) return false;
       if (SatisfiesPzs != other.SatisfiesPzs) return false;
+      if (Client != other.Client) return false;
+      if (ClientVersion != other.ClientVersion) return false;
       if (Etag != other.Etag) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
@@ -2068,6 +2106,8 @@ namespace Google.Cloud.Run.V2 {
       if (RetriedCount != 0) hash ^= RetriedCount.GetHashCode();
       if (LogUri.Length != 0) hash ^= LogUri.GetHashCode();
       if (SatisfiesPzs != false) hash ^= SatisfiesPzs.GetHashCode();
+      if (Client.Length != 0) hash ^= Client.GetHashCode();
+      if (ClientVersion.Length != 0) hash ^= ClientVersion.GetHashCode();
       if (Etag.Length != 0) hash ^= Etag.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
@@ -2186,6 +2226,14 @@ namespace Google.Cloud.Run.V2 {
         output.WriteRawTag(130, 2);
         output.WriteString(Creator);
       }
+      if (Client.Length != 0) {
+        output.WriteRawTag(138, 2);
+        output.WriteString(Client);
+      }
+      if (ClientVersion.Length != 0) {
+        output.WriteRawTag(146, 2);
+        output.WriteString(ClientVersion);
+      }
       if (Etag.Length != 0) {
         output.WriteRawTag(154, 6);
         output.WriteString(Etag);
@@ -2299,6 +2347,14 @@ namespace Google.Cloud.Run.V2 {
         output.WriteRawTag(130, 2);
         output.WriteString(Creator);
       }
+      if (Client.Length != 0) {
+        output.WriteRawTag(138, 2);
+        output.WriteString(Client);
+      }
+      if (ClientVersion.Length != 0) {
+        output.WriteRawTag(146, 2);
+        output.WriteString(ClientVersion);
+      }
       if (Etag.Length != 0) {
         output.WriteRawTag(154, 6);
         output.WriteString(Etag);
@@ -2387,6 +2443,12 @@ namespace Google.Cloud.Run.V2 {
       }
       if (SatisfiesPzs != false) {
         size += 2 + 1;
+      }
+      if (Client.Length != 0) {
+        size += 2 + pb::CodedOutputStream.ComputeStringSize(Client);
+      }
+      if (ClientVersion.Length != 0) {
+        size += 2 + pb::CodedOutputStream.ComputeStringSize(ClientVersion);
       }
       if (Etag.Length != 0) {
         size += 2 + pb::CodedOutputStream.ComputeStringSize(Etag);
@@ -2498,6 +2560,12 @@ namespace Google.Cloud.Run.V2 {
       }
       if (other.SatisfiesPzs != false) {
         SatisfiesPzs = other.SatisfiesPzs;
+      }
+      if (other.Client.Length != 0) {
+        Client = other.Client;
+      }
+      if (other.ClientVersion.Length != 0) {
+        ClientVersion = other.ClientVersion;
       }
       if (other.Etag.Length != 0) {
         Etag = other.Etag;
@@ -2650,6 +2718,14 @@ namespace Google.Cloud.Run.V2 {
             Creator = input.ReadString();
             break;
           }
+          case 266: {
+            Client = input.ReadString();
+            break;
+          }
+          case 274: {
+            ClientVersion = input.ReadString();
+            break;
+          }
           case 794: {
             Etag = input.ReadString();
             break;
@@ -2800,6 +2876,14 @@ namespace Google.Cloud.Run.V2 {
           }
           case 258: {
             Creator = input.ReadString();
+            break;
+          }
+          case 266: {
+            Client = input.ReadString();
+            break;
+          }
+          case 274: {
+            ClientVersion = input.ReadString();
             break;
           }
           case 794: {

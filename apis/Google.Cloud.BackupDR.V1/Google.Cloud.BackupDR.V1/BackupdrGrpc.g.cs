@@ -179,6 +179,92 @@ namespace Google.Cloud.BackupDR.V1 {
     static readonly grpc::Marshaller<global::Google.Cloud.BackupDR.V1.FetchDataSourceReferencesForResourceTypeResponse> __Marshaller_google_cloud_backupdr_v1_FetchDataSourceReferencesForResourceTypeResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.BackupDR.V1.FetchDataSourceReferencesForResourceTypeResponse.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Google.Cloud.BackupDR.V1.InitializeServiceRequest> __Marshaller_google_cloud_backupdr_v1_InitializeServiceRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.BackupDR.V1.InitializeServiceRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.BackupDR.V1.CreateAutoProtectionPolicyRequest> __Marshaller_google_cloud_backupdr_v1_CreateAutoProtectionPolicyRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.BackupDR.V1.CreateAutoProtectionPolicyRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.BackupDR.V1.ListAutoProtectionPoliciesRequest> __Marshaller_google_cloud_backupdr_v1_ListAutoProtectionPoliciesRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.BackupDR.V1.ListAutoProtectionPoliciesRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.BackupDR.V1.ListAutoProtectionPoliciesResponse> __Marshaller_google_cloud_backupdr_v1_ListAutoProtectionPoliciesResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.BackupDR.V1.ListAutoProtectionPoliciesResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.BackupDR.V1.GetAutoProtectionPolicyRequest> __Marshaller_google_cloud_backupdr_v1_GetAutoProtectionPolicyRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.BackupDR.V1.GetAutoProtectionPolicyRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.BackupDR.V1.AutoProtectionPolicy> __Marshaller_google_cloud_backupdr_v1_AutoProtectionPolicy = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.BackupDR.V1.AutoProtectionPolicy.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.BackupDR.V1.UpdateAutoProtectionPolicyRequest> __Marshaller_google_cloud_backupdr_v1_UpdateAutoProtectionPolicyRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.BackupDR.V1.UpdateAutoProtectionPolicyRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.BackupDR.V1.DeleteAutoProtectionPolicyRequest> __Marshaller_google_cloud_backupdr_v1_DeleteAutoProtectionPolicyRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.BackupDR.V1.DeleteAutoProtectionPolicyRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.BackupDR.V1.CreateAutoProtectionPolicyBindingRequest> __Marshaller_google_cloud_backupdr_v1_CreateAutoProtectionPolicyBindingRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.BackupDR.V1.CreateAutoProtectionPolicyBindingRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.BackupDR.V1.GetAutoProtectionPolicyBindingRequest> __Marshaller_google_cloud_backupdr_v1_GetAutoProtectionPolicyBindingRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.BackupDR.V1.GetAutoProtectionPolicyBindingRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.BackupDR.V1.AutoProtectionPolicyBinding> __Marshaller_google_cloud_backupdr_v1_AutoProtectionPolicyBinding = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.BackupDR.V1.AutoProtectionPolicyBinding.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.BackupDR.V1.ListAutoProtectionPolicyBindingsRequest> __Marshaller_google_cloud_backupdr_v1_ListAutoProtectionPolicyBindingsRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.BackupDR.V1.ListAutoProtectionPolicyBindingsRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.BackupDR.V1.ListAutoProtectionPolicyBindingsResponse> __Marshaller_google_cloud_backupdr_v1_ListAutoProtectionPolicyBindingsResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.BackupDR.V1.ListAutoProtectionPolicyBindingsResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.BackupDR.V1.ListAppliedAutoProtectionPoliciesRequest> __Marshaller_google_cloud_backupdr_v1_ListAppliedAutoProtectionPoliciesRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.BackupDR.V1.ListAppliedAutoProtectionPoliciesRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.BackupDR.V1.ListAppliedAutoProtectionPoliciesResponse> __Marshaller_google_cloud_backupdr_v1_ListAppliedAutoProtectionPoliciesResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.BackupDR.V1.ListAppliedAutoProtectionPoliciesResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.BackupDR.V1.InitiateDeleteAutoProtectionPolicyBindingRequest> __Marshaller_google_cloud_backupdr_v1_InitiateDeleteAutoProtectionPolicyBindingRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.BackupDR.V1.InitiateDeleteAutoProtectionPolicyBindingRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.BackupDR.V1.ListBindingMatchingResourcesRequest> __Marshaller_google_cloud_backupdr_v1_ListBindingMatchingResourcesRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.BackupDR.V1.ListBindingMatchingResourcesRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.BackupDR.V1.ListBindingMatchingResourcesResponse> __Marshaller_google_cloud_backupdr_v1_ListBindingMatchingResourcesResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.BackupDR.V1.ListBindingMatchingResourcesResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.BackupDR.V1.CreateRestoreTemplateRequest> __Marshaller_google_cloud_backupdr_v1_CreateRestoreTemplateRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.BackupDR.V1.CreateRestoreTemplateRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.BackupDR.V1.GetRestoreTemplateRequest> __Marshaller_google_cloud_backupdr_v1_GetRestoreTemplateRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.BackupDR.V1.GetRestoreTemplateRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.BackupDR.V1.RestoreTemplate> __Marshaller_google_cloud_backupdr_v1_RestoreTemplate = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.BackupDR.V1.RestoreTemplate.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.BackupDR.V1.ListRestoreTemplatesRequest> __Marshaller_google_cloud_backupdr_v1_ListRestoreTemplatesRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.BackupDR.V1.ListRestoreTemplatesRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.BackupDR.V1.ListRestoreTemplatesResponse> __Marshaller_google_cloud_backupdr_v1_ListRestoreTemplatesResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.BackupDR.V1.ListRestoreTemplatesResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.BackupDR.V1.UpdateRestoreTemplateRequest> __Marshaller_google_cloud_backupdr_v1_UpdateRestoreTemplateRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.BackupDR.V1.UpdateRestoreTemplateRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.BackupDR.V1.DeleteRestoreTemplateRequest> __Marshaller_google_cloud_backupdr_v1_DeleteRestoreTemplateRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.BackupDR.V1.DeleteRestoreTemplateRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.BackupDR.V1.RunRestoreTemplateRequest> __Marshaller_google_cloud_backupdr_v1_RunRestoreTemplateRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.BackupDR.V1.RunRestoreTemplateRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.BackupDR.V1.GetRestoreTemplateExecutionRequest> __Marshaller_google_cloud_backupdr_v1_GetRestoreTemplateExecutionRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.BackupDR.V1.GetRestoreTemplateExecutionRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.BackupDR.V1.RestoreTemplateExecution> __Marshaller_google_cloud_backupdr_v1_RestoreTemplateExecution = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.BackupDR.V1.RestoreTemplateExecution.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.BackupDR.V1.ListRestoreTemplateExecutionsRequest> __Marshaller_google_cloud_backupdr_v1_ListRestoreTemplateExecutionsRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.BackupDR.V1.ListRestoreTemplateExecutionsRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.BackupDR.V1.ListRestoreTemplateExecutionsResponse> __Marshaller_google_cloud_backupdr_v1_ListRestoreTemplateExecutionsResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.BackupDR.V1.ListRestoreTemplateExecutionsResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.BackupDR.V1.TriggerRestoreCleanupRequest> __Marshaller_google_cloud_backupdr_v1_TriggerRestoreCleanupRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.BackupDR.V1.TriggerRestoreCleanupRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.BackupDR.V1.CreateRestoreVerificationPlanRequest> __Marshaller_google_cloud_backupdr_v1_CreateRestoreVerificationPlanRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.BackupDR.V1.CreateRestoreVerificationPlanRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.BackupDR.V1.CreateRestoreVerificationPlanAssociationRequest> __Marshaller_google_cloud_backupdr_v1_CreateRestoreVerificationPlanAssociationRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.BackupDR.V1.CreateRestoreVerificationPlanAssociationRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.BackupDR.V1.GetRestoreVerificationPlanAssociationRequest> __Marshaller_google_cloud_backupdr_v1_GetRestoreVerificationPlanAssociationRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.BackupDR.V1.GetRestoreVerificationPlanAssociationRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.BackupDR.V1.RestoreVerificationPlanAssociation> __Marshaller_google_cloud_backupdr_v1_RestoreVerificationPlanAssociation = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.BackupDR.V1.RestoreVerificationPlanAssociation.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.BackupDR.V1.ListRestoreVerificationPlanAssociationsRequest> __Marshaller_google_cloud_backupdr_v1_ListRestoreVerificationPlanAssociationsRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.BackupDR.V1.ListRestoreVerificationPlanAssociationsRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.BackupDR.V1.ListRestoreVerificationPlanAssociationsResponse> __Marshaller_google_cloud_backupdr_v1_ListRestoreVerificationPlanAssociationsResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.BackupDR.V1.ListRestoreVerificationPlanAssociationsResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.BackupDR.V1.DeleteRestoreVerificationPlanAssociationRequest> __Marshaller_google_cloud_backupdr_v1_DeleteRestoreVerificationPlanAssociationRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.BackupDR.V1.DeleteRestoreVerificationPlanAssociationRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.BackupDR.V1.TriggerRestoreVerificationRequest> __Marshaller_google_cloud_backupdr_v1_TriggerRestoreVerificationRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.BackupDR.V1.TriggerRestoreVerificationRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.BackupDR.V1.GetRestoreVerificationPlanRequest> __Marshaller_google_cloud_backupdr_v1_GetRestoreVerificationPlanRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.BackupDR.V1.GetRestoreVerificationPlanRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.BackupDR.V1.RestoreVerificationPlan> __Marshaller_google_cloud_backupdr_v1_RestoreVerificationPlan = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.BackupDR.V1.RestoreVerificationPlan.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.BackupDR.V1.ListRestoreVerificationPlansRequest> __Marshaller_google_cloud_backupdr_v1_ListRestoreVerificationPlansRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.BackupDR.V1.ListRestoreVerificationPlansRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.BackupDR.V1.ListRestoreVerificationPlansResponse> __Marshaller_google_cloud_backupdr_v1_ListRestoreVerificationPlansResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.BackupDR.V1.ListRestoreVerificationPlansResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.BackupDR.V1.DeleteRestoreVerificationPlanRequest> __Marshaller_google_cloud_backupdr_v1_DeleteRestoreVerificationPlanRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.BackupDR.V1.DeleteRestoreVerificationPlanRequest.Parser));
 
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Method<global::Google.Cloud.BackupDR.V1.ListManagementServersRequest, global::Google.Cloud.BackupDR.V1.ListManagementServersResponse> __Method_ListManagementServers = new grpc::Method<global::Google.Cloud.BackupDR.V1.ListManagementServersRequest, global::Google.Cloud.BackupDR.V1.ListManagementServersResponse>(
@@ -474,6 +560,238 @@ namespace Google.Cloud.BackupDR.V1 {
         __ServiceName,
         "InitializeService",
         __Marshaller_google_cloud_backupdr_v1_InitializeServiceRequest,
+        __Marshaller_google_longrunning_Operation);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.BackupDR.V1.CreateAutoProtectionPolicyRequest, global::Google.LongRunning.Operation> __Method_CreateAutoProtectionPolicy = new grpc::Method<global::Google.Cloud.BackupDR.V1.CreateAutoProtectionPolicyRequest, global::Google.LongRunning.Operation>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "CreateAutoProtectionPolicy",
+        __Marshaller_google_cloud_backupdr_v1_CreateAutoProtectionPolicyRequest,
+        __Marshaller_google_longrunning_Operation);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.BackupDR.V1.ListAutoProtectionPoliciesRequest, global::Google.Cloud.BackupDR.V1.ListAutoProtectionPoliciesResponse> __Method_ListAutoProtectionPolicies = new grpc::Method<global::Google.Cloud.BackupDR.V1.ListAutoProtectionPoliciesRequest, global::Google.Cloud.BackupDR.V1.ListAutoProtectionPoliciesResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "ListAutoProtectionPolicies",
+        __Marshaller_google_cloud_backupdr_v1_ListAutoProtectionPoliciesRequest,
+        __Marshaller_google_cloud_backupdr_v1_ListAutoProtectionPoliciesResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.BackupDR.V1.GetAutoProtectionPolicyRequest, global::Google.Cloud.BackupDR.V1.AutoProtectionPolicy> __Method_GetAutoProtectionPolicy = new grpc::Method<global::Google.Cloud.BackupDR.V1.GetAutoProtectionPolicyRequest, global::Google.Cloud.BackupDR.V1.AutoProtectionPolicy>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "GetAutoProtectionPolicy",
+        __Marshaller_google_cloud_backupdr_v1_GetAutoProtectionPolicyRequest,
+        __Marshaller_google_cloud_backupdr_v1_AutoProtectionPolicy);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.BackupDR.V1.UpdateAutoProtectionPolicyRequest, global::Google.LongRunning.Operation> __Method_UpdateAutoProtectionPolicy = new grpc::Method<global::Google.Cloud.BackupDR.V1.UpdateAutoProtectionPolicyRequest, global::Google.LongRunning.Operation>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "UpdateAutoProtectionPolicy",
+        __Marshaller_google_cloud_backupdr_v1_UpdateAutoProtectionPolicyRequest,
+        __Marshaller_google_longrunning_Operation);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.BackupDR.V1.DeleteAutoProtectionPolicyRequest, global::Google.LongRunning.Operation> __Method_DeleteAutoProtectionPolicy = new grpc::Method<global::Google.Cloud.BackupDR.V1.DeleteAutoProtectionPolicyRequest, global::Google.LongRunning.Operation>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "DeleteAutoProtectionPolicy",
+        __Marshaller_google_cloud_backupdr_v1_DeleteAutoProtectionPolicyRequest,
+        __Marshaller_google_longrunning_Operation);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.BackupDR.V1.CreateAutoProtectionPolicyBindingRequest, global::Google.LongRunning.Operation> __Method_CreateAutoProtectionPolicyBinding = new grpc::Method<global::Google.Cloud.BackupDR.V1.CreateAutoProtectionPolicyBindingRequest, global::Google.LongRunning.Operation>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "CreateAutoProtectionPolicyBinding",
+        __Marshaller_google_cloud_backupdr_v1_CreateAutoProtectionPolicyBindingRequest,
+        __Marshaller_google_longrunning_Operation);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.BackupDR.V1.GetAutoProtectionPolicyBindingRequest, global::Google.Cloud.BackupDR.V1.AutoProtectionPolicyBinding> __Method_GetAutoProtectionPolicyBinding = new grpc::Method<global::Google.Cloud.BackupDR.V1.GetAutoProtectionPolicyBindingRequest, global::Google.Cloud.BackupDR.V1.AutoProtectionPolicyBinding>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "GetAutoProtectionPolicyBinding",
+        __Marshaller_google_cloud_backupdr_v1_GetAutoProtectionPolicyBindingRequest,
+        __Marshaller_google_cloud_backupdr_v1_AutoProtectionPolicyBinding);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.BackupDR.V1.ListAutoProtectionPolicyBindingsRequest, global::Google.Cloud.BackupDR.V1.ListAutoProtectionPolicyBindingsResponse> __Method_ListAutoProtectionPolicyBindings = new grpc::Method<global::Google.Cloud.BackupDR.V1.ListAutoProtectionPolicyBindingsRequest, global::Google.Cloud.BackupDR.V1.ListAutoProtectionPolicyBindingsResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "ListAutoProtectionPolicyBindings",
+        __Marshaller_google_cloud_backupdr_v1_ListAutoProtectionPolicyBindingsRequest,
+        __Marshaller_google_cloud_backupdr_v1_ListAutoProtectionPolicyBindingsResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.BackupDR.V1.ListAppliedAutoProtectionPoliciesRequest, global::Google.Cloud.BackupDR.V1.ListAppliedAutoProtectionPoliciesResponse> __Method_ListAppliedAutoProtectionPolicies = new grpc::Method<global::Google.Cloud.BackupDR.V1.ListAppliedAutoProtectionPoliciesRequest, global::Google.Cloud.BackupDR.V1.ListAppliedAutoProtectionPoliciesResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "ListAppliedAutoProtectionPolicies",
+        __Marshaller_google_cloud_backupdr_v1_ListAppliedAutoProtectionPoliciesRequest,
+        __Marshaller_google_cloud_backupdr_v1_ListAppliedAutoProtectionPoliciesResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.BackupDR.V1.InitiateDeleteAutoProtectionPolicyBindingRequest, global::Google.LongRunning.Operation> __Method_InitiateDeleteAutoProtectionPolicyBinding = new grpc::Method<global::Google.Cloud.BackupDR.V1.InitiateDeleteAutoProtectionPolicyBindingRequest, global::Google.LongRunning.Operation>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "InitiateDeleteAutoProtectionPolicyBinding",
+        __Marshaller_google_cloud_backupdr_v1_InitiateDeleteAutoProtectionPolicyBindingRequest,
+        __Marshaller_google_longrunning_Operation);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.BackupDR.V1.ListBindingMatchingResourcesRequest, global::Google.Cloud.BackupDR.V1.ListBindingMatchingResourcesResponse> __Method_ListBindingMatchingResources = new grpc::Method<global::Google.Cloud.BackupDR.V1.ListBindingMatchingResourcesRequest, global::Google.Cloud.BackupDR.V1.ListBindingMatchingResourcesResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "ListBindingMatchingResources",
+        __Marshaller_google_cloud_backupdr_v1_ListBindingMatchingResourcesRequest,
+        __Marshaller_google_cloud_backupdr_v1_ListBindingMatchingResourcesResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.BackupDR.V1.CreateRestoreTemplateRequest, global::Google.LongRunning.Operation> __Method_CreateRestoreTemplate = new grpc::Method<global::Google.Cloud.BackupDR.V1.CreateRestoreTemplateRequest, global::Google.LongRunning.Operation>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "CreateRestoreTemplate",
+        __Marshaller_google_cloud_backupdr_v1_CreateRestoreTemplateRequest,
+        __Marshaller_google_longrunning_Operation);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.BackupDR.V1.GetRestoreTemplateRequest, global::Google.Cloud.BackupDR.V1.RestoreTemplate> __Method_GetRestoreTemplate = new grpc::Method<global::Google.Cloud.BackupDR.V1.GetRestoreTemplateRequest, global::Google.Cloud.BackupDR.V1.RestoreTemplate>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "GetRestoreTemplate",
+        __Marshaller_google_cloud_backupdr_v1_GetRestoreTemplateRequest,
+        __Marshaller_google_cloud_backupdr_v1_RestoreTemplate);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.BackupDR.V1.ListRestoreTemplatesRequest, global::Google.Cloud.BackupDR.V1.ListRestoreTemplatesResponse> __Method_ListRestoreTemplates = new grpc::Method<global::Google.Cloud.BackupDR.V1.ListRestoreTemplatesRequest, global::Google.Cloud.BackupDR.V1.ListRestoreTemplatesResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "ListRestoreTemplates",
+        __Marshaller_google_cloud_backupdr_v1_ListRestoreTemplatesRequest,
+        __Marshaller_google_cloud_backupdr_v1_ListRestoreTemplatesResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.BackupDR.V1.UpdateRestoreTemplateRequest, global::Google.LongRunning.Operation> __Method_UpdateRestoreTemplate = new grpc::Method<global::Google.Cloud.BackupDR.V1.UpdateRestoreTemplateRequest, global::Google.LongRunning.Operation>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "UpdateRestoreTemplate",
+        __Marshaller_google_cloud_backupdr_v1_UpdateRestoreTemplateRequest,
+        __Marshaller_google_longrunning_Operation);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.BackupDR.V1.DeleteRestoreTemplateRequest, global::Google.LongRunning.Operation> __Method_DeleteRestoreTemplate = new grpc::Method<global::Google.Cloud.BackupDR.V1.DeleteRestoreTemplateRequest, global::Google.LongRunning.Operation>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "DeleteRestoreTemplate",
+        __Marshaller_google_cloud_backupdr_v1_DeleteRestoreTemplateRequest,
+        __Marshaller_google_longrunning_Operation);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.BackupDR.V1.RunRestoreTemplateRequest, global::Google.LongRunning.Operation> __Method_RunRestoreTemplate = new grpc::Method<global::Google.Cloud.BackupDR.V1.RunRestoreTemplateRequest, global::Google.LongRunning.Operation>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "RunRestoreTemplate",
+        __Marshaller_google_cloud_backupdr_v1_RunRestoreTemplateRequest,
+        __Marshaller_google_longrunning_Operation);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.BackupDR.V1.GetRestoreTemplateExecutionRequest, global::Google.Cloud.BackupDR.V1.RestoreTemplateExecution> __Method_GetRestoreTemplateExecution = new grpc::Method<global::Google.Cloud.BackupDR.V1.GetRestoreTemplateExecutionRequest, global::Google.Cloud.BackupDR.V1.RestoreTemplateExecution>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "GetRestoreTemplateExecution",
+        __Marshaller_google_cloud_backupdr_v1_GetRestoreTemplateExecutionRequest,
+        __Marshaller_google_cloud_backupdr_v1_RestoreTemplateExecution);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.BackupDR.V1.ListRestoreTemplateExecutionsRequest, global::Google.Cloud.BackupDR.V1.ListRestoreTemplateExecutionsResponse> __Method_ListRestoreTemplateExecutions = new grpc::Method<global::Google.Cloud.BackupDR.V1.ListRestoreTemplateExecutionsRequest, global::Google.Cloud.BackupDR.V1.ListRestoreTemplateExecutionsResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "ListRestoreTemplateExecutions",
+        __Marshaller_google_cloud_backupdr_v1_ListRestoreTemplateExecutionsRequest,
+        __Marshaller_google_cloud_backupdr_v1_ListRestoreTemplateExecutionsResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.BackupDR.V1.TriggerRestoreCleanupRequest, global::Google.LongRunning.Operation> __Method_TriggerRestoreCleanup = new grpc::Method<global::Google.Cloud.BackupDR.V1.TriggerRestoreCleanupRequest, global::Google.LongRunning.Operation>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "TriggerRestoreCleanup",
+        __Marshaller_google_cloud_backupdr_v1_TriggerRestoreCleanupRequest,
+        __Marshaller_google_longrunning_Operation);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.BackupDR.V1.CreateRestoreVerificationPlanRequest, global::Google.LongRunning.Operation> __Method_CreateRestoreVerificationPlan = new grpc::Method<global::Google.Cloud.BackupDR.V1.CreateRestoreVerificationPlanRequest, global::Google.LongRunning.Operation>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "CreateRestoreVerificationPlan",
+        __Marshaller_google_cloud_backupdr_v1_CreateRestoreVerificationPlanRequest,
+        __Marshaller_google_longrunning_Operation);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.BackupDR.V1.CreateRestoreVerificationPlanAssociationRequest, global::Google.LongRunning.Operation> __Method_CreateRestoreVerificationPlanAssociation = new grpc::Method<global::Google.Cloud.BackupDR.V1.CreateRestoreVerificationPlanAssociationRequest, global::Google.LongRunning.Operation>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "CreateRestoreVerificationPlanAssociation",
+        __Marshaller_google_cloud_backupdr_v1_CreateRestoreVerificationPlanAssociationRequest,
+        __Marshaller_google_longrunning_Operation);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.BackupDR.V1.GetRestoreVerificationPlanAssociationRequest, global::Google.Cloud.BackupDR.V1.RestoreVerificationPlanAssociation> __Method_GetRestoreVerificationPlanAssociation = new grpc::Method<global::Google.Cloud.BackupDR.V1.GetRestoreVerificationPlanAssociationRequest, global::Google.Cloud.BackupDR.V1.RestoreVerificationPlanAssociation>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "GetRestoreVerificationPlanAssociation",
+        __Marshaller_google_cloud_backupdr_v1_GetRestoreVerificationPlanAssociationRequest,
+        __Marshaller_google_cloud_backupdr_v1_RestoreVerificationPlanAssociation);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.BackupDR.V1.ListRestoreVerificationPlanAssociationsRequest, global::Google.Cloud.BackupDR.V1.ListRestoreVerificationPlanAssociationsResponse> __Method_ListRestoreVerificationPlanAssociations = new grpc::Method<global::Google.Cloud.BackupDR.V1.ListRestoreVerificationPlanAssociationsRequest, global::Google.Cloud.BackupDR.V1.ListRestoreVerificationPlanAssociationsResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "ListRestoreVerificationPlanAssociations",
+        __Marshaller_google_cloud_backupdr_v1_ListRestoreVerificationPlanAssociationsRequest,
+        __Marshaller_google_cloud_backupdr_v1_ListRestoreVerificationPlanAssociationsResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.BackupDR.V1.DeleteRestoreVerificationPlanAssociationRequest, global::Google.LongRunning.Operation> __Method_DeleteRestoreVerificationPlanAssociation = new grpc::Method<global::Google.Cloud.BackupDR.V1.DeleteRestoreVerificationPlanAssociationRequest, global::Google.LongRunning.Operation>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "DeleteRestoreVerificationPlanAssociation",
+        __Marshaller_google_cloud_backupdr_v1_DeleteRestoreVerificationPlanAssociationRequest,
+        __Marshaller_google_longrunning_Operation);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.BackupDR.V1.TriggerRestoreVerificationRequest, global::Google.LongRunning.Operation> __Method_TriggerRestoreVerification = new grpc::Method<global::Google.Cloud.BackupDR.V1.TriggerRestoreVerificationRequest, global::Google.LongRunning.Operation>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "TriggerRestoreVerification",
+        __Marshaller_google_cloud_backupdr_v1_TriggerRestoreVerificationRequest,
+        __Marshaller_google_longrunning_Operation);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.BackupDR.V1.GetRestoreVerificationPlanRequest, global::Google.Cloud.BackupDR.V1.RestoreVerificationPlan> __Method_GetRestoreVerificationPlan = new grpc::Method<global::Google.Cloud.BackupDR.V1.GetRestoreVerificationPlanRequest, global::Google.Cloud.BackupDR.V1.RestoreVerificationPlan>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "GetRestoreVerificationPlan",
+        __Marshaller_google_cloud_backupdr_v1_GetRestoreVerificationPlanRequest,
+        __Marshaller_google_cloud_backupdr_v1_RestoreVerificationPlan);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.BackupDR.V1.ListRestoreVerificationPlansRequest, global::Google.Cloud.BackupDR.V1.ListRestoreVerificationPlansResponse> __Method_ListRestoreVerificationPlans = new grpc::Method<global::Google.Cloud.BackupDR.V1.ListRestoreVerificationPlansRequest, global::Google.Cloud.BackupDR.V1.ListRestoreVerificationPlansResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "ListRestoreVerificationPlans",
+        __Marshaller_google_cloud_backupdr_v1_ListRestoreVerificationPlansRequest,
+        __Marshaller_google_cloud_backupdr_v1_ListRestoreVerificationPlansResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.BackupDR.V1.DeleteRestoreVerificationPlanRequest, global::Google.LongRunning.Operation> __Method_DeleteRestoreVerificationPlan = new grpc::Method<global::Google.Cloud.BackupDR.V1.DeleteRestoreVerificationPlanRequest, global::Google.LongRunning.Operation>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "DeleteRestoreVerificationPlan",
+        __Marshaller_google_cloud_backupdr_v1_DeleteRestoreVerificationPlanRequest,
         __Marshaller_google_longrunning_Operation);
 
     /// <summary>Service descriptor</summary>
@@ -928,6 +1246,365 @@ namespace Google.Cloud.BackupDR.V1 {
       /// <returns>The response to send back to the client (wrapped by a task).</returns>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
       public virtual global::System.Threading.Tasks.Task<global::Google.LongRunning.Operation> InitializeService(global::Google.Cloud.BackupDR.V1.InitializeServiceRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Creates a new AutoProtectionPolicy in a given project and location.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.LongRunning.Operation> CreateAutoProtectionPolicy(global::Google.Cloud.BackupDR.V1.CreateAutoProtectionPolicyRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Lists AutoProtectionPolicies for a given project and location.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.BackupDR.V1.ListAutoProtectionPoliciesResponse> ListAutoProtectionPolicies(global::Google.Cloud.BackupDR.V1.ListAutoProtectionPoliciesRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Gets details of a single AutoProtectionPolicy.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.BackupDR.V1.AutoProtectionPolicy> GetAutoProtectionPolicy(global::Google.Cloud.BackupDR.V1.GetAutoProtectionPolicyRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Updates the parameters of a single AutoProtectionPolicy.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.LongRunning.Operation> UpdateAutoProtectionPolicy(global::Google.Cloud.BackupDR.V1.UpdateAutoProtectionPolicyRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Deletes a single AutoProtectionPolicy.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.LongRunning.Operation> DeleteAutoProtectionPolicy(global::Google.Cloud.BackupDR.V1.DeleteAutoProtectionPolicyRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Creates a new AutoProtectionPolicyBinding in a given project and
+      /// location.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.LongRunning.Operation> CreateAutoProtectionPolicyBinding(global::Google.Cloud.BackupDR.V1.CreateAutoProtectionPolicyBindingRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Returns the auto protection policy binding read from the CCFE tables.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.BackupDR.V1.AutoProtectionPolicyBinding> GetAutoProtectionPolicyBinding(global::Google.Cloud.BackupDR.V1.GetAutoProtectionPolicyBindingRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Returns the auto protection policy bindings read from the CCFE tables.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.BackupDR.V1.ListAutoProtectionPolicyBindingsResponse> ListAutoProtectionPolicyBindings(global::Google.Cloud.BackupDR.V1.ListAutoProtectionPolicyBindingsRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Lists AppliedAutoProtectionPolicies in a given project and location.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.BackupDR.V1.ListAppliedAutoProtectionPoliciesResponse> ListAppliedAutoProtectionPolicies(global::Google.Cloud.BackupDR.V1.ListAppliedAutoProtectionPoliciesRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// InitiateDeleteAutoProtectionPolicyBinding initiates delete for
+      /// AutoProtectionPolicy Binding
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.LongRunning.Operation> InitiateDeleteAutoProtectionPolicyBinding(global::Google.Cloud.BackupDR.V1.InitiateDeleteAutoProtectionPolicyBindingRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Lists Binding Matching Resources for a given AutoProtectionPolicyBinding.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.BackupDR.V1.ListBindingMatchingResourcesResponse> ListBindingMatchingResources(global::Google.Cloud.BackupDR.V1.ListBindingMatchingResourcesRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Creates a new RestoreTemplate in a given project and location.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.LongRunning.Operation> CreateRestoreTemplate(global::Google.Cloud.BackupDR.V1.CreateRestoreTemplateRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Gets details of a RestoreTemplate.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.BackupDR.V1.RestoreTemplate> GetRestoreTemplate(global::Google.Cloud.BackupDR.V1.GetRestoreTemplateRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Lists RestoreTemplates in a given project and location.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.BackupDR.V1.ListRestoreTemplatesResponse> ListRestoreTemplates(global::Google.Cloud.BackupDR.V1.ListRestoreTemplatesRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Updates the settings of a RestoreTemplate.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.LongRunning.Operation> UpdateRestoreTemplate(global::Google.Cloud.BackupDR.V1.UpdateRestoreTemplateRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Deletes a RestoreTemplate.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.LongRunning.Operation> DeleteRestoreTemplate(global::Google.Cloud.BackupDR.V1.DeleteRestoreTemplateRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Runs a RestoreTemplate.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.LongRunning.Operation> RunRestoreTemplate(global::Google.Cloud.BackupDR.V1.RunRestoreTemplateRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Gets details of a RestoreTemplateExecution.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.BackupDR.V1.RestoreTemplateExecution> GetRestoreTemplateExecution(global::Google.Cloud.BackupDR.V1.GetRestoreTemplateExecutionRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Lists RestoreTemplateExecutions in a given project, location and restore
+      /// template.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.BackupDR.V1.ListRestoreTemplateExecutionsResponse> ListRestoreTemplateExecutions(global::Google.Cloud.BackupDR.V1.ListRestoreTemplateExecutionsRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Triggers cleanup of restored resources created during execution.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.LongRunning.Operation> TriggerRestoreCleanup(global::Google.Cloud.BackupDR.V1.TriggerRestoreCleanupRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Creates a new RestoreVerificationPlan in a given project and location.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.LongRunning.Operation> CreateRestoreVerificationPlan(global::Google.Cloud.BackupDR.V1.CreateRestoreVerificationPlanRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Creates a new RestoreVerificationPlanAssociation in a given
+      /// RestoreVerificationPlan.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.LongRunning.Operation> CreateRestoreVerificationPlanAssociation(global::Google.Cloud.BackupDR.V1.CreateRestoreVerificationPlanAssociationRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Gets details of a single RestoreVerificationPlanAssociation in a given
+      /// RestoreVerificationPlan.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.BackupDR.V1.RestoreVerificationPlanAssociation> GetRestoreVerificationPlanAssociation(global::Google.Cloud.BackupDR.V1.GetRestoreVerificationPlanAssociationRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Lists RestoreVerificationPlanAssociations in a given
+      /// RestoreVerificationPlan.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.BackupDR.V1.ListRestoreVerificationPlanAssociationsResponse> ListRestoreVerificationPlanAssociations(global::Google.Cloud.BackupDR.V1.ListRestoreVerificationPlanAssociationsRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Deletes a single RestoreVerificationPlanAssociation in a given
+      /// RestoreVerificationPlan.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.LongRunning.Operation> DeleteRestoreVerificationPlanAssociation(global::Google.Cloud.BackupDR.V1.DeleteRestoreVerificationPlanAssociationRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Triggers a new Restore Verification for the association in a given
+      /// RestoreVerificationPlan.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.LongRunning.Operation> TriggerRestoreVerification(global::Google.Cloud.BackupDR.V1.TriggerRestoreVerificationRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Gets details of a single RestoreVerificationPlan. Returns the requested
+      /// RestoreVerificationPlan.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.BackupDR.V1.RestoreVerificationPlan> GetRestoreVerificationPlan(global::Google.Cloud.BackupDR.V1.GetRestoreVerificationPlanRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Lists RestoreVerificationPlans in a given project and location.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.BackupDR.V1.ListRestoreVerificationPlansResponse> ListRestoreVerificationPlans(global::Google.Cloud.BackupDR.V1.ListRestoreVerificationPlansRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Deletes a single RestoreVerificationPlan. If the `force` flag is set to
+      /// `true`, any RestoreVerificationPlanAssociations linked to this
+      /// RestoreVerificationPlan will also be deleted.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.LongRunning.Operation> DeleteRestoreVerificationPlan(global::Google.Cloud.BackupDR.V1.DeleteRestoreVerificationPlanRequest request, grpc::ServerCallContext context)
       {
         throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
       }
@@ -2745,6 +3422,1442 @@ namespace Google.Cloud.BackupDR.V1 {
       {
         return CallInvoker.AsyncUnaryCall(__Method_InitializeService, null, options, request);
       }
+      /// <summary>
+      /// Creates a new AutoProtectionPolicy in a given project and location.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.LongRunning.Operation CreateAutoProtectionPolicy(global::Google.Cloud.BackupDR.V1.CreateAutoProtectionPolicyRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return CreateAutoProtectionPolicy(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Creates a new AutoProtectionPolicy in a given project and location.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.LongRunning.Operation CreateAutoProtectionPolicy(global::Google.Cloud.BackupDR.V1.CreateAutoProtectionPolicyRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_CreateAutoProtectionPolicy, null, options, request);
+      }
+      /// <summary>
+      /// Creates a new AutoProtectionPolicy in a given project and location.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.LongRunning.Operation> CreateAutoProtectionPolicyAsync(global::Google.Cloud.BackupDR.V1.CreateAutoProtectionPolicyRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return CreateAutoProtectionPolicyAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Creates a new AutoProtectionPolicy in a given project and location.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.LongRunning.Operation> CreateAutoProtectionPolicyAsync(global::Google.Cloud.BackupDR.V1.CreateAutoProtectionPolicyRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_CreateAutoProtectionPolicy, null, options, request);
+      }
+      /// <summary>
+      /// Lists AutoProtectionPolicies for a given project and location.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.BackupDR.V1.ListAutoProtectionPoliciesResponse ListAutoProtectionPolicies(global::Google.Cloud.BackupDR.V1.ListAutoProtectionPoliciesRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ListAutoProtectionPolicies(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Lists AutoProtectionPolicies for a given project and location.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.BackupDR.V1.ListAutoProtectionPoliciesResponse ListAutoProtectionPolicies(global::Google.Cloud.BackupDR.V1.ListAutoProtectionPoliciesRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_ListAutoProtectionPolicies, null, options, request);
+      }
+      /// <summary>
+      /// Lists AutoProtectionPolicies for a given project and location.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.BackupDR.V1.ListAutoProtectionPoliciesResponse> ListAutoProtectionPoliciesAsync(global::Google.Cloud.BackupDR.V1.ListAutoProtectionPoliciesRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ListAutoProtectionPoliciesAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Lists AutoProtectionPolicies for a given project and location.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.BackupDR.V1.ListAutoProtectionPoliciesResponse> ListAutoProtectionPoliciesAsync(global::Google.Cloud.BackupDR.V1.ListAutoProtectionPoliciesRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_ListAutoProtectionPolicies, null, options, request);
+      }
+      /// <summary>
+      /// Gets details of a single AutoProtectionPolicy.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.BackupDR.V1.AutoProtectionPolicy GetAutoProtectionPolicy(global::Google.Cloud.BackupDR.V1.GetAutoProtectionPolicyRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetAutoProtectionPolicy(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Gets details of a single AutoProtectionPolicy.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.BackupDR.V1.AutoProtectionPolicy GetAutoProtectionPolicy(global::Google.Cloud.BackupDR.V1.GetAutoProtectionPolicyRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_GetAutoProtectionPolicy, null, options, request);
+      }
+      /// <summary>
+      /// Gets details of a single AutoProtectionPolicy.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.BackupDR.V1.AutoProtectionPolicy> GetAutoProtectionPolicyAsync(global::Google.Cloud.BackupDR.V1.GetAutoProtectionPolicyRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetAutoProtectionPolicyAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Gets details of a single AutoProtectionPolicy.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.BackupDR.V1.AutoProtectionPolicy> GetAutoProtectionPolicyAsync(global::Google.Cloud.BackupDR.V1.GetAutoProtectionPolicyRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_GetAutoProtectionPolicy, null, options, request);
+      }
+      /// <summary>
+      /// Updates the parameters of a single AutoProtectionPolicy.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.LongRunning.Operation UpdateAutoProtectionPolicy(global::Google.Cloud.BackupDR.V1.UpdateAutoProtectionPolicyRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return UpdateAutoProtectionPolicy(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Updates the parameters of a single AutoProtectionPolicy.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.LongRunning.Operation UpdateAutoProtectionPolicy(global::Google.Cloud.BackupDR.V1.UpdateAutoProtectionPolicyRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_UpdateAutoProtectionPolicy, null, options, request);
+      }
+      /// <summary>
+      /// Updates the parameters of a single AutoProtectionPolicy.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.LongRunning.Operation> UpdateAutoProtectionPolicyAsync(global::Google.Cloud.BackupDR.V1.UpdateAutoProtectionPolicyRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return UpdateAutoProtectionPolicyAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Updates the parameters of a single AutoProtectionPolicy.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.LongRunning.Operation> UpdateAutoProtectionPolicyAsync(global::Google.Cloud.BackupDR.V1.UpdateAutoProtectionPolicyRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_UpdateAutoProtectionPolicy, null, options, request);
+      }
+      /// <summary>
+      /// Deletes a single AutoProtectionPolicy.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.LongRunning.Operation DeleteAutoProtectionPolicy(global::Google.Cloud.BackupDR.V1.DeleteAutoProtectionPolicyRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return DeleteAutoProtectionPolicy(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Deletes a single AutoProtectionPolicy.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.LongRunning.Operation DeleteAutoProtectionPolicy(global::Google.Cloud.BackupDR.V1.DeleteAutoProtectionPolicyRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_DeleteAutoProtectionPolicy, null, options, request);
+      }
+      /// <summary>
+      /// Deletes a single AutoProtectionPolicy.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.LongRunning.Operation> DeleteAutoProtectionPolicyAsync(global::Google.Cloud.BackupDR.V1.DeleteAutoProtectionPolicyRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return DeleteAutoProtectionPolicyAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Deletes a single AutoProtectionPolicy.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.LongRunning.Operation> DeleteAutoProtectionPolicyAsync(global::Google.Cloud.BackupDR.V1.DeleteAutoProtectionPolicyRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_DeleteAutoProtectionPolicy, null, options, request);
+      }
+      /// <summary>
+      /// Creates a new AutoProtectionPolicyBinding in a given project and
+      /// location.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.LongRunning.Operation CreateAutoProtectionPolicyBinding(global::Google.Cloud.BackupDR.V1.CreateAutoProtectionPolicyBindingRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return CreateAutoProtectionPolicyBinding(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Creates a new AutoProtectionPolicyBinding in a given project and
+      /// location.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.LongRunning.Operation CreateAutoProtectionPolicyBinding(global::Google.Cloud.BackupDR.V1.CreateAutoProtectionPolicyBindingRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_CreateAutoProtectionPolicyBinding, null, options, request);
+      }
+      /// <summary>
+      /// Creates a new AutoProtectionPolicyBinding in a given project and
+      /// location.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.LongRunning.Operation> CreateAutoProtectionPolicyBindingAsync(global::Google.Cloud.BackupDR.V1.CreateAutoProtectionPolicyBindingRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return CreateAutoProtectionPolicyBindingAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Creates a new AutoProtectionPolicyBinding in a given project and
+      /// location.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.LongRunning.Operation> CreateAutoProtectionPolicyBindingAsync(global::Google.Cloud.BackupDR.V1.CreateAutoProtectionPolicyBindingRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_CreateAutoProtectionPolicyBinding, null, options, request);
+      }
+      /// <summary>
+      /// Returns the auto protection policy binding read from the CCFE tables.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.BackupDR.V1.AutoProtectionPolicyBinding GetAutoProtectionPolicyBinding(global::Google.Cloud.BackupDR.V1.GetAutoProtectionPolicyBindingRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetAutoProtectionPolicyBinding(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Returns the auto protection policy binding read from the CCFE tables.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.BackupDR.V1.AutoProtectionPolicyBinding GetAutoProtectionPolicyBinding(global::Google.Cloud.BackupDR.V1.GetAutoProtectionPolicyBindingRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_GetAutoProtectionPolicyBinding, null, options, request);
+      }
+      /// <summary>
+      /// Returns the auto protection policy binding read from the CCFE tables.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.BackupDR.V1.AutoProtectionPolicyBinding> GetAutoProtectionPolicyBindingAsync(global::Google.Cloud.BackupDR.V1.GetAutoProtectionPolicyBindingRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetAutoProtectionPolicyBindingAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Returns the auto protection policy binding read from the CCFE tables.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.BackupDR.V1.AutoProtectionPolicyBinding> GetAutoProtectionPolicyBindingAsync(global::Google.Cloud.BackupDR.V1.GetAutoProtectionPolicyBindingRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_GetAutoProtectionPolicyBinding, null, options, request);
+      }
+      /// <summary>
+      /// Returns the auto protection policy bindings read from the CCFE tables.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.BackupDR.V1.ListAutoProtectionPolicyBindingsResponse ListAutoProtectionPolicyBindings(global::Google.Cloud.BackupDR.V1.ListAutoProtectionPolicyBindingsRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ListAutoProtectionPolicyBindings(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Returns the auto protection policy bindings read from the CCFE tables.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.BackupDR.V1.ListAutoProtectionPolicyBindingsResponse ListAutoProtectionPolicyBindings(global::Google.Cloud.BackupDR.V1.ListAutoProtectionPolicyBindingsRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_ListAutoProtectionPolicyBindings, null, options, request);
+      }
+      /// <summary>
+      /// Returns the auto protection policy bindings read from the CCFE tables.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.BackupDR.V1.ListAutoProtectionPolicyBindingsResponse> ListAutoProtectionPolicyBindingsAsync(global::Google.Cloud.BackupDR.V1.ListAutoProtectionPolicyBindingsRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ListAutoProtectionPolicyBindingsAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Returns the auto protection policy bindings read from the CCFE tables.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.BackupDR.V1.ListAutoProtectionPolicyBindingsResponse> ListAutoProtectionPolicyBindingsAsync(global::Google.Cloud.BackupDR.V1.ListAutoProtectionPolicyBindingsRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_ListAutoProtectionPolicyBindings, null, options, request);
+      }
+      /// <summary>
+      /// Lists AppliedAutoProtectionPolicies in a given project and location.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.BackupDR.V1.ListAppliedAutoProtectionPoliciesResponse ListAppliedAutoProtectionPolicies(global::Google.Cloud.BackupDR.V1.ListAppliedAutoProtectionPoliciesRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ListAppliedAutoProtectionPolicies(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Lists AppliedAutoProtectionPolicies in a given project and location.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.BackupDR.V1.ListAppliedAutoProtectionPoliciesResponse ListAppliedAutoProtectionPolicies(global::Google.Cloud.BackupDR.V1.ListAppliedAutoProtectionPoliciesRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_ListAppliedAutoProtectionPolicies, null, options, request);
+      }
+      /// <summary>
+      /// Lists AppliedAutoProtectionPolicies in a given project and location.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.BackupDR.V1.ListAppliedAutoProtectionPoliciesResponse> ListAppliedAutoProtectionPoliciesAsync(global::Google.Cloud.BackupDR.V1.ListAppliedAutoProtectionPoliciesRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ListAppliedAutoProtectionPoliciesAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Lists AppliedAutoProtectionPolicies in a given project and location.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.BackupDR.V1.ListAppliedAutoProtectionPoliciesResponse> ListAppliedAutoProtectionPoliciesAsync(global::Google.Cloud.BackupDR.V1.ListAppliedAutoProtectionPoliciesRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_ListAppliedAutoProtectionPolicies, null, options, request);
+      }
+      /// <summary>
+      /// InitiateDeleteAutoProtectionPolicyBinding initiates delete for
+      /// AutoProtectionPolicy Binding
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.LongRunning.Operation InitiateDeleteAutoProtectionPolicyBinding(global::Google.Cloud.BackupDR.V1.InitiateDeleteAutoProtectionPolicyBindingRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return InitiateDeleteAutoProtectionPolicyBinding(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// InitiateDeleteAutoProtectionPolicyBinding initiates delete for
+      /// AutoProtectionPolicy Binding
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.LongRunning.Operation InitiateDeleteAutoProtectionPolicyBinding(global::Google.Cloud.BackupDR.V1.InitiateDeleteAutoProtectionPolicyBindingRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_InitiateDeleteAutoProtectionPolicyBinding, null, options, request);
+      }
+      /// <summary>
+      /// InitiateDeleteAutoProtectionPolicyBinding initiates delete for
+      /// AutoProtectionPolicy Binding
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.LongRunning.Operation> InitiateDeleteAutoProtectionPolicyBindingAsync(global::Google.Cloud.BackupDR.V1.InitiateDeleteAutoProtectionPolicyBindingRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return InitiateDeleteAutoProtectionPolicyBindingAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// InitiateDeleteAutoProtectionPolicyBinding initiates delete for
+      /// AutoProtectionPolicy Binding
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.LongRunning.Operation> InitiateDeleteAutoProtectionPolicyBindingAsync(global::Google.Cloud.BackupDR.V1.InitiateDeleteAutoProtectionPolicyBindingRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_InitiateDeleteAutoProtectionPolicyBinding, null, options, request);
+      }
+      /// <summary>
+      /// Lists Binding Matching Resources for a given AutoProtectionPolicyBinding.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.BackupDR.V1.ListBindingMatchingResourcesResponse ListBindingMatchingResources(global::Google.Cloud.BackupDR.V1.ListBindingMatchingResourcesRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ListBindingMatchingResources(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Lists Binding Matching Resources for a given AutoProtectionPolicyBinding.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.BackupDR.V1.ListBindingMatchingResourcesResponse ListBindingMatchingResources(global::Google.Cloud.BackupDR.V1.ListBindingMatchingResourcesRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_ListBindingMatchingResources, null, options, request);
+      }
+      /// <summary>
+      /// Lists Binding Matching Resources for a given AutoProtectionPolicyBinding.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.BackupDR.V1.ListBindingMatchingResourcesResponse> ListBindingMatchingResourcesAsync(global::Google.Cloud.BackupDR.V1.ListBindingMatchingResourcesRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ListBindingMatchingResourcesAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Lists Binding Matching Resources for a given AutoProtectionPolicyBinding.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.BackupDR.V1.ListBindingMatchingResourcesResponse> ListBindingMatchingResourcesAsync(global::Google.Cloud.BackupDR.V1.ListBindingMatchingResourcesRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_ListBindingMatchingResources, null, options, request);
+      }
+      /// <summary>
+      /// Creates a new RestoreTemplate in a given project and location.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.LongRunning.Operation CreateRestoreTemplate(global::Google.Cloud.BackupDR.V1.CreateRestoreTemplateRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return CreateRestoreTemplate(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Creates a new RestoreTemplate in a given project and location.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.LongRunning.Operation CreateRestoreTemplate(global::Google.Cloud.BackupDR.V1.CreateRestoreTemplateRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_CreateRestoreTemplate, null, options, request);
+      }
+      /// <summary>
+      /// Creates a new RestoreTemplate in a given project and location.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.LongRunning.Operation> CreateRestoreTemplateAsync(global::Google.Cloud.BackupDR.V1.CreateRestoreTemplateRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return CreateRestoreTemplateAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Creates a new RestoreTemplate in a given project and location.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.LongRunning.Operation> CreateRestoreTemplateAsync(global::Google.Cloud.BackupDR.V1.CreateRestoreTemplateRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_CreateRestoreTemplate, null, options, request);
+      }
+      /// <summary>
+      /// Gets details of a RestoreTemplate.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.BackupDR.V1.RestoreTemplate GetRestoreTemplate(global::Google.Cloud.BackupDR.V1.GetRestoreTemplateRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetRestoreTemplate(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Gets details of a RestoreTemplate.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.BackupDR.V1.RestoreTemplate GetRestoreTemplate(global::Google.Cloud.BackupDR.V1.GetRestoreTemplateRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_GetRestoreTemplate, null, options, request);
+      }
+      /// <summary>
+      /// Gets details of a RestoreTemplate.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.BackupDR.V1.RestoreTemplate> GetRestoreTemplateAsync(global::Google.Cloud.BackupDR.V1.GetRestoreTemplateRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetRestoreTemplateAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Gets details of a RestoreTemplate.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.BackupDR.V1.RestoreTemplate> GetRestoreTemplateAsync(global::Google.Cloud.BackupDR.V1.GetRestoreTemplateRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_GetRestoreTemplate, null, options, request);
+      }
+      /// <summary>
+      /// Lists RestoreTemplates in a given project and location.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.BackupDR.V1.ListRestoreTemplatesResponse ListRestoreTemplates(global::Google.Cloud.BackupDR.V1.ListRestoreTemplatesRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ListRestoreTemplates(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Lists RestoreTemplates in a given project and location.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.BackupDR.V1.ListRestoreTemplatesResponse ListRestoreTemplates(global::Google.Cloud.BackupDR.V1.ListRestoreTemplatesRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_ListRestoreTemplates, null, options, request);
+      }
+      /// <summary>
+      /// Lists RestoreTemplates in a given project and location.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.BackupDR.V1.ListRestoreTemplatesResponse> ListRestoreTemplatesAsync(global::Google.Cloud.BackupDR.V1.ListRestoreTemplatesRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ListRestoreTemplatesAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Lists RestoreTemplates in a given project and location.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.BackupDR.V1.ListRestoreTemplatesResponse> ListRestoreTemplatesAsync(global::Google.Cloud.BackupDR.V1.ListRestoreTemplatesRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_ListRestoreTemplates, null, options, request);
+      }
+      /// <summary>
+      /// Updates the settings of a RestoreTemplate.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.LongRunning.Operation UpdateRestoreTemplate(global::Google.Cloud.BackupDR.V1.UpdateRestoreTemplateRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return UpdateRestoreTemplate(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Updates the settings of a RestoreTemplate.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.LongRunning.Operation UpdateRestoreTemplate(global::Google.Cloud.BackupDR.V1.UpdateRestoreTemplateRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_UpdateRestoreTemplate, null, options, request);
+      }
+      /// <summary>
+      /// Updates the settings of a RestoreTemplate.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.LongRunning.Operation> UpdateRestoreTemplateAsync(global::Google.Cloud.BackupDR.V1.UpdateRestoreTemplateRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return UpdateRestoreTemplateAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Updates the settings of a RestoreTemplate.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.LongRunning.Operation> UpdateRestoreTemplateAsync(global::Google.Cloud.BackupDR.V1.UpdateRestoreTemplateRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_UpdateRestoreTemplate, null, options, request);
+      }
+      /// <summary>
+      /// Deletes a RestoreTemplate.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.LongRunning.Operation DeleteRestoreTemplate(global::Google.Cloud.BackupDR.V1.DeleteRestoreTemplateRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return DeleteRestoreTemplate(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Deletes a RestoreTemplate.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.LongRunning.Operation DeleteRestoreTemplate(global::Google.Cloud.BackupDR.V1.DeleteRestoreTemplateRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_DeleteRestoreTemplate, null, options, request);
+      }
+      /// <summary>
+      /// Deletes a RestoreTemplate.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.LongRunning.Operation> DeleteRestoreTemplateAsync(global::Google.Cloud.BackupDR.V1.DeleteRestoreTemplateRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return DeleteRestoreTemplateAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Deletes a RestoreTemplate.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.LongRunning.Operation> DeleteRestoreTemplateAsync(global::Google.Cloud.BackupDR.V1.DeleteRestoreTemplateRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_DeleteRestoreTemplate, null, options, request);
+      }
+      /// <summary>
+      /// Runs a RestoreTemplate.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.LongRunning.Operation RunRestoreTemplate(global::Google.Cloud.BackupDR.V1.RunRestoreTemplateRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return RunRestoreTemplate(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Runs a RestoreTemplate.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.LongRunning.Operation RunRestoreTemplate(global::Google.Cloud.BackupDR.V1.RunRestoreTemplateRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_RunRestoreTemplate, null, options, request);
+      }
+      /// <summary>
+      /// Runs a RestoreTemplate.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.LongRunning.Operation> RunRestoreTemplateAsync(global::Google.Cloud.BackupDR.V1.RunRestoreTemplateRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return RunRestoreTemplateAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Runs a RestoreTemplate.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.LongRunning.Operation> RunRestoreTemplateAsync(global::Google.Cloud.BackupDR.V1.RunRestoreTemplateRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_RunRestoreTemplate, null, options, request);
+      }
+      /// <summary>
+      /// Gets details of a RestoreTemplateExecution.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.BackupDR.V1.RestoreTemplateExecution GetRestoreTemplateExecution(global::Google.Cloud.BackupDR.V1.GetRestoreTemplateExecutionRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetRestoreTemplateExecution(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Gets details of a RestoreTemplateExecution.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.BackupDR.V1.RestoreTemplateExecution GetRestoreTemplateExecution(global::Google.Cloud.BackupDR.V1.GetRestoreTemplateExecutionRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_GetRestoreTemplateExecution, null, options, request);
+      }
+      /// <summary>
+      /// Gets details of a RestoreTemplateExecution.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.BackupDR.V1.RestoreTemplateExecution> GetRestoreTemplateExecutionAsync(global::Google.Cloud.BackupDR.V1.GetRestoreTemplateExecutionRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetRestoreTemplateExecutionAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Gets details of a RestoreTemplateExecution.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.BackupDR.V1.RestoreTemplateExecution> GetRestoreTemplateExecutionAsync(global::Google.Cloud.BackupDR.V1.GetRestoreTemplateExecutionRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_GetRestoreTemplateExecution, null, options, request);
+      }
+      /// <summary>
+      /// Lists RestoreTemplateExecutions in a given project, location and restore
+      /// template.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.BackupDR.V1.ListRestoreTemplateExecutionsResponse ListRestoreTemplateExecutions(global::Google.Cloud.BackupDR.V1.ListRestoreTemplateExecutionsRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ListRestoreTemplateExecutions(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Lists RestoreTemplateExecutions in a given project, location and restore
+      /// template.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.BackupDR.V1.ListRestoreTemplateExecutionsResponse ListRestoreTemplateExecutions(global::Google.Cloud.BackupDR.V1.ListRestoreTemplateExecutionsRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_ListRestoreTemplateExecutions, null, options, request);
+      }
+      /// <summary>
+      /// Lists RestoreTemplateExecutions in a given project, location and restore
+      /// template.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.BackupDR.V1.ListRestoreTemplateExecutionsResponse> ListRestoreTemplateExecutionsAsync(global::Google.Cloud.BackupDR.V1.ListRestoreTemplateExecutionsRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ListRestoreTemplateExecutionsAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Lists RestoreTemplateExecutions in a given project, location and restore
+      /// template.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.BackupDR.V1.ListRestoreTemplateExecutionsResponse> ListRestoreTemplateExecutionsAsync(global::Google.Cloud.BackupDR.V1.ListRestoreTemplateExecutionsRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_ListRestoreTemplateExecutions, null, options, request);
+      }
+      /// <summary>
+      /// Triggers cleanup of restored resources created during execution.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.LongRunning.Operation TriggerRestoreCleanup(global::Google.Cloud.BackupDR.V1.TriggerRestoreCleanupRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return TriggerRestoreCleanup(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Triggers cleanup of restored resources created during execution.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.LongRunning.Operation TriggerRestoreCleanup(global::Google.Cloud.BackupDR.V1.TriggerRestoreCleanupRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_TriggerRestoreCleanup, null, options, request);
+      }
+      /// <summary>
+      /// Triggers cleanup of restored resources created during execution.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.LongRunning.Operation> TriggerRestoreCleanupAsync(global::Google.Cloud.BackupDR.V1.TriggerRestoreCleanupRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return TriggerRestoreCleanupAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Triggers cleanup of restored resources created during execution.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.LongRunning.Operation> TriggerRestoreCleanupAsync(global::Google.Cloud.BackupDR.V1.TriggerRestoreCleanupRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_TriggerRestoreCleanup, null, options, request);
+      }
+      /// <summary>
+      /// Creates a new RestoreVerificationPlan in a given project and location.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.LongRunning.Operation CreateRestoreVerificationPlan(global::Google.Cloud.BackupDR.V1.CreateRestoreVerificationPlanRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return CreateRestoreVerificationPlan(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Creates a new RestoreVerificationPlan in a given project and location.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.LongRunning.Operation CreateRestoreVerificationPlan(global::Google.Cloud.BackupDR.V1.CreateRestoreVerificationPlanRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_CreateRestoreVerificationPlan, null, options, request);
+      }
+      /// <summary>
+      /// Creates a new RestoreVerificationPlan in a given project and location.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.LongRunning.Operation> CreateRestoreVerificationPlanAsync(global::Google.Cloud.BackupDR.V1.CreateRestoreVerificationPlanRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return CreateRestoreVerificationPlanAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Creates a new RestoreVerificationPlan in a given project and location.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.LongRunning.Operation> CreateRestoreVerificationPlanAsync(global::Google.Cloud.BackupDR.V1.CreateRestoreVerificationPlanRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_CreateRestoreVerificationPlan, null, options, request);
+      }
+      /// <summary>
+      /// Creates a new RestoreVerificationPlanAssociation in a given
+      /// RestoreVerificationPlan.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.LongRunning.Operation CreateRestoreVerificationPlanAssociation(global::Google.Cloud.BackupDR.V1.CreateRestoreVerificationPlanAssociationRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return CreateRestoreVerificationPlanAssociation(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Creates a new RestoreVerificationPlanAssociation in a given
+      /// RestoreVerificationPlan.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.LongRunning.Operation CreateRestoreVerificationPlanAssociation(global::Google.Cloud.BackupDR.V1.CreateRestoreVerificationPlanAssociationRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_CreateRestoreVerificationPlanAssociation, null, options, request);
+      }
+      /// <summary>
+      /// Creates a new RestoreVerificationPlanAssociation in a given
+      /// RestoreVerificationPlan.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.LongRunning.Operation> CreateRestoreVerificationPlanAssociationAsync(global::Google.Cloud.BackupDR.V1.CreateRestoreVerificationPlanAssociationRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return CreateRestoreVerificationPlanAssociationAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Creates a new RestoreVerificationPlanAssociation in a given
+      /// RestoreVerificationPlan.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.LongRunning.Operation> CreateRestoreVerificationPlanAssociationAsync(global::Google.Cloud.BackupDR.V1.CreateRestoreVerificationPlanAssociationRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_CreateRestoreVerificationPlanAssociation, null, options, request);
+      }
+      /// <summary>
+      /// Gets details of a single RestoreVerificationPlanAssociation in a given
+      /// RestoreVerificationPlan.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.BackupDR.V1.RestoreVerificationPlanAssociation GetRestoreVerificationPlanAssociation(global::Google.Cloud.BackupDR.V1.GetRestoreVerificationPlanAssociationRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetRestoreVerificationPlanAssociation(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Gets details of a single RestoreVerificationPlanAssociation in a given
+      /// RestoreVerificationPlan.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.BackupDR.V1.RestoreVerificationPlanAssociation GetRestoreVerificationPlanAssociation(global::Google.Cloud.BackupDR.V1.GetRestoreVerificationPlanAssociationRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_GetRestoreVerificationPlanAssociation, null, options, request);
+      }
+      /// <summary>
+      /// Gets details of a single RestoreVerificationPlanAssociation in a given
+      /// RestoreVerificationPlan.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.BackupDR.V1.RestoreVerificationPlanAssociation> GetRestoreVerificationPlanAssociationAsync(global::Google.Cloud.BackupDR.V1.GetRestoreVerificationPlanAssociationRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetRestoreVerificationPlanAssociationAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Gets details of a single RestoreVerificationPlanAssociation in a given
+      /// RestoreVerificationPlan.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.BackupDR.V1.RestoreVerificationPlanAssociation> GetRestoreVerificationPlanAssociationAsync(global::Google.Cloud.BackupDR.V1.GetRestoreVerificationPlanAssociationRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_GetRestoreVerificationPlanAssociation, null, options, request);
+      }
+      /// <summary>
+      /// Lists RestoreVerificationPlanAssociations in a given
+      /// RestoreVerificationPlan.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.BackupDR.V1.ListRestoreVerificationPlanAssociationsResponse ListRestoreVerificationPlanAssociations(global::Google.Cloud.BackupDR.V1.ListRestoreVerificationPlanAssociationsRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ListRestoreVerificationPlanAssociations(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Lists RestoreVerificationPlanAssociations in a given
+      /// RestoreVerificationPlan.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.BackupDR.V1.ListRestoreVerificationPlanAssociationsResponse ListRestoreVerificationPlanAssociations(global::Google.Cloud.BackupDR.V1.ListRestoreVerificationPlanAssociationsRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_ListRestoreVerificationPlanAssociations, null, options, request);
+      }
+      /// <summary>
+      /// Lists RestoreVerificationPlanAssociations in a given
+      /// RestoreVerificationPlan.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.BackupDR.V1.ListRestoreVerificationPlanAssociationsResponse> ListRestoreVerificationPlanAssociationsAsync(global::Google.Cloud.BackupDR.V1.ListRestoreVerificationPlanAssociationsRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ListRestoreVerificationPlanAssociationsAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Lists RestoreVerificationPlanAssociations in a given
+      /// RestoreVerificationPlan.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.BackupDR.V1.ListRestoreVerificationPlanAssociationsResponse> ListRestoreVerificationPlanAssociationsAsync(global::Google.Cloud.BackupDR.V1.ListRestoreVerificationPlanAssociationsRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_ListRestoreVerificationPlanAssociations, null, options, request);
+      }
+      /// <summary>
+      /// Deletes a single RestoreVerificationPlanAssociation in a given
+      /// RestoreVerificationPlan.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.LongRunning.Operation DeleteRestoreVerificationPlanAssociation(global::Google.Cloud.BackupDR.V1.DeleteRestoreVerificationPlanAssociationRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return DeleteRestoreVerificationPlanAssociation(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Deletes a single RestoreVerificationPlanAssociation in a given
+      /// RestoreVerificationPlan.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.LongRunning.Operation DeleteRestoreVerificationPlanAssociation(global::Google.Cloud.BackupDR.V1.DeleteRestoreVerificationPlanAssociationRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_DeleteRestoreVerificationPlanAssociation, null, options, request);
+      }
+      /// <summary>
+      /// Deletes a single RestoreVerificationPlanAssociation in a given
+      /// RestoreVerificationPlan.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.LongRunning.Operation> DeleteRestoreVerificationPlanAssociationAsync(global::Google.Cloud.BackupDR.V1.DeleteRestoreVerificationPlanAssociationRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return DeleteRestoreVerificationPlanAssociationAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Deletes a single RestoreVerificationPlanAssociation in a given
+      /// RestoreVerificationPlan.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.LongRunning.Operation> DeleteRestoreVerificationPlanAssociationAsync(global::Google.Cloud.BackupDR.V1.DeleteRestoreVerificationPlanAssociationRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_DeleteRestoreVerificationPlanAssociation, null, options, request);
+      }
+      /// <summary>
+      /// Triggers a new Restore Verification for the association in a given
+      /// RestoreVerificationPlan.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.LongRunning.Operation TriggerRestoreVerification(global::Google.Cloud.BackupDR.V1.TriggerRestoreVerificationRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return TriggerRestoreVerification(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Triggers a new Restore Verification for the association in a given
+      /// RestoreVerificationPlan.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.LongRunning.Operation TriggerRestoreVerification(global::Google.Cloud.BackupDR.V1.TriggerRestoreVerificationRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_TriggerRestoreVerification, null, options, request);
+      }
+      /// <summary>
+      /// Triggers a new Restore Verification for the association in a given
+      /// RestoreVerificationPlan.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.LongRunning.Operation> TriggerRestoreVerificationAsync(global::Google.Cloud.BackupDR.V1.TriggerRestoreVerificationRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return TriggerRestoreVerificationAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Triggers a new Restore Verification for the association in a given
+      /// RestoreVerificationPlan.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.LongRunning.Operation> TriggerRestoreVerificationAsync(global::Google.Cloud.BackupDR.V1.TriggerRestoreVerificationRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_TriggerRestoreVerification, null, options, request);
+      }
+      /// <summary>
+      /// Gets details of a single RestoreVerificationPlan. Returns the requested
+      /// RestoreVerificationPlan.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.BackupDR.V1.RestoreVerificationPlan GetRestoreVerificationPlan(global::Google.Cloud.BackupDR.V1.GetRestoreVerificationPlanRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetRestoreVerificationPlan(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Gets details of a single RestoreVerificationPlan. Returns the requested
+      /// RestoreVerificationPlan.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.BackupDR.V1.RestoreVerificationPlan GetRestoreVerificationPlan(global::Google.Cloud.BackupDR.V1.GetRestoreVerificationPlanRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_GetRestoreVerificationPlan, null, options, request);
+      }
+      /// <summary>
+      /// Gets details of a single RestoreVerificationPlan. Returns the requested
+      /// RestoreVerificationPlan.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.BackupDR.V1.RestoreVerificationPlan> GetRestoreVerificationPlanAsync(global::Google.Cloud.BackupDR.V1.GetRestoreVerificationPlanRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetRestoreVerificationPlanAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Gets details of a single RestoreVerificationPlan. Returns the requested
+      /// RestoreVerificationPlan.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.BackupDR.V1.RestoreVerificationPlan> GetRestoreVerificationPlanAsync(global::Google.Cloud.BackupDR.V1.GetRestoreVerificationPlanRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_GetRestoreVerificationPlan, null, options, request);
+      }
+      /// <summary>
+      /// Lists RestoreVerificationPlans in a given project and location.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.BackupDR.V1.ListRestoreVerificationPlansResponse ListRestoreVerificationPlans(global::Google.Cloud.BackupDR.V1.ListRestoreVerificationPlansRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ListRestoreVerificationPlans(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Lists RestoreVerificationPlans in a given project and location.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.BackupDR.V1.ListRestoreVerificationPlansResponse ListRestoreVerificationPlans(global::Google.Cloud.BackupDR.V1.ListRestoreVerificationPlansRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_ListRestoreVerificationPlans, null, options, request);
+      }
+      /// <summary>
+      /// Lists RestoreVerificationPlans in a given project and location.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.BackupDR.V1.ListRestoreVerificationPlansResponse> ListRestoreVerificationPlansAsync(global::Google.Cloud.BackupDR.V1.ListRestoreVerificationPlansRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ListRestoreVerificationPlansAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Lists RestoreVerificationPlans in a given project and location.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.BackupDR.V1.ListRestoreVerificationPlansResponse> ListRestoreVerificationPlansAsync(global::Google.Cloud.BackupDR.V1.ListRestoreVerificationPlansRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_ListRestoreVerificationPlans, null, options, request);
+      }
+      /// <summary>
+      /// Deletes a single RestoreVerificationPlan. If the `force` flag is set to
+      /// `true`, any RestoreVerificationPlanAssociations linked to this
+      /// RestoreVerificationPlan will also be deleted.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.LongRunning.Operation DeleteRestoreVerificationPlan(global::Google.Cloud.BackupDR.V1.DeleteRestoreVerificationPlanRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return DeleteRestoreVerificationPlan(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Deletes a single RestoreVerificationPlan. If the `force` flag is set to
+      /// `true`, any RestoreVerificationPlanAssociations linked to this
+      /// RestoreVerificationPlan will also be deleted.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.LongRunning.Operation DeleteRestoreVerificationPlan(global::Google.Cloud.BackupDR.V1.DeleteRestoreVerificationPlanRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_DeleteRestoreVerificationPlan, null, options, request);
+      }
+      /// <summary>
+      /// Deletes a single RestoreVerificationPlan. If the `force` flag is set to
+      /// `true`, any RestoreVerificationPlanAssociations linked to this
+      /// RestoreVerificationPlan will also be deleted.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.LongRunning.Operation> DeleteRestoreVerificationPlanAsync(global::Google.Cloud.BackupDR.V1.DeleteRestoreVerificationPlanRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return DeleteRestoreVerificationPlanAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Deletes a single RestoreVerificationPlan. If the `force` flag is set to
+      /// `true`, any RestoreVerificationPlanAssociations linked to this
+      /// RestoreVerificationPlan will also be deleted.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.LongRunning.Operation> DeleteRestoreVerificationPlanAsync(global::Google.Cloud.BackupDR.V1.DeleteRestoreVerificationPlanRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_DeleteRestoreVerificationPlan, null, options, request);
+      }
       /// <summary>Creates a new instance of client from given <c>ClientBaseConfiguration</c>.</summary>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
       protected override BackupDRClient NewInstance(ClientBaseConfiguration configuration)
@@ -2795,7 +4908,36 @@ namespace Google.Cloud.BackupDR.V1 {
           .AddMethod(__Method_GetDataSourceReference, serviceImpl.GetDataSourceReference)
           .AddMethod(__Method_ListDataSourceReferences, serviceImpl.ListDataSourceReferences)
           .AddMethod(__Method_FetchDataSourceReferencesForResourceType, serviceImpl.FetchDataSourceReferencesForResourceType)
-          .AddMethod(__Method_InitializeService, serviceImpl.InitializeService).Build();
+          .AddMethod(__Method_InitializeService, serviceImpl.InitializeService)
+          .AddMethod(__Method_CreateAutoProtectionPolicy, serviceImpl.CreateAutoProtectionPolicy)
+          .AddMethod(__Method_ListAutoProtectionPolicies, serviceImpl.ListAutoProtectionPolicies)
+          .AddMethod(__Method_GetAutoProtectionPolicy, serviceImpl.GetAutoProtectionPolicy)
+          .AddMethod(__Method_UpdateAutoProtectionPolicy, serviceImpl.UpdateAutoProtectionPolicy)
+          .AddMethod(__Method_DeleteAutoProtectionPolicy, serviceImpl.DeleteAutoProtectionPolicy)
+          .AddMethod(__Method_CreateAutoProtectionPolicyBinding, serviceImpl.CreateAutoProtectionPolicyBinding)
+          .AddMethod(__Method_GetAutoProtectionPolicyBinding, serviceImpl.GetAutoProtectionPolicyBinding)
+          .AddMethod(__Method_ListAutoProtectionPolicyBindings, serviceImpl.ListAutoProtectionPolicyBindings)
+          .AddMethod(__Method_ListAppliedAutoProtectionPolicies, serviceImpl.ListAppliedAutoProtectionPolicies)
+          .AddMethod(__Method_InitiateDeleteAutoProtectionPolicyBinding, serviceImpl.InitiateDeleteAutoProtectionPolicyBinding)
+          .AddMethod(__Method_ListBindingMatchingResources, serviceImpl.ListBindingMatchingResources)
+          .AddMethod(__Method_CreateRestoreTemplate, serviceImpl.CreateRestoreTemplate)
+          .AddMethod(__Method_GetRestoreTemplate, serviceImpl.GetRestoreTemplate)
+          .AddMethod(__Method_ListRestoreTemplates, serviceImpl.ListRestoreTemplates)
+          .AddMethod(__Method_UpdateRestoreTemplate, serviceImpl.UpdateRestoreTemplate)
+          .AddMethod(__Method_DeleteRestoreTemplate, serviceImpl.DeleteRestoreTemplate)
+          .AddMethod(__Method_RunRestoreTemplate, serviceImpl.RunRestoreTemplate)
+          .AddMethod(__Method_GetRestoreTemplateExecution, serviceImpl.GetRestoreTemplateExecution)
+          .AddMethod(__Method_ListRestoreTemplateExecutions, serviceImpl.ListRestoreTemplateExecutions)
+          .AddMethod(__Method_TriggerRestoreCleanup, serviceImpl.TriggerRestoreCleanup)
+          .AddMethod(__Method_CreateRestoreVerificationPlan, serviceImpl.CreateRestoreVerificationPlan)
+          .AddMethod(__Method_CreateRestoreVerificationPlanAssociation, serviceImpl.CreateRestoreVerificationPlanAssociation)
+          .AddMethod(__Method_GetRestoreVerificationPlanAssociation, serviceImpl.GetRestoreVerificationPlanAssociation)
+          .AddMethod(__Method_ListRestoreVerificationPlanAssociations, serviceImpl.ListRestoreVerificationPlanAssociations)
+          .AddMethod(__Method_DeleteRestoreVerificationPlanAssociation, serviceImpl.DeleteRestoreVerificationPlanAssociation)
+          .AddMethod(__Method_TriggerRestoreVerification, serviceImpl.TriggerRestoreVerification)
+          .AddMethod(__Method_GetRestoreVerificationPlan, serviceImpl.GetRestoreVerificationPlan)
+          .AddMethod(__Method_ListRestoreVerificationPlans, serviceImpl.ListRestoreVerificationPlans)
+          .AddMethod(__Method_DeleteRestoreVerificationPlan, serviceImpl.DeleteRestoreVerificationPlan).Build();
     }
 
     /// <summary>Register service method with a service binder with or without implementation. Useful when customizing the service binding logic.
@@ -2842,6 +4984,35 @@ namespace Google.Cloud.BackupDR.V1 {
       serviceBinder.AddMethod(__Method_ListDataSourceReferences, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.BackupDR.V1.ListDataSourceReferencesRequest, global::Google.Cloud.BackupDR.V1.ListDataSourceReferencesResponse>(serviceImpl.ListDataSourceReferences));
       serviceBinder.AddMethod(__Method_FetchDataSourceReferencesForResourceType, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.BackupDR.V1.FetchDataSourceReferencesForResourceTypeRequest, global::Google.Cloud.BackupDR.V1.FetchDataSourceReferencesForResourceTypeResponse>(serviceImpl.FetchDataSourceReferencesForResourceType));
       serviceBinder.AddMethod(__Method_InitializeService, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.BackupDR.V1.InitializeServiceRequest, global::Google.LongRunning.Operation>(serviceImpl.InitializeService));
+      serviceBinder.AddMethod(__Method_CreateAutoProtectionPolicy, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.BackupDR.V1.CreateAutoProtectionPolicyRequest, global::Google.LongRunning.Operation>(serviceImpl.CreateAutoProtectionPolicy));
+      serviceBinder.AddMethod(__Method_ListAutoProtectionPolicies, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.BackupDR.V1.ListAutoProtectionPoliciesRequest, global::Google.Cloud.BackupDR.V1.ListAutoProtectionPoliciesResponse>(serviceImpl.ListAutoProtectionPolicies));
+      serviceBinder.AddMethod(__Method_GetAutoProtectionPolicy, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.BackupDR.V1.GetAutoProtectionPolicyRequest, global::Google.Cloud.BackupDR.V1.AutoProtectionPolicy>(serviceImpl.GetAutoProtectionPolicy));
+      serviceBinder.AddMethod(__Method_UpdateAutoProtectionPolicy, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.BackupDR.V1.UpdateAutoProtectionPolicyRequest, global::Google.LongRunning.Operation>(serviceImpl.UpdateAutoProtectionPolicy));
+      serviceBinder.AddMethod(__Method_DeleteAutoProtectionPolicy, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.BackupDR.V1.DeleteAutoProtectionPolicyRequest, global::Google.LongRunning.Operation>(serviceImpl.DeleteAutoProtectionPolicy));
+      serviceBinder.AddMethod(__Method_CreateAutoProtectionPolicyBinding, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.BackupDR.V1.CreateAutoProtectionPolicyBindingRequest, global::Google.LongRunning.Operation>(serviceImpl.CreateAutoProtectionPolicyBinding));
+      serviceBinder.AddMethod(__Method_GetAutoProtectionPolicyBinding, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.BackupDR.V1.GetAutoProtectionPolicyBindingRequest, global::Google.Cloud.BackupDR.V1.AutoProtectionPolicyBinding>(serviceImpl.GetAutoProtectionPolicyBinding));
+      serviceBinder.AddMethod(__Method_ListAutoProtectionPolicyBindings, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.BackupDR.V1.ListAutoProtectionPolicyBindingsRequest, global::Google.Cloud.BackupDR.V1.ListAutoProtectionPolicyBindingsResponse>(serviceImpl.ListAutoProtectionPolicyBindings));
+      serviceBinder.AddMethod(__Method_ListAppliedAutoProtectionPolicies, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.BackupDR.V1.ListAppliedAutoProtectionPoliciesRequest, global::Google.Cloud.BackupDR.V1.ListAppliedAutoProtectionPoliciesResponse>(serviceImpl.ListAppliedAutoProtectionPolicies));
+      serviceBinder.AddMethod(__Method_InitiateDeleteAutoProtectionPolicyBinding, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.BackupDR.V1.InitiateDeleteAutoProtectionPolicyBindingRequest, global::Google.LongRunning.Operation>(serviceImpl.InitiateDeleteAutoProtectionPolicyBinding));
+      serviceBinder.AddMethod(__Method_ListBindingMatchingResources, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.BackupDR.V1.ListBindingMatchingResourcesRequest, global::Google.Cloud.BackupDR.V1.ListBindingMatchingResourcesResponse>(serviceImpl.ListBindingMatchingResources));
+      serviceBinder.AddMethod(__Method_CreateRestoreTemplate, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.BackupDR.V1.CreateRestoreTemplateRequest, global::Google.LongRunning.Operation>(serviceImpl.CreateRestoreTemplate));
+      serviceBinder.AddMethod(__Method_GetRestoreTemplate, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.BackupDR.V1.GetRestoreTemplateRequest, global::Google.Cloud.BackupDR.V1.RestoreTemplate>(serviceImpl.GetRestoreTemplate));
+      serviceBinder.AddMethod(__Method_ListRestoreTemplates, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.BackupDR.V1.ListRestoreTemplatesRequest, global::Google.Cloud.BackupDR.V1.ListRestoreTemplatesResponse>(serviceImpl.ListRestoreTemplates));
+      serviceBinder.AddMethod(__Method_UpdateRestoreTemplate, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.BackupDR.V1.UpdateRestoreTemplateRequest, global::Google.LongRunning.Operation>(serviceImpl.UpdateRestoreTemplate));
+      serviceBinder.AddMethod(__Method_DeleteRestoreTemplate, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.BackupDR.V1.DeleteRestoreTemplateRequest, global::Google.LongRunning.Operation>(serviceImpl.DeleteRestoreTemplate));
+      serviceBinder.AddMethod(__Method_RunRestoreTemplate, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.BackupDR.V1.RunRestoreTemplateRequest, global::Google.LongRunning.Operation>(serviceImpl.RunRestoreTemplate));
+      serviceBinder.AddMethod(__Method_GetRestoreTemplateExecution, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.BackupDR.V1.GetRestoreTemplateExecutionRequest, global::Google.Cloud.BackupDR.V1.RestoreTemplateExecution>(serviceImpl.GetRestoreTemplateExecution));
+      serviceBinder.AddMethod(__Method_ListRestoreTemplateExecutions, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.BackupDR.V1.ListRestoreTemplateExecutionsRequest, global::Google.Cloud.BackupDR.V1.ListRestoreTemplateExecutionsResponse>(serviceImpl.ListRestoreTemplateExecutions));
+      serviceBinder.AddMethod(__Method_TriggerRestoreCleanup, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.BackupDR.V1.TriggerRestoreCleanupRequest, global::Google.LongRunning.Operation>(serviceImpl.TriggerRestoreCleanup));
+      serviceBinder.AddMethod(__Method_CreateRestoreVerificationPlan, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.BackupDR.V1.CreateRestoreVerificationPlanRequest, global::Google.LongRunning.Operation>(serviceImpl.CreateRestoreVerificationPlan));
+      serviceBinder.AddMethod(__Method_CreateRestoreVerificationPlanAssociation, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.BackupDR.V1.CreateRestoreVerificationPlanAssociationRequest, global::Google.LongRunning.Operation>(serviceImpl.CreateRestoreVerificationPlanAssociation));
+      serviceBinder.AddMethod(__Method_GetRestoreVerificationPlanAssociation, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.BackupDR.V1.GetRestoreVerificationPlanAssociationRequest, global::Google.Cloud.BackupDR.V1.RestoreVerificationPlanAssociation>(serviceImpl.GetRestoreVerificationPlanAssociation));
+      serviceBinder.AddMethod(__Method_ListRestoreVerificationPlanAssociations, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.BackupDR.V1.ListRestoreVerificationPlanAssociationsRequest, global::Google.Cloud.BackupDR.V1.ListRestoreVerificationPlanAssociationsResponse>(serviceImpl.ListRestoreVerificationPlanAssociations));
+      serviceBinder.AddMethod(__Method_DeleteRestoreVerificationPlanAssociation, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.BackupDR.V1.DeleteRestoreVerificationPlanAssociationRequest, global::Google.LongRunning.Operation>(serviceImpl.DeleteRestoreVerificationPlanAssociation));
+      serviceBinder.AddMethod(__Method_TriggerRestoreVerification, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.BackupDR.V1.TriggerRestoreVerificationRequest, global::Google.LongRunning.Operation>(serviceImpl.TriggerRestoreVerification));
+      serviceBinder.AddMethod(__Method_GetRestoreVerificationPlan, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.BackupDR.V1.GetRestoreVerificationPlanRequest, global::Google.Cloud.BackupDR.V1.RestoreVerificationPlan>(serviceImpl.GetRestoreVerificationPlan));
+      serviceBinder.AddMethod(__Method_ListRestoreVerificationPlans, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.BackupDR.V1.ListRestoreVerificationPlansRequest, global::Google.Cloud.BackupDR.V1.ListRestoreVerificationPlansResponse>(serviceImpl.ListRestoreVerificationPlans));
+      serviceBinder.AddMethod(__Method_DeleteRestoreVerificationPlan, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.BackupDR.V1.DeleteRestoreVerificationPlanRequest, global::Google.LongRunning.Operation>(serviceImpl.DeleteRestoreVerificationPlan));
     }
 
   }

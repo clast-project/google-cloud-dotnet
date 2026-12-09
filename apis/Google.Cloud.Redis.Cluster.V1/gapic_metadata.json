@@ -10,16 +10,46 @@
         "grpc": {
           "libraryClient": "CloudRedisClusterClient",
           "rpcs": {
+            "AddAuthToken": {
+              "methods": [
+                "AddAuthToken",
+                "AddAuthTokenAsync"
+              ]
+            },
+            "AddTokenAuthUser": {
+              "methods": [
+                "AddTokenAuthUser",
+                "AddTokenAuthUserAsync"
+              ]
+            },
             "BackupCluster": {
               "methods": [
                 "BackupCluster",
                 "BackupClusterAsync"
               ]
             },
+            "CreateAclPolicy": {
+              "methods": [
+                "CreateAclPolicy",
+                "CreateAclPolicyAsync"
+              ]
+            },
             "CreateCluster": {
               "methods": [
                 "CreateCluster",
                 "CreateClusterAsync"
+              ]
+            },
+            "DeleteAclPolicy": {
+              "methods": [
+                "DeleteAclPolicy",
+                "DeleteAclPolicyAsync"
+              ]
+            },
+            "DeleteAuthToken": {
+              "methods": [
+                "DeleteAuthToken",
+                "DeleteAuthTokenAsync"
               ]
             },
             "DeleteBackup": {
@@ -34,10 +64,34 @@
                 "DeleteClusterAsync"
               ]
             },
+            "DeleteTokenAuthUser": {
+              "methods": [
+                "DeleteTokenAuthUser",
+                "DeleteTokenAuthUserAsync"
+              ]
+            },
             "ExportBackup": {
               "methods": [
                 "ExportBackup",
                 "ExportBackupAsync"
+              ]
+            },
+            "GetAclPolicy": {
+              "methods": [
+                "GetAclPolicy",
+                "GetAclPolicyAsync"
+              ]
+            },
+            "GetAclPolicyRevision": {
+              "methods": [
+                "GetAclPolicyRevision",
+                "GetAclPolicyRevisionAsync"
+              ]
+            },
+            "GetAuthToken": {
+              "methods": [
+                "GetAuthToken",
+                "GetAuthTokenAsync"
               ]
             },
             "GetBackup": {
@@ -70,6 +124,30 @@
                 "GetSharedRegionalCertificateAuthorityAsync"
               ]
             },
+            "GetTokenAuthUser": {
+              "methods": [
+                "GetTokenAuthUser",
+                "GetTokenAuthUserAsync"
+              ]
+            },
+            "ListAclPolicies": {
+              "methods": [
+                "ListAclPolicies",
+                "ListAclPoliciesAsync"
+              ]
+            },
+            "ListAclPolicyRevisions": {
+              "methods": [
+                "ListAclPolicyRevisions",
+                "ListAclPolicyRevisionsAsync"
+              ]
+            },
+            "ListAuthTokens": {
+              "methods": [
+                "ListAuthTokens",
+                "ListAuthTokensAsync"
+              ]
+            },
             "ListBackupCollections": {
               "methods": [
                 "ListBackupCollections",
@@ -88,10 +166,22 @@
                 "ListClustersAsync"
               ]
             },
+            "ListTokenAuthUsers": {
+              "methods": [
+                "ListTokenAuthUsers",
+                "ListTokenAuthUsersAsync"
+              ]
+            },
             "RescheduleClusterMaintenance": {
               "methods": [
                 "RescheduleClusterMaintenance",
                 "RescheduleClusterMaintenanceAsync"
+              ]
+            },
+            "UpdateAclPolicy": {
+              "methods": [
+                "UpdateAclPolicy",
+                "UpdateAclPolicyAsync"
               ]
             },
             "UpdateCluster": {

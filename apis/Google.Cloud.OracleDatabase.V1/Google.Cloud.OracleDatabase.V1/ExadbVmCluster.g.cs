@@ -29,70 +29,71 @@ namespace Google.Cloud.OracleDatabase.V1 {
             "b29nbGUvYXBpL2ZpZWxkX2JlaGF2aW9yLnByb3RvGhlnb29nbGUvYXBpL3Jl",
             "c291cmNlLnByb3RvGitnb29nbGUvY2xvdWQvb3JhY2xlZGF0YWJhc2UvdjEv",
             "Y29tbW9uLnByb3RvGh9nb29nbGUvcHJvdG9idWYvdGltZXN0YW1wLnByb3Rv",
-            "Ghpnb29nbGUvdHlwZS9kYXRldGltZS5wcm90byLfBgoORXhhZGJWbUNsdXN0",
-            "ZXISEQoEbmFtZRgBIAEoCUID4EEIElEKCnByb3BlcnRpZXMYAiABKAsyOC5n",
-            "b29nbGUuY2xvdWQub3JhY2xlZGF0YWJhc2UudjEuRXhhZGJWbUNsdXN0ZXJQ",
-            "cm9wZXJ0aWVzQgPgQQISHwoPZ2NwX29yYWNsZV96b25lGAMgASgJQgbgQQPg",
-            "QQUSTwoGbGFiZWxzGAUgAygLMjouZ29vZ2xlLmNsb3VkLm9yYWNsZWRhdGFi",
-            "YXNlLnYxLkV4YWRiVm1DbHVzdGVyLkxhYmVsc0VudHJ5QgPgQQESSAoLb2Ri",
-            "X25ldHdvcmsYBiABKAlCM+BBAeBBBfpBKgoob3JhY2xlZGF0YWJhc2UuZ29v",
-            "Z2xlYXBpcy5jb20vT2RiTmV0d29yaxJGCgpvZGJfc3VibmV0GAcgASgJQjLg",
-            "QQLgQQX6QSkKJ29yYWNsZWRhdGFiYXNlLmdvb2dsZWFwaXMuY29tL09kYlN1",
-            "Ym5ldBJNChFiYWNrdXBfb2RiX3N1Ym5ldBgIIAEoCUIy4EEC4EEF+kEpCidv",
-            "cmFjbGVkYXRhYmFzZS5nb29nbGVhcGlzLmNvbS9PZGJTdWJuZXQSHAoMZGlz",
-            "cGxheV9uYW1lGAkgASgJQgbgQQLgQQUSNAoLY3JlYXRlX3RpbWUYCiABKAsy",
-            "Gi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wQgPgQQMSGwoOZW50aXRsZW1l",
-            "bnRfaWQYCyABKAlCA+BBAxJSChJpZGVudGl0eV9jb25uZWN0b3IYDCABKAsy",
+            "Ghpnb29nbGUvdHlwZS9kYXRldGltZS5wcm90byKNBwoORXhhZGJWbUNsdXN0",
+            "ZXISEgoEbmFtZRgBIAEoCUIE4kEBCBJSCgpwcm9wZXJ0aWVzGAIgASgLMjgu",
+            "Z29vZ2xlLmNsb3VkLm9yYWNsZWRhdGFiYXNlLnYxLkV4YWRiVm1DbHVzdGVy",
+            "UHJvcGVydGllc0IE4kEBAhIeCg9nY3Bfb3JhY2xlX3pvbmUYAyABKAlCBeJB",
+            "AgMFElAKBmxhYmVscxgFIAMoCzI6Lmdvb2dsZS5jbG91ZC5vcmFjbGVkYXRh",
+            "YmFzZS52MS5FeGFkYlZtQ2x1c3Rlci5MYWJlbHNFbnRyeUIE4kEBARJHCgtv",
+            "ZGJfbmV0d29yaxgGIAEoCUIy4kECAQX6QSoKKG9yYWNsZWRhdGFiYXNlLmdv",
+            "b2dsZWFwaXMuY29tL09kYk5ldHdvcmsSRQoKb2RiX3N1Ym5ldBgHIAEoCUIx",
+            "4kECAgX6QSkKJ29yYWNsZWRhdGFiYXNlLmdvb2dsZWFwaXMuY29tL09kYlN1",
+            "Ym5ldBJMChFiYWNrdXBfb2RiX3N1Ym5ldBgIIAEoCUIx4kECAgX6QSkKJ29y",
+            "YWNsZWRhdGFiYXNlLmdvb2dsZWFwaXMuY29tL09kYlN1Ym5ldBIbCgxkaXNw",
+            "bGF5X25hbWUYCSABKAlCBeJBAgIFEjUKC2NyZWF0ZV90aW1lGAogASgLMhou",
+            "Z29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEIE4kEBAxIcCg5lbnRpdGxlbWVu",
+            "dF9pZBgLIAEoCUIE4kEBAxJTChJpZGVudGl0eV9jb25uZWN0b3IYDCABKAsy",
             "MS5nb29nbGUuY2xvdWQub3JhY2xlZGF0YWJhc2UudjEuSWRlbnRpdHlDb25u",
-            "ZWN0b3JCA+BBAxotCgtMYWJlbHNFbnRyeRILCgNrZXkYASABKAkSDQoFdmFs",
-            "dWUYAiABKAk6AjgBOp8B6kGbAQosb3JhY2xlZGF0YWJhc2UuZ29vZ2xlYXBp",
-            "cy5jb20vRXhhZGJWbUNsdXN0ZXISSnByb2plY3RzL3twcm9qZWN0fS9sb2Nh",
-            "dGlvbnMve2xvY2F0aW9ufS9leGFkYlZtQ2x1c3RlcnMve2V4YWRiX3ZtX2Ns",
-            "dXN0ZXJ9Kg9leGFkYlZtQ2x1c3RlcnMyDmV4YWRiVm1DbHVzdGVyIkEKHEV4",
-            "YWRiVm1DbHVzdGVyU3RvcmFnZURldGFpbHMSIQoUc2l6ZV9pbl9nYnNfcGVy",
-            "X25vZGUYAiABKAVCA+BBAiLHCwoYRXhhZGJWbUNsdXN0ZXJQcm9wZXJ0aWVz",
-            "EhwKDGNsdXN0ZXJfbmFtZRgBIAEoCUIG4EEB4EEFEh0KDWdyaWRfaW1hZ2Vf",
-            "aWQYAiABKAlCBuBBAuBBBRIXCgpub2RlX2NvdW50GAMgASgFQgPgQQISKwob",
-            "ZW5hYmxlZF9lY3B1X2NvdW50X3Blcl9ub2RlGBQgASgFQgbgQQLgQQUSLgoe",
-            "YWRkaXRpb25hbF9lY3B1X2NvdW50X3Blcl9ub2RlGBUgASgFQgbgQQHgQQUS",
-            "ZAoWdm1fZmlsZV9zeXN0ZW1fc3RvcmFnZRgGIAEoCzI8Lmdvb2dsZS5jbG91",
-            "ZC5vcmFjbGVkYXRhYmFzZS52MS5FeGFkYlZtQ2x1c3RlclN0b3JhZ2VEZXRh",
-            "aWxzQgbgQQLgQQUSZAoNbGljZW5zZV9tb2RlbBgHIAEoDjJFLmdvb2dsZS5j",
-            "bG91ZC5vcmFjbGVkYXRhYmFzZS52MS5FeGFkYlZtQ2x1c3RlclByb3BlcnRp",
-            "ZXMuTGljZW5zZU1vZGVsQgbgQQHgQQUSYgoZZXhhc2NhbGVfZGJfc3RvcmFn",
-            "ZV92YXVsdBgIIAEoCUI/4EEC4EEF+kE2CjRvcmFjbGVkYXRhYmFzZS5nb29n",
-            "bGVhcGlzLmNvbS9FeGFzY2FsZURiU3RvcmFnZVZhdWx0Eh8KD2hvc3RuYW1l",
-            "X3ByZWZpeBgJIAEoCUIG4EEC4EEFEhUKCGhvc3RuYW1lGAogASgJQgPgQQMS",
-            "HwoPc3NoX3B1YmxpY19rZXlzGAsgAygJQgbgQQLgQQUSZAoXZGF0YV9jb2xs",
-            "ZWN0aW9uX29wdGlvbnMYDCABKAsyOy5nb29nbGUuY2xvdWQub3JhY2xlZGF0",
-            "YWJhc2UudjEuRGF0YUNvbGxlY3Rpb25PcHRpb25zQ29tbW9uQgbgQQHgQQUS",
-            "MAoJdGltZV96b25lGA0gASgLMhUuZ29vZ2xlLnR5cGUuVGltZVpvbmVCBuBB",
-            "AeBBBRJzCg9saWZlY3ljbGVfc3RhdGUYDiABKA4yVS5nb29nbGUuY2xvdWQu",
-            "b3JhY2xlZGF0YWJhc2UudjEuRXhhZGJWbUNsdXN0ZXJQcm9wZXJ0aWVzLkV4",
-            "YWRiVm1DbHVzdGVyTGlmZWN5Y2xlU3RhdGVCA+BBAxJoCg9zaGFwZV9hdHRy",
-            "aWJ1dGUYDyABKA4yRy5nb29nbGUuY2xvdWQub3JhY2xlZGF0YWJhc2UudjEu",
-            "RXhhZGJWbUNsdXN0ZXJQcm9wZXJ0aWVzLlNoYXBlQXR0cmlidXRlQgbgQQLg",
-            "QQUSGwoObWVtb3J5X3NpemVfZ2IYECABKAVCA+BBAxImChZzY2FuX2xpc3Rl",
-            "bmVyX3BvcnRfdGNwGBEgASgFQgbgQQHgQQUSFAoHb2NpX3VyaRgSIAEoCUID",
-            "4EEDEhcKCmdpX3ZlcnNpb24YEyABKAlCA+BBAyJfCgxMaWNlbnNlTW9kZWwS",
-            "HQoZTElDRU5TRV9NT0RFTF9VTlNQRUNJRklFRBAAEhQKEExJQ0VOU0VfSU5D",
-            "TFVERUQQARIaChZCUklOR19ZT1VSX09XTl9MSUNFTlNFEAIiyQEKHEV4YWRi",
-            "Vm1DbHVzdGVyTGlmZWN5Y2xlU3RhdGUSMAosRVhBREJfVk1fQ0xVU1RFUl9M",
-            "SUZFQ1lDTEVfU1RBVEVfVU5TUEVDSUZJRUQQABIQCgxQUk9WSVNJT05JTkcQ",
-            "ARINCglBVkFJTEFCTEUQAhIMCghVUERBVElORxADEg8KC1RFUk1JTkFUSU5H",
-            "EAQSDgoKVEVSTUlOQVRFRBAFEgoKBkZBSUxFRBAGEhsKF01BSU5URU5BTkNF",
-            "X0lOX1BST0dSRVNTEAciVwoOU2hhcGVBdHRyaWJ1dGUSHwobU0hBUEVfQVRU",
-            "UklCVVRFX1VOU1BFQ0lGSUVEEAASEQoNU01BUlRfU1RPUkFHRRABEhEKDUJM",
-            "T0NLX1NUT1JBR0UQAkLtAQoiY29tLmdvb2dsZS5jbG91ZC5vcmFjbGVkYXRh",
-            "YmFzZS52MUITRXhhZGJWbUNsdXN0ZXJQcm90b1ABWkpjbG91ZC5nb29nbGUu",
-            "Y29tL2dvL29yYWNsZWRhdGFiYXNlL2FwaXYxL29yYWNsZWRhdGFiYXNlcGI7",
-            "b3JhY2xlZGF0YWJhc2VwYqoCHkdvb2dsZS5DbG91ZC5PcmFjbGVEYXRhYmFz",
-            "ZS5WMcoCHkdvb2dsZVxDbG91ZFxPcmFjbGVEYXRhYmFzZVxWMeoCIUdvb2ds",
-            "ZTo6Q2xvdWQ6Ok9yYWNsZURhdGFiYXNlOjpWMWIGcHJvdG8z"));
+            "ZWN0b3JCBOJBAQMSKwobaWRlbnRpdHlfY29ubmVjdG9yX2Rpc2FibGVkGA0g",
+            "ASgIQgbiQQMBBAUaLQoLTGFiZWxzRW50cnkSCwoDa2V5GAEgASgJEg0KBXZh",
+            "bHVlGAIgASgJOgI4ATqfAepBmwEKLG9yYWNsZWRhdGFiYXNlLmdvb2dsZWFw",
+            "aXMuY29tL0V4YWRiVm1DbHVzdGVyEkpwcm9qZWN0cy97cHJvamVjdH0vbG9j",
+            "YXRpb25zL3tsb2NhdGlvbn0vZXhhZGJWbUNsdXN0ZXJzL3tleGFkYl92bV9j",
+            "bHVzdGVyfSoPZXhhZGJWbUNsdXN0ZXJzMg5leGFkYlZtQ2x1c3RlciJCChxF",
+            "eGFkYlZtQ2x1c3RlclN0b3JhZ2VEZXRhaWxzEiIKFHNpemVfaW5fZ2JzX3Bl",
+            "cl9ub2RlGAIgASgFQgTiQQECIsALChhFeGFkYlZtQ2x1c3RlclByb3BlcnRp",
+            "ZXMSGwoMY2x1c3Rlcl9uYW1lGAEgASgJQgXiQQIBBRIcCg1ncmlkX2ltYWdl",
+            "X2lkGAIgASgJQgXiQQICBRIYCgpub2RlX2NvdW50GAMgASgFQgTiQQECEioK",
+            "G2VuYWJsZWRfZWNwdV9jb3VudF9wZXJfbm9kZRgUIAEoBUIF4kECAgUSLQoe",
+            "YWRkaXRpb25hbF9lY3B1X2NvdW50X3Blcl9ub2RlGBUgASgFQgXiQQIBBRJj",
+            "ChZ2bV9maWxlX3N5c3RlbV9zdG9yYWdlGAYgASgLMjwuZ29vZ2xlLmNsb3Vk",
+            "Lm9yYWNsZWRhdGFiYXNlLnYxLkV4YWRiVm1DbHVzdGVyU3RvcmFnZURldGFp",
+            "bHNCBeJBAgIFEmMKDWxpY2Vuc2VfbW9kZWwYByABKA4yRS5nb29nbGUuY2xv",
+            "dWQub3JhY2xlZGF0YWJhc2UudjEuRXhhZGJWbUNsdXN0ZXJQcm9wZXJ0aWVz",
+            "LkxpY2Vuc2VNb2RlbEIF4kECAQUSYQoZZXhhc2NhbGVfZGJfc3RvcmFnZV92",
+            "YXVsdBgIIAEoCUI+4kECAgX6QTYKNG9yYWNsZWRhdGFiYXNlLmdvb2dsZWFw",
+            "aXMuY29tL0V4YXNjYWxlRGJTdG9yYWdlVmF1bHQSHgoPaG9zdG5hbWVfcHJl",
+            "Zml4GAkgASgJQgXiQQICBRIWCghob3N0bmFtZRgKIAEoCUIE4kEBAxIeCg9z",
+            "c2hfcHVibGljX2tleXMYCyADKAlCBeJBAgIFEmMKF2RhdGFfY29sbGVjdGlv",
+            "bl9vcHRpb25zGAwgASgLMjsuZ29vZ2xlLmNsb3VkLm9yYWNsZWRhdGFiYXNl",
+            "LnYxLkRhdGFDb2xsZWN0aW9uT3B0aW9uc0NvbW1vbkIF4kECAQUSLwoJdGlt",
+            "ZV96b25lGA0gASgLMhUuZ29vZ2xlLnR5cGUuVGltZVpvbmVCBeJBAgEFEnQK",
+            "D2xpZmVjeWNsZV9zdGF0ZRgOIAEoDjJVLmdvb2dsZS5jbG91ZC5vcmFjbGVk",
+            "YXRhYmFzZS52MS5FeGFkYlZtQ2x1c3RlclByb3BlcnRpZXMuRXhhZGJWbUNs",
+            "dXN0ZXJMaWZlY3ljbGVTdGF0ZUIE4kEBAxJnCg9zaGFwZV9hdHRyaWJ1dGUY",
+            "DyABKA4yRy5nb29nbGUuY2xvdWQub3JhY2xlZGF0YWJhc2UudjEuRXhhZGJW",
+            "bUNsdXN0ZXJQcm9wZXJ0aWVzLlNoYXBlQXR0cmlidXRlQgXiQQICBRIcCg5t",
+            "ZW1vcnlfc2l6ZV9nYhgQIAEoBUIE4kEBAxIlChZzY2FuX2xpc3RlbmVyX3Bv",
+            "cnRfdGNwGBEgASgFQgXiQQIBBRIVCgdvY2lfdXJpGBIgASgJQgTiQQEDEhgK",
+            "CmdpX3ZlcnNpb24YEyABKAlCBOJBAQMiXwoMTGljZW5zZU1vZGVsEh0KGUxJ",
+            "Q0VOU0VfTU9ERUxfVU5TUEVDSUZJRUQQABIUChBMSUNFTlNFX0lOQ0xVREVE",
+            "EAESGgoWQlJJTkdfWU9VUl9PV05fTElDRU5TRRACIskBChxFeGFkYlZtQ2x1",
+            "c3RlckxpZmVjeWNsZVN0YXRlEjAKLEVYQURCX1ZNX0NMVVNURVJfTElGRUNZ",
+            "Q0xFX1NUQVRFX1VOU1BFQ0lGSUVEEAASEAoMUFJPVklTSU9OSU5HEAESDQoJ",
+            "QVZBSUxBQkxFEAISDAoIVVBEQVRJTkcQAxIPCgtURVJNSU5BVElORxAEEg4K",
+            "ClRFUk1JTkFURUQQBRIKCgZGQUlMRUQQBhIbChdNQUlOVEVOQU5DRV9JTl9Q",
+            "Uk9HUkVTUxAHIlcKDlNoYXBlQXR0cmlidXRlEh8KG1NIQVBFX0FUVFJJQlVU",
+            "RV9VTlNQRUNJRklFRBAAEhEKDVNNQVJUX1NUT1JBR0UQARIRCg1CTE9DS19T",
+            "VE9SQUdFEAJC7QEKImNvbS5nb29nbGUuY2xvdWQub3JhY2xlZGF0YWJhc2Uu",
+            "djFCE0V4YWRiVm1DbHVzdGVyUHJvdG9QAVpKY2xvdWQuZ29vZ2xlLmNvbS9n",
+            "by9vcmFjbGVkYXRhYmFzZS9hcGl2MS9vcmFjbGVkYXRhYmFzZXBiO29yYWNs",
+            "ZWRhdGFiYXNlcGKqAh5Hb29nbGUuQ2xvdWQuT3JhY2xlRGF0YWJhc2UuVjHK",
+            "Ah5Hb29nbGVcQ2xvdWRcT3JhY2xlRGF0YWJhc2VcVjHqAiFHb29nbGU6OkNs",
+            "b3VkOjpPcmFjbGVEYXRhYmFzZTo6VjFiBnByb3RvMw=="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, global::Google.Cloud.OracleDatabase.V1.CommonReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.TimestampReflection.Descriptor, global::Google.Type.DatetimeReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.OracleDatabase.V1.ExadbVmCluster), global::Google.Cloud.OracleDatabase.V1.ExadbVmCluster.Parser, new[]{ "Name", "Properties", "GcpOracleZone", "Labels", "OdbNetwork", "OdbSubnet", "BackupOdbSubnet", "DisplayName", "CreateTime", "EntitlementId", "IdentityConnector" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { null, }),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.OracleDatabase.V1.ExadbVmCluster), global::Google.Cloud.OracleDatabase.V1.ExadbVmCluster.Parser, new[]{ "Name", "Properties", "GcpOracleZone", "Labels", "OdbNetwork", "OdbSubnet", "BackupOdbSubnet", "DisplayName", "CreateTime", "EntitlementId", "IdentityConnector", "IdentityConnectorDisabled" }, null, null, null, new pbr::GeneratedClrTypeInfo[] { null, }),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.OracleDatabase.V1.ExadbVmClusterStorageDetails), global::Google.Cloud.OracleDatabase.V1.ExadbVmClusterStorageDetails.Parser, new[]{ "SizeInGbsPerNode" }, null, null, null, null),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.OracleDatabase.V1.ExadbVmClusterProperties), global::Google.Cloud.OracleDatabase.V1.ExadbVmClusterProperties.Parser, new[]{ "ClusterName", "GridImageId", "NodeCount", "EnabledEcpuCountPerNode", "AdditionalEcpuCountPerNode", "VmFileSystemStorage", "LicenseModel", "ExascaleDbStorageVault", "HostnamePrefix", "Hostname", "SshPublicKeys", "DataCollectionOptions", "TimeZone", "LifecycleState", "ShapeAttribute", "MemorySizeGb", "ScanListenerPortTcp", "OciUri", "GiVersion" }, null, new[]{ typeof(global::Google.Cloud.OracleDatabase.V1.ExadbVmClusterProperties.Types.LicenseModel), typeof(global::Google.Cloud.OracleDatabase.V1.ExadbVmClusterProperties.Types.ExadbVmClusterLifecycleState), typeof(global::Google.Cloud.OracleDatabase.V1.ExadbVmClusterProperties.Types.ShapeAttribute) }, null, null)
           }));
@@ -152,6 +153,7 @@ namespace Google.Cloud.OracleDatabase.V1 {
       createTime_ = other.createTime_ != null ? other.createTime_.Clone() : null;
       entitlementId_ = other.entitlementId_;
       identityConnector_ = other.identityConnector_ != null ? other.identityConnector_.Clone() : null;
+      identityConnectorDisabled_ = other.identityConnectorDisabled_;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -341,6 +343,25 @@ namespace Google.Cloud.OracleDatabase.V1 {
       }
     }
 
+    /// <summary>Field number for the "identity_connector_disabled" field.</summary>
+    public const int IdentityConnectorDisabledFieldNumber = 13;
+    private bool identityConnectorDisabled_;
+    /// <summary>
+    /// Optional. Input only. Immutable. If set to true, disables the automatic
+    /// provisioning of the Workload Identity Connector during creation. If set to
+    /// false or omitted, the Workload Identity Connector will be automatically
+    /// provisioned by default. Note: Provisioning the Workload Identity Connector
+    /// is a prerequisite for enabling Google Cloud CMEK.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool IdentityConnectorDisabled {
+      get { return identityConnectorDisabled_; }
+      set {
+        identityConnectorDisabled_ = value;
+      }
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -367,6 +388,7 @@ namespace Google.Cloud.OracleDatabase.V1 {
       if (!object.Equals(CreateTime, other.CreateTime)) return false;
       if (EntitlementId != other.EntitlementId) return false;
       if (!object.Equals(IdentityConnector, other.IdentityConnector)) return false;
+      if (IdentityConnectorDisabled != other.IdentityConnectorDisabled) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -385,6 +407,7 @@ namespace Google.Cloud.OracleDatabase.V1 {
       if (createTime_ != null) hash ^= CreateTime.GetHashCode();
       if (EntitlementId.Length != 0) hash ^= EntitlementId.GetHashCode();
       if (identityConnector_ != null) hash ^= IdentityConnector.GetHashCode();
+      if (IdentityConnectorDisabled != false) hash ^= IdentityConnectorDisabled.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -444,6 +467,10 @@ namespace Google.Cloud.OracleDatabase.V1 {
         output.WriteRawTag(98);
         output.WriteMessage(IdentityConnector);
       }
+      if (IdentityConnectorDisabled != false) {
+        output.WriteRawTag(104);
+        output.WriteBool(IdentityConnectorDisabled);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -495,6 +522,10 @@ namespace Google.Cloud.OracleDatabase.V1 {
         output.WriteRawTag(98);
         output.WriteMessage(IdentityConnector);
       }
+      if (IdentityConnectorDisabled != false) {
+        output.WriteRawTag(104);
+        output.WriteBool(IdentityConnectorDisabled);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -535,6 +566,9 @@ namespace Google.Cloud.OracleDatabase.V1 {
       }
       if (identityConnector_ != null) {
         size += 1 + pb::CodedOutputStream.ComputeMessageSize(IdentityConnector);
+      }
+      if (IdentityConnectorDisabled != false) {
+        size += 1 + 1;
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -587,6 +621,9 @@ namespace Google.Cloud.OracleDatabase.V1 {
           IdentityConnector = new global::Google.Cloud.OracleDatabase.V1.IdentityConnector();
         }
         IdentityConnector.MergeFrom(other.IdentityConnector);
+      }
+      if (other.IdentityConnectorDisabled != false) {
+        IdentityConnectorDisabled = other.IdentityConnectorDisabled;
       }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
@@ -660,6 +697,10 @@ namespace Google.Cloud.OracleDatabase.V1 {
             input.ReadMessage(IdentityConnector);
             break;
           }
+          case 104: {
+            IdentityConnectorDisabled = input.ReadBool();
+            break;
+          }
         }
       }
     #endif
@@ -730,6 +771,10 @@ namespace Google.Cloud.OracleDatabase.V1 {
               IdentityConnector = new global::Google.Cloud.OracleDatabase.V1.IdentityConnector();
             }
             input.ReadMessage(IdentityConnector);
+            break;
+          }
+          case 104: {
+            IdentityConnectorDisabled = input.ReadBool();
             break;
           }
         }

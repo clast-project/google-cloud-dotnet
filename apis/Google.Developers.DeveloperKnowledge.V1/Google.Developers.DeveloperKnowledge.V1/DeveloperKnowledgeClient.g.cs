@@ -61,11 +61,17 @@ namespace Google.Developers.DeveloperKnowledge.V1
         /// </summary>
         /// <remarks>
         /// <list type="bullet">
-        /// <item><description>This call will not be retried.</description></item>
-        /// <item><description>No timeout is applied.</description></item>
+        /// <item><description>Initial retry delay: 1000 milliseconds.</description></item>
+        /// <item><description>Retry delay multiplier: 1.3</description></item>
+        /// <item><description>Retry maximum delay: 10000 milliseconds.</description></item>
+        /// <item><description>Maximum attempts: 5</description></item>
+        /// <item>
+        /// <description>Retriable status codes: <see cref="grpccore::StatusCode.Unavailable"/>.</description>
+        /// </item>
+        /// <item><description>Timeout: 60 seconds.</description></item>
         /// </list>
         /// </remarks>
-        public gaxgrpc::CallSettings SearchDocumentChunksSettings { get; set; } = gaxgrpc::CallSettings.FromExpiration(gax::Expiration.None);
+        public gaxgrpc::CallSettings SearchDocumentChunksSettings { get; set; } = gaxgrpc::CallSettingsExtensions.WithRetry(gaxgrpc::CallSettings.FromExpiration(gax::Expiration.FromTimeout(sys::TimeSpan.FromMilliseconds(60000))), gaxgrpc::RetrySettings.FromExponentialBackoff(maxAttempts: 5, initialBackoff: sys::TimeSpan.FromMilliseconds(1000), maxBackoff: sys::TimeSpan.FromMilliseconds(10000), backoffMultiplier: 1.3, retryFilter: gaxgrpc::RetrySettings.FilterForStatusCodes(grpccore::StatusCode.Unavailable)));
 
         /// <summary>
         /// <see cref="gaxgrpc::CallSettings"/> for synchronous and asynchronous calls to
@@ -184,11 +190,14 @@ namespace Google.Developers.DeveloperKnowledge.V1
     /// 
     /// A typical use case is to first use
     /// [DeveloperKnowledge.SearchDocumentChunks][google.developers.knowledge.v1.DeveloperKnowledge.SearchDocumentChunks]
-    /// to find relevant page URIs based on a query, and then use
+    /// to find relevant document chunks based on a query, and then use
     /// [DeveloperKnowledge.GetDocument][google.developers.knowledge.v1.DeveloperKnowledge.GetDocument]
     /// or
     /// [DeveloperKnowledge.BatchGetDocuments][google.developers.knowledge.v1.DeveloperKnowledge.BatchGetDocuments]
-    /// to fetch the full content of the top results.
+    /// with document resource names (such as
+    /// [DocumentChunk.parent][google.developers.knowledge.v1.DocumentChunk.parent]
+    /// or `documents/{uri_without_scheme}`) to fetch the full content of the top
+    /// results.
     /// 
     /// All document content is provided in Markdown format.
     /// </remarks>
@@ -516,11 +525,14 @@ namespace Google.Developers.DeveloperKnowledge.V1
     /// 
     /// A typical use case is to first use
     /// [DeveloperKnowledge.SearchDocumentChunks][google.developers.knowledge.v1.DeveloperKnowledge.SearchDocumentChunks]
-    /// to find relevant page URIs based on a query, and then use
+    /// to find relevant document chunks based on a query, and then use
     /// [DeveloperKnowledge.GetDocument][google.developers.knowledge.v1.DeveloperKnowledge.GetDocument]
     /// or
     /// [DeveloperKnowledge.BatchGetDocuments][google.developers.knowledge.v1.DeveloperKnowledge.BatchGetDocuments]
-    /// to fetch the full content of the top results.
+    /// with document resource names (such as
+    /// [DocumentChunk.parent][google.developers.knowledge.v1.DocumentChunk.parent]
+    /// or `documents/{uri_without_scheme}`) to fetch the full content of the top
+    /// results.
     /// 
     /// All document content is provided in Markdown format.
     /// </remarks>

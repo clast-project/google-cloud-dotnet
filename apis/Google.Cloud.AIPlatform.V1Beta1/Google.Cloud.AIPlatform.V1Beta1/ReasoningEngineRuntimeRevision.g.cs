@@ -29,26 +29,26 @@ namespace Google.Cloud.AIPlatform.V1Beta1 {
             "cGxhdGZvcm0udjFiZXRhMRofZ29vZ2xlL2FwaS9maWVsZF9iZWhhdmlvci5w",
             "cm90bxoZZ29vZ2xlL2FwaS9yZXNvdXJjZS5wcm90bxo2Z29vZ2xlL2Nsb3Vk",
             "L2FpcGxhdGZvcm0vdjFiZXRhMS9yZWFzb25pbmdfZW5naW5lLnByb3RvGh9n",
-            "b29nbGUvcHJvdG9idWYvdGltZXN0YW1wLnByb3RvIrwECh5SZWFzb25pbmdF",
-            "bmdpbmVSdW50aW1lUmV2aXNpb24SEQoEbmFtZRgBIAEoCUID4EEIEkcKBHNw",
-            "ZWMYAyABKAsyNC5nb29nbGUuY2xvdWQuYWlwbGF0Zm9ybS52MWJldGExLlJl",
-            "YXNvbmluZ0VuZ2luZVNwZWNCA+BBBRI0CgtjcmVhdGVfdGltZRgEIAEoCzIa",
-            "Lmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXBCA+BBAxJZCgVzdGF0ZRgFIAEo",
-            "DjJFLmdvb2dsZS5jbG91ZC5haXBsYXRmb3JtLnYxYmV0YTEuUmVhc29uaW5n",
-            "RW5naW5lUnVudGltZVJldmlzaW9uLlN0YXRlQgPgQQMiOgoFU3RhdGUSFQoR",
-            "U1RBVEVfVU5TUEVDSUZJRUQQABIKCgZBQ1RJVkUQARIOCgpERVBSRUNBVEVE",
-            "EAI68AHqQewBCjhhaXBsYXRmb3JtLmdvb2dsZWFwaXMuY29tL1JlYXNvbmlu",
-            "Z0VuZ2luZVJ1bnRpbWVSZXZpc2lvbhJvcHJvamVjdHMve3Byb2plY3R9L2xv",
-            "Y2F0aW9ucy97bG9jYXRpb259L3JlYXNvbmluZ0VuZ2luZXMve3JlYXNvbmlu",
-            "Z19lbmdpbmV9L3J1bnRpbWVSZXZpc2lvbnMve3J1bnRpbWVfcmV2aXNpb259",
-            "Kh9yZWFzb25pbmdFbmdpbmVSdW50aW1lUmV2aXNpb25zMh5yZWFzb25pbmdF",
-            "bmdpbmVSdW50aW1lUmV2aXNpb25C+gEKI2NvbS5nb29nbGUuY2xvdWQuYWlw",
-            "bGF0Zm9ybS52MWJldGExQiNSZWFzb25pbmdFbmdpbmVSdW50aW1lUmV2aXNp",
-            "b25Qcm90b1ABWkNjbG91ZC5nb29nbGUuY29tL2dvL2FpcGxhdGZvcm0vYXBp",
-            "djFiZXRhMS9haXBsYXRmb3JtcGI7YWlwbGF0Zm9ybXBiqgIfR29vZ2xlLkNs",
-            "b3VkLkFJUGxhdGZvcm0uVjFCZXRhMcoCH0dvb2dsZVxDbG91ZFxBSVBsYXRm",
-            "b3JtXFYxYmV0YTHqAiJHb29nbGU6OkNsb3VkOjpBSVBsYXRmb3JtOjpWMWJl",
-            "dGExYgZwcm90bzM="));
+            "b29nbGUvcHJvdG9idWYvdGltZXN0YW1wLnByb3RvIr4ECh5SZWFzb25pbmdF",
+            "bmdpbmVSdW50aW1lUmV2aXNpb24SEgoEbmFtZRgBIAEoCUIE4kEBCBJICgRz",
+            "cGVjGAMgASgLMjQuZ29vZ2xlLmNsb3VkLmFpcGxhdGZvcm0udjFiZXRhMS5S",
+            "ZWFzb25pbmdFbmdpbmVTcGVjQgTiQQEFEjUKC2NyZWF0ZV90aW1lGAQgASgL",
+            "MhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcEIE4kEBAxJaCgVzdGF0ZRgF",
+            "IAEoDjJFLmdvb2dsZS5jbG91ZC5haXBsYXRmb3JtLnYxYmV0YTEuUmVhc29u",
+            "aW5nRW5naW5lUnVudGltZVJldmlzaW9uLlN0YXRlQgTiQQEDIjgKBVN0YXRl",
+            "EhUKEVNUQVRFX1VOU1BFQ0lGSUVEEAASCgoGQUNUSVZFEAESDAoIQVJDSElW",
+            "RUQQAzrwAepB7AEKOGFpcGxhdGZvcm0uZ29vZ2xlYXBpcy5jb20vUmVhc29u",
+            "aW5nRW5naW5lUnVudGltZVJldmlzaW9uEm9wcm9qZWN0cy97cHJvamVjdH0v",
+            "bG9jYXRpb25zL3tsb2NhdGlvbn0vcmVhc29uaW5nRW5naW5lcy97cmVhc29u",
+            "aW5nX2VuZ2luZX0vcnVudGltZVJldmlzaW9ucy97cnVudGltZV9yZXZpc2lv",
+            "bn0qH3JlYXNvbmluZ0VuZ2luZVJ1bnRpbWVSZXZpc2lvbnMyHnJlYXNvbmlu",
+            "Z0VuZ2luZVJ1bnRpbWVSZXZpc2lvbkL6AQojY29tLmdvb2dsZS5jbG91ZC5h",
+            "aXBsYXRmb3JtLnYxYmV0YTFCI1JlYXNvbmluZ0VuZ2luZVJ1bnRpbWVSZXZp",
+            "c2lvblByb3RvUAFaQ2Nsb3VkLmdvb2dsZS5jb20vZ28vYWlwbGF0Zm9ybS9h",
+            "cGl2MWJldGExL2FpcGxhdGZvcm1wYjthaXBsYXRmb3JtcGKqAh9Hb29nbGUu",
+            "Q2xvdWQuQUlQbGF0Zm9ybS5WMUJldGExygIfR29vZ2xlXENsb3VkXEFJUGxh",
+            "dGZvcm1cVjFiZXRhMeoCIkdvb2dsZTo6Q2xvdWQ6OkFJUGxhdGZvcm06OlYx",
+            "YmV0YTFiBnByb3RvMw=="));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
           new pbr::FileDescriptor[] { global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, global::Google.Cloud.AIPlatform.V1Beta1.ReasoningEngineReflection.Descriptor, global::Google.Protobuf.WellKnownTypes.TimestampReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
@@ -422,10 +422,10 @@ namespace Google.Cloud.AIPlatform.V1Beta1 {
         /// </summary>
         [pbr::OriginalName("ACTIVE")] Active = 1,
         /// <summary>
-        /// Is deprecated, may not be used, only preserved for historical
-        /// purposes.
+        /// Is archived and can no longer receive traffic, only preserved for
+        /// historical purposes.
         /// </summary>
-        [pbr::OriginalName("DEPRECATED")] Deprecated = 2,
+        [pbr::OriginalName("ARCHIVED")] Archived = 3,
       }
 
     }

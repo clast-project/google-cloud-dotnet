@@ -1,5 +1,28 @@
 # Version history
 
+## Version 1.0.0-beta09, released 2026-11-09
+
+### New features
+
+- Add IpVersion enum and ip_version field on PscAutoConnection for IPv6 PSC endpoints
+
+### Bug fixes
+
+- Update ip_address format annotation on PscAutoConnection and PscConnection to IPV4_OR_IPV6
+
+## Version 1.0.0-beta08, released 2026-10-27
+
+### New features
+
+- Add support to specify the zones of a multi-zone instance where Memorystore allocates resources
+- Add support to list the zones where the Memorystore instance currently has active VMs.
+
+## Version 1.0.0-beta07, released 2026-10-12
+
+### New features
+
+- [Memorystore] Add support for ACL policies
+
 ## Version 1.0.0-beta06, released 2026-07-20
 
 ### New features

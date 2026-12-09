@@ -1,5 +1,40 @@
 # Version history
 
+## Version 1.3.0, released 2026-11-09
+
+### New features
+
+- Add `CsamFilterSettings` and `csam_filter_settings` to `FilterConfig` for configuring CSAM detection enforcement and confidence thresholds
+
+### Documentation improvements
+
+- Update `filter_rule_settings` documentation comment in `FilterConfig`
+
+## Version 1.2.0, released 2026-10-26
+
+### New features
+
+- Add FilterRuleSettings, FilterRuleSet, FilterRule, ExclusionRule, Dictionary, WordList, Regex, MatchingScope, and RuleFilterType for custom exclusion rules
+
+### Documentation improvements
+
+- Update Modality, RaiFilterResult, and FilterVersionAlias documentation comments
+
+## Version 1.1.0, released 2026-10-21
+
+### New features
+
+- Expose data_residency_compliant field for Model Armor v1 templates
+- Introduce FilterVersionSelector and FilterVersionConfig to specify filter versions
+- Add McpServerFloorSetting for Google MCP Server integrations
+- Add file_label to ByteDataItem for file identification
+
+### Documentation improvements
+
+- Update comment for field filter_results in SanitizationResult
+- Clarify source_language usage in MultiLanguageDetectionMetadata
+- Expand description for ListLocations method
+
 ## Version 1.0.0, released 2026-08-10
 
 ### New features

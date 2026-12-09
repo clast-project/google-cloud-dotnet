@@ -1,5 +1,24 @@
 # Version history
 
+## Version 1.11.0, released 2026-10-27
+
+### New features
+
+- Add support to specify the zones of a multi-zone instance where Memorystore allocates resources
+- Add support to list the zones where the Memorystore instance currently has active VMs.
+
+## Version 1.10.0, released 2026-10-15
+
+### New features
+
+- Add support for Basic Auth feature to Memorystore for Redis Cluster
+
+## Version 1.9.0, released 2026-10-09
+
+### New features
+
+- [Memorystore for Redis Cluster] Add support for ACL policies
+
 ## Version 1.8.0, released 2026-07-20
 
 ### New features

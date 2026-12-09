@@ -5852,6 +5852,7 @@ namespace GoogleCSharpSnippets
             {
                 BackupPlanAssociationName = BackupPlanAssociationName.FromProjectLocationBackupPlanAssociation("[PROJECT]", "[LOCATION]", "[BACKUP_PLAN_ASSOCIATION]"),
                 RequestId = "",
+                AutoProtectionPolicyBindingAsAutoProtectionPolicyBindingName = AutoProtectionPolicyBindingName.FromProjectLocationAutoProtectionPolicyBinding("[PROJECT]", "[LOCATION]", "[AUTO_PROTECTION_POLICY]", "[BINDING]"),
             };
             // Make the request
             Operation<Empty, OperationMetadata> response = backupDRClient.DeleteBackupPlanAssociation(request);
@@ -5886,6 +5887,7 @@ namespace GoogleCSharpSnippets
             {
                 BackupPlanAssociationName = BackupPlanAssociationName.FromProjectLocationBackupPlanAssociation("[PROJECT]", "[LOCATION]", "[BACKUP_PLAN_ASSOCIATION]"),
                 RequestId = "",
+                AutoProtectionPolicyBindingAsAutoProtectionPolicyBindingName = AutoProtectionPolicyBindingName.FromProjectLocationAutoProtectionPolicyBinding("[PROJECT]", "[LOCATION]", "[AUTO_PROTECTION_POLICY]", "[BINDING]"),
             };
             // Make the request
             Operation<Empty, OperationMetadata> response = await backupDRClient.DeleteBackupPlanAssociationAsync(request);
@@ -6937,6 +6939,5505 @@ namespace GoogleCSharpSnippets
             {
                 // If it has completed, then access the result
                 InitializeServiceResponse retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for CreateAutoProtectionPolicy</summary>
+        public void CreateAutoProtectionPolicyRequestObject()
+        {
+            // Snippet: CreateAutoProtectionPolicy(CreateAutoProtectionPolicyRequest, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            CreateAutoProtectionPolicyRequest request = new CreateAutoProtectionPolicyRequest
+            {
+                ParentAsLocationName = LocationName.FromProjectLocation("[PROJECT]", "[LOCATION]"),
+                AutoProtectionPolicyId = "",
+                AutoProtectionPolicy = new AutoProtectionPolicy(),
+                RequestId = "",
+            };
+            // Make the request
+            Operation<AutoProtectionPolicy, OperationMetadata> response = backupDRClient.CreateAutoProtectionPolicy(request);
+
+            // Poll until the returned long-running operation is complete
+            Operation<AutoProtectionPolicy, OperationMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            AutoProtectionPolicy result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<AutoProtectionPolicy, OperationMetadata> retrievedResponse = backupDRClient.PollOnceCreateAutoProtectionPolicy(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                AutoProtectionPolicy retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for CreateAutoProtectionPolicyAsync</summary>
+        public async Task CreateAutoProtectionPolicyRequestObjectAsync()
+        {
+            // Snippet: CreateAutoProtectionPolicyAsync(CreateAutoProtectionPolicyRequest, CallSettings)
+            // Additional: CreateAutoProtectionPolicyAsync(CreateAutoProtectionPolicyRequest, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            CreateAutoProtectionPolicyRequest request = new CreateAutoProtectionPolicyRequest
+            {
+                ParentAsLocationName = LocationName.FromProjectLocation("[PROJECT]", "[LOCATION]"),
+                AutoProtectionPolicyId = "",
+                AutoProtectionPolicy = new AutoProtectionPolicy(),
+                RequestId = "",
+            };
+            // Make the request
+            Operation<AutoProtectionPolicy, OperationMetadata> response = await backupDRClient.CreateAutoProtectionPolicyAsync(request);
+
+            // Poll until the returned long-running operation is complete
+            Operation<AutoProtectionPolicy, OperationMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            AutoProtectionPolicy result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<AutoProtectionPolicy, OperationMetadata> retrievedResponse = await backupDRClient.PollOnceCreateAutoProtectionPolicyAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                AutoProtectionPolicy retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for CreateAutoProtectionPolicy</summary>
+        public void CreateAutoProtectionPolicy()
+        {
+            // Snippet: CreateAutoProtectionPolicy(string, AutoProtectionPolicy, string, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            string parent = "projects/[PROJECT]/locations/[LOCATION]";
+            AutoProtectionPolicy autoProtectionPolicy = new AutoProtectionPolicy();
+            string autoProtectionPolicyId = "";
+            // Make the request
+            Operation<AutoProtectionPolicy, OperationMetadata> response = backupDRClient.CreateAutoProtectionPolicy(parent, autoProtectionPolicy, autoProtectionPolicyId);
+
+            // Poll until the returned long-running operation is complete
+            Operation<AutoProtectionPolicy, OperationMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            AutoProtectionPolicy result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<AutoProtectionPolicy, OperationMetadata> retrievedResponse = backupDRClient.PollOnceCreateAutoProtectionPolicy(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                AutoProtectionPolicy retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for CreateAutoProtectionPolicyAsync</summary>
+        public async Task CreateAutoProtectionPolicyAsync()
+        {
+            // Snippet: CreateAutoProtectionPolicyAsync(string, AutoProtectionPolicy, string, CallSettings)
+            // Additional: CreateAutoProtectionPolicyAsync(string, AutoProtectionPolicy, string, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            string parent = "projects/[PROJECT]/locations/[LOCATION]";
+            AutoProtectionPolicy autoProtectionPolicy = new AutoProtectionPolicy();
+            string autoProtectionPolicyId = "";
+            // Make the request
+            Operation<AutoProtectionPolicy, OperationMetadata> response = await backupDRClient.CreateAutoProtectionPolicyAsync(parent, autoProtectionPolicy, autoProtectionPolicyId);
+
+            // Poll until the returned long-running operation is complete
+            Operation<AutoProtectionPolicy, OperationMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            AutoProtectionPolicy result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<AutoProtectionPolicy, OperationMetadata> retrievedResponse = await backupDRClient.PollOnceCreateAutoProtectionPolicyAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                AutoProtectionPolicy retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for CreateAutoProtectionPolicy</summary>
+        public void CreateAutoProtectionPolicyResourceNames()
+        {
+            // Snippet: CreateAutoProtectionPolicy(LocationName, AutoProtectionPolicy, string, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            LocationName parent = LocationName.FromProjectLocation("[PROJECT]", "[LOCATION]");
+            AutoProtectionPolicy autoProtectionPolicy = new AutoProtectionPolicy();
+            string autoProtectionPolicyId = "";
+            // Make the request
+            Operation<AutoProtectionPolicy, OperationMetadata> response = backupDRClient.CreateAutoProtectionPolicy(parent, autoProtectionPolicy, autoProtectionPolicyId);
+
+            // Poll until the returned long-running operation is complete
+            Operation<AutoProtectionPolicy, OperationMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            AutoProtectionPolicy result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<AutoProtectionPolicy, OperationMetadata> retrievedResponse = backupDRClient.PollOnceCreateAutoProtectionPolicy(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                AutoProtectionPolicy retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for CreateAutoProtectionPolicyAsync</summary>
+        public async Task CreateAutoProtectionPolicyResourceNamesAsync()
+        {
+            // Snippet: CreateAutoProtectionPolicyAsync(LocationName, AutoProtectionPolicy, string, CallSettings)
+            // Additional: CreateAutoProtectionPolicyAsync(LocationName, AutoProtectionPolicy, string, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            LocationName parent = LocationName.FromProjectLocation("[PROJECT]", "[LOCATION]");
+            AutoProtectionPolicy autoProtectionPolicy = new AutoProtectionPolicy();
+            string autoProtectionPolicyId = "";
+            // Make the request
+            Operation<AutoProtectionPolicy, OperationMetadata> response = await backupDRClient.CreateAutoProtectionPolicyAsync(parent, autoProtectionPolicy, autoProtectionPolicyId);
+
+            // Poll until the returned long-running operation is complete
+            Operation<AutoProtectionPolicy, OperationMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            AutoProtectionPolicy result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<AutoProtectionPolicy, OperationMetadata> retrievedResponse = await backupDRClient.PollOnceCreateAutoProtectionPolicyAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                AutoProtectionPolicy retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListAutoProtectionPolicies</summary>
+        public void ListAutoProtectionPoliciesRequestObject()
+        {
+            // Snippet: ListAutoProtectionPolicies(ListAutoProtectionPoliciesRequest, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            ListAutoProtectionPoliciesRequest request = new ListAutoProtectionPoliciesRequest
+            {
+                ParentAsLocationName = LocationName.FromProjectLocation("[PROJECT]", "[LOCATION]"),
+                Filter = "",
+                OrderBy = "",
+            };
+            // Make the request
+            PagedEnumerable<ListAutoProtectionPoliciesResponse, AutoProtectionPolicy> response = backupDRClient.ListAutoProtectionPolicies(request);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            foreach (AutoProtectionPolicy item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            foreach (ListAutoProtectionPoliciesResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (AutoProtectionPolicy item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<AutoProtectionPolicy> singlePage = response.ReadPage(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (AutoProtectionPolicy item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListAutoProtectionPoliciesAsync</summary>
+        public async Task ListAutoProtectionPoliciesRequestObjectAsync()
+        {
+            // Snippet: ListAutoProtectionPoliciesAsync(ListAutoProtectionPoliciesRequest, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            ListAutoProtectionPoliciesRequest request = new ListAutoProtectionPoliciesRequest
+            {
+                ParentAsLocationName = LocationName.FromProjectLocation("[PROJECT]", "[LOCATION]"),
+                Filter = "",
+                OrderBy = "",
+            };
+            // Make the request
+            PagedAsyncEnumerable<ListAutoProtectionPoliciesResponse, AutoProtectionPolicy> response = backupDRClient.ListAutoProtectionPoliciesAsync(request);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            await foreach (AutoProtectionPolicy item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            await foreach (ListAutoProtectionPoliciesResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (AutoProtectionPolicy item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<AutoProtectionPolicy> singlePage = await response.ReadPageAsync(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (AutoProtectionPolicy item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListAutoProtectionPolicies</summary>
+        public void ListAutoProtectionPolicies()
+        {
+            // Snippet: ListAutoProtectionPolicies(string, string, int?, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            string parent = "projects/[PROJECT]/locations/[LOCATION]";
+            // Make the request
+            PagedEnumerable<ListAutoProtectionPoliciesResponse, AutoProtectionPolicy> response = backupDRClient.ListAutoProtectionPolicies(parent);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            foreach (AutoProtectionPolicy item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            foreach (ListAutoProtectionPoliciesResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (AutoProtectionPolicy item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<AutoProtectionPolicy> singlePage = response.ReadPage(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (AutoProtectionPolicy item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListAutoProtectionPoliciesAsync</summary>
+        public async Task ListAutoProtectionPoliciesAsync()
+        {
+            // Snippet: ListAutoProtectionPoliciesAsync(string, string, int?, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            string parent = "projects/[PROJECT]/locations/[LOCATION]";
+            // Make the request
+            PagedAsyncEnumerable<ListAutoProtectionPoliciesResponse, AutoProtectionPolicy> response = backupDRClient.ListAutoProtectionPoliciesAsync(parent);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            await foreach (AutoProtectionPolicy item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            await foreach (ListAutoProtectionPoliciesResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (AutoProtectionPolicy item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<AutoProtectionPolicy> singlePage = await response.ReadPageAsync(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (AutoProtectionPolicy item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListAutoProtectionPolicies</summary>
+        public void ListAutoProtectionPoliciesResourceNames()
+        {
+            // Snippet: ListAutoProtectionPolicies(LocationName, string, int?, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            LocationName parent = LocationName.FromProjectLocation("[PROJECT]", "[LOCATION]");
+            // Make the request
+            PagedEnumerable<ListAutoProtectionPoliciesResponse, AutoProtectionPolicy> response = backupDRClient.ListAutoProtectionPolicies(parent);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            foreach (AutoProtectionPolicy item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            foreach (ListAutoProtectionPoliciesResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (AutoProtectionPolicy item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<AutoProtectionPolicy> singlePage = response.ReadPage(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (AutoProtectionPolicy item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListAutoProtectionPoliciesAsync</summary>
+        public async Task ListAutoProtectionPoliciesResourceNamesAsync()
+        {
+            // Snippet: ListAutoProtectionPoliciesAsync(LocationName, string, int?, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            LocationName parent = LocationName.FromProjectLocation("[PROJECT]", "[LOCATION]");
+            // Make the request
+            PagedAsyncEnumerable<ListAutoProtectionPoliciesResponse, AutoProtectionPolicy> response = backupDRClient.ListAutoProtectionPoliciesAsync(parent);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            await foreach (AutoProtectionPolicy item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            await foreach (ListAutoProtectionPoliciesResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (AutoProtectionPolicy item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<AutoProtectionPolicy> singlePage = await response.ReadPageAsync(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (AutoProtectionPolicy item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for GetAutoProtectionPolicy</summary>
+        public void GetAutoProtectionPolicyRequestObject()
+        {
+            // Snippet: GetAutoProtectionPolicy(GetAutoProtectionPolicyRequest, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            GetAutoProtectionPolicyRequest request = new GetAutoProtectionPolicyRequest
+            {
+                AutoProtectionPolicyName = AutoProtectionPolicyName.FromProjectLocationAutoProtectionPolicy("[PROJECT]", "[LOCATION]", "[AUTO_PROTECTION_POLICY]"),
+            };
+            // Make the request
+            AutoProtectionPolicy response = backupDRClient.GetAutoProtectionPolicy(request);
+            // End snippet
+        }
+
+        /// <summary>Snippet for GetAutoProtectionPolicyAsync</summary>
+        public async Task GetAutoProtectionPolicyRequestObjectAsync()
+        {
+            // Snippet: GetAutoProtectionPolicyAsync(GetAutoProtectionPolicyRequest, CallSettings)
+            // Additional: GetAutoProtectionPolicyAsync(GetAutoProtectionPolicyRequest, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            GetAutoProtectionPolicyRequest request = new GetAutoProtectionPolicyRequest
+            {
+                AutoProtectionPolicyName = AutoProtectionPolicyName.FromProjectLocationAutoProtectionPolicy("[PROJECT]", "[LOCATION]", "[AUTO_PROTECTION_POLICY]"),
+            };
+            // Make the request
+            AutoProtectionPolicy response = await backupDRClient.GetAutoProtectionPolicyAsync(request);
+            // End snippet
+        }
+
+        /// <summary>Snippet for GetAutoProtectionPolicy</summary>
+        public void GetAutoProtectionPolicy()
+        {
+            // Snippet: GetAutoProtectionPolicy(string, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            string name = "projects/[PROJECT]/locations/[LOCATION]/autoProtectionPolicies/[AUTO_PROTECTION_POLICY]";
+            // Make the request
+            AutoProtectionPolicy response = backupDRClient.GetAutoProtectionPolicy(name);
+            // End snippet
+        }
+
+        /// <summary>Snippet for GetAutoProtectionPolicyAsync</summary>
+        public async Task GetAutoProtectionPolicyAsync()
+        {
+            // Snippet: GetAutoProtectionPolicyAsync(string, CallSettings)
+            // Additional: GetAutoProtectionPolicyAsync(string, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            string name = "projects/[PROJECT]/locations/[LOCATION]/autoProtectionPolicies/[AUTO_PROTECTION_POLICY]";
+            // Make the request
+            AutoProtectionPolicy response = await backupDRClient.GetAutoProtectionPolicyAsync(name);
+            // End snippet
+        }
+
+        /// <summary>Snippet for GetAutoProtectionPolicy</summary>
+        public void GetAutoProtectionPolicyResourceNames()
+        {
+            // Snippet: GetAutoProtectionPolicy(AutoProtectionPolicyName, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            AutoProtectionPolicyName name = AutoProtectionPolicyName.FromProjectLocationAutoProtectionPolicy("[PROJECT]", "[LOCATION]", "[AUTO_PROTECTION_POLICY]");
+            // Make the request
+            AutoProtectionPolicy response = backupDRClient.GetAutoProtectionPolicy(name);
+            // End snippet
+        }
+
+        /// <summary>Snippet for GetAutoProtectionPolicyAsync</summary>
+        public async Task GetAutoProtectionPolicyResourceNamesAsync()
+        {
+            // Snippet: GetAutoProtectionPolicyAsync(AutoProtectionPolicyName, CallSettings)
+            // Additional: GetAutoProtectionPolicyAsync(AutoProtectionPolicyName, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            AutoProtectionPolicyName name = AutoProtectionPolicyName.FromProjectLocationAutoProtectionPolicy("[PROJECT]", "[LOCATION]", "[AUTO_PROTECTION_POLICY]");
+            // Make the request
+            AutoProtectionPolicy response = await backupDRClient.GetAutoProtectionPolicyAsync(name);
+            // End snippet
+        }
+
+        /// <summary>Snippet for UpdateAutoProtectionPolicy</summary>
+        public void UpdateAutoProtectionPolicyRequestObject()
+        {
+            // Snippet: UpdateAutoProtectionPolicy(UpdateAutoProtectionPolicyRequest, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            UpdateAutoProtectionPolicyRequest request = new UpdateAutoProtectionPolicyRequest
+            {
+                AutoProtectionPolicy = new AutoProtectionPolicy(),
+                UpdateMask = new FieldMask(),
+                RequestId = "",
+            };
+            // Make the request
+            Operation<AutoProtectionPolicy, OperationMetadata> response = backupDRClient.UpdateAutoProtectionPolicy(request);
+
+            // Poll until the returned long-running operation is complete
+            Operation<AutoProtectionPolicy, OperationMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            AutoProtectionPolicy result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<AutoProtectionPolicy, OperationMetadata> retrievedResponse = backupDRClient.PollOnceUpdateAutoProtectionPolicy(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                AutoProtectionPolicy retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for UpdateAutoProtectionPolicyAsync</summary>
+        public async Task UpdateAutoProtectionPolicyRequestObjectAsync()
+        {
+            // Snippet: UpdateAutoProtectionPolicyAsync(UpdateAutoProtectionPolicyRequest, CallSettings)
+            // Additional: UpdateAutoProtectionPolicyAsync(UpdateAutoProtectionPolicyRequest, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            UpdateAutoProtectionPolicyRequest request = new UpdateAutoProtectionPolicyRequest
+            {
+                AutoProtectionPolicy = new AutoProtectionPolicy(),
+                UpdateMask = new FieldMask(),
+                RequestId = "",
+            };
+            // Make the request
+            Operation<AutoProtectionPolicy, OperationMetadata> response = await backupDRClient.UpdateAutoProtectionPolicyAsync(request);
+
+            // Poll until the returned long-running operation is complete
+            Operation<AutoProtectionPolicy, OperationMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            AutoProtectionPolicy result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<AutoProtectionPolicy, OperationMetadata> retrievedResponse = await backupDRClient.PollOnceUpdateAutoProtectionPolicyAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                AutoProtectionPolicy retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for UpdateAutoProtectionPolicy</summary>
+        public void UpdateAutoProtectionPolicy()
+        {
+            // Snippet: UpdateAutoProtectionPolicy(AutoProtectionPolicy, FieldMask, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            AutoProtectionPolicy autoProtectionPolicy = new AutoProtectionPolicy();
+            FieldMask updateMask = new FieldMask();
+            // Make the request
+            Operation<AutoProtectionPolicy, OperationMetadata> response = backupDRClient.UpdateAutoProtectionPolicy(autoProtectionPolicy, updateMask);
+
+            // Poll until the returned long-running operation is complete
+            Operation<AutoProtectionPolicy, OperationMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            AutoProtectionPolicy result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<AutoProtectionPolicy, OperationMetadata> retrievedResponse = backupDRClient.PollOnceUpdateAutoProtectionPolicy(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                AutoProtectionPolicy retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for UpdateAutoProtectionPolicyAsync</summary>
+        public async Task UpdateAutoProtectionPolicyAsync()
+        {
+            // Snippet: UpdateAutoProtectionPolicyAsync(AutoProtectionPolicy, FieldMask, CallSettings)
+            // Additional: UpdateAutoProtectionPolicyAsync(AutoProtectionPolicy, FieldMask, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            AutoProtectionPolicy autoProtectionPolicy = new AutoProtectionPolicy();
+            FieldMask updateMask = new FieldMask();
+            // Make the request
+            Operation<AutoProtectionPolicy, OperationMetadata> response = await backupDRClient.UpdateAutoProtectionPolicyAsync(autoProtectionPolicy, updateMask);
+
+            // Poll until the returned long-running operation is complete
+            Operation<AutoProtectionPolicy, OperationMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            AutoProtectionPolicy result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<AutoProtectionPolicy, OperationMetadata> retrievedResponse = await backupDRClient.PollOnceUpdateAutoProtectionPolicyAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                AutoProtectionPolicy retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for DeleteAutoProtectionPolicy</summary>
+        public void DeleteAutoProtectionPolicyRequestObject()
+        {
+            // Snippet: DeleteAutoProtectionPolicy(DeleteAutoProtectionPolicyRequest, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            DeleteAutoProtectionPolicyRequest request = new DeleteAutoProtectionPolicyRequest
+            {
+                AutoProtectionPolicyName = AutoProtectionPolicyName.FromProjectLocationAutoProtectionPolicy("[PROJECT]", "[LOCATION]", "[AUTO_PROTECTION_POLICY]"),
+                Etag = "",
+                RequestId = "",
+            };
+            // Make the request
+            Operation<Empty, OperationMetadata> response = backupDRClient.DeleteAutoProtectionPolicy(request);
+
+            // Poll until the returned long-running operation is complete
+            Operation<Empty, OperationMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            Empty result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<Empty, OperationMetadata> retrievedResponse = backupDRClient.PollOnceDeleteAutoProtectionPolicy(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                Empty retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for DeleteAutoProtectionPolicyAsync</summary>
+        public async Task DeleteAutoProtectionPolicyRequestObjectAsync()
+        {
+            // Snippet: DeleteAutoProtectionPolicyAsync(DeleteAutoProtectionPolicyRequest, CallSettings)
+            // Additional: DeleteAutoProtectionPolicyAsync(DeleteAutoProtectionPolicyRequest, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            DeleteAutoProtectionPolicyRequest request = new DeleteAutoProtectionPolicyRequest
+            {
+                AutoProtectionPolicyName = AutoProtectionPolicyName.FromProjectLocationAutoProtectionPolicy("[PROJECT]", "[LOCATION]", "[AUTO_PROTECTION_POLICY]"),
+                Etag = "",
+                RequestId = "",
+            };
+            // Make the request
+            Operation<Empty, OperationMetadata> response = await backupDRClient.DeleteAutoProtectionPolicyAsync(request);
+
+            // Poll until the returned long-running operation is complete
+            Operation<Empty, OperationMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            Empty result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<Empty, OperationMetadata> retrievedResponse = await backupDRClient.PollOnceDeleteAutoProtectionPolicyAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                Empty retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for DeleteAutoProtectionPolicy</summary>
+        public void DeleteAutoProtectionPolicy()
+        {
+            // Snippet: DeleteAutoProtectionPolicy(string, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            string name = "projects/[PROJECT]/locations/[LOCATION]/autoProtectionPolicies/[AUTO_PROTECTION_POLICY]";
+            // Make the request
+            Operation<Empty, OperationMetadata> response = backupDRClient.DeleteAutoProtectionPolicy(name);
+
+            // Poll until the returned long-running operation is complete
+            Operation<Empty, OperationMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            Empty result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<Empty, OperationMetadata> retrievedResponse = backupDRClient.PollOnceDeleteAutoProtectionPolicy(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                Empty retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for DeleteAutoProtectionPolicyAsync</summary>
+        public async Task DeleteAutoProtectionPolicyAsync()
+        {
+            // Snippet: DeleteAutoProtectionPolicyAsync(string, CallSettings)
+            // Additional: DeleteAutoProtectionPolicyAsync(string, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            string name = "projects/[PROJECT]/locations/[LOCATION]/autoProtectionPolicies/[AUTO_PROTECTION_POLICY]";
+            // Make the request
+            Operation<Empty, OperationMetadata> response = await backupDRClient.DeleteAutoProtectionPolicyAsync(name);
+
+            // Poll until the returned long-running operation is complete
+            Operation<Empty, OperationMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            Empty result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<Empty, OperationMetadata> retrievedResponse = await backupDRClient.PollOnceDeleteAutoProtectionPolicyAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                Empty retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for DeleteAutoProtectionPolicy</summary>
+        public void DeleteAutoProtectionPolicyResourceNames()
+        {
+            // Snippet: DeleteAutoProtectionPolicy(AutoProtectionPolicyName, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            AutoProtectionPolicyName name = AutoProtectionPolicyName.FromProjectLocationAutoProtectionPolicy("[PROJECT]", "[LOCATION]", "[AUTO_PROTECTION_POLICY]");
+            // Make the request
+            Operation<Empty, OperationMetadata> response = backupDRClient.DeleteAutoProtectionPolicy(name);
+
+            // Poll until the returned long-running operation is complete
+            Operation<Empty, OperationMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            Empty result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<Empty, OperationMetadata> retrievedResponse = backupDRClient.PollOnceDeleteAutoProtectionPolicy(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                Empty retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for DeleteAutoProtectionPolicyAsync</summary>
+        public async Task DeleteAutoProtectionPolicyResourceNamesAsync()
+        {
+            // Snippet: DeleteAutoProtectionPolicyAsync(AutoProtectionPolicyName, CallSettings)
+            // Additional: DeleteAutoProtectionPolicyAsync(AutoProtectionPolicyName, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            AutoProtectionPolicyName name = AutoProtectionPolicyName.FromProjectLocationAutoProtectionPolicy("[PROJECT]", "[LOCATION]", "[AUTO_PROTECTION_POLICY]");
+            // Make the request
+            Operation<Empty, OperationMetadata> response = await backupDRClient.DeleteAutoProtectionPolicyAsync(name);
+
+            // Poll until the returned long-running operation is complete
+            Operation<Empty, OperationMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            Empty result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<Empty, OperationMetadata> retrievedResponse = await backupDRClient.PollOnceDeleteAutoProtectionPolicyAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                Empty retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for CreateAutoProtectionPolicyBinding</summary>
+        public void CreateAutoProtectionPolicyBindingRequestObject()
+        {
+            // Snippet: CreateAutoProtectionPolicyBinding(CreateAutoProtectionPolicyBindingRequest, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            CreateAutoProtectionPolicyBindingRequest request = new CreateAutoProtectionPolicyBindingRequest
+            {
+                ParentAsAutoProtectionPolicyName = AutoProtectionPolicyName.FromProjectLocationAutoProtectionPolicy("[PROJECT]", "[LOCATION]", "[AUTO_PROTECTION_POLICY]"),
+                AutoProtectionPolicyBindingId = "",
+                AutoProtectionPolicyBinding = new AutoProtectionPolicyBinding(),
+                RequestId = "",
+            };
+            // Make the request
+            Operation<AutoProtectionPolicyBinding, OperationMetadata> response = backupDRClient.CreateAutoProtectionPolicyBinding(request);
+
+            // Poll until the returned long-running operation is complete
+            Operation<AutoProtectionPolicyBinding, OperationMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            AutoProtectionPolicyBinding result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<AutoProtectionPolicyBinding, OperationMetadata> retrievedResponse = backupDRClient.PollOnceCreateAutoProtectionPolicyBinding(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                AutoProtectionPolicyBinding retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for CreateAutoProtectionPolicyBindingAsync</summary>
+        public async Task CreateAutoProtectionPolicyBindingRequestObjectAsync()
+        {
+            // Snippet: CreateAutoProtectionPolicyBindingAsync(CreateAutoProtectionPolicyBindingRequest, CallSettings)
+            // Additional: CreateAutoProtectionPolicyBindingAsync(CreateAutoProtectionPolicyBindingRequest, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            CreateAutoProtectionPolicyBindingRequest request = new CreateAutoProtectionPolicyBindingRequest
+            {
+                ParentAsAutoProtectionPolicyName = AutoProtectionPolicyName.FromProjectLocationAutoProtectionPolicy("[PROJECT]", "[LOCATION]", "[AUTO_PROTECTION_POLICY]"),
+                AutoProtectionPolicyBindingId = "",
+                AutoProtectionPolicyBinding = new AutoProtectionPolicyBinding(),
+                RequestId = "",
+            };
+            // Make the request
+            Operation<AutoProtectionPolicyBinding, OperationMetadata> response = await backupDRClient.CreateAutoProtectionPolicyBindingAsync(request);
+
+            // Poll until the returned long-running operation is complete
+            Operation<AutoProtectionPolicyBinding, OperationMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            AutoProtectionPolicyBinding result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<AutoProtectionPolicyBinding, OperationMetadata> retrievedResponse = await backupDRClient.PollOnceCreateAutoProtectionPolicyBindingAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                AutoProtectionPolicyBinding retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for CreateAutoProtectionPolicyBinding</summary>
+        public void CreateAutoProtectionPolicyBinding()
+        {
+            // Snippet: CreateAutoProtectionPolicyBinding(string, AutoProtectionPolicyBinding, string, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            string parent = "projects/[PROJECT]/locations/[LOCATION]/autoProtectionPolicies/[AUTO_PROTECTION_POLICY]";
+            AutoProtectionPolicyBinding autoProtectionPolicyBinding = new AutoProtectionPolicyBinding();
+            string autoProtectionPolicyBindingId = "";
+            // Make the request
+            Operation<AutoProtectionPolicyBinding, OperationMetadata> response = backupDRClient.CreateAutoProtectionPolicyBinding(parent, autoProtectionPolicyBinding, autoProtectionPolicyBindingId);
+
+            // Poll until the returned long-running operation is complete
+            Operation<AutoProtectionPolicyBinding, OperationMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            AutoProtectionPolicyBinding result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<AutoProtectionPolicyBinding, OperationMetadata> retrievedResponse = backupDRClient.PollOnceCreateAutoProtectionPolicyBinding(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                AutoProtectionPolicyBinding retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for CreateAutoProtectionPolicyBindingAsync</summary>
+        public async Task CreateAutoProtectionPolicyBindingAsync()
+        {
+            // Snippet: CreateAutoProtectionPolicyBindingAsync(string, AutoProtectionPolicyBinding, string, CallSettings)
+            // Additional: CreateAutoProtectionPolicyBindingAsync(string, AutoProtectionPolicyBinding, string, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            string parent = "projects/[PROJECT]/locations/[LOCATION]/autoProtectionPolicies/[AUTO_PROTECTION_POLICY]";
+            AutoProtectionPolicyBinding autoProtectionPolicyBinding = new AutoProtectionPolicyBinding();
+            string autoProtectionPolicyBindingId = "";
+            // Make the request
+            Operation<AutoProtectionPolicyBinding, OperationMetadata> response = await backupDRClient.CreateAutoProtectionPolicyBindingAsync(parent, autoProtectionPolicyBinding, autoProtectionPolicyBindingId);
+
+            // Poll until the returned long-running operation is complete
+            Operation<AutoProtectionPolicyBinding, OperationMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            AutoProtectionPolicyBinding result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<AutoProtectionPolicyBinding, OperationMetadata> retrievedResponse = await backupDRClient.PollOnceCreateAutoProtectionPolicyBindingAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                AutoProtectionPolicyBinding retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for CreateAutoProtectionPolicyBinding</summary>
+        public void CreateAutoProtectionPolicyBindingResourceNames()
+        {
+            // Snippet: CreateAutoProtectionPolicyBinding(AutoProtectionPolicyName, AutoProtectionPolicyBinding, string, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            AutoProtectionPolicyName parent = AutoProtectionPolicyName.FromProjectLocationAutoProtectionPolicy("[PROJECT]", "[LOCATION]", "[AUTO_PROTECTION_POLICY]");
+            AutoProtectionPolicyBinding autoProtectionPolicyBinding = new AutoProtectionPolicyBinding();
+            string autoProtectionPolicyBindingId = "";
+            // Make the request
+            Operation<AutoProtectionPolicyBinding, OperationMetadata> response = backupDRClient.CreateAutoProtectionPolicyBinding(parent, autoProtectionPolicyBinding, autoProtectionPolicyBindingId);
+
+            // Poll until the returned long-running operation is complete
+            Operation<AutoProtectionPolicyBinding, OperationMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            AutoProtectionPolicyBinding result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<AutoProtectionPolicyBinding, OperationMetadata> retrievedResponse = backupDRClient.PollOnceCreateAutoProtectionPolicyBinding(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                AutoProtectionPolicyBinding retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for CreateAutoProtectionPolicyBindingAsync</summary>
+        public async Task CreateAutoProtectionPolicyBindingResourceNamesAsync()
+        {
+            // Snippet: CreateAutoProtectionPolicyBindingAsync(AutoProtectionPolicyName, AutoProtectionPolicyBinding, string, CallSettings)
+            // Additional: CreateAutoProtectionPolicyBindingAsync(AutoProtectionPolicyName, AutoProtectionPolicyBinding, string, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            AutoProtectionPolicyName parent = AutoProtectionPolicyName.FromProjectLocationAutoProtectionPolicy("[PROJECT]", "[LOCATION]", "[AUTO_PROTECTION_POLICY]");
+            AutoProtectionPolicyBinding autoProtectionPolicyBinding = new AutoProtectionPolicyBinding();
+            string autoProtectionPolicyBindingId = "";
+            // Make the request
+            Operation<AutoProtectionPolicyBinding, OperationMetadata> response = await backupDRClient.CreateAutoProtectionPolicyBindingAsync(parent, autoProtectionPolicyBinding, autoProtectionPolicyBindingId);
+
+            // Poll until the returned long-running operation is complete
+            Operation<AutoProtectionPolicyBinding, OperationMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            AutoProtectionPolicyBinding result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<AutoProtectionPolicyBinding, OperationMetadata> retrievedResponse = await backupDRClient.PollOnceCreateAutoProtectionPolicyBindingAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                AutoProtectionPolicyBinding retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for GetAutoProtectionPolicyBinding</summary>
+        public void GetAutoProtectionPolicyBindingRequestObject()
+        {
+            // Snippet: GetAutoProtectionPolicyBinding(GetAutoProtectionPolicyBindingRequest, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            GetAutoProtectionPolicyBindingRequest request = new GetAutoProtectionPolicyBindingRequest
+            {
+                AutoProtectionPolicyBindingName = AutoProtectionPolicyBindingName.FromProjectLocationAutoProtectionPolicyBinding("[PROJECT]", "[LOCATION]", "[AUTO_PROTECTION_POLICY]", "[BINDING]"),
+            };
+            // Make the request
+            AutoProtectionPolicyBinding response = backupDRClient.GetAutoProtectionPolicyBinding(request);
+            // End snippet
+        }
+
+        /// <summary>Snippet for GetAutoProtectionPolicyBindingAsync</summary>
+        public async Task GetAutoProtectionPolicyBindingRequestObjectAsync()
+        {
+            // Snippet: GetAutoProtectionPolicyBindingAsync(GetAutoProtectionPolicyBindingRequest, CallSettings)
+            // Additional: GetAutoProtectionPolicyBindingAsync(GetAutoProtectionPolicyBindingRequest, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            GetAutoProtectionPolicyBindingRequest request = new GetAutoProtectionPolicyBindingRequest
+            {
+                AutoProtectionPolicyBindingName = AutoProtectionPolicyBindingName.FromProjectLocationAutoProtectionPolicyBinding("[PROJECT]", "[LOCATION]", "[AUTO_PROTECTION_POLICY]", "[BINDING]"),
+            };
+            // Make the request
+            AutoProtectionPolicyBinding response = await backupDRClient.GetAutoProtectionPolicyBindingAsync(request);
+            // End snippet
+        }
+
+        /// <summary>Snippet for GetAutoProtectionPolicyBinding</summary>
+        public void GetAutoProtectionPolicyBinding()
+        {
+            // Snippet: GetAutoProtectionPolicyBinding(string, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            string name = "projects/[PROJECT]/locations/[LOCATION]/autoProtectionPolicies/[AUTO_PROTECTION_POLICY]/bindings/[BINDING]";
+            // Make the request
+            AutoProtectionPolicyBinding response = backupDRClient.GetAutoProtectionPolicyBinding(name);
+            // End snippet
+        }
+
+        /// <summary>Snippet for GetAutoProtectionPolicyBindingAsync</summary>
+        public async Task GetAutoProtectionPolicyBindingAsync()
+        {
+            // Snippet: GetAutoProtectionPolicyBindingAsync(string, CallSettings)
+            // Additional: GetAutoProtectionPolicyBindingAsync(string, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            string name = "projects/[PROJECT]/locations/[LOCATION]/autoProtectionPolicies/[AUTO_PROTECTION_POLICY]/bindings/[BINDING]";
+            // Make the request
+            AutoProtectionPolicyBinding response = await backupDRClient.GetAutoProtectionPolicyBindingAsync(name);
+            // End snippet
+        }
+
+        /// <summary>Snippet for GetAutoProtectionPolicyBinding</summary>
+        public void GetAutoProtectionPolicyBindingResourceNames()
+        {
+            // Snippet: GetAutoProtectionPolicyBinding(AutoProtectionPolicyBindingName, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            AutoProtectionPolicyBindingName name = AutoProtectionPolicyBindingName.FromProjectLocationAutoProtectionPolicyBinding("[PROJECT]", "[LOCATION]", "[AUTO_PROTECTION_POLICY]", "[BINDING]");
+            // Make the request
+            AutoProtectionPolicyBinding response = backupDRClient.GetAutoProtectionPolicyBinding(name);
+            // End snippet
+        }
+
+        /// <summary>Snippet for GetAutoProtectionPolicyBindingAsync</summary>
+        public async Task GetAutoProtectionPolicyBindingResourceNamesAsync()
+        {
+            // Snippet: GetAutoProtectionPolicyBindingAsync(AutoProtectionPolicyBindingName, CallSettings)
+            // Additional: GetAutoProtectionPolicyBindingAsync(AutoProtectionPolicyBindingName, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            AutoProtectionPolicyBindingName name = AutoProtectionPolicyBindingName.FromProjectLocationAutoProtectionPolicyBinding("[PROJECT]", "[LOCATION]", "[AUTO_PROTECTION_POLICY]", "[BINDING]");
+            // Make the request
+            AutoProtectionPolicyBinding response = await backupDRClient.GetAutoProtectionPolicyBindingAsync(name);
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListAutoProtectionPolicyBindings</summary>
+        public void ListAutoProtectionPolicyBindingsRequestObject()
+        {
+            // Snippet: ListAutoProtectionPolicyBindings(ListAutoProtectionPolicyBindingsRequest, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            ListAutoProtectionPolicyBindingsRequest request = new ListAutoProtectionPolicyBindingsRequest
+            {
+                ParentAsAutoProtectionPolicyName = AutoProtectionPolicyName.FromProjectLocationAutoProtectionPolicy("[PROJECT]", "[LOCATION]", "[AUTO_PROTECTION_POLICY]"),
+                Filter = "",
+                OrderBy = "",
+            };
+            // Make the request
+            PagedEnumerable<ListAutoProtectionPolicyBindingsResponse, AutoProtectionPolicyBinding> response = backupDRClient.ListAutoProtectionPolicyBindings(request);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            foreach (AutoProtectionPolicyBinding item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            foreach (ListAutoProtectionPolicyBindingsResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (AutoProtectionPolicyBinding item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<AutoProtectionPolicyBinding> singlePage = response.ReadPage(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (AutoProtectionPolicyBinding item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListAutoProtectionPolicyBindingsAsync</summary>
+        public async Task ListAutoProtectionPolicyBindingsRequestObjectAsync()
+        {
+            // Snippet: ListAutoProtectionPolicyBindingsAsync(ListAutoProtectionPolicyBindingsRequest, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            ListAutoProtectionPolicyBindingsRequest request = new ListAutoProtectionPolicyBindingsRequest
+            {
+                ParentAsAutoProtectionPolicyName = AutoProtectionPolicyName.FromProjectLocationAutoProtectionPolicy("[PROJECT]", "[LOCATION]", "[AUTO_PROTECTION_POLICY]"),
+                Filter = "",
+                OrderBy = "",
+            };
+            // Make the request
+            PagedAsyncEnumerable<ListAutoProtectionPolicyBindingsResponse, AutoProtectionPolicyBinding> response = backupDRClient.ListAutoProtectionPolicyBindingsAsync(request);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            await foreach (AutoProtectionPolicyBinding item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            await foreach (ListAutoProtectionPolicyBindingsResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (AutoProtectionPolicyBinding item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<AutoProtectionPolicyBinding> singlePage = await response.ReadPageAsync(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (AutoProtectionPolicyBinding item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListAutoProtectionPolicyBindings</summary>
+        public void ListAutoProtectionPolicyBindings()
+        {
+            // Snippet: ListAutoProtectionPolicyBindings(string, string, int?, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            string parent = "projects/[PROJECT]/locations/[LOCATION]/autoProtectionPolicies/[AUTO_PROTECTION_POLICY]";
+            // Make the request
+            PagedEnumerable<ListAutoProtectionPolicyBindingsResponse, AutoProtectionPolicyBinding> response = backupDRClient.ListAutoProtectionPolicyBindings(parent);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            foreach (AutoProtectionPolicyBinding item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            foreach (ListAutoProtectionPolicyBindingsResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (AutoProtectionPolicyBinding item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<AutoProtectionPolicyBinding> singlePage = response.ReadPage(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (AutoProtectionPolicyBinding item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListAutoProtectionPolicyBindingsAsync</summary>
+        public async Task ListAutoProtectionPolicyBindingsAsync()
+        {
+            // Snippet: ListAutoProtectionPolicyBindingsAsync(string, string, int?, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            string parent = "projects/[PROJECT]/locations/[LOCATION]/autoProtectionPolicies/[AUTO_PROTECTION_POLICY]";
+            // Make the request
+            PagedAsyncEnumerable<ListAutoProtectionPolicyBindingsResponse, AutoProtectionPolicyBinding> response = backupDRClient.ListAutoProtectionPolicyBindingsAsync(parent);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            await foreach (AutoProtectionPolicyBinding item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            await foreach (ListAutoProtectionPolicyBindingsResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (AutoProtectionPolicyBinding item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<AutoProtectionPolicyBinding> singlePage = await response.ReadPageAsync(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (AutoProtectionPolicyBinding item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListAutoProtectionPolicyBindings</summary>
+        public void ListAutoProtectionPolicyBindingsResourceNames()
+        {
+            // Snippet: ListAutoProtectionPolicyBindings(AutoProtectionPolicyName, string, int?, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            AutoProtectionPolicyName parent = AutoProtectionPolicyName.FromProjectLocationAutoProtectionPolicy("[PROJECT]", "[LOCATION]", "[AUTO_PROTECTION_POLICY]");
+            // Make the request
+            PagedEnumerable<ListAutoProtectionPolicyBindingsResponse, AutoProtectionPolicyBinding> response = backupDRClient.ListAutoProtectionPolicyBindings(parent);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            foreach (AutoProtectionPolicyBinding item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            foreach (ListAutoProtectionPolicyBindingsResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (AutoProtectionPolicyBinding item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<AutoProtectionPolicyBinding> singlePage = response.ReadPage(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (AutoProtectionPolicyBinding item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListAutoProtectionPolicyBindingsAsync</summary>
+        public async Task ListAutoProtectionPolicyBindingsResourceNamesAsync()
+        {
+            // Snippet: ListAutoProtectionPolicyBindingsAsync(AutoProtectionPolicyName, string, int?, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            AutoProtectionPolicyName parent = AutoProtectionPolicyName.FromProjectLocationAutoProtectionPolicy("[PROJECT]", "[LOCATION]", "[AUTO_PROTECTION_POLICY]");
+            // Make the request
+            PagedAsyncEnumerable<ListAutoProtectionPolicyBindingsResponse, AutoProtectionPolicyBinding> response = backupDRClient.ListAutoProtectionPolicyBindingsAsync(parent);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            await foreach (AutoProtectionPolicyBinding item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            await foreach (ListAutoProtectionPolicyBindingsResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (AutoProtectionPolicyBinding item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<AutoProtectionPolicyBinding> singlePage = await response.ReadPageAsync(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (AutoProtectionPolicyBinding item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListAppliedAutoProtectionPolicies</summary>
+        public void ListAppliedAutoProtectionPoliciesRequestObject()
+        {
+            // Snippet: ListAppliedAutoProtectionPolicies(ListAppliedAutoProtectionPoliciesRequest, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            ListAppliedAutoProtectionPoliciesRequest request = new ListAppliedAutoProtectionPoliciesRequest
+            {
+                ParentAsLocationName = LocationName.FromProjectLocation("[PROJECT]", "[LOCATION]"),
+                Filter = "",
+                OrderBy = "",
+            };
+            // Make the request
+            PagedEnumerable<ListAppliedAutoProtectionPoliciesResponse, AppliedAutoProtectionPolicy> response = backupDRClient.ListAppliedAutoProtectionPolicies(request);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            foreach (AppliedAutoProtectionPolicy item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            foreach (ListAppliedAutoProtectionPoliciesResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (AppliedAutoProtectionPolicy item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<AppliedAutoProtectionPolicy> singlePage = response.ReadPage(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (AppliedAutoProtectionPolicy item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListAppliedAutoProtectionPoliciesAsync</summary>
+        public async Task ListAppliedAutoProtectionPoliciesRequestObjectAsync()
+        {
+            // Snippet: ListAppliedAutoProtectionPoliciesAsync(ListAppliedAutoProtectionPoliciesRequest, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            ListAppliedAutoProtectionPoliciesRequest request = new ListAppliedAutoProtectionPoliciesRequest
+            {
+                ParentAsLocationName = LocationName.FromProjectLocation("[PROJECT]", "[LOCATION]"),
+                Filter = "",
+                OrderBy = "",
+            };
+            // Make the request
+            PagedAsyncEnumerable<ListAppliedAutoProtectionPoliciesResponse, AppliedAutoProtectionPolicy> response = backupDRClient.ListAppliedAutoProtectionPoliciesAsync(request);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            await foreach (AppliedAutoProtectionPolicy item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            await foreach (ListAppliedAutoProtectionPoliciesResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (AppliedAutoProtectionPolicy item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<AppliedAutoProtectionPolicy> singlePage = await response.ReadPageAsync(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (AppliedAutoProtectionPolicy item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListAppliedAutoProtectionPolicies</summary>
+        public void ListAppliedAutoProtectionPolicies()
+        {
+            // Snippet: ListAppliedAutoProtectionPolicies(string, string, int?, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            string parent = "projects/[PROJECT]/locations/[LOCATION]";
+            // Make the request
+            PagedEnumerable<ListAppliedAutoProtectionPoliciesResponse, AppliedAutoProtectionPolicy> response = backupDRClient.ListAppliedAutoProtectionPolicies(parent);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            foreach (AppliedAutoProtectionPolicy item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            foreach (ListAppliedAutoProtectionPoliciesResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (AppliedAutoProtectionPolicy item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<AppliedAutoProtectionPolicy> singlePage = response.ReadPage(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (AppliedAutoProtectionPolicy item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListAppliedAutoProtectionPoliciesAsync</summary>
+        public async Task ListAppliedAutoProtectionPoliciesAsync()
+        {
+            // Snippet: ListAppliedAutoProtectionPoliciesAsync(string, string, int?, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            string parent = "projects/[PROJECT]/locations/[LOCATION]";
+            // Make the request
+            PagedAsyncEnumerable<ListAppliedAutoProtectionPoliciesResponse, AppliedAutoProtectionPolicy> response = backupDRClient.ListAppliedAutoProtectionPoliciesAsync(parent);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            await foreach (AppliedAutoProtectionPolicy item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            await foreach (ListAppliedAutoProtectionPoliciesResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (AppliedAutoProtectionPolicy item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<AppliedAutoProtectionPolicy> singlePage = await response.ReadPageAsync(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (AppliedAutoProtectionPolicy item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListAppliedAutoProtectionPolicies</summary>
+        public void ListAppliedAutoProtectionPoliciesResourceNames()
+        {
+            // Snippet: ListAppliedAutoProtectionPolicies(LocationName, string, int?, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            LocationName parent = LocationName.FromProjectLocation("[PROJECT]", "[LOCATION]");
+            // Make the request
+            PagedEnumerable<ListAppliedAutoProtectionPoliciesResponse, AppliedAutoProtectionPolicy> response = backupDRClient.ListAppliedAutoProtectionPolicies(parent);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            foreach (AppliedAutoProtectionPolicy item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            foreach (ListAppliedAutoProtectionPoliciesResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (AppliedAutoProtectionPolicy item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<AppliedAutoProtectionPolicy> singlePage = response.ReadPage(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (AppliedAutoProtectionPolicy item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListAppliedAutoProtectionPoliciesAsync</summary>
+        public async Task ListAppliedAutoProtectionPoliciesResourceNamesAsync()
+        {
+            // Snippet: ListAppliedAutoProtectionPoliciesAsync(LocationName, string, int?, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            LocationName parent = LocationName.FromProjectLocation("[PROJECT]", "[LOCATION]");
+            // Make the request
+            PagedAsyncEnumerable<ListAppliedAutoProtectionPoliciesResponse, AppliedAutoProtectionPolicy> response = backupDRClient.ListAppliedAutoProtectionPoliciesAsync(parent);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            await foreach (AppliedAutoProtectionPolicy item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            await foreach (ListAppliedAutoProtectionPoliciesResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (AppliedAutoProtectionPolicy item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<AppliedAutoProtectionPolicy> singlePage = await response.ReadPageAsync(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (AppliedAutoProtectionPolicy item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for InitiateDeleteAutoProtectionPolicyBinding</summary>
+        public void InitiateDeleteAutoProtectionPolicyBindingRequestObject()
+        {
+            // Snippet: InitiateDeleteAutoProtectionPolicyBinding(InitiateDeleteAutoProtectionPolicyBindingRequest, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            InitiateDeleteAutoProtectionPolicyBindingRequest request = new InitiateDeleteAutoProtectionPolicyBindingRequest
+            {
+                AutoProtectionPolicyBindingName = AutoProtectionPolicyBindingName.FromProjectLocationAutoProtectionPolicyBinding("[PROJECT]", "[LOCATION]", "[AUTO_PROTECTION_POLICY]", "[BINDING]"),
+                Etag = "",
+                RequestId = "",
+            };
+            // Make the request
+            Operation<AutoProtectionPolicyBinding, OperationMetadata> response = backupDRClient.InitiateDeleteAutoProtectionPolicyBinding(request);
+
+            // Poll until the returned long-running operation is complete
+            Operation<AutoProtectionPolicyBinding, OperationMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            AutoProtectionPolicyBinding result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<AutoProtectionPolicyBinding, OperationMetadata> retrievedResponse = backupDRClient.PollOnceInitiateDeleteAutoProtectionPolicyBinding(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                AutoProtectionPolicyBinding retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for InitiateDeleteAutoProtectionPolicyBindingAsync</summary>
+        public async Task InitiateDeleteAutoProtectionPolicyBindingRequestObjectAsync()
+        {
+            // Snippet: InitiateDeleteAutoProtectionPolicyBindingAsync(InitiateDeleteAutoProtectionPolicyBindingRequest, CallSettings)
+            // Additional: InitiateDeleteAutoProtectionPolicyBindingAsync(InitiateDeleteAutoProtectionPolicyBindingRequest, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            InitiateDeleteAutoProtectionPolicyBindingRequest request = new InitiateDeleteAutoProtectionPolicyBindingRequest
+            {
+                AutoProtectionPolicyBindingName = AutoProtectionPolicyBindingName.FromProjectLocationAutoProtectionPolicyBinding("[PROJECT]", "[LOCATION]", "[AUTO_PROTECTION_POLICY]", "[BINDING]"),
+                Etag = "",
+                RequestId = "",
+            };
+            // Make the request
+            Operation<AutoProtectionPolicyBinding, OperationMetadata> response = await backupDRClient.InitiateDeleteAutoProtectionPolicyBindingAsync(request);
+
+            // Poll until the returned long-running operation is complete
+            Operation<AutoProtectionPolicyBinding, OperationMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            AutoProtectionPolicyBinding result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<AutoProtectionPolicyBinding, OperationMetadata> retrievedResponse = await backupDRClient.PollOnceInitiateDeleteAutoProtectionPolicyBindingAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                AutoProtectionPolicyBinding retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for InitiateDeleteAutoProtectionPolicyBinding</summary>
+        public void InitiateDeleteAutoProtectionPolicyBinding()
+        {
+            // Snippet: InitiateDeleteAutoProtectionPolicyBinding(string, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            string name = "projects/[PROJECT]/locations/[LOCATION]/autoProtectionPolicies/[AUTO_PROTECTION_POLICY]/bindings/[BINDING]";
+            // Make the request
+            Operation<AutoProtectionPolicyBinding, OperationMetadata> response = backupDRClient.InitiateDeleteAutoProtectionPolicyBinding(name);
+
+            // Poll until the returned long-running operation is complete
+            Operation<AutoProtectionPolicyBinding, OperationMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            AutoProtectionPolicyBinding result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<AutoProtectionPolicyBinding, OperationMetadata> retrievedResponse = backupDRClient.PollOnceInitiateDeleteAutoProtectionPolicyBinding(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                AutoProtectionPolicyBinding retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for InitiateDeleteAutoProtectionPolicyBindingAsync</summary>
+        public async Task InitiateDeleteAutoProtectionPolicyBindingAsync()
+        {
+            // Snippet: InitiateDeleteAutoProtectionPolicyBindingAsync(string, CallSettings)
+            // Additional: InitiateDeleteAutoProtectionPolicyBindingAsync(string, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            string name = "projects/[PROJECT]/locations/[LOCATION]/autoProtectionPolicies/[AUTO_PROTECTION_POLICY]/bindings/[BINDING]";
+            // Make the request
+            Operation<AutoProtectionPolicyBinding, OperationMetadata> response = await backupDRClient.InitiateDeleteAutoProtectionPolicyBindingAsync(name);
+
+            // Poll until the returned long-running operation is complete
+            Operation<AutoProtectionPolicyBinding, OperationMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            AutoProtectionPolicyBinding result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<AutoProtectionPolicyBinding, OperationMetadata> retrievedResponse = await backupDRClient.PollOnceInitiateDeleteAutoProtectionPolicyBindingAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                AutoProtectionPolicyBinding retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for InitiateDeleteAutoProtectionPolicyBinding</summary>
+        public void InitiateDeleteAutoProtectionPolicyBindingResourceNames()
+        {
+            // Snippet: InitiateDeleteAutoProtectionPolicyBinding(AutoProtectionPolicyBindingName, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            AutoProtectionPolicyBindingName name = AutoProtectionPolicyBindingName.FromProjectLocationAutoProtectionPolicyBinding("[PROJECT]", "[LOCATION]", "[AUTO_PROTECTION_POLICY]", "[BINDING]");
+            // Make the request
+            Operation<AutoProtectionPolicyBinding, OperationMetadata> response = backupDRClient.InitiateDeleteAutoProtectionPolicyBinding(name);
+
+            // Poll until the returned long-running operation is complete
+            Operation<AutoProtectionPolicyBinding, OperationMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            AutoProtectionPolicyBinding result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<AutoProtectionPolicyBinding, OperationMetadata> retrievedResponse = backupDRClient.PollOnceInitiateDeleteAutoProtectionPolicyBinding(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                AutoProtectionPolicyBinding retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for InitiateDeleteAutoProtectionPolicyBindingAsync</summary>
+        public async Task InitiateDeleteAutoProtectionPolicyBindingResourceNamesAsync()
+        {
+            // Snippet: InitiateDeleteAutoProtectionPolicyBindingAsync(AutoProtectionPolicyBindingName, CallSettings)
+            // Additional: InitiateDeleteAutoProtectionPolicyBindingAsync(AutoProtectionPolicyBindingName, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            AutoProtectionPolicyBindingName name = AutoProtectionPolicyBindingName.FromProjectLocationAutoProtectionPolicyBinding("[PROJECT]", "[LOCATION]", "[AUTO_PROTECTION_POLICY]", "[BINDING]");
+            // Make the request
+            Operation<AutoProtectionPolicyBinding, OperationMetadata> response = await backupDRClient.InitiateDeleteAutoProtectionPolicyBindingAsync(name);
+
+            // Poll until the returned long-running operation is complete
+            Operation<AutoProtectionPolicyBinding, OperationMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            AutoProtectionPolicyBinding result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<AutoProtectionPolicyBinding, OperationMetadata> retrievedResponse = await backupDRClient.PollOnceInitiateDeleteAutoProtectionPolicyBindingAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                AutoProtectionPolicyBinding retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListBindingMatchingResources</summary>
+        public void ListBindingMatchingResourcesRequestObject()
+        {
+            // Snippet: ListBindingMatchingResources(ListBindingMatchingResourcesRequest, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            ListBindingMatchingResourcesRequest request = new ListBindingMatchingResourcesRequest
+            {
+                ParentAsAutoProtectionPolicyBindingName = AutoProtectionPolicyBindingName.FromProjectLocationAutoProtectionPolicyBinding("[PROJECT]", "[LOCATION]", "[AUTO_PROTECTION_POLICY]", "[BINDING]"),
+                Filter = "",
+                OrderBy = "",
+            };
+            // Make the request
+            PagedEnumerable<ListBindingMatchingResourcesResponse, BindingMatchingResource> response = backupDRClient.ListBindingMatchingResources(request);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            foreach (BindingMatchingResource item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            foreach (ListBindingMatchingResourcesResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (BindingMatchingResource item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<BindingMatchingResource> singlePage = response.ReadPage(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (BindingMatchingResource item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListBindingMatchingResourcesAsync</summary>
+        public async Task ListBindingMatchingResourcesRequestObjectAsync()
+        {
+            // Snippet: ListBindingMatchingResourcesAsync(ListBindingMatchingResourcesRequest, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            ListBindingMatchingResourcesRequest request = new ListBindingMatchingResourcesRequest
+            {
+                ParentAsAutoProtectionPolicyBindingName = AutoProtectionPolicyBindingName.FromProjectLocationAutoProtectionPolicyBinding("[PROJECT]", "[LOCATION]", "[AUTO_PROTECTION_POLICY]", "[BINDING]"),
+                Filter = "",
+                OrderBy = "",
+            };
+            // Make the request
+            PagedAsyncEnumerable<ListBindingMatchingResourcesResponse, BindingMatchingResource> response = backupDRClient.ListBindingMatchingResourcesAsync(request);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            await foreach (BindingMatchingResource item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            await foreach (ListBindingMatchingResourcesResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (BindingMatchingResource item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<BindingMatchingResource> singlePage = await response.ReadPageAsync(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (BindingMatchingResource item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListBindingMatchingResources</summary>
+        public void ListBindingMatchingResources()
+        {
+            // Snippet: ListBindingMatchingResources(string, string, int?, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            string parent = "projects/[PROJECT]/locations/[LOCATION]/autoProtectionPolicies/[AUTO_PROTECTION_POLICY]/bindings/[BINDING]";
+            // Make the request
+            PagedEnumerable<ListBindingMatchingResourcesResponse, BindingMatchingResource> response = backupDRClient.ListBindingMatchingResources(parent);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            foreach (BindingMatchingResource item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            foreach (ListBindingMatchingResourcesResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (BindingMatchingResource item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<BindingMatchingResource> singlePage = response.ReadPage(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (BindingMatchingResource item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListBindingMatchingResourcesAsync</summary>
+        public async Task ListBindingMatchingResourcesAsync()
+        {
+            // Snippet: ListBindingMatchingResourcesAsync(string, string, int?, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            string parent = "projects/[PROJECT]/locations/[LOCATION]/autoProtectionPolicies/[AUTO_PROTECTION_POLICY]/bindings/[BINDING]";
+            // Make the request
+            PagedAsyncEnumerable<ListBindingMatchingResourcesResponse, BindingMatchingResource> response = backupDRClient.ListBindingMatchingResourcesAsync(parent);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            await foreach (BindingMatchingResource item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            await foreach (ListBindingMatchingResourcesResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (BindingMatchingResource item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<BindingMatchingResource> singlePage = await response.ReadPageAsync(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (BindingMatchingResource item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListBindingMatchingResources</summary>
+        public void ListBindingMatchingResourcesResourceNames()
+        {
+            // Snippet: ListBindingMatchingResources(AutoProtectionPolicyBindingName, string, int?, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            AutoProtectionPolicyBindingName parent = AutoProtectionPolicyBindingName.FromProjectLocationAutoProtectionPolicyBinding("[PROJECT]", "[LOCATION]", "[AUTO_PROTECTION_POLICY]", "[BINDING]");
+            // Make the request
+            PagedEnumerable<ListBindingMatchingResourcesResponse, BindingMatchingResource> response = backupDRClient.ListBindingMatchingResources(parent);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            foreach (BindingMatchingResource item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            foreach (ListBindingMatchingResourcesResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (BindingMatchingResource item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<BindingMatchingResource> singlePage = response.ReadPage(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (BindingMatchingResource item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListBindingMatchingResourcesAsync</summary>
+        public async Task ListBindingMatchingResourcesResourceNamesAsync()
+        {
+            // Snippet: ListBindingMatchingResourcesAsync(AutoProtectionPolicyBindingName, string, int?, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            AutoProtectionPolicyBindingName parent = AutoProtectionPolicyBindingName.FromProjectLocationAutoProtectionPolicyBinding("[PROJECT]", "[LOCATION]", "[AUTO_PROTECTION_POLICY]", "[BINDING]");
+            // Make the request
+            PagedAsyncEnumerable<ListBindingMatchingResourcesResponse, BindingMatchingResource> response = backupDRClient.ListBindingMatchingResourcesAsync(parent);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            await foreach (BindingMatchingResource item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            await foreach (ListBindingMatchingResourcesResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (BindingMatchingResource item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<BindingMatchingResource> singlePage = await response.ReadPageAsync(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (BindingMatchingResource item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for CreateRestoreTemplate</summary>
+        public void CreateRestoreTemplateRequestObject()
+        {
+            // Snippet: CreateRestoreTemplate(CreateRestoreTemplateRequest, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            CreateRestoreTemplateRequest request = new CreateRestoreTemplateRequest
+            {
+                ParentAsLocationName = LocationName.FromProjectLocation("[PROJECT]", "[LOCATION]"),
+                RestoreTemplateId = "",
+                RestoreTemplate = new RestoreTemplate(),
+                RequestId = "",
+            };
+            // Make the request
+            Operation<RestoreTemplate, OperationMetadata> response = backupDRClient.CreateRestoreTemplate(request);
+
+            // Poll until the returned long-running operation is complete
+            Operation<RestoreTemplate, OperationMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            RestoreTemplate result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<RestoreTemplate, OperationMetadata> retrievedResponse = backupDRClient.PollOnceCreateRestoreTemplate(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                RestoreTemplate retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for CreateRestoreTemplateAsync</summary>
+        public async Task CreateRestoreTemplateRequestObjectAsync()
+        {
+            // Snippet: CreateRestoreTemplateAsync(CreateRestoreTemplateRequest, CallSettings)
+            // Additional: CreateRestoreTemplateAsync(CreateRestoreTemplateRequest, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            CreateRestoreTemplateRequest request = new CreateRestoreTemplateRequest
+            {
+                ParentAsLocationName = LocationName.FromProjectLocation("[PROJECT]", "[LOCATION]"),
+                RestoreTemplateId = "",
+                RestoreTemplate = new RestoreTemplate(),
+                RequestId = "",
+            };
+            // Make the request
+            Operation<RestoreTemplate, OperationMetadata> response = await backupDRClient.CreateRestoreTemplateAsync(request);
+
+            // Poll until the returned long-running operation is complete
+            Operation<RestoreTemplate, OperationMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            RestoreTemplate result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<RestoreTemplate, OperationMetadata> retrievedResponse = await backupDRClient.PollOnceCreateRestoreTemplateAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                RestoreTemplate retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for CreateRestoreTemplate</summary>
+        public void CreateRestoreTemplate()
+        {
+            // Snippet: CreateRestoreTemplate(string, RestoreTemplate, string, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            string parent = "projects/[PROJECT]/locations/[LOCATION]";
+            RestoreTemplate restoreTemplate = new RestoreTemplate();
+            string restoreTemplateId = "";
+            // Make the request
+            Operation<RestoreTemplate, OperationMetadata> response = backupDRClient.CreateRestoreTemplate(parent, restoreTemplate, restoreTemplateId);
+
+            // Poll until the returned long-running operation is complete
+            Operation<RestoreTemplate, OperationMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            RestoreTemplate result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<RestoreTemplate, OperationMetadata> retrievedResponse = backupDRClient.PollOnceCreateRestoreTemplate(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                RestoreTemplate retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for CreateRestoreTemplateAsync</summary>
+        public async Task CreateRestoreTemplateAsync()
+        {
+            // Snippet: CreateRestoreTemplateAsync(string, RestoreTemplate, string, CallSettings)
+            // Additional: CreateRestoreTemplateAsync(string, RestoreTemplate, string, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            string parent = "projects/[PROJECT]/locations/[LOCATION]";
+            RestoreTemplate restoreTemplate = new RestoreTemplate();
+            string restoreTemplateId = "";
+            // Make the request
+            Operation<RestoreTemplate, OperationMetadata> response = await backupDRClient.CreateRestoreTemplateAsync(parent, restoreTemplate, restoreTemplateId);
+
+            // Poll until the returned long-running operation is complete
+            Operation<RestoreTemplate, OperationMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            RestoreTemplate result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<RestoreTemplate, OperationMetadata> retrievedResponse = await backupDRClient.PollOnceCreateRestoreTemplateAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                RestoreTemplate retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for CreateRestoreTemplate</summary>
+        public void CreateRestoreTemplateResourceNames()
+        {
+            // Snippet: CreateRestoreTemplate(LocationName, RestoreTemplate, string, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            LocationName parent = LocationName.FromProjectLocation("[PROJECT]", "[LOCATION]");
+            RestoreTemplate restoreTemplate = new RestoreTemplate();
+            string restoreTemplateId = "";
+            // Make the request
+            Operation<RestoreTemplate, OperationMetadata> response = backupDRClient.CreateRestoreTemplate(parent, restoreTemplate, restoreTemplateId);
+
+            // Poll until the returned long-running operation is complete
+            Operation<RestoreTemplate, OperationMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            RestoreTemplate result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<RestoreTemplate, OperationMetadata> retrievedResponse = backupDRClient.PollOnceCreateRestoreTemplate(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                RestoreTemplate retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for CreateRestoreTemplateAsync</summary>
+        public async Task CreateRestoreTemplateResourceNamesAsync()
+        {
+            // Snippet: CreateRestoreTemplateAsync(LocationName, RestoreTemplate, string, CallSettings)
+            // Additional: CreateRestoreTemplateAsync(LocationName, RestoreTemplate, string, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            LocationName parent = LocationName.FromProjectLocation("[PROJECT]", "[LOCATION]");
+            RestoreTemplate restoreTemplate = new RestoreTemplate();
+            string restoreTemplateId = "";
+            // Make the request
+            Operation<RestoreTemplate, OperationMetadata> response = await backupDRClient.CreateRestoreTemplateAsync(parent, restoreTemplate, restoreTemplateId);
+
+            // Poll until the returned long-running operation is complete
+            Operation<RestoreTemplate, OperationMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            RestoreTemplate result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<RestoreTemplate, OperationMetadata> retrievedResponse = await backupDRClient.PollOnceCreateRestoreTemplateAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                RestoreTemplate retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for GetRestoreTemplate</summary>
+        public void GetRestoreTemplateRequestObject()
+        {
+            // Snippet: GetRestoreTemplate(GetRestoreTemplateRequest, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            GetRestoreTemplateRequest request = new GetRestoreTemplateRequest
+            {
+                RestoreTemplateName = RestoreTemplateName.FromProjectLocationRestoreTemplate("[PROJECT]", "[LOCATION]", "[RESTORE_TEMPLATE]"),
+            };
+            // Make the request
+            RestoreTemplate response = backupDRClient.GetRestoreTemplate(request);
+            // End snippet
+        }
+
+        /// <summary>Snippet for GetRestoreTemplateAsync</summary>
+        public async Task GetRestoreTemplateRequestObjectAsync()
+        {
+            // Snippet: GetRestoreTemplateAsync(GetRestoreTemplateRequest, CallSettings)
+            // Additional: GetRestoreTemplateAsync(GetRestoreTemplateRequest, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            GetRestoreTemplateRequest request = new GetRestoreTemplateRequest
+            {
+                RestoreTemplateName = RestoreTemplateName.FromProjectLocationRestoreTemplate("[PROJECT]", "[LOCATION]", "[RESTORE_TEMPLATE]"),
+            };
+            // Make the request
+            RestoreTemplate response = await backupDRClient.GetRestoreTemplateAsync(request);
+            // End snippet
+        }
+
+        /// <summary>Snippet for GetRestoreTemplate</summary>
+        public void GetRestoreTemplate()
+        {
+            // Snippet: GetRestoreTemplate(string, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            string name = "projects/[PROJECT]/locations/[LOCATION]/restoreTemplates/[RESTORE_TEMPLATE]";
+            // Make the request
+            RestoreTemplate response = backupDRClient.GetRestoreTemplate(name);
+            // End snippet
+        }
+
+        /// <summary>Snippet for GetRestoreTemplateAsync</summary>
+        public async Task GetRestoreTemplateAsync()
+        {
+            // Snippet: GetRestoreTemplateAsync(string, CallSettings)
+            // Additional: GetRestoreTemplateAsync(string, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            string name = "projects/[PROJECT]/locations/[LOCATION]/restoreTemplates/[RESTORE_TEMPLATE]";
+            // Make the request
+            RestoreTemplate response = await backupDRClient.GetRestoreTemplateAsync(name);
+            // End snippet
+        }
+
+        /// <summary>Snippet for GetRestoreTemplate</summary>
+        public void GetRestoreTemplateResourceNames()
+        {
+            // Snippet: GetRestoreTemplate(RestoreTemplateName, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            RestoreTemplateName name = RestoreTemplateName.FromProjectLocationRestoreTemplate("[PROJECT]", "[LOCATION]", "[RESTORE_TEMPLATE]");
+            // Make the request
+            RestoreTemplate response = backupDRClient.GetRestoreTemplate(name);
+            // End snippet
+        }
+
+        /// <summary>Snippet for GetRestoreTemplateAsync</summary>
+        public async Task GetRestoreTemplateResourceNamesAsync()
+        {
+            // Snippet: GetRestoreTemplateAsync(RestoreTemplateName, CallSettings)
+            // Additional: GetRestoreTemplateAsync(RestoreTemplateName, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            RestoreTemplateName name = RestoreTemplateName.FromProjectLocationRestoreTemplate("[PROJECT]", "[LOCATION]", "[RESTORE_TEMPLATE]");
+            // Make the request
+            RestoreTemplate response = await backupDRClient.GetRestoreTemplateAsync(name);
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListRestoreTemplates</summary>
+        public void ListRestoreTemplatesRequestObject()
+        {
+            // Snippet: ListRestoreTemplates(ListRestoreTemplatesRequest, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            ListRestoreTemplatesRequest request = new ListRestoreTemplatesRequest
+            {
+                ParentAsLocationName = LocationName.FromProjectLocation("[PROJECT]", "[LOCATION]"),
+                Filter = "",
+                OrderBy = "",
+            };
+            // Make the request
+            PagedEnumerable<ListRestoreTemplatesResponse, RestoreTemplate> response = backupDRClient.ListRestoreTemplates(request);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            foreach (RestoreTemplate item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            foreach (ListRestoreTemplatesResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (RestoreTemplate item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<RestoreTemplate> singlePage = response.ReadPage(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (RestoreTemplate item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListRestoreTemplatesAsync</summary>
+        public async Task ListRestoreTemplatesRequestObjectAsync()
+        {
+            // Snippet: ListRestoreTemplatesAsync(ListRestoreTemplatesRequest, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            ListRestoreTemplatesRequest request = new ListRestoreTemplatesRequest
+            {
+                ParentAsLocationName = LocationName.FromProjectLocation("[PROJECT]", "[LOCATION]"),
+                Filter = "",
+                OrderBy = "",
+            };
+            // Make the request
+            PagedAsyncEnumerable<ListRestoreTemplatesResponse, RestoreTemplate> response = backupDRClient.ListRestoreTemplatesAsync(request);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            await foreach (RestoreTemplate item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            await foreach (ListRestoreTemplatesResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (RestoreTemplate item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<RestoreTemplate> singlePage = await response.ReadPageAsync(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (RestoreTemplate item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListRestoreTemplates</summary>
+        public void ListRestoreTemplates()
+        {
+            // Snippet: ListRestoreTemplates(string, string, int?, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            string parent = "projects/[PROJECT]/locations/[LOCATION]";
+            // Make the request
+            PagedEnumerable<ListRestoreTemplatesResponse, RestoreTemplate> response = backupDRClient.ListRestoreTemplates(parent);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            foreach (RestoreTemplate item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            foreach (ListRestoreTemplatesResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (RestoreTemplate item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<RestoreTemplate> singlePage = response.ReadPage(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (RestoreTemplate item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListRestoreTemplatesAsync</summary>
+        public async Task ListRestoreTemplatesAsync()
+        {
+            // Snippet: ListRestoreTemplatesAsync(string, string, int?, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            string parent = "projects/[PROJECT]/locations/[LOCATION]";
+            // Make the request
+            PagedAsyncEnumerable<ListRestoreTemplatesResponse, RestoreTemplate> response = backupDRClient.ListRestoreTemplatesAsync(parent);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            await foreach (RestoreTemplate item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            await foreach (ListRestoreTemplatesResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (RestoreTemplate item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<RestoreTemplate> singlePage = await response.ReadPageAsync(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (RestoreTemplate item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListRestoreTemplates</summary>
+        public void ListRestoreTemplatesResourceNames()
+        {
+            // Snippet: ListRestoreTemplates(LocationName, string, int?, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            LocationName parent = LocationName.FromProjectLocation("[PROJECT]", "[LOCATION]");
+            // Make the request
+            PagedEnumerable<ListRestoreTemplatesResponse, RestoreTemplate> response = backupDRClient.ListRestoreTemplates(parent);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            foreach (RestoreTemplate item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            foreach (ListRestoreTemplatesResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (RestoreTemplate item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<RestoreTemplate> singlePage = response.ReadPage(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (RestoreTemplate item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListRestoreTemplatesAsync</summary>
+        public async Task ListRestoreTemplatesResourceNamesAsync()
+        {
+            // Snippet: ListRestoreTemplatesAsync(LocationName, string, int?, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            LocationName parent = LocationName.FromProjectLocation("[PROJECT]", "[LOCATION]");
+            // Make the request
+            PagedAsyncEnumerable<ListRestoreTemplatesResponse, RestoreTemplate> response = backupDRClient.ListRestoreTemplatesAsync(parent);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            await foreach (RestoreTemplate item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            await foreach (ListRestoreTemplatesResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (RestoreTemplate item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<RestoreTemplate> singlePage = await response.ReadPageAsync(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (RestoreTemplate item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for UpdateRestoreTemplate</summary>
+        public void UpdateRestoreTemplateRequestObject()
+        {
+            // Snippet: UpdateRestoreTemplate(UpdateRestoreTemplateRequest, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            UpdateRestoreTemplateRequest request = new UpdateRestoreTemplateRequest
+            {
+                UpdateMask = new FieldMask(),
+                RestoreTemplate = new RestoreTemplate(),
+                RequestId = "",
+                ValidateOnly = false,
+            };
+            // Make the request
+            Operation<RestoreTemplate, OperationMetadata> response = backupDRClient.UpdateRestoreTemplate(request);
+
+            // Poll until the returned long-running operation is complete
+            Operation<RestoreTemplate, OperationMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            RestoreTemplate result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<RestoreTemplate, OperationMetadata> retrievedResponse = backupDRClient.PollOnceUpdateRestoreTemplate(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                RestoreTemplate retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for UpdateRestoreTemplateAsync</summary>
+        public async Task UpdateRestoreTemplateRequestObjectAsync()
+        {
+            // Snippet: UpdateRestoreTemplateAsync(UpdateRestoreTemplateRequest, CallSettings)
+            // Additional: UpdateRestoreTemplateAsync(UpdateRestoreTemplateRequest, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            UpdateRestoreTemplateRequest request = new UpdateRestoreTemplateRequest
+            {
+                UpdateMask = new FieldMask(),
+                RestoreTemplate = new RestoreTemplate(),
+                RequestId = "",
+                ValidateOnly = false,
+            };
+            // Make the request
+            Operation<RestoreTemplate, OperationMetadata> response = await backupDRClient.UpdateRestoreTemplateAsync(request);
+
+            // Poll until the returned long-running operation is complete
+            Operation<RestoreTemplate, OperationMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            RestoreTemplate result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<RestoreTemplate, OperationMetadata> retrievedResponse = await backupDRClient.PollOnceUpdateRestoreTemplateAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                RestoreTemplate retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for UpdateRestoreTemplate</summary>
+        public void UpdateRestoreTemplate()
+        {
+            // Snippet: UpdateRestoreTemplate(RestoreTemplate, FieldMask, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            RestoreTemplate restoreTemplate = new RestoreTemplate();
+            FieldMask updateMask = new FieldMask();
+            // Make the request
+            Operation<RestoreTemplate, OperationMetadata> response = backupDRClient.UpdateRestoreTemplate(restoreTemplate, updateMask);
+
+            // Poll until the returned long-running operation is complete
+            Operation<RestoreTemplate, OperationMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            RestoreTemplate result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<RestoreTemplate, OperationMetadata> retrievedResponse = backupDRClient.PollOnceUpdateRestoreTemplate(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                RestoreTemplate retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for UpdateRestoreTemplateAsync</summary>
+        public async Task UpdateRestoreTemplateAsync()
+        {
+            // Snippet: UpdateRestoreTemplateAsync(RestoreTemplate, FieldMask, CallSettings)
+            // Additional: UpdateRestoreTemplateAsync(RestoreTemplate, FieldMask, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            RestoreTemplate restoreTemplate = new RestoreTemplate();
+            FieldMask updateMask = new FieldMask();
+            // Make the request
+            Operation<RestoreTemplate, OperationMetadata> response = await backupDRClient.UpdateRestoreTemplateAsync(restoreTemplate, updateMask);
+
+            // Poll until the returned long-running operation is complete
+            Operation<RestoreTemplate, OperationMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            RestoreTemplate result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<RestoreTemplate, OperationMetadata> retrievedResponse = await backupDRClient.PollOnceUpdateRestoreTemplateAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                RestoreTemplate retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for DeleteRestoreTemplate</summary>
+        public void DeleteRestoreTemplateRequestObject()
+        {
+            // Snippet: DeleteRestoreTemplate(DeleteRestoreTemplateRequest, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            DeleteRestoreTemplateRequest request = new DeleteRestoreTemplateRequest
+            {
+                RestoreTemplateName = RestoreTemplateName.FromProjectLocationRestoreTemplate("[PROJECT]", "[LOCATION]", "[RESTORE_TEMPLATE]"),
+                RequestId = "",
+                Force = false,
+            };
+            // Make the request
+            Operation<Empty, OperationMetadata> response = backupDRClient.DeleteRestoreTemplate(request);
+
+            // Poll until the returned long-running operation is complete
+            Operation<Empty, OperationMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            Empty result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<Empty, OperationMetadata> retrievedResponse = backupDRClient.PollOnceDeleteRestoreTemplate(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                Empty retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for DeleteRestoreTemplateAsync</summary>
+        public async Task DeleteRestoreTemplateRequestObjectAsync()
+        {
+            // Snippet: DeleteRestoreTemplateAsync(DeleteRestoreTemplateRequest, CallSettings)
+            // Additional: DeleteRestoreTemplateAsync(DeleteRestoreTemplateRequest, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            DeleteRestoreTemplateRequest request = new DeleteRestoreTemplateRequest
+            {
+                RestoreTemplateName = RestoreTemplateName.FromProjectLocationRestoreTemplate("[PROJECT]", "[LOCATION]", "[RESTORE_TEMPLATE]"),
+                RequestId = "",
+                Force = false,
+            };
+            // Make the request
+            Operation<Empty, OperationMetadata> response = await backupDRClient.DeleteRestoreTemplateAsync(request);
+
+            // Poll until the returned long-running operation is complete
+            Operation<Empty, OperationMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            Empty result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<Empty, OperationMetadata> retrievedResponse = await backupDRClient.PollOnceDeleteRestoreTemplateAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                Empty retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for DeleteRestoreTemplate</summary>
+        public void DeleteRestoreTemplate()
+        {
+            // Snippet: DeleteRestoreTemplate(string, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            string name = "projects/[PROJECT]/locations/[LOCATION]/restoreTemplates/[RESTORE_TEMPLATE]";
+            // Make the request
+            Operation<Empty, OperationMetadata> response = backupDRClient.DeleteRestoreTemplate(name);
+
+            // Poll until the returned long-running operation is complete
+            Operation<Empty, OperationMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            Empty result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<Empty, OperationMetadata> retrievedResponse = backupDRClient.PollOnceDeleteRestoreTemplate(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                Empty retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for DeleteRestoreTemplateAsync</summary>
+        public async Task DeleteRestoreTemplateAsync()
+        {
+            // Snippet: DeleteRestoreTemplateAsync(string, CallSettings)
+            // Additional: DeleteRestoreTemplateAsync(string, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            string name = "projects/[PROJECT]/locations/[LOCATION]/restoreTemplates/[RESTORE_TEMPLATE]";
+            // Make the request
+            Operation<Empty, OperationMetadata> response = await backupDRClient.DeleteRestoreTemplateAsync(name);
+
+            // Poll until the returned long-running operation is complete
+            Operation<Empty, OperationMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            Empty result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<Empty, OperationMetadata> retrievedResponse = await backupDRClient.PollOnceDeleteRestoreTemplateAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                Empty retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for DeleteRestoreTemplate</summary>
+        public void DeleteRestoreTemplateResourceNames()
+        {
+            // Snippet: DeleteRestoreTemplate(RestoreTemplateName, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            RestoreTemplateName name = RestoreTemplateName.FromProjectLocationRestoreTemplate("[PROJECT]", "[LOCATION]", "[RESTORE_TEMPLATE]");
+            // Make the request
+            Operation<Empty, OperationMetadata> response = backupDRClient.DeleteRestoreTemplate(name);
+
+            // Poll until the returned long-running operation is complete
+            Operation<Empty, OperationMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            Empty result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<Empty, OperationMetadata> retrievedResponse = backupDRClient.PollOnceDeleteRestoreTemplate(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                Empty retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for DeleteRestoreTemplateAsync</summary>
+        public async Task DeleteRestoreTemplateResourceNamesAsync()
+        {
+            // Snippet: DeleteRestoreTemplateAsync(RestoreTemplateName, CallSettings)
+            // Additional: DeleteRestoreTemplateAsync(RestoreTemplateName, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            RestoreTemplateName name = RestoreTemplateName.FromProjectLocationRestoreTemplate("[PROJECT]", "[LOCATION]", "[RESTORE_TEMPLATE]");
+            // Make the request
+            Operation<Empty, OperationMetadata> response = await backupDRClient.DeleteRestoreTemplateAsync(name);
+
+            // Poll until the returned long-running operation is complete
+            Operation<Empty, OperationMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            Empty result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<Empty, OperationMetadata> retrievedResponse = await backupDRClient.PollOnceDeleteRestoreTemplateAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                Empty retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for RunRestoreTemplate</summary>
+        public void RunRestoreTemplateRequestObject()
+        {
+            // Snippet: RunRestoreTemplate(RunRestoreTemplateRequest, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            RunRestoreTemplateRequest request = new RunRestoreTemplateRequest
+            {
+                RestoreTemplateName = RestoreTemplateName.FromProjectLocationRestoreTemplate("[PROJECT]", "[LOCATION]", "[RESTORE_TEMPLATE]"),
+                BackupAsBackupName = BackupName.FromProjectLocationBackupvaultDatasourceBackup("[PROJECT]", "[LOCATION]", "[BACKUPVAULT]", "[DATASOURCE]", "[BACKUP]"),
+                RequestId = "",
+            };
+            // Make the request
+            Operation<RunRestoreTemplateResponse, OperationMetadata> response = backupDRClient.RunRestoreTemplate(request);
+
+            // Poll until the returned long-running operation is complete
+            Operation<RunRestoreTemplateResponse, OperationMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            RunRestoreTemplateResponse result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<RunRestoreTemplateResponse, OperationMetadata> retrievedResponse = backupDRClient.PollOnceRunRestoreTemplate(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                RunRestoreTemplateResponse retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for RunRestoreTemplateAsync</summary>
+        public async Task RunRestoreTemplateRequestObjectAsync()
+        {
+            // Snippet: RunRestoreTemplateAsync(RunRestoreTemplateRequest, CallSettings)
+            // Additional: RunRestoreTemplateAsync(RunRestoreTemplateRequest, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            RunRestoreTemplateRequest request = new RunRestoreTemplateRequest
+            {
+                RestoreTemplateName = RestoreTemplateName.FromProjectLocationRestoreTemplate("[PROJECT]", "[LOCATION]", "[RESTORE_TEMPLATE]"),
+                BackupAsBackupName = BackupName.FromProjectLocationBackupvaultDatasourceBackup("[PROJECT]", "[LOCATION]", "[BACKUPVAULT]", "[DATASOURCE]", "[BACKUP]"),
+                RequestId = "",
+            };
+            // Make the request
+            Operation<RunRestoreTemplateResponse, OperationMetadata> response = await backupDRClient.RunRestoreTemplateAsync(request);
+
+            // Poll until the returned long-running operation is complete
+            Operation<RunRestoreTemplateResponse, OperationMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            RunRestoreTemplateResponse result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<RunRestoreTemplateResponse, OperationMetadata> retrievedResponse = await backupDRClient.PollOnceRunRestoreTemplateAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                RunRestoreTemplateResponse retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for RunRestoreTemplate</summary>
+        public void RunRestoreTemplate()
+        {
+            // Snippet: RunRestoreTemplate(string, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            string name = "projects/[PROJECT]/locations/[LOCATION]/restoreTemplates/[RESTORE_TEMPLATE]";
+            // Make the request
+            Operation<RunRestoreTemplateResponse, OperationMetadata> response = backupDRClient.RunRestoreTemplate(name);
+
+            // Poll until the returned long-running operation is complete
+            Operation<RunRestoreTemplateResponse, OperationMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            RunRestoreTemplateResponse result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<RunRestoreTemplateResponse, OperationMetadata> retrievedResponse = backupDRClient.PollOnceRunRestoreTemplate(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                RunRestoreTemplateResponse retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for RunRestoreTemplateAsync</summary>
+        public async Task RunRestoreTemplateAsync()
+        {
+            // Snippet: RunRestoreTemplateAsync(string, CallSettings)
+            // Additional: RunRestoreTemplateAsync(string, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            string name = "projects/[PROJECT]/locations/[LOCATION]/restoreTemplates/[RESTORE_TEMPLATE]";
+            // Make the request
+            Operation<RunRestoreTemplateResponse, OperationMetadata> response = await backupDRClient.RunRestoreTemplateAsync(name);
+
+            // Poll until the returned long-running operation is complete
+            Operation<RunRestoreTemplateResponse, OperationMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            RunRestoreTemplateResponse result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<RunRestoreTemplateResponse, OperationMetadata> retrievedResponse = await backupDRClient.PollOnceRunRestoreTemplateAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                RunRestoreTemplateResponse retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for RunRestoreTemplate</summary>
+        public void RunRestoreTemplateResourceNames()
+        {
+            // Snippet: RunRestoreTemplate(RestoreTemplateName, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            RestoreTemplateName name = RestoreTemplateName.FromProjectLocationRestoreTemplate("[PROJECT]", "[LOCATION]", "[RESTORE_TEMPLATE]");
+            // Make the request
+            Operation<RunRestoreTemplateResponse, OperationMetadata> response = backupDRClient.RunRestoreTemplate(name);
+
+            // Poll until the returned long-running operation is complete
+            Operation<RunRestoreTemplateResponse, OperationMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            RunRestoreTemplateResponse result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<RunRestoreTemplateResponse, OperationMetadata> retrievedResponse = backupDRClient.PollOnceRunRestoreTemplate(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                RunRestoreTemplateResponse retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for RunRestoreTemplateAsync</summary>
+        public async Task RunRestoreTemplateResourceNamesAsync()
+        {
+            // Snippet: RunRestoreTemplateAsync(RestoreTemplateName, CallSettings)
+            // Additional: RunRestoreTemplateAsync(RestoreTemplateName, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            RestoreTemplateName name = RestoreTemplateName.FromProjectLocationRestoreTemplate("[PROJECT]", "[LOCATION]", "[RESTORE_TEMPLATE]");
+            // Make the request
+            Operation<RunRestoreTemplateResponse, OperationMetadata> response = await backupDRClient.RunRestoreTemplateAsync(name);
+
+            // Poll until the returned long-running operation is complete
+            Operation<RunRestoreTemplateResponse, OperationMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            RunRestoreTemplateResponse result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<RunRestoreTemplateResponse, OperationMetadata> retrievedResponse = await backupDRClient.PollOnceRunRestoreTemplateAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                RunRestoreTemplateResponse retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for GetRestoreTemplateExecution</summary>
+        public void GetRestoreTemplateExecutionRequestObject()
+        {
+            // Snippet: GetRestoreTemplateExecution(GetRestoreTemplateExecutionRequest, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            GetRestoreTemplateExecutionRequest request = new GetRestoreTemplateExecutionRequest
+            {
+                RestoreTemplateExecutionName = RestoreTemplateExecutionName.FromProjectLocationRestoreTemplateExecution("[PROJECT]", "[LOCATION]", "[RESTORE_TEMPLATE]", "[EXECUTION]"),
+            };
+            // Make the request
+            RestoreTemplateExecution response = backupDRClient.GetRestoreTemplateExecution(request);
+            // End snippet
+        }
+
+        /// <summary>Snippet for GetRestoreTemplateExecutionAsync</summary>
+        public async Task GetRestoreTemplateExecutionRequestObjectAsync()
+        {
+            // Snippet: GetRestoreTemplateExecutionAsync(GetRestoreTemplateExecutionRequest, CallSettings)
+            // Additional: GetRestoreTemplateExecutionAsync(GetRestoreTemplateExecutionRequest, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            GetRestoreTemplateExecutionRequest request = new GetRestoreTemplateExecutionRequest
+            {
+                RestoreTemplateExecutionName = RestoreTemplateExecutionName.FromProjectLocationRestoreTemplateExecution("[PROJECT]", "[LOCATION]", "[RESTORE_TEMPLATE]", "[EXECUTION]"),
+            };
+            // Make the request
+            RestoreTemplateExecution response = await backupDRClient.GetRestoreTemplateExecutionAsync(request);
+            // End snippet
+        }
+
+        /// <summary>Snippet for GetRestoreTemplateExecution</summary>
+        public void GetRestoreTemplateExecution()
+        {
+            // Snippet: GetRestoreTemplateExecution(string, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            string name = "projects/[PROJECT]/locations/[LOCATION]/restoreTemplates/[RESTORE_TEMPLATE]/executions/[EXECUTION]";
+            // Make the request
+            RestoreTemplateExecution response = backupDRClient.GetRestoreTemplateExecution(name);
+            // End snippet
+        }
+
+        /// <summary>Snippet for GetRestoreTemplateExecutionAsync</summary>
+        public async Task GetRestoreTemplateExecutionAsync()
+        {
+            // Snippet: GetRestoreTemplateExecutionAsync(string, CallSettings)
+            // Additional: GetRestoreTemplateExecutionAsync(string, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            string name = "projects/[PROJECT]/locations/[LOCATION]/restoreTemplates/[RESTORE_TEMPLATE]/executions/[EXECUTION]";
+            // Make the request
+            RestoreTemplateExecution response = await backupDRClient.GetRestoreTemplateExecutionAsync(name);
+            // End snippet
+        }
+
+        /// <summary>Snippet for GetRestoreTemplateExecution</summary>
+        public void GetRestoreTemplateExecutionResourceNames()
+        {
+            // Snippet: GetRestoreTemplateExecution(RestoreTemplateExecutionName, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            RestoreTemplateExecutionName name = RestoreTemplateExecutionName.FromProjectLocationRestoreTemplateExecution("[PROJECT]", "[LOCATION]", "[RESTORE_TEMPLATE]", "[EXECUTION]");
+            // Make the request
+            RestoreTemplateExecution response = backupDRClient.GetRestoreTemplateExecution(name);
+            // End snippet
+        }
+
+        /// <summary>Snippet for GetRestoreTemplateExecutionAsync</summary>
+        public async Task GetRestoreTemplateExecutionResourceNamesAsync()
+        {
+            // Snippet: GetRestoreTemplateExecutionAsync(RestoreTemplateExecutionName, CallSettings)
+            // Additional: GetRestoreTemplateExecutionAsync(RestoreTemplateExecutionName, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            RestoreTemplateExecutionName name = RestoreTemplateExecutionName.FromProjectLocationRestoreTemplateExecution("[PROJECT]", "[LOCATION]", "[RESTORE_TEMPLATE]", "[EXECUTION]");
+            // Make the request
+            RestoreTemplateExecution response = await backupDRClient.GetRestoreTemplateExecutionAsync(name);
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListRestoreTemplateExecutions</summary>
+        public void ListRestoreTemplateExecutionsRequestObject()
+        {
+            // Snippet: ListRestoreTemplateExecutions(ListRestoreTemplateExecutionsRequest, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            ListRestoreTemplateExecutionsRequest request = new ListRestoreTemplateExecutionsRequest
+            {
+                ParentAsRestoreTemplateName = RestoreTemplateName.FromProjectLocationRestoreTemplate("[PROJECT]", "[LOCATION]", "[RESTORE_TEMPLATE]"),
+                Filter = "",
+                OrderBy = "",
+            };
+            // Make the request
+            PagedEnumerable<ListRestoreTemplateExecutionsResponse, RestoreTemplateExecution> response = backupDRClient.ListRestoreTemplateExecutions(request);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            foreach (RestoreTemplateExecution item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            foreach (ListRestoreTemplateExecutionsResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (RestoreTemplateExecution item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<RestoreTemplateExecution> singlePage = response.ReadPage(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (RestoreTemplateExecution item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListRestoreTemplateExecutionsAsync</summary>
+        public async Task ListRestoreTemplateExecutionsRequestObjectAsync()
+        {
+            // Snippet: ListRestoreTemplateExecutionsAsync(ListRestoreTemplateExecutionsRequest, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            ListRestoreTemplateExecutionsRequest request = new ListRestoreTemplateExecutionsRequest
+            {
+                ParentAsRestoreTemplateName = RestoreTemplateName.FromProjectLocationRestoreTemplate("[PROJECT]", "[LOCATION]", "[RESTORE_TEMPLATE]"),
+                Filter = "",
+                OrderBy = "",
+            };
+            // Make the request
+            PagedAsyncEnumerable<ListRestoreTemplateExecutionsResponse, RestoreTemplateExecution> response = backupDRClient.ListRestoreTemplateExecutionsAsync(request);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            await foreach (RestoreTemplateExecution item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            await foreach (ListRestoreTemplateExecutionsResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (RestoreTemplateExecution item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<RestoreTemplateExecution> singlePage = await response.ReadPageAsync(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (RestoreTemplateExecution item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListRestoreTemplateExecutions</summary>
+        public void ListRestoreTemplateExecutions()
+        {
+            // Snippet: ListRestoreTemplateExecutions(string, string, int?, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            string parent = "projects/[PROJECT]/locations/[LOCATION]/restoreTemplates/[RESTORE_TEMPLATE]";
+            // Make the request
+            PagedEnumerable<ListRestoreTemplateExecutionsResponse, RestoreTemplateExecution> response = backupDRClient.ListRestoreTemplateExecutions(parent);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            foreach (RestoreTemplateExecution item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            foreach (ListRestoreTemplateExecutionsResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (RestoreTemplateExecution item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<RestoreTemplateExecution> singlePage = response.ReadPage(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (RestoreTemplateExecution item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListRestoreTemplateExecutionsAsync</summary>
+        public async Task ListRestoreTemplateExecutionsAsync()
+        {
+            // Snippet: ListRestoreTemplateExecutionsAsync(string, string, int?, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            string parent = "projects/[PROJECT]/locations/[LOCATION]/restoreTemplates/[RESTORE_TEMPLATE]";
+            // Make the request
+            PagedAsyncEnumerable<ListRestoreTemplateExecutionsResponse, RestoreTemplateExecution> response = backupDRClient.ListRestoreTemplateExecutionsAsync(parent);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            await foreach (RestoreTemplateExecution item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            await foreach (ListRestoreTemplateExecutionsResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (RestoreTemplateExecution item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<RestoreTemplateExecution> singlePage = await response.ReadPageAsync(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (RestoreTemplateExecution item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListRestoreTemplateExecutions</summary>
+        public void ListRestoreTemplateExecutionsResourceNames()
+        {
+            // Snippet: ListRestoreTemplateExecutions(RestoreTemplateName, string, int?, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            RestoreTemplateName parent = RestoreTemplateName.FromProjectLocationRestoreTemplate("[PROJECT]", "[LOCATION]", "[RESTORE_TEMPLATE]");
+            // Make the request
+            PagedEnumerable<ListRestoreTemplateExecutionsResponse, RestoreTemplateExecution> response = backupDRClient.ListRestoreTemplateExecutions(parent);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            foreach (RestoreTemplateExecution item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            foreach (ListRestoreTemplateExecutionsResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (RestoreTemplateExecution item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<RestoreTemplateExecution> singlePage = response.ReadPage(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (RestoreTemplateExecution item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListRestoreTemplateExecutionsAsync</summary>
+        public async Task ListRestoreTemplateExecutionsResourceNamesAsync()
+        {
+            // Snippet: ListRestoreTemplateExecutionsAsync(RestoreTemplateName, string, int?, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            RestoreTemplateName parent = RestoreTemplateName.FromProjectLocationRestoreTemplate("[PROJECT]", "[LOCATION]", "[RESTORE_TEMPLATE]");
+            // Make the request
+            PagedAsyncEnumerable<ListRestoreTemplateExecutionsResponse, RestoreTemplateExecution> response = backupDRClient.ListRestoreTemplateExecutionsAsync(parent);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            await foreach (RestoreTemplateExecution item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            await foreach (ListRestoreTemplateExecutionsResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (RestoreTemplateExecution item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<RestoreTemplateExecution> singlePage = await response.ReadPageAsync(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (RestoreTemplateExecution item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for TriggerRestoreCleanup</summary>
+        public void TriggerRestoreCleanupRequestObject()
+        {
+            // Snippet: TriggerRestoreCleanup(TriggerRestoreCleanupRequest, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            TriggerRestoreCleanupRequest request = new TriggerRestoreCleanupRequest
+            {
+                RestoreTemplateExecutionName = RestoreTemplateExecutionName.FromProjectLocationRestoreTemplateExecution("[PROJECT]", "[LOCATION]", "[RESTORE_TEMPLATE]", "[EXECUTION]"),
+                RequestId = "",
+            };
+            // Make the request
+            Operation<RestoreTemplateExecution, OperationMetadata> response = backupDRClient.TriggerRestoreCleanup(request);
+
+            // Poll until the returned long-running operation is complete
+            Operation<RestoreTemplateExecution, OperationMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            RestoreTemplateExecution result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<RestoreTemplateExecution, OperationMetadata> retrievedResponse = backupDRClient.PollOnceTriggerRestoreCleanup(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                RestoreTemplateExecution retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for TriggerRestoreCleanupAsync</summary>
+        public async Task TriggerRestoreCleanupRequestObjectAsync()
+        {
+            // Snippet: TriggerRestoreCleanupAsync(TriggerRestoreCleanupRequest, CallSettings)
+            // Additional: TriggerRestoreCleanupAsync(TriggerRestoreCleanupRequest, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            TriggerRestoreCleanupRequest request = new TriggerRestoreCleanupRequest
+            {
+                RestoreTemplateExecutionName = RestoreTemplateExecutionName.FromProjectLocationRestoreTemplateExecution("[PROJECT]", "[LOCATION]", "[RESTORE_TEMPLATE]", "[EXECUTION]"),
+                RequestId = "",
+            };
+            // Make the request
+            Operation<RestoreTemplateExecution, OperationMetadata> response = await backupDRClient.TriggerRestoreCleanupAsync(request);
+
+            // Poll until the returned long-running operation is complete
+            Operation<RestoreTemplateExecution, OperationMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            RestoreTemplateExecution result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<RestoreTemplateExecution, OperationMetadata> retrievedResponse = await backupDRClient.PollOnceTriggerRestoreCleanupAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                RestoreTemplateExecution retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for TriggerRestoreCleanup</summary>
+        public void TriggerRestoreCleanup()
+        {
+            // Snippet: TriggerRestoreCleanup(string, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            string name = "projects/[PROJECT]/locations/[LOCATION]/restoreTemplates/[RESTORE_TEMPLATE]/executions/[EXECUTION]";
+            // Make the request
+            Operation<RestoreTemplateExecution, OperationMetadata> response = backupDRClient.TriggerRestoreCleanup(name);
+
+            // Poll until the returned long-running operation is complete
+            Operation<RestoreTemplateExecution, OperationMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            RestoreTemplateExecution result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<RestoreTemplateExecution, OperationMetadata> retrievedResponse = backupDRClient.PollOnceTriggerRestoreCleanup(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                RestoreTemplateExecution retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for TriggerRestoreCleanupAsync</summary>
+        public async Task TriggerRestoreCleanupAsync()
+        {
+            // Snippet: TriggerRestoreCleanupAsync(string, CallSettings)
+            // Additional: TriggerRestoreCleanupAsync(string, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            string name = "projects/[PROJECT]/locations/[LOCATION]/restoreTemplates/[RESTORE_TEMPLATE]/executions/[EXECUTION]";
+            // Make the request
+            Operation<RestoreTemplateExecution, OperationMetadata> response = await backupDRClient.TriggerRestoreCleanupAsync(name);
+
+            // Poll until the returned long-running operation is complete
+            Operation<RestoreTemplateExecution, OperationMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            RestoreTemplateExecution result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<RestoreTemplateExecution, OperationMetadata> retrievedResponse = await backupDRClient.PollOnceTriggerRestoreCleanupAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                RestoreTemplateExecution retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for TriggerRestoreCleanup</summary>
+        public void TriggerRestoreCleanupResourceNames()
+        {
+            // Snippet: TriggerRestoreCleanup(RestoreTemplateExecutionName, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            RestoreTemplateExecutionName name = RestoreTemplateExecutionName.FromProjectLocationRestoreTemplateExecution("[PROJECT]", "[LOCATION]", "[RESTORE_TEMPLATE]", "[EXECUTION]");
+            // Make the request
+            Operation<RestoreTemplateExecution, OperationMetadata> response = backupDRClient.TriggerRestoreCleanup(name);
+
+            // Poll until the returned long-running operation is complete
+            Operation<RestoreTemplateExecution, OperationMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            RestoreTemplateExecution result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<RestoreTemplateExecution, OperationMetadata> retrievedResponse = backupDRClient.PollOnceTriggerRestoreCleanup(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                RestoreTemplateExecution retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for TriggerRestoreCleanupAsync</summary>
+        public async Task TriggerRestoreCleanupResourceNamesAsync()
+        {
+            // Snippet: TriggerRestoreCleanupAsync(RestoreTemplateExecutionName, CallSettings)
+            // Additional: TriggerRestoreCleanupAsync(RestoreTemplateExecutionName, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            RestoreTemplateExecutionName name = RestoreTemplateExecutionName.FromProjectLocationRestoreTemplateExecution("[PROJECT]", "[LOCATION]", "[RESTORE_TEMPLATE]", "[EXECUTION]");
+            // Make the request
+            Operation<RestoreTemplateExecution, OperationMetadata> response = await backupDRClient.TriggerRestoreCleanupAsync(name);
+
+            // Poll until the returned long-running operation is complete
+            Operation<RestoreTemplateExecution, OperationMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            RestoreTemplateExecution result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<RestoreTemplateExecution, OperationMetadata> retrievedResponse = await backupDRClient.PollOnceTriggerRestoreCleanupAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                RestoreTemplateExecution retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for CreateRestoreVerificationPlan</summary>
+        public void CreateRestoreVerificationPlanRequestObject()
+        {
+            // Snippet: CreateRestoreVerificationPlan(CreateRestoreVerificationPlanRequest, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            CreateRestoreVerificationPlanRequest request = new CreateRestoreVerificationPlanRequest
+            {
+                ParentAsLocationName = LocationName.FromProjectLocation("[PROJECT]", "[LOCATION]"),
+                RestoreVerificationPlanId = "",
+                RestoreVerificationPlan = new RestoreVerificationPlan(),
+                RequestId = "",
+            };
+            // Make the request
+            Operation<RestoreVerificationPlan, OperationMetadata> response = backupDRClient.CreateRestoreVerificationPlan(request);
+
+            // Poll until the returned long-running operation is complete
+            Operation<RestoreVerificationPlan, OperationMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            RestoreVerificationPlan result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<RestoreVerificationPlan, OperationMetadata> retrievedResponse = backupDRClient.PollOnceCreateRestoreVerificationPlan(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                RestoreVerificationPlan retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for CreateRestoreVerificationPlanAsync</summary>
+        public async Task CreateRestoreVerificationPlanRequestObjectAsync()
+        {
+            // Snippet: CreateRestoreVerificationPlanAsync(CreateRestoreVerificationPlanRequest, CallSettings)
+            // Additional: CreateRestoreVerificationPlanAsync(CreateRestoreVerificationPlanRequest, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            CreateRestoreVerificationPlanRequest request = new CreateRestoreVerificationPlanRequest
+            {
+                ParentAsLocationName = LocationName.FromProjectLocation("[PROJECT]", "[LOCATION]"),
+                RestoreVerificationPlanId = "",
+                RestoreVerificationPlan = new RestoreVerificationPlan(),
+                RequestId = "",
+            };
+            // Make the request
+            Operation<RestoreVerificationPlan, OperationMetadata> response = await backupDRClient.CreateRestoreVerificationPlanAsync(request);
+
+            // Poll until the returned long-running operation is complete
+            Operation<RestoreVerificationPlan, OperationMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            RestoreVerificationPlan result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<RestoreVerificationPlan, OperationMetadata> retrievedResponse = await backupDRClient.PollOnceCreateRestoreVerificationPlanAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                RestoreVerificationPlan retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for CreateRestoreVerificationPlan</summary>
+        public void CreateRestoreVerificationPlan()
+        {
+            // Snippet: CreateRestoreVerificationPlan(string, RestoreVerificationPlan, string, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            string parent = "projects/[PROJECT]/locations/[LOCATION]";
+            RestoreVerificationPlan restoreVerificationPlan = new RestoreVerificationPlan();
+            string restoreVerificationPlanId = "";
+            // Make the request
+            Operation<RestoreVerificationPlan, OperationMetadata> response = backupDRClient.CreateRestoreVerificationPlan(parent, restoreVerificationPlan, restoreVerificationPlanId);
+
+            // Poll until the returned long-running operation is complete
+            Operation<RestoreVerificationPlan, OperationMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            RestoreVerificationPlan result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<RestoreVerificationPlan, OperationMetadata> retrievedResponse = backupDRClient.PollOnceCreateRestoreVerificationPlan(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                RestoreVerificationPlan retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for CreateRestoreVerificationPlanAsync</summary>
+        public async Task CreateRestoreVerificationPlanAsync()
+        {
+            // Snippet: CreateRestoreVerificationPlanAsync(string, RestoreVerificationPlan, string, CallSettings)
+            // Additional: CreateRestoreVerificationPlanAsync(string, RestoreVerificationPlan, string, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            string parent = "projects/[PROJECT]/locations/[LOCATION]";
+            RestoreVerificationPlan restoreVerificationPlan = new RestoreVerificationPlan();
+            string restoreVerificationPlanId = "";
+            // Make the request
+            Operation<RestoreVerificationPlan, OperationMetadata> response = await backupDRClient.CreateRestoreVerificationPlanAsync(parent, restoreVerificationPlan, restoreVerificationPlanId);
+
+            // Poll until the returned long-running operation is complete
+            Operation<RestoreVerificationPlan, OperationMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            RestoreVerificationPlan result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<RestoreVerificationPlan, OperationMetadata> retrievedResponse = await backupDRClient.PollOnceCreateRestoreVerificationPlanAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                RestoreVerificationPlan retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for CreateRestoreVerificationPlan</summary>
+        public void CreateRestoreVerificationPlanResourceNames()
+        {
+            // Snippet: CreateRestoreVerificationPlan(LocationName, RestoreVerificationPlan, string, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            LocationName parent = LocationName.FromProjectLocation("[PROJECT]", "[LOCATION]");
+            RestoreVerificationPlan restoreVerificationPlan = new RestoreVerificationPlan();
+            string restoreVerificationPlanId = "";
+            // Make the request
+            Operation<RestoreVerificationPlan, OperationMetadata> response = backupDRClient.CreateRestoreVerificationPlan(parent, restoreVerificationPlan, restoreVerificationPlanId);
+
+            // Poll until the returned long-running operation is complete
+            Operation<RestoreVerificationPlan, OperationMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            RestoreVerificationPlan result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<RestoreVerificationPlan, OperationMetadata> retrievedResponse = backupDRClient.PollOnceCreateRestoreVerificationPlan(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                RestoreVerificationPlan retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for CreateRestoreVerificationPlanAsync</summary>
+        public async Task CreateRestoreVerificationPlanResourceNamesAsync()
+        {
+            // Snippet: CreateRestoreVerificationPlanAsync(LocationName, RestoreVerificationPlan, string, CallSettings)
+            // Additional: CreateRestoreVerificationPlanAsync(LocationName, RestoreVerificationPlan, string, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            LocationName parent = LocationName.FromProjectLocation("[PROJECT]", "[LOCATION]");
+            RestoreVerificationPlan restoreVerificationPlan = new RestoreVerificationPlan();
+            string restoreVerificationPlanId = "";
+            // Make the request
+            Operation<RestoreVerificationPlan, OperationMetadata> response = await backupDRClient.CreateRestoreVerificationPlanAsync(parent, restoreVerificationPlan, restoreVerificationPlanId);
+
+            // Poll until the returned long-running operation is complete
+            Operation<RestoreVerificationPlan, OperationMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            RestoreVerificationPlan result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<RestoreVerificationPlan, OperationMetadata> retrievedResponse = await backupDRClient.PollOnceCreateRestoreVerificationPlanAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                RestoreVerificationPlan retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for CreateRestoreVerificationPlanAssociation</summary>
+        public void CreateRestoreVerificationPlanAssociationRequestObject()
+        {
+            // Snippet: CreateRestoreVerificationPlanAssociation(CreateRestoreVerificationPlanAssociationRequest, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            CreateRestoreVerificationPlanAssociationRequest request = new CreateRestoreVerificationPlanAssociationRequest
+            {
+                ParentAsRestoreVerificationPlanName = RestoreVerificationPlanName.FromProjectLocationRestoreVerificationPlan("[PROJECT]", "[LOCATION]", "[RESTOREVERIFICATIONPLAN]"),
+                RestoreVerificationPlanAssociationId = "",
+                RestoreVerificationPlanAssociation = new RestoreVerificationPlanAssociation(),
+                RequestId = "",
+            };
+            // Make the request
+            Operation<RestoreVerificationPlanAssociation, OperationMetadata> response = backupDRClient.CreateRestoreVerificationPlanAssociation(request);
+
+            // Poll until the returned long-running operation is complete
+            Operation<RestoreVerificationPlanAssociation, OperationMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            RestoreVerificationPlanAssociation result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<RestoreVerificationPlanAssociation, OperationMetadata> retrievedResponse = backupDRClient.PollOnceCreateRestoreVerificationPlanAssociation(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                RestoreVerificationPlanAssociation retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for CreateRestoreVerificationPlanAssociationAsync</summary>
+        public async Task CreateRestoreVerificationPlanAssociationRequestObjectAsync()
+        {
+            // Snippet: CreateRestoreVerificationPlanAssociationAsync(CreateRestoreVerificationPlanAssociationRequest, CallSettings)
+            // Additional: CreateRestoreVerificationPlanAssociationAsync(CreateRestoreVerificationPlanAssociationRequest, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            CreateRestoreVerificationPlanAssociationRequest request = new CreateRestoreVerificationPlanAssociationRequest
+            {
+                ParentAsRestoreVerificationPlanName = RestoreVerificationPlanName.FromProjectLocationRestoreVerificationPlan("[PROJECT]", "[LOCATION]", "[RESTOREVERIFICATIONPLAN]"),
+                RestoreVerificationPlanAssociationId = "",
+                RestoreVerificationPlanAssociation = new RestoreVerificationPlanAssociation(),
+                RequestId = "",
+            };
+            // Make the request
+            Operation<RestoreVerificationPlanAssociation, OperationMetadata> response = await backupDRClient.CreateRestoreVerificationPlanAssociationAsync(request);
+
+            // Poll until the returned long-running operation is complete
+            Operation<RestoreVerificationPlanAssociation, OperationMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            RestoreVerificationPlanAssociation result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<RestoreVerificationPlanAssociation, OperationMetadata> retrievedResponse = await backupDRClient.PollOnceCreateRestoreVerificationPlanAssociationAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                RestoreVerificationPlanAssociation retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for CreateRestoreVerificationPlanAssociation</summary>
+        public void CreateRestoreVerificationPlanAssociation()
+        {
+            // Snippet: CreateRestoreVerificationPlanAssociation(string, RestoreVerificationPlanAssociation, string, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            string parent = "projects/[PROJECT]/locations/[LOCATION]/restoreVerificationPlans/[RESTOREVERIFICATIONPLAN]";
+            RestoreVerificationPlanAssociation restoreVerificationPlanAssociation = new RestoreVerificationPlanAssociation();
+            string restoreVerificationPlanAssociationId = "";
+            // Make the request
+            Operation<RestoreVerificationPlanAssociation, OperationMetadata> response = backupDRClient.CreateRestoreVerificationPlanAssociation(parent, restoreVerificationPlanAssociation, restoreVerificationPlanAssociationId);
+
+            // Poll until the returned long-running operation is complete
+            Operation<RestoreVerificationPlanAssociation, OperationMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            RestoreVerificationPlanAssociation result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<RestoreVerificationPlanAssociation, OperationMetadata> retrievedResponse = backupDRClient.PollOnceCreateRestoreVerificationPlanAssociation(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                RestoreVerificationPlanAssociation retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for CreateRestoreVerificationPlanAssociationAsync</summary>
+        public async Task CreateRestoreVerificationPlanAssociationAsync()
+        {
+            // Snippet: CreateRestoreVerificationPlanAssociationAsync(string, RestoreVerificationPlanAssociation, string, CallSettings)
+            // Additional: CreateRestoreVerificationPlanAssociationAsync(string, RestoreVerificationPlanAssociation, string, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            string parent = "projects/[PROJECT]/locations/[LOCATION]/restoreVerificationPlans/[RESTOREVERIFICATIONPLAN]";
+            RestoreVerificationPlanAssociation restoreVerificationPlanAssociation = new RestoreVerificationPlanAssociation();
+            string restoreVerificationPlanAssociationId = "";
+            // Make the request
+            Operation<RestoreVerificationPlanAssociation, OperationMetadata> response = await backupDRClient.CreateRestoreVerificationPlanAssociationAsync(parent, restoreVerificationPlanAssociation, restoreVerificationPlanAssociationId);
+
+            // Poll until the returned long-running operation is complete
+            Operation<RestoreVerificationPlanAssociation, OperationMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            RestoreVerificationPlanAssociation result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<RestoreVerificationPlanAssociation, OperationMetadata> retrievedResponse = await backupDRClient.PollOnceCreateRestoreVerificationPlanAssociationAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                RestoreVerificationPlanAssociation retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for CreateRestoreVerificationPlanAssociation</summary>
+        public void CreateRestoreVerificationPlanAssociationResourceNames()
+        {
+            // Snippet: CreateRestoreVerificationPlanAssociation(RestoreVerificationPlanName, RestoreVerificationPlanAssociation, string, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            RestoreVerificationPlanName parent = RestoreVerificationPlanName.FromProjectLocationRestoreVerificationPlan("[PROJECT]", "[LOCATION]", "[RESTOREVERIFICATIONPLAN]");
+            RestoreVerificationPlanAssociation restoreVerificationPlanAssociation = new RestoreVerificationPlanAssociation();
+            string restoreVerificationPlanAssociationId = "";
+            // Make the request
+            Operation<RestoreVerificationPlanAssociation, OperationMetadata> response = backupDRClient.CreateRestoreVerificationPlanAssociation(parent, restoreVerificationPlanAssociation, restoreVerificationPlanAssociationId);
+
+            // Poll until the returned long-running operation is complete
+            Operation<RestoreVerificationPlanAssociation, OperationMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            RestoreVerificationPlanAssociation result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<RestoreVerificationPlanAssociation, OperationMetadata> retrievedResponse = backupDRClient.PollOnceCreateRestoreVerificationPlanAssociation(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                RestoreVerificationPlanAssociation retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for CreateRestoreVerificationPlanAssociationAsync</summary>
+        public async Task CreateRestoreVerificationPlanAssociationResourceNamesAsync()
+        {
+            // Snippet: CreateRestoreVerificationPlanAssociationAsync(RestoreVerificationPlanName, RestoreVerificationPlanAssociation, string, CallSettings)
+            // Additional: CreateRestoreVerificationPlanAssociationAsync(RestoreVerificationPlanName, RestoreVerificationPlanAssociation, string, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            RestoreVerificationPlanName parent = RestoreVerificationPlanName.FromProjectLocationRestoreVerificationPlan("[PROJECT]", "[LOCATION]", "[RESTOREVERIFICATIONPLAN]");
+            RestoreVerificationPlanAssociation restoreVerificationPlanAssociation = new RestoreVerificationPlanAssociation();
+            string restoreVerificationPlanAssociationId = "";
+            // Make the request
+            Operation<RestoreVerificationPlanAssociation, OperationMetadata> response = await backupDRClient.CreateRestoreVerificationPlanAssociationAsync(parent, restoreVerificationPlanAssociation, restoreVerificationPlanAssociationId);
+
+            // Poll until the returned long-running operation is complete
+            Operation<RestoreVerificationPlanAssociation, OperationMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            RestoreVerificationPlanAssociation result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<RestoreVerificationPlanAssociation, OperationMetadata> retrievedResponse = await backupDRClient.PollOnceCreateRestoreVerificationPlanAssociationAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                RestoreVerificationPlanAssociation retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for GetRestoreVerificationPlanAssociation</summary>
+        public void GetRestoreVerificationPlanAssociationRequestObject()
+        {
+            // Snippet: GetRestoreVerificationPlanAssociation(GetRestoreVerificationPlanAssociationRequest, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            GetRestoreVerificationPlanAssociationRequest request = new GetRestoreVerificationPlanAssociationRequest
+            {
+                RestoreVerificationPlanAssociationName = RestoreVerificationPlanAssociationName.FromProjectLocationRestoreVerificationPlanAssociation("[PROJECT]", "[LOCATION]", "[RESTORE_VERIFICATION_PLAN]", "[ASSOCIATION]"),
+            };
+            // Make the request
+            RestoreVerificationPlanAssociation response = backupDRClient.GetRestoreVerificationPlanAssociation(request);
+            // End snippet
+        }
+
+        /// <summary>Snippet for GetRestoreVerificationPlanAssociationAsync</summary>
+        public async Task GetRestoreVerificationPlanAssociationRequestObjectAsync()
+        {
+            // Snippet: GetRestoreVerificationPlanAssociationAsync(GetRestoreVerificationPlanAssociationRequest, CallSettings)
+            // Additional: GetRestoreVerificationPlanAssociationAsync(GetRestoreVerificationPlanAssociationRequest, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            GetRestoreVerificationPlanAssociationRequest request = new GetRestoreVerificationPlanAssociationRequest
+            {
+                RestoreVerificationPlanAssociationName = RestoreVerificationPlanAssociationName.FromProjectLocationRestoreVerificationPlanAssociation("[PROJECT]", "[LOCATION]", "[RESTORE_VERIFICATION_PLAN]", "[ASSOCIATION]"),
+            };
+            // Make the request
+            RestoreVerificationPlanAssociation response = await backupDRClient.GetRestoreVerificationPlanAssociationAsync(request);
+            // End snippet
+        }
+
+        /// <summary>Snippet for GetRestoreVerificationPlanAssociation</summary>
+        public void GetRestoreVerificationPlanAssociation()
+        {
+            // Snippet: GetRestoreVerificationPlanAssociation(string, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            string name = "projects/[PROJECT]/locations/[LOCATION]/restoreVerificationPlans/[RESTORE_VERIFICATION_PLAN]/associations/[ASSOCIATION]";
+            // Make the request
+            RestoreVerificationPlanAssociation response = backupDRClient.GetRestoreVerificationPlanAssociation(name);
+            // End snippet
+        }
+
+        /// <summary>Snippet for GetRestoreVerificationPlanAssociationAsync</summary>
+        public async Task GetRestoreVerificationPlanAssociationAsync()
+        {
+            // Snippet: GetRestoreVerificationPlanAssociationAsync(string, CallSettings)
+            // Additional: GetRestoreVerificationPlanAssociationAsync(string, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            string name = "projects/[PROJECT]/locations/[LOCATION]/restoreVerificationPlans/[RESTORE_VERIFICATION_PLAN]/associations/[ASSOCIATION]";
+            // Make the request
+            RestoreVerificationPlanAssociation response = await backupDRClient.GetRestoreVerificationPlanAssociationAsync(name);
+            // End snippet
+        }
+
+        /// <summary>Snippet for GetRestoreVerificationPlanAssociation</summary>
+        public void GetRestoreVerificationPlanAssociationResourceNames()
+        {
+            // Snippet: GetRestoreVerificationPlanAssociation(RestoreVerificationPlanAssociationName, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            RestoreVerificationPlanAssociationName name = RestoreVerificationPlanAssociationName.FromProjectLocationRestoreVerificationPlanAssociation("[PROJECT]", "[LOCATION]", "[RESTORE_VERIFICATION_PLAN]", "[ASSOCIATION]");
+            // Make the request
+            RestoreVerificationPlanAssociation response = backupDRClient.GetRestoreVerificationPlanAssociation(name);
+            // End snippet
+        }
+
+        /// <summary>Snippet for GetRestoreVerificationPlanAssociationAsync</summary>
+        public async Task GetRestoreVerificationPlanAssociationResourceNamesAsync()
+        {
+            // Snippet: GetRestoreVerificationPlanAssociationAsync(RestoreVerificationPlanAssociationName, CallSettings)
+            // Additional: GetRestoreVerificationPlanAssociationAsync(RestoreVerificationPlanAssociationName, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            RestoreVerificationPlanAssociationName name = RestoreVerificationPlanAssociationName.FromProjectLocationRestoreVerificationPlanAssociation("[PROJECT]", "[LOCATION]", "[RESTORE_VERIFICATION_PLAN]", "[ASSOCIATION]");
+            // Make the request
+            RestoreVerificationPlanAssociation response = await backupDRClient.GetRestoreVerificationPlanAssociationAsync(name);
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListRestoreVerificationPlanAssociations</summary>
+        public void ListRestoreVerificationPlanAssociationsRequestObject()
+        {
+            // Snippet: ListRestoreVerificationPlanAssociations(ListRestoreVerificationPlanAssociationsRequest, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            ListRestoreVerificationPlanAssociationsRequest request = new ListRestoreVerificationPlanAssociationsRequest
+            {
+                ParentAsRestoreVerificationPlanName = RestoreVerificationPlanName.FromProjectLocationRestoreVerificationPlan("[PROJECT]", "[LOCATION]", "[RESTOREVERIFICATIONPLAN]"),
+                Filter = "",
+                OrderBy = "",
+            };
+            // Make the request
+            PagedEnumerable<ListRestoreVerificationPlanAssociationsResponse, RestoreVerificationPlanAssociation> response = backupDRClient.ListRestoreVerificationPlanAssociations(request);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            foreach (RestoreVerificationPlanAssociation item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            foreach (ListRestoreVerificationPlanAssociationsResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (RestoreVerificationPlanAssociation item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<RestoreVerificationPlanAssociation> singlePage = response.ReadPage(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (RestoreVerificationPlanAssociation item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListRestoreVerificationPlanAssociationsAsync</summary>
+        public async Task ListRestoreVerificationPlanAssociationsRequestObjectAsync()
+        {
+            // Snippet: ListRestoreVerificationPlanAssociationsAsync(ListRestoreVerificationPlanAssociationsRequest, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            ListRestoreVerificationPlanAssociationsRequest request = new ListRestoreVerificationPlanAssociationsRequest
+            {
+                ParentAsRestoreVerificationPlanName = RestoreVerificationPlanName.FromProjectLocationRestoreVerificationPlan("[PROJECT]", "[LOCATION]", "[RESTOREVERIFICATIONPLAN]"),
+                Filter = "",
+                OrderBy = "",
+            };
+            // Make the request
+            PagedAsyncEnumerable<ListRestoreVerificationPlanAssociationsResponse, RestoreVerificationPlanAssociation> response = backupDRClient.ListRestoreVerificationPlanAssociationsAsync(request);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            await foreach (RestoreVerificationPlanAssociation item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            await foreach (ListRestoreVerificationPlanAssociationsResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (RestoreVerificationPlanAssociation item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<RestoreVerificationPlanAssociation> singlePage = await response.ReadPageAsync(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (RestoreVerificationPlanAssociation item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListRestoreVerificationPlanAssociations</summary>
+        public void ListRestoreVerificationPlanAssociations()
+        {
+            // Snippet: ListRestoreVerificationPlanAssociations(string, string, int?, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            string parent = "projects/[PROJECT]/locations/[LOCATION]/restoreVerificationPlans/[RESTOREVERIFICATIONPLAN]";
+            // Make the request
+            PagedEnumerable<ListRestoreVerificationPlanAssociationsResponse, RestoreVerificationPlanAssociation> response = backupDRClient.ListRestoreVerificationPlanAssociations(parent);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            foreach (RestoreVerificationPlanAssociation item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            foreach (ListRestoreVerificationPlanAssociationsResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (RestoreVerificationPlanAssociation item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<RestoreVerificationPlanAssociation> singlePage = response.ReadPage(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (RestoreVerificationPlanAssociation item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListRestoreVerificationPlanAssociationsAsync</summary>
+        public async Task ListRestoreVerificationPlanAssociationsAsync()
+        {
+            // Snippet: ListRestoreVerificationPlanAssociationsAsync(string, string, int?, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            string parent = "projects/[PROJECT]/locations/[LOCATION]/restoreVerificationPlans/[RESTOREVERIFICATIONPLAN]";
+            // Make the request
+            PagedAsyncEnumerable<ListRestoreVerificationPlanAssociationsResponse, RestoreVerificationPlanAssociation> response = backupDRClient.ListRestoreVerificationPlanAssociationsAsync(parent);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            await foreach (RestoreVerificationPlanAssociation item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            await foreach (ListRestoreVerificationPlanAssociationsResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (RestoreVerificationPlanAssociation item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<RestoreVerificationPlanAssociation> singlePage = await response.ReadPageAsync(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (RestoreVerificationPlanAssociation item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListRestoreVerificationPlanAssociations</summary>
+        public void ListRestoreVerificationPlanAssociationsResourceNames()
+        {
+            // Snippet: ListRestoreVerificationPlanAssociations(RestoreVerificationPlanName, string, int?, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            RestoreVerificationPlanName parent = RestoreVerificationPlanName.FromProjectLocationRestoreVerificationPlan("[PROJECT]", "[LOCATION]", "[RESTOREVERIFICATIONPLAN]");
+            // Make the request
+            PagedEnumerable<ListRestoreVerificationPlanAssociationsResponse, RestoreVerificationPlanAssociation> response = backupDRClient.ListRestoreVerificationPlanAssociations(parent);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            foreach (RestoreVerificationPlanAssociation item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            foreach (ListRestoreVerificationPlanAssociationsResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (RestoreVerificationPlanAssociation item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<RestoreVerificationPlanAssociation> singlePage = response.ReadPage(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (RestoreVerificationPlanAssociation item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListRestoreVerificationPlanAssociationsAsync</summary>
+        public async Task ListRestoreVerificationPlanAssociationsResourceNamesAsync()
+        {
+            // Snippet: ListRestoreVerificationPlanAssociationsAsync(RestoreVerificationPlanName, string, int?, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            RestoreVerificationPlanName parent = RestoreVerificationPlanName.FromProjectLocationRestoreVerificationPlan("[PROJECT]", "[LOCATION]", "[RESTOREVERIFICATIONPLAN]");
+            // Make the request
+            PagedAsyncEnumerable<ListRestoreVerificationPlanAssociationsResponse, RestoreVerificationPlanAssociation> response = backupDRClient.ListRestoreVerificationPlanAssociationsAsync(parent);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            await foreach (RestoreVerificationPlanAssociation item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            await foreach (ListRestoreVerificationPlanAssociationsResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (RestoreVerificationPlanAssociation item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<RestoreVerificationPlanAssociation> singlePage = await response.ReadPageAsync(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (RestoreVerificationPlanAssociation item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for DeleteRestoreVerificationPlanAssociation</summary>
+        public void DeleteRestoreVerificationPlanAssociationRequestObject()
+        {
+            // Snippet: DeleteRestoreVerificationPlanAssociation(DeleteRestoreVerificationPlanAssociationRequest, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            DeleteRestoreVerificationPlanAssociationRequest request = new DeleteRestoreVerificationPlanAssociationRequest
+            {
+                RestoreVerificationPlanAssociationName = RestoreVerificationPlanAssociationName.FromProjectLocationRestoreVerificationPlanAssociation("[PROJECT]", "[LOCATION]", "[RESTORE_VERIFICATION_PLAN]", "[ASSOCIATION]"),
+                RequestId = "",
+            };
+            // Make the request
+            Operation<Empty, OperationMetadata> response = backupDRClient.DeleteRestoreVerificationPlanAssociation(request);
+
+            // Poll until the returned long-running operation is complete
+            Operation<Empty, OperationMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            Empty result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<Empty, OperationMetadata> retrievedResponse = backupDRClient.PollOnceDeleteRestoreVerificationPlanAssociation(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                Empty retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for DeleteRestoreVerificationPlanAssociationAsync</summary>
+        public async Task DeleteRestoreVerificationPlanAssociationRequestObjectAsync()
+        {
+            // Snippet: DeleteRestoreVerificationPlanAssociationAsync(DeleteRestoreVerificationPlanAssociationRequest, CallSettings)
+            // Additional: DeleteRestoreVerificationPlanAssociationAsync(DeleteRestoreVerificationPlanAssociationRequest, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            DeleteRestoreVerificationPlanAssociationRequest request = new DeleteRestoreVerificationPlanAssociationRequest
+            {
+                RestoreVerificationPlanAssociationName = RestoreVerificationPlanAssociationName.FromProjectLocationRestoreVerificationPlanAssociation("[PROJECT]", "[LOCATION]", "[RESTORE_VERIFICATION_PLAN]", "[ASSOCIATION]"),
+                RequestId = "",
+            };
+            // Make the request
+            Operation<Empty, OperationMetadata> response = await backupDRClient.DeleteRestoreVerificationPlanAssociationAsync(request);
+
+            // Poll until the returned long-running operation is complete
+            Operation<Empty, OperationMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            Empty result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<Empty, OperationMetadata> retrievedResponse = await backupDRClient.PollOnceDeleteRestoreVerificationPlanAssociationAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                Empty retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for DeleteRestoreVerificationPlanAssociation</summary>
+        public void DeleteRestoreVerificationPlanAssociation()
+        {
+            // Snippet: DeleteRestoreVerificationPlanAssociation(string, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            string name = "projects/[PROJECT]/locations/[LOCATION]/restoreVerificationPlans/[RESTORE_VERIFICATION_PLAN]/associations/[ASSOCIATION]";
+            // Make the request
+            Operation<Empty, OperationMetadata> response = backupDRClient.DeleteRestoreVerificationPlanAssociation(name);
+
+            // Poll until the returned long-running operation is complete
+            Operation<Empty, OperationMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            Empty result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<Empty, OperationMetadata> retrievedResponse = backupDRClient.PollOnceDeleteRestoreVerificationPlanAssociation(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                Empty retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for DeleteRestoreVerificationPlanAssociationAsync</summary>
+        public async Task DeleteRestoreVerificationPlanAssociationAsync()
+        {
+            // Snippet: DeleteRestoreVerificationPlanAssociationAsync(string, CallSettings)
+            // Additional: DeleteRestoreVerificationPlanAssociationAsync(string, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            string name = "projects/[PROJECT]/locations/[LOCATION]/restoreVerificationPlans/[RESTORE_VERIFICATION_PLAN]/associations/[ASSOCIATION]";
+            // Make the request
+            Operation<Empty, OperationMetadata> response = await backupDRClient.DeleteRestoreVerificationPlanAssociationAsync(name);
+
+            // Poll until the returned long-running operation is complete
+            Operation<Empty, OperationMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            Empty result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<Empty, OperationMetadata> retrievedResponse = await backupDRClient.PollOnceDeleteRestoreVerificationPlanAssociationAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                Empty retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for DeleteRestoreVerificationPlanAssociation</summary>
+        public void DeleteRestoreVerificationPlanAssociationResourceNames()
+        {
+            // Snippet: DeleteRestoreVerificationPlanAssociation(RestoreVerificationPlanAssociationName, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            RestoreVerificationPlanAssociationName name = RestoreVerificationPlanAssociationName.FromProjectLocationRestoreVerificationPlanAssociation("[PROJECT]", "[LOCATION]", "[RESTORE_VERIFICATION_PLAN]", "[ASSOCIATION]");
+            // Make the request
+            Operation<Empty, OperationMetadata> response = backupDRClient.DeleteRestoreVerificationPlanAssociation(name);
+
+            // Poll until the returned long-running operation is complete
+            Operation<Empty, OperationMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            Empty result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<Empty, OperationMetadata> retrievedResponse = backupDRClient.PollOnceDeleteRestoreVerificationPlanAssociation(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                Empty retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for DeleteRestoreVerificationPlanAssociationAsync</summary>
+        public async Task DeleteRestoreVerificationPlanAssociationResourceNamesAsync()
+        {
+            // Snippet: DeleteRestoreVerificationPlanAssociationAsync(RestoreVerificationPlanAssociationName, CallSettings)
+            // Additional: DeleteRestoreVerificationPlanAssociationAsync(RestoreVerificationPlanAssociationName, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            RestoreVerificationPlanAssociationName name = RestoreVerificationPlanAssociationName.FromProjectLocationRestoreVerificationPlanAssociation("[PROJECT]", "[LOCATION]", "[RESTORE_VERIFICATION_PLAN]", "[ASSOCIATION]");
+            // Make the request
+            Operation<Empty, OperationMetadata> response = await backupDRClient.DeleteRestoreVerificationPlanAssociationAsync(name);
+
+            // Poll until the returned long-running operation is complete
+            Operation<Empty, OperationMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            Empty result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<Empty, OperationMetadata> retrievedResponse = await backupDRClient.PollOnceDeleteRestoreVerificationPlanAssociationAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                Empty retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for TriggerRestoreVerification</summary>
+        public void TriggerRestoreVerificationRequestObject()
+        {
+            // Snippet: TriggerRestoreVerification(TriggerRestoreVerificationRequest, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            TriggerRestoreVerificationRequest request = new TriggerRestoreVerificationRequest
+            {
+                RestoreVerificationPlanAssociationName = RestoreVerificationPlanAssociationName.FromProjectLocationRestoreVerificationPlanAssociation("[PROJECT]", "[LOCATION]", "[RESTORE_VERIFICATION_PLAN]", "[ASSOCIATION]"),
+                RequestId = "",
+            };
+            // Make the request
+            Operation<TriggerRestoreVerificationResponse, OperationMetadata> response = backupDRClient.TriggerRestoreVerification(request);
+
+            // Poll until the returned long-running operation is complete
+            Operation<TriggerRestoreVerificationResponse, OperationMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            TriggerRestoreVerificationResponse result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<TriggerRestoreVerificationResponse, OperationMetadata> retrievedResponse = backupDRClient.PollOnceTriggerRestoreVerification(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                TriggerRestoreVerificationResponse retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for TriggerRestoreVerificationAsync</summary>
+        public async Task TriggerRestoreVerificationRequestObjectAsync()
+        {
+            // Snippet: TriggerRestoreVerificationAsync(TriggerRestoreVerificationRequest, CallSettings)
+            // Additional: TriggerRestoreVerificationAsync(TriggerRestoreVerificationRequest, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            TriggerRestoreVerificationRequest request = new TriggerRestoreVerificationRequest
+            {
+                RestoreVerificationPlanAssociationName = RestoreVerificationPlanAssociationName.FromProjectLocationRestoreVerificationPlanAssociation("[PROJECT]", "[LOCATION]", "[RESTORE_VERIFICATION_PLAN]", "[ASSOCIATION]"),
+                RequestId = "",
+            };
+            // Make the request
+            Operation<TriggerRestoreVerificationResponse, OperationMetadata> response = await backupDRClient.TriggerRestoreVerificationAsync(request);
+
+            // Poll until the returned long-running operation is complete
+            Operation<TriggerRestoreVerificationResponse, OperationMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            TriggerRestoreVerificationResponse result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<TriggerRestoreVerificationResponse, OperationMetadata> retrievedResponse = await backupDRClient.PollOnceTriggerRestoreVerificationAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                TriggerRestoreVerificationResponse retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for TriggerRestoreVerification</summary>
+        public void TriggerRestoreVerification()
+        {
+            // Snippet: TriggerRestoreVerification(string, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            string name = "projects/[PROJECT]/locations/[LOCATION]/restoreVerificationPlans/[RESTORE_VERIFICATION_PLAN]/associations/[ASSOCIATION]";
+            // Make the request
+            Operation<TriggerRestoreVerificationResponse, OperationMetadata> response = backupDRClient.TriggerRestoreVerification(name);
+
+            // Poll until the returned long-running operation is complete
+            Operation<TriggerRestoreVerificationResponse, OperationMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            TriggerRestoreVerificationResponse result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<TriggerRestoreVerificationResponse, OperationMetadata> retrievedResponse = backupDRClient.PollOnceTriggerRestoreVerification(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                TriggerRestoreVerificationResponse retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for TriggerRestoreVerificationAsync</summary>
+        public async Task TriggerRestoreVerificationAsync()
+        {
+            // Snippet: TriggerRestoreVerificationAsync(string, CallSettings)
+            // Additional: TriggerRestoreVerificationAsync(string, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            string name = "projects/[PROJECT]/locations/[LOCATION]/restoreVerificationPlans/[RESTORE_VERIFICATION_PLAN]/associations/[ASSOCIATION]";
+            // Make the request
+            Operation<TriggerRestoreVerificationResponse, OperationMetadata> response = await backupDRClient.TriggerRestoreVerificationAsync(name);
+
+            // Poll until the returned long-running operation is complete
+            Operation<TriggerRestoreVerificationResponse, OperationMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            TriggerRestoreVerificationResponse result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<TriggerRestoreVerificationResponse, OperationMetadata> retrievedResponse = await backupDRClient.PollOnceTriggerRestoreVerificationAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                TriggerRestoreVerificationResponse retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for TriggerRestoreVerification</summary>
+        public void TriggerRestoreVerificationResourceNames()
+        {
+            // Snippet: TriggerRestoreVerification(RestoreVerificationPlanAssociationName, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            RestoreVerificationPlanAssociationName name = RestoreVerificationPlanAssociationName.FromProjectLocationRestoreVerificationPlanAssociation("[PROJECT]", "[LOCATION]", "[RESTORE_VERIFICATION_PLAN]", "[ASSOCIATION]");
+            // Make the request
+            Operation<TriggerRestoreVerificationResponse, OperationMetadata> response = backupDRClient.TriggerRestoreVerification(name);
+
+            // Poll until the returned long-running operation is complete
+            Operation<TriggerRestoreVerificationResponse, OperationMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            TriggerRestoreVerificationResponse result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<TriggerRestoreVerificationResponse, OperationMetadata> retrievedResponse = backupDRClient.PollOnceTriggerRestoreVerification(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                TriggerRestoreVerificationResponse retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for TriggerRestoreVerificationAsync</summary>
+        public async Task TriggerRestoreVerificationResourceNamesAsync()
+        {
+            // Snippet: TriggerRestoreVerificationAsync(RestoreVerificationPlanAssociationName, CallSettings)
+            // Additional: TriggerRestoreVerificationAsync(RestoreVerificationPlanAssociationName, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            RestoreVerificationPlanAssociationName name = RestoreVerificationPlanAssociationName.FromProjectLocationRestoreVerificationPlanAssociation("[PROJECT]", "[LOCATION]", "[RESTORE_VERIFICATION_PLAN]", "[ASSOCIATION]");
+            // Make the request
+            Operation<TriggerRestoreVerificationResponse, OperationMetadata> response = await backupDRClient.TriggerRestoreVerificationAsync(name);
+
+            // Poll until the returned long-running operation is complete
+            Operation<TriggerRestoreVerificationResponse, OperationMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            TriggerRestoreVerificationResponse result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<TriggerRestoreVerificationResponse, OperationMetadata> retrievedResponse = await backupDRClient.PollOnceTriggerRestoreVerificationAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                TriggerRestoreVerificationResponse retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for GetRestoreVerificationPlan</summary>
+        public void GetRestoreVerificationPlanRequestObject()
+        {
+            // Snippet: GetRestoreVerificationPlan(GetRestoreVerificationPlanRequest, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            GetRestoreVerificationPlanRequest request = new GetRestoreVerificationPlanRequest
+            {
+                RestoreVerificationPlanName = RestoreVerificationPlanName.FromProjectLocationRestoreVerificationPlan("[PROJECT]", "[LOCATION]", "[RESTOREVERIFICATIONPLAN]"),
+            };
+            // Make the request
+            RestoreVerificationPlan response = backupDRClient.GetRestoreVerificationPlan(request);
+            // End snippet
+        }
+
+        /// <summary>Snippet for GetRestoreVerificationPlanAsync</summary>
+        public async Task GetRestoreVerificationPlanRequestObjectAsync()
+        {
+            // Snippet: GetRestoreVerificationPlanAsync(GetRestoreVerificationPlanRequest, CallSettings)
+            // Additional: GetRestoreVerificationPlanAsync(GetRestoreVerificationPlanRequest, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            GetRestoreVerificationPlanRequest request = new GetRestoreVerificationPlanRequest
+            {
+                RestoreVerificationPlanName = RestoreVerificationPlanName.FromProjectLocationRestoreVerificationPlan("[PROJECT]", "[LOCATION]", "[RESTOREVERIFICATIONPLAN]"),
+            };
+            // Make the request
+            RestoreVerificationPlan response = await backupDRClient.GetRestoreVerificationPlanAsync(request);
+            // End snippet
+        }
+
+        /// <summary>Snippet for GetRestoreVerificationPlan</summary>
+        public void GetRestoreVerificationPlan()
+        {
+            // Snippet: GetRestoreVerificationPlan(string, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            string name = "projects/[PROJECT]/locations/[LOCATION]/restoreVerificationPlans/[RESTOREVERIFICATIONPLAN]";
+            // Make the request
+            RestoreVerificationPlan response = backupDRClient.GetRestoreVerificationPlan(name);
+            // End snippet
+        }
+
+        /// <summary>Snippet for GetRestoreVerificationPlanAsync</summary>
+        public async Task GetRestoreVerificationPlanAsync()
+        {
+            // Snippet: GetRestoreVerificationPlanAsync(string, CallSettings)
+            // Additional: GetRestoreVerificationPlanAsync(string, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            string name = "projects/[PROJECT]/locations/[LOCATION]/restoreVerificationPlans/[RESTOREVERIFICATIONPLAN]";
+            // Make the request
+            RestoreVerificationPlan response = await backupDRClient.GetRestoreVerificationPlanAsync(name);
+            // End snippet
+        }
+
+        /// <summary>Snippet for GetRestoreVerificationPlan</summary>
+        public void GetRestoreVerificationPlanResourceNames()
+        {
+            // Snippet: GetRestoreVerificationPlan(RestoreVerificationPlanName, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            RestoreVerificationPlanName name = RestoreVerificationPlanName.FromProjectLocationRestoreVerificationPlan("[PROJECT]", "[LOCATION]", "[RESTOREVERIFICATIONPLAN]");
+            // Make the request
+            RestoreVerificationPlan response = backupDRClient.GetRestoreVerificationPlan(name);
+            // End snippet
+        }
+
+        /// <summary>Snippet for GetRestoreVerificationPlanAsync</summary>
+        public async Task GetRestoreVerificationPlanResourceNamesAsync()
+        {
+            // Snippet: GetRestoreVerificationPlanAsync(RestoreVerificationPlanName, CallSettings)
+            // Additional: GetRestoreVerificationPlanAsync(RestoreVerificationPlanName, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            RestoreVerificationPlanName name = RestoreVerificationPlanName.FromProjectLocationRestoreVerificationPlan("[PROJECT]", "[LOCATION]", "[RESTOREVERIFICATIONPLAN]");
+            // Make the request
+            RestoreVerificationPlan response = await backupDRClient.GetRestoreVerificationPlanAsync(name);
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListRestoreVerificationPlans</summary>
+        public void ListRestoreVerificationPlansRequestObject()
+        {
+            // Snippet: ListRestoreVerificationPlans(ListRestoreVerificationPlansRequest, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            ListRestoreVerificationPlansRequest request = new ListRestoreVerificationPlansRequest
+            {
+                ParentAsLocationName = LocationName.FromProjectLocation("[PROJECT]", "[LOCATION]"),
+                Filter = "",
+                OrderBy = "",
+            };
+            // Make the request
+            PagedEnumerable<ListRestoreVerificationPlansResponse, RestoreVerificationPlan> response = backupDRClient.ListRestoreVerificationPlans(request);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            foreach (RestoreVerificationPlan item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            foreach (ListRestoreVerificationPlansResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (RestoreVerificationPlan item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<RestoreVerificationPlan> singlePage = response.ReadPage(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (RestoreVerificationPlan item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListRestoreVerificationPlansAsync</summary>
+        public async Task ListRestoreVerificationPlansRequestObjectAsync()
+        {
+            // Snippet: ListRestoreVerificationPlansAsync(ListRestoreVerificationPlansRequest, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            ListRestoreVerificationPlansRequest request = new ListRestoreVerificationPlansRequest
+            {
+                ParentAsLocationName = LocationName.FromProjectLocation("[PROJECT]", "[LOCATION]"),
+                Filter = "",
+                OrderBy = "",
+            };
+            // Make the request
+            PagedAsyncEnumerable<ListRestoreVerificationPlansResponse, RestoreVerificationPlan> response = backupDRClient.ListRestoreVerificationPlansAsync(request);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            await foreach (RestoreVerificationPlan item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            await foreach (ListRestoreVerificationPlansResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (RestoreVerificationPlan item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<RestoreVerificationPlan> singlePage = await response.ReadPageAsync(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (RestoreVerificationPlan item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListRestoreVerificationPlans</summary>
+        public void ListRestoreVerificationPlans()
+        {
+            // Snippet: ListRestoreVerificationPlans(string, string, int?, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            string parent = "projects/[PROJECT]/locations/[LOCATION]";
+            // Make the request
+            PagedEnumerable<ListRestoreVerificationPlansResponse, RestoreVerificationPlan> response = backupDRClient.ListRestoreVerificationPlans(parent);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            foreach (RestoreVerificationPlan item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            foreach (ListRestoreVerificationPlansResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (RestoreVerificationPlan item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<RestoreVerificationPlan> singlePage = response.ReadPage(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (RestoreVerificationPlan item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListRestoreVerificationPlansAsync</summary>
+        public async Task ListRestoreVerificationPlansAsync()
+        {
+            // Snippet: ListRestoreVerificationPlansAsync(string, string, int?, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            string parent = "projects/[PROJECT]/locations/[LOCATION]";
+            // Make the request
+            PagedAsyncEnumerable<ListRestoreVerificationPlansResponse, RestoreVerificationPlan> response = backupDRClient.ListRestoreVerificationPlansAsync(parent);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            await foreach (RestoreVerificationPlan item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            await foreach (ListRestoreVerificationPlansResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (RestoreVerificationPlan item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<RestoreVerificationPlan> singlePage = await response.ReadPageAsync(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (RestoreVerificationPlan item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListRestoreVerificationPlans</summary>
+        public void ListRestoreVerificationPlansResourceNames()
+        {
+            // Snippet: ListRestoreVerificationPlans(LocationName, string, int?, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            LocationName parent = LocationName.FromProjectLocation("[PROJECT]", "[LOCATION]");
+            // Make the request
+            PagedEnumerable<ListRestoreVerificationPlansResponse, RestoreVerificationPlan> response = backupDRClient.ListRestoreVerificationPlans(parent);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            foreach (RestoreVerificationPlan item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            foreach (ListRestoreVerificationPlansResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (RestoreVerificationPlan item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<RestoreVerificationPlan> singlePage = response.ReadPage(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (RestoreVerificationPlan item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for ListRestoreVerificationPlansAsync</summary>
+        public async Task ListRestoreVerificationPlansResourceNamesAsync()
+        {
+            // Snippet: ListRestoreVerificationPlansAsync(LocationName, string, int?, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            LocationName parent = LocationName.FromProjectLocation("[PROJECT]", "[LOCATION]");
+            // Make the request
+            PagedAsyncEnumerable<ListRestoreVerificationPlansResponse, RestoreVerificationPlan> response = backupDRClient.ListRestoreVerificationPlansAsync(parent);
+
+            // Iterate over all response items, lazily performing RPCs as required
+            await foreach (RestoreVerificationPlan item in response)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+
+            // Or iterate over pages (of server-defined size), performing one RPC per page
+            await foreach (ListRestoreVerificationPlansResponse page in response.AsRawResponses())
+            {
+                // Do something with each page of items
+                Console.WriteLine("A page of results:");
+                foreach (RestoreVerificationPlan item in page)
+                {
+                    // Do something with each item
+                    Console.WriteLine(item);
+                }
+            }
+
+            // Or retrieve a single page of known size (unless it's the final page), performing as many RPCs as required
+            int pageSize = 10;
+            Page<RestoreVerificationPlan> singlePage = await response.ReadPageAsync(pageSize);
+            // Do something with the page of items
+            Console.WriteLine($"A page of {pageSize} results (unless it's the final page):");
+            foreach (RestoreVerificationPlan item in singlePage)
+            {
+                // Do something with each item
+                Console.WriteLine(item);
+            }
+            // Store the pageToken, for when the next page is required.
+            string nextPageToken = singlePage.NextPageToken;
+            // End snippet
+        }
+
+        /// <summary>Snippet for DeleteRestoreVerificationPlan</summary>
+        public void DeleteRestoreVerificationPlanRequestObject()
+        {
+            // Snippet: DeleteRestoreVerificationPlan(DeleteRestoreVerificationPlanRequest, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            DeleteRestoreVerificationPlanRequest request = new DeleteRestoreVerificationPlanRequest
+            {
+                RestoreVerificationPlanName = RestoreVerificationPlanName.FromProjectLocationRestoreVerificationPlan("[PROJECT]", "[LOCATION]", "[RESTOREVERIFICATIONPLAN]"),
+                RequestId = "",
+                Force = false,
+            };
+            // Make the request
+            Operation<Empty, OperationMetadata> response = backupDRClient.DeleteRestoreVerificationPlan(request);
+
+            // Poll until the returned long-running operation is complete
+            Operation<Empty, OperationMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            Empty result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<Empty, OperationMetadata> retrievedResponse = backupDRClient.PollOnceDeleteRestoreVerificationPlan(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                Empty retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for DeleteRestoreVerificationPlanAsync</summary>
+        public async Task DeleteRestoreVerificationPlanRequestObjectAsync()
+        {
+            // Snippet: DeleteRestoreVerificationPlanAsync(DeleteRestoreVerificationPlanRequest, CallSettings)
+            // Additional: DeleteRestoreVerificationPlanAsync(DeleteRestoreVerificationPlanRequest, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            DeleteRestoreVerificationPlanRequest request = new DeleteRestoreVerificationPlanRequest
+            {
+                RestoreVerificationPlanName = RestoreVerificationPlanName.FromProjectLocationRestoreVerificationPlan("[PROJECT]", "[LOCATION]", "[RESTOREVERIFICATIONPLAN]"),
+                RequestId = "",
+                Force = false,
+            };
+            // Make the request
+            Operation<Empty, OperationMetadata> response = await backupDRClient.DeleteRestoreVerificationPlanAsync(request);
+
+            // Poll until the returned long-running operation is complete
+            Operation<Empty, OperationMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            Empty result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<Empty, OperationMetadata> retrievedResponse = await backupDRClient.PollOnceDeleteRestoreVerificationPlanAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                Empty retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for DeleteRestoreVerificationPlan</summary>
+        public void DeleteRestoreVerificationPlan()
+        {
+            // Snippet: DeleteRestoreVerificationPlan(string, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            string name = "projects/[PROJECT]/locations/[LOCATION]/restoreVerificationPlans/[RESTOREVERIFICATIONPLAN]";
+            // Make the request
+            Operation<Empty, OperationMetadata> response = backupDRClient.DeleteRestoreVerificationPlan(name);
+
+            // Poll until the returned long-running operation is complete
+            Operation<Empty, OperationMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            Empty result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<Empty, OperationMetadata> retrievedResponse = backupDRClient.PollOnceDeleteRestoreVerificationPlan(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                Empty retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for DeleteRestoreVerificationPlanAsync</summary>
+        public async Task DeleteRestoreVerificationPlanAsync()
+        {
+            // Snippet: DeleteRestoreVerificationPlanAsync(string, CallSettings)
+            // Additional: DeleteRestoreVerificationPlanAsync(string, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            string name = "projects/[PROJECT]/locations/[LOCATION]/restoreVerificationPlans/[RESTOREVERIFICATIONPLAN]";
+            // Make the request
+            Operation<Empty, OperationMetadata> response = await backupDRClient.DeleteRestoreVerificationPlanAsync(name);
+
+            // Poll until the returned long-running operation is complete
+            Operation<Empty, OperationMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            Empty result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<Empty, OperationMetadata> retrievedResponse = await backupDRClient.PollOnceDeleteRestoreVerificationPlanAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                Empty retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for DeleteRestoreVerificationPlan</summary>
+        public void DeleteRestoreVerificationPlanResourceNames()
+        {
+            // Snippet: DeleteRestoreVerificationPlan(RestoreVerificationPlanName, CallSettings)
+            // Create client
+            BackupDRClient backupDRClient = BackupDRClient.Create();
+            // Initialize request argument(s)
+            RestoreVerificationPlanName name = RestoreVerificationPlanName.FromProjectLocationRestoreVerificationPlan("[PROJECT]", "[LOCATION]", "[RESTOREVERIFICATIONPLAN]");
+            // Make the request
+            Operation<Empty, OperationMetadata> response = backupDRClient.DeleteRestoreVerificationPlan(name);
+
+            // Poll until the returned long-running operation is complete
+            Operation<Empty, OperationMetadata> completedResponse = response.PollUntilCompleted();
+            // Retrieve the operation result
+            Empty result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<Empty, OperationMetadata> retrievedResponse = backupDRClient.PollOnceDeleteRestoreVerificationPlan(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                Empty retrievedResult = retrievedResponse.Result;
+            }
+            // End snippet
+        }
+
+        /// <summary>Snippet for DeleteRestoreVerificationPlanAsync</summary>
+        public async Task DeleteRestoreVerificationPlanResourceNamesAsync()
+        {
+            // Snippet: DeleteRestoreVerificationPlanAsync(RestoreVerificationPlanName, CallSettings)
+            // Additional: DeleteRestoreVerificationPlanAsync(RestoreVerificationPlanName, CancellationToken)
+            // Create client
+            BackupDRClient backupDRClient = await BackupDRClient.CreateAsync();
+            // Initialize request argument(s)
+            RestoreVerificationPlanName name = RestoreVerificationPlanName.FromProjectLocationRestoreVerificationPlan("[PROJECT]", "[LOCATION]", "[RESTOREVERIFICATIONPLAN]");
+            // Make the request
+            Operation<Empty, OperationMetadata> response = await backupDRClient.DeleteRestoreVerificationPlanAsync(name);
+
+            // Poll until the returned long-running operation is complete
+            Operation<Empty, OperationMetadata> completedResponse = await response.PollUntilCompletedAsync();
+            // Retrieve the operation result
+            Empty result = completedResponse.Result;
+
+            // Or get the name of the operation
+            string operationName = response.Name;
+            // This name can be stored, then the long-running operation retrieved later by name
+            Operation<Empty, OperationMetadata> retrievedResponse = await backupDRClient.PollOnceDeleteRestoreVerificationPlanAsync(operationName);
+            // Check if the retrieved long-running operation has completed
+            if (retrievedResponse.IsCompleted)
+            {
+                // If it has completed, then access the result
+                Empty retrievedResult = retrievedResponse.Result;
             }
             // End snippet
         }

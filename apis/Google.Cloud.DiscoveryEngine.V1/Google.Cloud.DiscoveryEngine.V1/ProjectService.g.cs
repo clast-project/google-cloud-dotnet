@@ -28,31 +28,47 @@ namespace Google.Cloud.DiscoveryEngine.V1 {
             "dmljZS5wcm90bxIfZ29vZ2xlLmNsb3VkLmRpc2NvdmVyeWVuZ2luZS52MRoc",
             "Z29vZ2xlL2FwaS9hbm5vdGF0aW9ucy5wcm90bxoXZ29vZ2xlL2FwaS9jbGll",
             "bnQucHJvdG8aH2dvb2dsZS9hcGkvZmllbGRfYmVoYXZpb3IucHJvdG8aGWdv",
-            "b2dsZS9hcGkvcmVzb3VyY2UucHJvdG8aLWdvb2dsZS9jbG91ZC9kaXNjb3Zl",
-            "cnllbmdpbmUvdjEvcHJvamVjdC5wcm90bxojZ29vZ2xlL2xvbmdydW5uaW5n",
-            "L29wZXJhdGlvbnMucHJvdG8ioAEKF1Byb3Zpc2lvblByb2plY3RSZXF1ZXN0",
-            "EjwKBG5hbWUYASABKAlCLuBBAvpBKAomZGlzY292ZXJ5ZW5naW5lLmdvb2ds",
-            "ZWFwaXMuY29tL1Byb2plY3QSIgoVYWNjZXB0X2RhdGFfdXNlX3Rlcm1zGAIg",
-            "ASgIQgPgQQISIwoWZGF0YV91c2VfdGVybXNfdmVyc2lvbhgDIAEoCUID4EEC",
-            "IhoKGFByb3Zpc2lvblByb2plY3RNZXRhZGF0YTLsAgoOUHJvamVjdFNlcnZp",
-            "Y2UShQIKEFByb3Zpc2lvblByb2plY3QSOC5nb29nbGUuY2xvdWQuZGlzY292",
-            "ZXJ5ZW5naW5lLnYxLlByb3Zpc2lvblByb2plY3RSZXF1ZXN0Gh0uZ29vZ2xl",
-            "LmxvbmdydW5uaW5nLk9wZXJhdGlvbiKXAcpBYwonZ29vZ2xlLmNsb3VkLmRp",
-            "c2NvdmVyeWVuZ2luZS52MS5Qcm9qZWN0Ejhnb29nbGUuY2xvdWQuZGlzY292",
-            "ZXJ5ZW5naW5lLnYxLlByb3Zpc2lvblByb2plY3RNZXRhZGF0YdpBBG5hbWWC",
-            "0+STAiQiHy92MS97bmFtZT1wcm9qZWN0cy8qfTpwcm92aXNpb246ASoaUspB",
-            "HmRpc2NvdmVyeWVuZ2luZS5nb29nbGVhcGlzLmNvbdJBLmh0dHBzOi8vd3d3",
-            "Lmdvb2dsZWFwaXMuY29tL2F1dGgvY2xvdWQtcGxhdGZvcm1ChgIKI2NvbS5n",
-            "b29nbGUuY2xvdWQuZGlzY292ZXJ5ZW5naW5lLnYxQhNQcm9qZWN0U2Vydmlj",
-            "ZVByb3RvUAFaTWNsb3VkLmdvb2dsZS5jb20vZ28vZGlzY292ZXJ5ZW5naW5l",
-            "L2FwaXYxL2Rpc2NvdmVyeWVuZ2luZXBiO2Rpc2NvdmVyeWVuZ2luZXBiogIP",
-            "RElTQ09WRVJZRU5HSU5FqgIfR29vZ2xlLkNsb3VkLkRpc2NvdmVyeUVuZ2lu",
-            "ZS5WMcoCH0dvb2dsZVxDbG91ZFxEaXNjb3ZlcnlFbmdpbmVcVjHqAiJHb29n",
-            "bGU6OkNsb3VkOjpEaXNjb3ZlcnlFbmdpbmU6OlYxYgZwcm90bzM="));
+            "b2dsZS9hcGkvcmVzb3VyY2UucHJvdG8aLGdvb2dsZS9jbG91ZC9kaXNjb3Zl",
+            "cnllbmdpbmUvdjEvY29tbW9uLnByb3RvGi1nb29nbGUvY2xvdWQvZGlzY292",
+            "ZXJ5ZW5naW5lL3YxL3Byb2plY3QucHJvdG8aI2dvb2dsZS9sb25ncnVubmlu",
+            "Zy9vcGVyYXRpb25zLnByb3RvIoQFChdQcm92aXNpb25Qcm9qZWN0UmVxdWVz",
+            "dBI9CgRuYW1lGAEgASgJQi/iQQEC+kEoCiZkaXNjb3ZlcnllbmdpbmUuZ29v",
+            "Z2xlYXBpcy5jb20vUHJvamVjdBIjChVhY2NlcHRfZGF0YV91c2VfdGVybXMY",
+            "AiABKAhCBOJBAQISJAoWZGF0YV91c2VfdGVybXNfdmVyc2lvbhgDIAEoCUIE",
+            "4kEBAhJeCgtzYWFzX3BhcmFtcxgEIAEoCzJDLmdvb2dsZS5jbG91ZC5kaXNj",
+            "b3ZlcnllbmdpbmUudjEuUHJvdmlzaW9uUHJvamVjdFJlcXVlc3QuU2Fhc1Bh",
+            "cmFtc0IE4kEBARJoChBwcm92aXNpb25faW50ZW50GAUgASgOMkguZ29vZ2xl",
+            "LmNsb3VkLmRpc2NvdmVyeWVuZ2luZS52MS5Qcm92aXNpb25Qcm9qZWN0UmVx",
+            "dWVzdC5Qcm92aXNpb25JbnRlbnRCBOJBAQESRAoKaWRwX2NvbmZpZxgGIAEo",
+            "CzIqLmdvb2dsZS5jbG91ZC5kaXNjb3ZlcnllbmdpbmUudjEuSWRwQ29uZmln",
+            "QgTiQQEBEiAKEnByZV9wcm92aXNpb25fbW9kZRgIIAEoCEIE4kEBARpACgpT",
+            "YWFzUGFyYW1zEhwKDmFjY2VwdF9iaXpfcW9zGAEgASgIQgTiQQEBEhQKBmlz",
+            "X2JpehgCIAEoCEIE4kEBASJrCg9Qcm92aXNpb25JbnRlbnQSIAocUFJPVklT",
+            "SU9OX0lOVEVOVF9VTlNQRUNJRklFRBAAEhkKFVBST1ZJU0lPTl9JTlRFTlRf",
+            "U09CSRABEhsKF1BST1ZJU0lPTl9JTlRFTlRfTEVHQUNZEAIiGgoYUHJvdmlz",
+            "aW9uUHJvamVjdE1ldGFkYXRhMpwECg5Qcm9qZWN0U2VydmljZRK3AgoQUHJv",
+            "dmlzaW9uUHJvamVjdBI4Lmdvb2dsZS5jbG91ZC5kaXNjb3ZlcnllbmdpbmUu",
+            "djEuUHJvdmlzaW9uUHJvamVjdFJlcXVlc3QaHS5nb29nbGUubG9uZ3J1bm5p",
+            "bmcuT3BlcmF0aW9uIskBykFjCidnb29nbGUuY2xvdWQuZGlzY292ZXJ5ZW5n",
+            "aW5lLnYxLlByb2plY3QSOGdvb2dsZS5jbG91ZC5kaXNjb3ZlcnllbmdpbmUu",
+            "djEuUHJvdmlzaW9uUHJvamVjdE1ldGFkYXRh2kEEbmFtZYLT5JMCViIfL3Yx",
+            "L3tuYW1lPXByb2plY3RzLyp9OnByb3Zpc2lvbjoBKlowIisvdjEve25hbWU9",
+            "cHJvamVjdHMvKi9sb2NhdGlvbnMvKn06cHJvdmlzaW9uOgEqGs8BykEeZGlz",
+            "Y292ZXJ5ZW5naW5lLmdvb2dsZWFwaXMuY29t0kGqAWh0dHBzOi8vd3d3Lmdv",
+            "b2dsZWFwaXMuY29tL2F1dGgvY2xvdWQtcGxhdGZvcm0saHR0cHM6Ly93d3cu",
+            "Z29vZ2xlYXBpcy5jb20vYXV0aC9kaXNjb3ZlcnllbmdpbmUucmVhZHdyaXRl",
+            "LGh0dHBzOi8vd3d3Lmdvb2dsZWFwaXMuY29tL2F1dGgvZGlzY292ZXJ5ZW5n",
+            "aW5lLnNlcnZpbmcucmVhZHdyaXRlQoYCCiNjb20uZ29vZ2xlLmNsb3VkLmRp",
+            "c2NvdmVyeWVuZ2luZS52MUITUHJvamVjdFNlcnZpY2VQcm90b1ABWk1jbG91",
+            "ZC5nb29nbGUuY29tL2dvL2Rpc2NvdmVyeWVuZ2luZS9hcGl2MS9kaXNjb3Zl",
+            "cnllbmdpbmVwYjtkaXNjb3ZlcnllbmdpbmVwYqICD0RJU0NPVkVSWUVOR0lO",
+            "RaoCH0dvb2dsZS5DbG91ZC5EaXNjb3ZlcnlFbmdpbmUuVjHKAh9Hb29nbGVc",
+            "Q2xvdWRcRGlzY292ZXJ5RW5naW5lXFYx6gIiR29vZ2xlOjpDbG91ZDo6RGlz",
+            "Y292ZXJ5RW5naW5lOjpWMWIGcHJvdG8z"));
       descriptor = pbr::FileDescriptor.FromGeneratedCode(descriptorData,
-          new pbr::FileDescriptor[] { global::Google.Api.AnnotationsReflection.Descriptor, global::Google.Api.ClientReflection.Descriptor, global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, global::Google.Cloud.DiscoveryEngine.V1.ProjectReflection.Descriptor, global::Google.LongRunning.OperationsReflection.Descriptor, },
+          new pbr::FileDescriptor[] { global::Google.Api.AnnotationsReflection.Descriptor, global::Google.Api.ClientReflection.Descriptor, global::Google.Api.FieldBehaviorReflection.Descriptor, global::Google.Api.ResourceReflection.Descriptor, global::Google.Cloud.DiscoveryEngine.V1.CommonReflection.Descriptor, global::Google.Cloud.DiscoveryEngine.V1.ProjectReflection.Descriptor, global::Google.LongRunning.OperationsReflection.Descriptor, },
           new pbr::GeneratedClrTypeInfo(null, null, new pbr::GeneratedClrTypeInfo[] {
-            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.DiscoveryEngine.V1.ProvisionProjectRequest), global::Google.Cloud.DiscoveryEngine.V1.ProvisionProjectRequest.Parser, new[]{ "Name", "AcceptDataUseTerms", "DataUseTermsVersion" }, null, null, null, null),
+            new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.DiscoveryEngine.V1.ProvisionProjectRequest), global::Google.Cloud.DiscoveryEngine.V1.ProvisionProjectRequest.Parser, new[]{ "Name", "AcceptDataUseTerms", "DataUseTermsVersion", "SaasParams", "ProvisionIntent", "IdpConfig", "PreProvisionMode" }, null, new[]{ typeof(global::Google.Cloud.DiscoveryEngine.V1.ProvisionProjectRequest.Types.ProvisionIntent) }, null, new pbr::GeneratedClrTypeInfo[] { new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.DiscoveryEngine.V1.ProvisionProjectRequest.Types.SaasParams), global::Google.Cloud.DiscoveryEngine.V1.ProvisionProjectRequest.Types.SaasParams.Parser, new[]{ "AcceptBizQos", "IsBiz" }, null, null, null, null)}),
             new pbr::GeneratedClrTypeInfo(typeof(global::Google.Cloud.DiscoveryEngine.V1.ProvisionProjectMetadata), global::Google.Cloud.DiscoveryEngine.V1.ProvisionProjectMetadata.Parser, null, null, null, null, null)
           }));
     }
@@ -103,6 +119,10 @@ namespace Google.Cloud.DiscoveryEngine.V1 {
       name_ = other.name_;
       acceptDataUseTerms_ = other.acceptDataUseTerms_;
       dataUseTermsVersion_ = other.dataUseTermsVersion_;
+      saasParams_ = other.saasParams_ != null ? other.saasParams_.Clone() : null;
+      provisionIntent_ = other.provisionIntent_;
+      idpConfig_ = other.idpConfig_ != null ? other.idpConfig_.Clone() : null;
+      preProvisionMode_ = other.preProvisionMode_;
       _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
     }
 
@@ -165,6 +185,80 @@ namespace Google.Cloud.DiscoveryEngine.V1 {
       }
     }
 
+    /// <summary>Field number for the "saas_params" field.</summary>
+    public const int SaasParamsFieldNumber = 4;
+    private global::Google.Cloud.DiscoveryEngine.V1.ProvisionProjectRequest.Types.SaasParams saasParams_;
+    /// <summary>
+    /// Optional. Parameters for Agentspace.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.DiscoveryEngine.V1.ProvisionProjectRequest.Types.SaasParams SaasParams {
+      get { return saasParams_; }
+      set {
+        saasParams_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "provision_intent" field.</summary>
+    public const int ProvisionIntentFieldNumber = 5;
+    private global::Google.Cloud.DiscoveryEngine.V1.ProvisionProjectRequest.Types.ProvisionIntent provisionIntent_ = global::Google.Cloud.DiscoveryEngine.V1.ProvisionProjectRequest.Types.ProvisionIntent.Unspecified;
+    /// <summary>
+    /// Optional. The caller states whether the provisioning is for the new or the
+    /// classic Gemini Enterprise experience.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.DiscoveryEngine.V1.ProvisionProjectRequest.Types.ProvisionIntent ProvisionIntent {
+      get { return provisionIntent_; }
+      set {
+        provisionIntent_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "idp_config" field.</summary>
+    public const int IdpConfigFieldNumber = 6;
+    private global::Google.Cloud.DiscoveryEngine.V1.IdpConfig idpConfig_;
+    /// <summary>
+    /// Optional. The identity provider for this location. When provided, the
+    /// location's [AclConfig][google.cloud.discoveryengine.v1.AclConfig] is
+    /// set from it as part of provisioning.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public global::Google.Cloud.DiscoveryEngine.V1.IdpConfig IdpConfig {
+      get { return idpConfig_; }
+      set {
+        idpConfig_ = value;
+      }
+    }
+
+    /// <summary>Field number for the "pre_provision_mode" field.</summary>
+    public const int PreProvisionModeFieldNumber = 8;
+    private bool preProvisionMode_;
+    /// <summary>
+    /// Optional. Runs only the common project-level pre-provisioning steps
+    /// (service agents, agent identity pools, project-scoped extension bindings,
+    /// App Hub registry, Sobi agent default identity, and Sobi default Model Armor
+    /// template) without reading or writing the Customer, Collection, or UserStore
+    /// tables, CapabilityConfig, tenant project, default engine, or trial licenses
+    /// when `true`.
+    ///
+    /// Assumes no customer exists yet. Customer-level or non-SOBI fields
+    /// (`accept_data_use_terms`, `data_use_terms_version`, `saas_params`,
+    /// `idp_config`, and `PROVISION_INTENT_LEGACY`) are rejected with
+    /// `INVALID_ARGUMENT`, and the returned completed `Operation` has an empty
+    /// response.
+    /// </summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public bool PreProvisionMode {
+      get { return preProvisionMode_; }
+      set {
+        preProvisionMode_ = value;
+      }
+    }
+
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
     public override bool Equals(object other) {
@@ -183,6 +277,10 @@ namespace Google.Cloud.DiscoveryEngine.V1 {
       if (Name != other.Name) return false;
       if (AcceptDataUseTerms != other.AcceptDataUseTerms) return false;
       if (DataUseTermsVersion != other.DataUseTermsVersion) return false;
+      if (!object.Equals(SaasParams, other.SaasParams)) return false;
+      if (ProvisionIntent != other.ProvisionIntent) return false;
+      if (!object.Equals(IdpConfig, other.IdpConfig)) return false;
+      if (PreProvisionMode != other.PreProvisionMode) return false;
       return Equals(_unknownFields, other._unknownFields);
     }
 
@@ -193,6 +291,10 @@ namespace Google.Cloud.DiscoveryEngine.V1 {
       if (Name.Length != 0) hash ^= Name.GetHashCode();
       if (AcceptDataUseTerms != false) hash ^= AcceptDataUseTerms.GetHashCode();
       if (DataUseTermsVersion.Length != 0) hash ^= DataUseTermsVersion.GetHashCode();
+      if (saasParams_ != null) hash ^= SaasParams.GetHashCode();
+      if (ProvisionIntent != global::Google.Cloud.DiscoveryEngine.V1.ProvisionProjectRequest.Types.ProvisionIntent.Unspecified) hash ^= ProvisionIntent.GetHashCode();
+      if (idpConfig_ != null) hash ^= IdpConfig.GetHashCode();
+      if (PreProvisionMode != false) hash ^= PreProvisionMode.GetHashCode();
       if (_unknownFields != null) {
         hash ^= _unknownFields.GetHashCode();
       }
@@ -223,6 +325,22 @@ namespace Google.Cloud.DiscoveryEngine.V1 {
         output.WriteRawTag(26);
         output.WriteString(DataUseTermsVersion);
       }
+      if (saasParams_ != null) {
+        output.WriteRawTag(34);
+        output.WriteMessage(SaasParams);
+      }
+      if (ProvisionIntent != global::Google.Cloud.DiscoveryEngine.V1.ProvisionProjectRequest.Types.ProvisionIntent.Unspecified) {
+        output.WriteRawTag(40);
+        output.WriteEnum((int) ProvisionIntent);
+      }
+      if (idpConfig_ != null) {
+        output.WriteRawTag(50);
+        output.WriteMessage(IdpConfig);
+      }
+      if (PreProvisionMode != false) {
+        output.WriteRawTag(64);
+        output.WriteBool(PreProvisionMode);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(output);
       }
@@ -245,6 +363,22 @@ namespace Google.Cloud.DiscoveryEngine.V1 {
         output.WriteRawTag(26);
         output.WriteString(DataUseTermsVersion);
       }
+      if (saasParams_ != null) {
+        output.WriteRawTag(34);
+        output.WriteMessage(SaasParams);
+      }
+      if (ProvisionIntent != global::Google.Cloud.DiscoveryEngine.V1.ProvisionProjectRequest.Types.ProvisionIntent.Unspecified) {
+        output.WriteRawTag(40);
+        output.WriteEnum((int) ProvisionIntent);
+      }
+      if (idpConfig_ != null) {
+        output.WriteRawTag(50);
+        output.WriteMessage(IdpConfig);
+      }
+      if (PreProvisionMode != false) {
+        output.WriteRawTag(64);
+        output.WriteBool(PreProvisionMode);
+      }
       if (_unknownFields != null) {
         _unknownFields.WriteTo(ref output);
       }
@@ -263,6 +397,18 @@ namespace Google.Cloud.DiscoveryEngine.V1 {
       }
       if (DataUseTermsVersion.Length != 0) {
         size += 1 + pb::CodedOutputStream.ComputeStringSize(DataUseTermsVersion);
+      }
+      if (saasParams_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(SaasParams);
+      }
+      if (ProvisionIntent != global::Google.Cloud.DiscoveryEngine.V1.ProvisionProjectRequest.Types.ProvisionIntent.Unspecified) {
+        size += 1 + pb::CodedOutputStream.ComputeEnumSize((int) ProvisionIntent);
+      }
+      if (idpConfig_ != null) {
+        size += 1 + pb::CodedOutputStream.ComputeMessageSize(IdpConfig);
+      }
+      if (PreProvisionMode != false) {
+        size += 1 + 1;
       }
       if (_unknownFields != null) {
         size += _unknownFields.CalculateSize();
@@ -284,6 +430,24 @@ namespace Google.Cloud.DiscoveryEngine.V1 {
       }
       if (other.DataUseTermsVersion.Length != 0) {
         DataUseTermsVersion = other.DataUseTermsVersion;
+      }
+      if (other.saasParams_ != null) {
+        if (saasParams_ == null) {
+          SaasParams = new global::Google.Cloud.DiscoveryEngine.V1.ProvisionProjectRequest.Types.SaasParams();
+        }
+        SaasParams.MergeFrom(other.SaasParams);
+      }
+      if (other.ProvisionIntent != global::Google.Cloud.DiscoveryEngine.V1.ProvisionProjectRequest.Types.ProvisionIntent.Unspecified) {
+        ProvisionIntent = other.ProvisionIntent;
+      }
+      if (other.idpConfig_ != null) {
+        if (idpConfig_ == null) {
+          IdpConfig = new global::Google.Cloud.DiscoveryEngine.V1.IdpConfig();
+        }
+        IdpConfig.MergeFrom(other.IdpConfig);
+      }
+      if (other.PreProvisionMode != false) {
+        PreProvisionMode = other.PreProvisionMode;
       }
       _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
     }
@@ -314,6 +478,28 @@ namespace Google.Cloud.DiscoveryEngine.V1 {
           }
           case 26: {
             DataUseTermsVersion = input.ReadString();
+            break;
+          }
+          case 34: {
+            if (saasParams_ == null) {
+              SaasParams = new global::Google.Cloud.DiscoveryEngine.V1.ProvisionProjectRequest.Types.SaasParams();
+            }
+            input.ReadMessage(SaasParams);
+            break;
+          }
+          case 40: {
+            ProvisionIntent = (global::Google.Cloud.DiscoveryEngine.V1.ProvisionProjectRequest.Types.ProvisionIntent) input.ReadEnum();
+            break;
+          }
+          case 50: {
+            if (idpConfig_ == null) {
+              IdpConfig = new global::Google.Cloud.DiscoveryEngine.V1.IdpConfig();
+            }
+            input.ReadMessage(IdpConfig);
+            break;
+          }
+          case 64: {
+            PreProvisionMode = input.ReadBool();
             break;
           }
         }
@@ -347,10 +533,306 @@ namespace Google.Cloud.DiscoveryEngine.V1 {
             DataUseTermsVersion = input.ReadString();
             break;
           }
+          case 34: {
+            if (saasParams_ == null) {
+              SaasParams = new global::Google.Cloud.DiscoveryEngine.V1.ProvisionProjectRequest.Types.SaasParams();
+            }
+            input.ReadMessage(SaasParams);
+            break;
+          }
+          case 40: {
+            ProvisionIntent = (global::Google.Cloud.DiscoveryEngine.V1.ProvisionProjectRequest.Types.ProvisionIntent) input.ReadEnum();
+            break;
+          }
+          case 50: {
+            if (idpConfig_ == null) {
+              IdpConfig = new global::Google.Cloud.DiscoveryEngine.V1.IdpConfig();
+            }
+            input.ReadMessage(IdpConfig);
+            break;
+          }
+          case 64: {
+            PreProvisionMode = input.ReadBool();
+            break;
+          }
         }
       }
     }
     #endif
+
+    #region Nested types
+    /// <summary>Container for nested types declared in the ProvisionProjectRequest message type.</summary>
+    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+    [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+    public static partial class Types {
+      /// <summary>
+      /// Which experience the caller is provisioning.
+      /// </summary>
+      public enum ProvisionIntent {
+        /// <summary>
+        /// Unspecified.
+        /// </summary>
+        [pbr::OriginalName("PROVISION_INTENT_UNSPECIFIED")] Unspecified = 0,
+        /// <summary>
+        /// The caller is provisioning for the new Gemini Enterprise experience.
+        /// </summary>
+        [pbr::OriginalName("PROVISION_INTENT_SOBI")] Sobi = 1,
+        /// <summary>
+        /// The caller is provisioning for the classic Gemini Enterprise
+        /// experience.
+        /// </summary>
+        [pbr::OriginalName("PROVISION_INTENT_LEGACY")] Legacy = 2,
+      }
+
+      /// <summary>
+      /// Parameters for Agentspace.
+      /// </summary>
+      [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
+      public sealed partial class SaasParams : pb::IMessage<SaasParams>
+      #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+          , pb::IBufferMessage
+      #endif
+      {
+        private static readonly pb::MessageParser<SaasParams> _parser = new pb::MessageParser<SaasParams>(() => new SaasParams());
+        private pb::UnknownFieldSet _unknownFields;
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public static pb::MessageParser<SaasParams> Parser { get { return _parser; } }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public static pbr::MessageDescriptor Descriptor {
+          get { return global::Google.Cloud.DiscoveryEngine.V1.ProvisionProjectRequest.Descriptor.NestedTypes[0]; }
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        pbr::MessageDescriptor pb::IMessage.Descriptor {
+          get { return Descriptor; }
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public SaasParams() {
+          OnConstruction();
+        }
+
+        partial void OnConstruction();
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public SaasParams(SaasParams other) : this() {
+          acceptBizQos_ = other.acceptBizQos_;
+          isBiz_ = other.isBiz_;
+          _unknownFields = pb::UnknownFieldSet.Clone(other._unknownFields);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public SaasParams Clone() {
+          return new SaasParams(this);
+        }
+
+        /// <summary>Field number for the "accept_biz_qos" field.</summary>
+        public const int AcceptBizQosFieldNumber = 1;
+        private bool acceptBizQos_;
+        /// <summary>
+        /// Optional. Set to `true` to specify that caller has read and would like to
+        /// give consent to the [Terms for Agent Space quality of service].
+        /// </summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public bool AcceptBizQos {
+          get { return acceptBizQos_; }
+          set {
+            acceptBizQos_ = value;
+          }
+        }
+
+        /// <summary>Field number for the "is_biz" field.</summary>
+        public const int IsBizFieldNumber = 2;
+        private bool isBiz_;
+        /// <summary>
+        /// Optional. Indicates if the current request is for Biz edition (= true) or
+        /// not
+        /// (= false).
+        /// </summary>
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public bool IsBiz {
+          get { return isBiz_; }
+          set {
+            isBiz_ = value;
+          }
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public override bool Equals(object other) {
+          return Equals(other as SaasParams);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public bool Equals(SaasParams other) {
+          if (ReferenceEquals(other, null)) {
+            return false;
+          }
+          if (ReferenceEquals(other, this)) {
+            return true;
+          }
+          if (AcceptBizQos != other.AcceptBizQos) return false;
+          if (IsBiz != other.IsBiz) return false;
+          return Equals(_unknownFields, other._unknownFields);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public override int GetHashCode() {
+          int hash = 1;
+          if (AcceptBizQos != false) hash ^= AcceptBizQos.GetHashCode();
+          if (IsBiz != false) hash ^= IsBiz.GetHashCode();
+          if (_unknownFields != null) {
+            hash ^= _unknownFields.GetHashCode();
+          }
+          return hash;
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public override string ToString() {
+          return pb::JsonFormatter.ToDiagnosticString(this);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public void WriteTo(pb::CodedOutputStream output) {
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+          output.WriteRawMessage(this);
+        #else
+          if (AcceptBizQos != false) {
+            output.WriteRawTag(8);
+            output.WriteBool(AcceptBizQos);
+          }
+          if (IsBiz != false) {
+            output.WriteRawTag(16);
+            output.WriteBool(IsBiz);
+          }
+          if (_unknownFields != null) {
+            _unknownFields.WriteTo(output);
+          }
+        #endif
+        }
+
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        void pb::IBufferMessage.InternalWriteTo(ref pb::WriteContext output) {
+          if (AcceptBizQos != false) {
+            output.WriteRawTag(8);
+            output.WriteBool(AcceptBizQos);
+          }
+          if (IsBiz != false) {
+            output.WriteRawTag(16);
+            output.WriteBool(IsBiz);
+          }
+          if (_unknownFields != null) {
+            _unknownFields.WriteTo(ref output);
+          }
+        }
+        #endif
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public int CalculateSize() {
+          int size = 0;
+          if (AcceptBizQos != false) {
+            size += 1 + 1;
+          }
+          if (IsBiz != false) {
+            size += 1 + 1;
+          }
+          if (_unknownFields != null) {
+            size += _unknownFields.CalculateSize();
+          }
+          return size;
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public void MergeFrom(SaasParams other) {
+          if (other == null) {
+            return;
+          }
+          if (other.AcceptBizQos != false) {
+            AcceptBizQos = other.AcceptBizQos;
+          }
+          if (other.IsBiz != false) {
+            IsBiz = other.IsBiz;
+          }
+          _unknownFields = pb::UnknownFieldSet.MergeFrom(_unknownFields, other._unknownFields);
+        }
+
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        public void MergeFrom(pb::CodedInputStream input) {
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+          input.ReadRawMessage(this);
+        #else
+          uint tag;
+          while ((tag = input.ReadTag()) != 0) {
+          if ((tag & 7) == 4) {
+            // Abort on any end group tag.
+            return;
+          }
+          switch(tag) {
+              default:
+                _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, input);
+                break;
+              case 8: {
+                AcceptBizQos = input.ReadBool();
+                break;
+              }
+              case 16: {
+                IsBiz = input.ReadBool();
+                break;
+              }
+            }
+          }
+        #endif
+        }
+
+        #if !GOOGLE_PROTOBUF_REFSTRUCT_COMPATIBILITY_MODE
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
+        [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
+        void pb::IBufferMessage.InternalMergeFrom(ref pb::ParseContext input) {
+          uint tag;
+          while ((tag = input.ReadTag()) != 0) {
+          if ((tag & 7) == 4) {
+            // Abort on any end group tag.
+            return;
+          }
+          switch(tag) {
+              default:
+                _unknownFields = pb::UnknownFieldSet.MergeFieldFrom(_unknownFields, ref input);
+                break;
+              case 8: {
+                AcceptBizQos = input.ReadBool();
+                break;
+              }
+              case 16: {
+                IsBiz = input.ReadBool();
+                break;
+              }
+            }
+          }
+        }
+        #endif
+
+      }
+
+    }
+    #endregion
 
   }
 

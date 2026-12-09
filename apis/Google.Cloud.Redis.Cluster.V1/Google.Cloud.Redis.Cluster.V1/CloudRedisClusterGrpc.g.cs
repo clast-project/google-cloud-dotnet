@@ -82,17 +82,39 @@ namespace Google.Cloud.Redis.Cluster.V1 {
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Google.Cloud.Redis.Cluster.V1.ListClustersResponse> __Marshaller_google_cloud_redis_cluster_v1_ListClustersResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Redis.Cluster.V1.ListClustersResponse.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Redis.Cluster.V1.ListAclPoliciesRequest> __Marshaller_google_cloud_redis_cluster_v1_ListAclPoliciesRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Redis.Cluster.V1.ListAclPoliciesRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Redis.Cluster.V1.ListAclPoliciesResponse> __Marshaller_google_cloud_redis_cluster_v1_ListAclPoliciesResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Redis.Cluster.V1.ListAclPoliciesResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Google.Cloud.Redis.Cluster.V1.GetClusterRequest> __Marshaller_google_cloud_redis_cluster_v1_GetClusterRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Redis.Cluster.V1.GetClusterRequest.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Google.Cloud.Redis.Cluster.V1.Cluster> __Marshaller_google_cloud_redis_cluster_v1_Cluster = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Redis.Cluster.V1.Cluster.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Redis.Cluster.V1.GetAclPolicyRequest> __Marshaller_google_cloud_redis_cluster_v1_GetAclPolicyRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Redis.Cluster.V1.GetAclPolicyRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Redis.Cluster.V1.AclPolicy> __Marshaller_google_cloud_redis_cluster_v1_AclPolicy = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Redis.Cluster.V1.AclPolicy.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Google.Cloud.Redis.Cluster.V1.UpdateClusterRequest> __Marshaller_google_cloud_redis_cluster_v1_UpdateClusterRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Redis.Cluster.V1.UpdateClusterRequest.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Google.LongRunning.Operation> __Marshaller_google_longrunning_Operation = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.LongRunning.Operation.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Redis.Cluster.V1.UpdateAclPolicyRequest> __Marshaller_google_cloud_redis_cluster_v1_UpdateAclPolicyRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Redis.Cluster.V1.UpdateAclPolicyRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Google.Cloud.Redis.Cluster.V1.DeleteClusterRequest> __Marshaller_google_cloud_redis_cluster_v1_DeleteClusterRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Redis.Cluster.V1.DeleteClusterRequest.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Redis.Cluster.V1.DeleteAclPolicyRequest> __Marshaller_google_cloud_redis_cluster_v1_DeleteAclPolicyRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Redis.Cluster.V1.DeleteAclPolicyRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Redis.Cluster.V1.GetAclPolicyRevisionRequest> __Marshaller_google_cloud_redis_cluster_v1_GetAclPolicyRevisionRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Redis.Cluster.V1.GetAclPolicyRevisionRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Redis.Cluster.V1.AclPolicyRevision> __Marshaller_google_cloud_redis_cluster_v1_AclPolicyRevision = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Redis.Cluster.V1.AclPolicyRevision.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Redis.Cluster.V1.ListAclPolicyRevisionsRequest> __Marshaller_google_cloud_redis_cluster_v1_ListAclPolicyRevisionsRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Redis.Cluster.V1.ListAclPolicyRevisionsRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Redis.Cluster.V1.ListAclPolicyRevisionsResponse> __Marshaller_google_cloud_redis_cluster_v1_ListAclPolicyRevisionsResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Redis.Cluster.V1.ListAclPolicyRevisionsResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Google.Cloud.Redis.Cluster.V1.CreateClusterRequest> __Marshaller_google_cloud_redis_cluster_v1_CreateClusterRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Redis.Cluster.V1.CreateClusterRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Redis.Cluster.V1.CreateAclPolicyRequest> __Marshaller_google_cloud_redis_cluster_v1_CreateAclPolicyRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Redis.Cluster.V1.CreateAclPolicyRequest.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Google.Cloud.Redis.Cluster.V1.GetClusterCertificateAuthorityRequest> __Marshaller_google_cloud_redis_cluster_v1_GetClusterCertificateAuthorityRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Redis.Cluster.V1.GetClusterCertificateAuthorityRequest.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
@@ -125,6 +147,30 @@ namespace Google.Cloud.Redis.Cluster.V1 {
     static readonly grpc::Marshaller<global::Google.Cloud.Redis.Cluster.V1.ExportBackupRequest> __Marshaller_google_cloud_redis_cluster_v1_ExportBackupRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Redis.Cluster.V1.ExportBackupRequest.Parser));
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Marshaller<global::Google.Cloud.Redis.Cluster.V1.BackupClusterRequest> __Marshaller_google_cloud_redis_cluster_v1_BackupClusterRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Redis.Cluster.V1.BackupClusterRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Redis.Cluster.V1.ListTokenAuthUsersRequest> __Marshaller_google_cloud_redis_cluster_v1_ListTokenAuthUsersRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Redis.Cluster.V1.ListTokenAuthUsersRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Redis.Cluster.V1.ListTokenAuthUsersResponse> __Marshaller_google_cloud_redis_cluster_v1_ListTokenAuthUsersResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Redis.Cluster.V1.ListTokenAuthUsersResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Redis.Cluster.V1.GetTokenAuthUserRequest> __Marshaller_google_cloud_redis_cluster_v1_GetTokenAuthUserRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Redis.Cluster.V1.GetTokenAuthUserRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Redis.Cluster.V1.TokenAuthUser> __Marshaller_google_cloud_redis_cluster_v1_TokenAuthUser = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Redis.Cluster.V1.TokenAuthUser.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Redis.Cluster.V1.ListAuthTokensRequest> __Marshaller_google_cloud_redis_cluster_v1_ListAuthTokensRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Redis.Cluster.V1.ListAuthTokensRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Redis.Cluster.V1.ListAuthTokensResponse> __Marshaller_google_cloud_redis_cluster_v1_ListAuthTokensResponse = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Redis.Cluster.V1.ListAuthTokensResponse.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Redis.Cluster.V1.GetAuthTokenRequest> __Marshaller_google_cloud_redis_cluster_v1_GetAuthTokenRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Redis.Cluster.V1.GetAuthTokenRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Redis.Cluster.V1.AuthToken> __Marshaller_google_cloud_redis_cluster_v1_AuthToken = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Redis.Cluster.V1.AuthToken.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Redis.Cluster.V1.AddTokenAuthUserRequest> __Marshaller_google_cloud_redis_cluster_v1_AddTokenAuthUserRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Redis.Cluster.V1.AddTokenAuthUserRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Redis.Cluster.V1.DeleteTokenAuthUserRequest> __Marshaller_google_cloud_redis_cluster_v1_DeleteTokenAuthUserRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Redis.Cluster.V1.DeleteTokenAuthUserRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Redis.Cluster.V1.AddAuthTokenRequest> __Marshaller_google_cloud_redis_cluster_v1_AddAuthTokenRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Redis.Cluster.V1.AddAuthTokenRequest.Parser));
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Marshaller<global::Google.Cloud.Redis.Cluster.V1.DeleteAuthTokenRequest> __Marshaller_google_cloud_redis_cluster_v1_DeleteAuthTokenRequest = grpc::Marshallers.Create(__Helper_SerializeMessage, context => __Helper_DeserializeMessage(context, global::Google.Cloud.Redis.Cluster.V1.DeleteAuthTokenRequest.Parser));
 
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Method<global::Google.Cloud.Redis.Cluster.V1.ListClustersRequest, global::Google.Cloud.Redis.Cluster.V1.ListClustersResponse> __Method_ListClusters = new grpc::Method<global::Google.Cloud.Redis.Cluster.V1.ListClustersRequest, global::Google.Cloud.Redis.Cluster.V1.ListClustersResponse>(
@@ -135,6 +181,14 @@ namespace Google.Cloud.Redis.Cluster.V1 {
         __Marshaller_google_cloud_redis_cluster_v1_ListClustersResponse);
 
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.Redis.Cluster.V1.ListAclPoliciesRequest, global::Google.Cloud.Redis.Cluster.V1.ListAclPoliciesResponse> __Method_ListAclPolicies = new grpc::Method<global::Google.Cloud.Redis.Cluster.V1.ListAclPoliciesRequest, global::Google.Cloud.Redis.Cluster.V1.ListAclPoliciesResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "ListAclPolicies",
+        __Marshaller_google_cloud_redis_cluster_v1_ListAclPoliciesRequest,
+        __Marshaller_google_cloud_redis_cluster_v1_ListAclPoliciesResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Method<global::Google.Cloud.Redis.Cluster.V1.GetClusterRequest, global::Google.Cloud.Redis.Cluster.V1.Cluster> __Method_GetCluster = new grpc::Method<global::Google.Cloud.Redis.Cluster.V1.GetClusterRequest, global::Google.Cloud.Redis.Cluster.V1.Cluster>(
         grpc::MethodType.Unary,
         __ServiceName,
@@ -143,11 +197,27 @@ namespace Google.Cloud.Redis.Cluster.V1 {
         __Marshaller_google_cloud_redis_cluster_v1_Cluster);
 
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.Redis.Cluster.V1.GetAclPolicyRequest, global::Google.Cloud.Redis.Cluster.V1.AclPolicy> __Method_GetAclPolicy = new grpc::Method<global::Google.Cloud.Redis.Cluster.V1.GetAclPolicyRequest, global::Google.Cloud.Redis.Cluster.V1.AclPolicy>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "GetAclPolicy",
+        __Marshaller_google_cloud_redis_cluster_v1_GetAclPolicyRequest,
+        __Marshaller_google_cloud_redis_cluster_v1_AclPolicy);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Method<global::Google.Cloud.Redis.Cluster.V1.UpdateClusterRequest, global::Google.LongRunning.Operation> __Method_UpdateCluster = new grpc::Method<global::Google.Cloud.Redis.Cluster.V1.UpdateClusterRequest, global::Google.LongRunning.Operation>(
         grpc::MethodType.Unary,
         __ServiceName,
         "UpdateCluster",
         __Marshaller_google_cloud_redis_cluster_v1_UpdateClusterRequest,
+        __Marshaller_google_longrunning_Operation);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.Redis.Cluster.V1.UpdateAclPolicyRequest, global::Google.LongRunning.Operation> __Method_UpdateAclPolicy = new grpc::Method<global::Google.Cloud.Redis.Cluster.V1.UpdateAclPolicyRequest, global::Google.LongRunning.Operation>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "UpdateAclPolicy",
+        __Marshaller_google_cloud_redis_cluster_v1_UpdateAclPolicyRequest,
         __Marshaller_google_longrunning_Operation);
 
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
@@ -159,12 +229,44 @@ namespace Google.Cloud.Redis.Cluster.V1 {
         __Marshaller_google_longrunning_Operation);
 
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.Redis.Cluster.V1.DeleteAclPolicyRequest, global::Google.LongRunning.Operation> __Method_DeleteAclPolicy = new grpc::Method<global::Google.Cloud.Redis.Cluster.V1.DeleteAclPolicyRequest, global::Google.LongRunning.Operation>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "DeleteAclPolicy",
+        __Marshaller_google_cloud_redis_cluster_v1_DeleteAclPolicyRequest,
+        __Marshaller_google_longrunning_Operation);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.Redis.Cluster.V1.GetAclPolicyRevisionRequest, global::Google.Cloud.Redis.Cluster.V1.AclPolicyRevision> __Method_GetAclPolicyRevision = new grpc::Method<global::Google.Cloud.Redis.Cluster.V1.GetAclPolicyRevisionRequest, global::Google.Cloud.Redis.Cluster.V1.AclPolicyRevision>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "GetAclPolicyRevision",
+        __Marshaller_google_cloud_redis_cluster_v1_GetAclPolicyRevisionRequest,
+        __Marshaller_google_cloud_redis_cluster_v1_AclPolicyRevision);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.Redis.Cluster.V1.ListAclPolicyRevisionsRequest, global::Google.Cloud.Redis.Cluster.V1.ListAclPolicyRevisionsResponse> __Method_ListAclPolicyRevisions = new grpc::Method<global::Google.Cloud.Redis.Cluster.V1.ListAclPolicyRevisionsRequest, global::Google.Cloud.Redis.Cluster.V1.ListAclPolicyRevisionsResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "ListAclPolicyRevisions",
+        __Marshaller_google_cloud_redis_cluster_v1_ListAclPolicyRevisionsRequest,
+        __Marshaller_google_cloud_redis_cluster_v1_ListAclPolicyRevisionsResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Method<global::Google.Cloud.Redis.Cluster.V1.CreateClusterRequest, global::Google.LongRunning.Operation> __Method_CreateCluster = new grpc::Method<global::Google.Cloud.Redis.Cluster.V1.CreateClusterRequest, global::Google.LongRunning.Operation>(
         grpc::MethodType.Unary,
         __ServiceName,
         "CreateCluster",
         __Marshaller_google_cloud_redis_cluster_v1_CreateClusterRequest,
         __Marshaller_google_longrunning_Operation);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.Redis.Cluster.V1.CreateAclPolicyRequest, global::Google.Cloud.Redis.Cluster.V1.AclPolicy> __Method_CreateAclPolicy = new grpc::Method<global::Google.Cloud.Redis.Cluster.V1.CreateAclPolicyRequest, global::Google.Cloud.Redis.Cluster.V1.AclPolicy>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "CreateAclPolicy",
+        __Marshaller_google_cloud_redis_cluster_v1_CreateAclPolicyRequest,
+        __Marshaller_google_cloud_redis_cluster_v1_AclPolicy);
 
     [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
     static readonly grpc::Method<global::Google.Cloud.Redis.Cluster.V1.GetClusterCertificateAuthorityRequest, global::Google.Cloud.Redis.Cluster.V1.CertificateAuthority> __Method_GetClusterCertificateAuthority = new grpc::Method<global::Google.Cloud.Redis.Cluster.V1.GetClusterCertificateAuthorityRequest, global::Google.Cloud.Redis.Cluster.V1.CertificateAuthority>(
@@ -246,6 +348,70 @@ namespace Google.Cloud.Redis.Cluster.V1 {
         __Marshaller_google_cloud_redis_cluster_v1_BackupClusterRequest,
         __Marshaller_google_longrunning_Operation);
 
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.Redis.Cluster.V1.ListTokenAuthUsersRequest, global::Google.Cloud.Redis.Cluster.V1.ListTokenAuthUsersResponse> __Method_ListTokenAuthUsers = new grpc::Method<global::Google.Cloud.Redis.Cluster.V1.ListTokenAuthUsersRequest, global::Google.Cloud.Redis.Cluster.V1.ListTokenAuthUsersResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "ListTokenAuthUsers",
+        __Marshaller_google_cloud_redis_cluster_v1_ListTokenAuthUsersRequest,
+        __Marshaller_google_cloud_redis_cluster_v1_ListTokenAuthUsersResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.Redis.Cluster.V1.GetTokenAuthUserRequest, global::Google.Cloud.Redis.Cluster.V1.TokenAuthUser> __Method_GetTokenAuthUser = new grpc::Method<global::Google.Cloud.Redis.Cluster.V1.GetTokenAuthUserRequest, global::Google.Cloud.Redis.Cluster.V1.TokenAuthUser>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "GetTokenAuthUser",
+        __Marshaller_google_cloud_redis_cluster_v1_GetTokenAuthUserRequest,
+        __Marshaller_google_cloud_redis_cluster_v1_TokenAuthUser);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.Redis.Cluster.V1.ListAuthTokensRequest, global::Google.Cloud.Redis.Cluster.V1.ListAuthTokensResponse> __Method_ListAuthTokens = new grpc::Method<global::Google.Cloud.Redis.Cluster.V1.ListAuthTokensRequest, global::Google.Cloud.Redis.Cluster.V1.ListAuthTokensResponse>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "ListAuthTokens",
+        __Marshaller_google_cloud_redis_cluster_v1_ListAuthTokensRequest,
+        __Marshaller_google_cloud_redis_cluster_v1_ListAuthTokensResponse);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.Redis.Cluster.V1.GetAuthTokenRequest, global::Google.Cloud.Redis.Cluster.V1.AuthToken> __Method_GetAuthToken = new grpc::Method<global::Google.Cloud.Redis.Cluster.V1.GetAuthTokenRequest, global::Google.Cloud.Redis.Cluster.V1.AuthToken>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "GetAuthToken",
+        __Marshaller_google_cloud_redis_cluster_v1_GetAuthTokenRequest,
+        __Marshaller_google_cloud_redis_cluster_v1_AuthToken);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.Redis.Cluster.V1.AddTokenAuthUserRequest, global::Google.LongRunning.Operation> __Method_AddTokenAuthUser = new grpc::Method<global::Google.Cloud.Redis.Cluster.V1.AddTokenAuthUserRequest, global::Google.LongRunning.Operation>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "AddTokenAuthUser",
+        __Marshaller_google_cloud_redis_cluster_v1_AddTokenAuthUserRequest,
+        __Marshaller_google_longrunning_Operation);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.Redis.Cluster.V1.DeleteTokenAuthUserRequest, global::Google.LongRunning.Operation> __Method_DeleteTokenAuthUser = new grpc::Method<global::Google.Cloud.Redis.Cluster.V1.DeleteTokenAuthUserRequest, global::Google.LongRunning.Operation>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "DeleteTokenAuthUser",
+        __Marshaller_google_cloud_redis_cluster_v1_DeleteTokenAuthUserRequest,
+        __Marshaller_google_longrunning_Operation);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.Redis.Cluster.V1.AddAuthTokenRequest, global::Google.LongRunning.Operation> __Method_AddAuthToken = new grpc::Method<global::Google.Cloud.Redis.Cluster.V1.AddAuthTokenRequest, global::Google.LongRunning.Operation>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "AddAuthToken",
+        __Marshaller_google_cloud_redis_cluster_v1_AddAuthTokenRequest,
+        __Marshaller_google_longrunning_Operation);
+
+    [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+    static readonly grpc::Method<global::Google.Cloud.Redis.Cluster.V1.DeleteAuthTokenRequest, global::Google.LongRunning.Operation> __Method_DeleteAuthToken = new grpc::Method<global::Google.Cloud.Redis.Cluster.V1.DeleteAuthTokenRequest, global::Google.LongRunning.Operation>(
+        grpc::MethodType.Unary,
+        __ServiceName,
+        "DeleteAuthToken",
+        __Marshaller_google_cloud_redis_cluster_v1_DeleteAuthTokenRequest,
+        __Marshaller_google_longrunning_Operation);
+
     /// <summary>Service descriptor</summary>
     public static global::Google.Protobuf.Reflection.ServiceDescriptor Descriptor
     {
@@ -277,6 +443,26 @@ namespace Google.Cloud.Redis.Cluster.V1 {
       }
 
       /// <summary>
+      /// Lists all ACL policies owned by a project in either the specified
+      /// location (region) or all locations.
+      ///
+      /// The location should have the following format:
+      ///
+      /// * `projects/{project_id}/locations/{location_id}`
+      ///
+      /// If `location_id` is specified as `-` (wildcard), then all regions
+      /// available to the project are queried, and the results are aggregated.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.Redis.Cluster.V1.ListAclPoliciesResponse> ListAclPolicies(global::Google.Cloud.Redis.Cluster.V1.ListAclPoliciesRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
       /// Gets the details of a specific Redis cluster.
       /// </summary>
       /// <param name="request">The request received from the client.</param>
@@ -284,6 +470,18 @@ namespace Google.Cloud.Redis.Cluster.V1 {
       /// <returns>The response to send back to the client (wrapped by a task).</returns>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
       public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.Redis.Cluster.V1.Cluster> GetCluster(global::Google.Cloud.Redis.Cluster.V1.GetClusterRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Gets the details of a specific Redis Cluster ACL policy.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.Redis.Cluster.V1.AclPolicy> GetAclPolicy(global::Google.Cloud.Redis.Cluster.V1.GetAclPolicyRequest request, grpc::ServerCallContext context)
       {
         throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
       }
@@ -305,6 +503,27 @@ namespace Google.Cloud.Redis.Cluster.V1 {
       }
 
       /// <summary>
+      /// Updates the ACL policy.
+      ///
+      /// The operation applies the updated ACL policy to all of the linked clusters.
+      /// If Memorystore can apply the policy to all clusters, then the operation
+      /// returns a SUCCESS status. If Memorystore can't apply the policy to all
+      /// clusters, then to ensure eventual consistency, Memorystore uses
+      /// reconciliation to apply the policy to the failed clusters.
+      ///
+      /// Completed longrunning.Operation will contain the new ACL policy object in
+      /// the response field.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.LongRunning.Operation> UpdateAclPolicy(global::Google.Cloud.Redis.Cluster.V1.UpdateAclPolicyRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
       /// Deletes a specific Redis cluster. Cluster stops serving and data is
       /// deleted.
       /// </summary>
@@ -313,6 +532,44 @@ namespace Google.Cloud.Redis.Cluster.V1 {
       /// <returns>The response to send back to the client (wrapped by a task).</returns>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
       public virtual global::System.Threading.Tasks.Task<global::Google.LongRunning.Operation> DeleteCluster(global::Google.Cloud.Redis.Cluster.V1.DeleteClusterRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Deletes a specific ACL policy. This action will delete the ACL policy and
+      /// all the rules associated with it. An ACL policy cannot be deleted if it is
+      /// attached to a cluster.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.LongRunning.Operation> DeleteAclPolicy(global::Google.Cloud.Redis.Cluster.V1.DeleteAclPolicyRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Gets details of a specific ACL policy revision.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.Redis.Cluster.V1.AclPolicyRevision> GetAclPolicyRevision(global::Google.Cloud.Redis.Cluster.V1.GetAclPolicyRevisionRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Lists all ACL policy revisions in a given ACL policy.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.Redis.Cluster.V1.ListAclPolicyRevisionsResponse> ListAclPolicyRevisions(global::Google.Cloud.Redis.Cluster.V1.ListAclPolicyRevisionsRequest request, grpc::ServerCallContext context)
       {
         throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
       }
@@ -332,6 +589,20 @@ namespace Google.Cloud.Redis.Cluster.V1 {
       /// <returns>The response to send back to the client (wrapped by a task).</returns>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
       public virtual global::System.Threading.Tasks.Task<global::Google.LongRunning.Operation> CreateCluster(global::Google.Cloud.Redis.Cluster.V1.CreateClusterRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Creates an ACL policy.
+      /// The creation is executed synchronously and the policy is available for use
+      /// immediately after the RPC returns.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.Redis.Cluster.V1.AclPolicy> CreateAclPolicy(global::Google.Cloud.Redis.Cluster.V1.CreateAclPolicyRequest request, grpc::ServerCallContext context)
       {
         throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
       }
@@ -472,6 +743,102 @@ namespace Google.Cloud.Redis.Cluster.V1 {
         throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
       }
 
+      /// <summary>
+      /// Lists all the token auth users for a token based auth enabled cluster.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.Redis.Cluster.V1.ListTokenAuthUsersResponse> ListTokenAuthUsers(global::Google.Cloud.Redis.Cluster.V1.ListTokenAuthUsersRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Gets a specific token auth user for a basic auth enabled cluster.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.Redis.Cluster.V1.TokenAuthUser> GetTokenAuthUser(global::Google.Cloud.Redis.Cluster.V1.GetTokenAuthUserRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Lists all the auth tokens for a specific token auth user.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.Redis.Cluster.V1.ListAuthTokensResponse> ListAuthTokens(global::Google.Cloud.Redis.Cluster.V1.ListAuthTokensRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Gets a specific auth token for a specific token auth user.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.Cloud.Redis.Cluster.V1.AuthToken> GetAuthToken(global::Google.Cloud.Redis.Cluster.V1.GetAuthTokenRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Adds a token auth user for a token based auth enabled cluster.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.LongRunning.Operation> AddTokenAuthUser(global::Google.Cloud.Redis.Cluster.V1.AddTokenAuthUserRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Deletes a token auth user for a token based auth enabled cluster.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.LongRunning.Operation> DeleteTokenAuthUser(global::Google.Cloud.Redis.Cluster.V1.DeleteTokenAuthUserRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Adds a auth token for a user of a token based auth enabled cluster.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.LongRunning.Operation> AddAuthToken(global::Google.Cloud.Redis.Cluster.V1.AddAuthTokenRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
+      /// <summary>
+      /// Removes a auth token for a user of a token based auth enabled instance.
+      /// </summary>
+      /// <param name="request">The request received from the client.</param>
+      /// <param name="context">The context of the server-side call handler being invoked.</param>
+      /// <returns>The response to send back to the client (wrapped by a task).</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::System.Threading.Tasks.Task<global::Google.LongRunning.Operation> DeleteAuthToken(global::Google.Cloud.Redis.Cluster.V1.DeleteAuthTokenRequest request, grpc::ServerCallContext context)
+      {
+        throw new grpc::RpcException(new grpc::Status(grpc::StatusCode.Unimplemented, ""));
+      }
+
     }
 
     /// <summary>Client for CloudRedisCluster</summary>
@@ -582,6 +949,86 @@ namespace Google.Cloud.Redis.Cluster.V1 {
         return CallInvoker.AsyncUnaryCall(__Method_ListClusters, null, options, request);
       }
       /// <summary>
+      /// Lists all ACL policies owned by a project in either the specified
+      /// location (region) or all locations.
+      ///
+      /// The location should have the following format:
+      ///
+      /// * `projects/{project_id}/locations/{location_id}`
+      ///
+      /// If `location_id` is specified as `-` (wildcard), then all regions
+      /// available to the project are queried, and the results are aggregated.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Redis.Cluster.V1.ListAclPoliciesResponse ListAclPolicies(global::Google.Cloud.Redis.Cluster.V1.ListAclPoliciesRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ListAclPolicies(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Lists all ACL policies owned by a project in either the specified
+      /// location (region) or all locations.
+      ///
+      /// The location should have the following format:
+      ///
+      /// * `projects/{project_id}/locations/{location_id}`
+      ///
+      /// If `location_id` is specified as `-` (wildcard), then all regions
+      /// available to the project are queried, and the results are aggregated.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Redis.Cluster.V1.ListAclPoliciesResponse ListAclPolicies(global::Google.Cloud.Redis.Cluster.V1.ListAclPoliciesRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_ListAclPolicies, null, options, request);
+      }
+      /// <summary>
+      /// Lists all ACL policies owned by a project in either the specified
+      /// location (region) or all locations.
+      ///
+      /// The location should have the following format:
+      ///
+      /// * `projects/{project_id}/locations/{location_id}`
+      ///
+      /// If `location_id` is specified as `-` (wildcard), then all regions
+      /// available to the project are queried, and the results are aggregated.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Redis.Cluster.V1.ListAclPoliciesResponse> ListAclPoliciesAsync(global::Google.Cloud.Redis.Cluster.V1.ListAclPoliciesRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ListAclPoliciesAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Lists all ACL policies owned by a project in either the specified
+      /// location (region) or all locations.
+      ///
+      /// The location should have the following format:
+      ///
+      /// * `projects/{project_id}/locations/{location_id}`
+      ///
+      /// If `location_id` is specified as `-` (wildcard), then all regions
+      /// available to the project are queried, and the results are aggregated.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Redis.Cluster.V1.ListAclPoliciesResponse> ListAclPoliciesAsync(global::Google.Cloud.Redis.Cluster.V1.ListAclPoliciesRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_ListAclPolicies, null, options, request);
+      }
+      /// <summary>
       /// Gets the details of a specific Redis cluster.
       /// </summary>
       /// <param name="request">The request to send to the server.</param>
@@ -628,6 +1075,54 @@ namespace Google.Cloud.Redis.Cluster.V1 {
       public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Redis.Cluster.V1.Cluster> GetClusterAsync(global::Google.Cloud.Redis.Cluster.V1.GetClusterRequest request, grpc::CallOptions options)
       {
         return CallInvoker.AsyncUnaryCall(__Method_GetCluster, null, options, request);
+      }
+      /// <summary>
+      /// Gets the details of a specific Redis Cluster ACL policy.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Redis.Cluster.V1.AclPolicy GetAclPolicy(global::Google.Cloud.Redis.Cluster.V1.GetAclPolicyRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetAclPolicy(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Gets the details of a specific Redis Cluster ACL policy.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Redis.Cluster.V1.AclPolicy GetAclPolicy(global::Google.Cloud.Redis.Cluster.V1.GetAclPolicyRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_GetAclPolicy, null, options, request);
+      }
+      /// <summary>
+      /// Gets the details of a specific Redis Cluster ACL policy.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Redis.Cluster.V1.AclPolicy> GetAclPolicyAsync(global::Google.Cloud.Redis.Cluster.V1.GetAclPolicyRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetAclPolicyAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Gets the details of a specific Redis Cluster ACL policy.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Redis.Cluster.V1.AclPolicy> GetAclPolicyAsync(global::Google.Cloud.Redis.Cluster.V1.GetAclPolicyRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_GetAclPolicy, null, options, request);
       }
       /// <summary>
       /// Updates the metadata and configuration of a specific Redis cluster.
@@ -694,6 +1189,90 @@ namespace Google.Cloud.Redis.Cluster.V1 {
         return CallInvoker.AsyncUnaryCall(__Method_UpdateCluster, null, options, request);
       }
       /// <summary>
+      /// Updates the ACL policy.
+      ///
+      /// The operation applies the updated ACL policy to all of the linked clusters.
+      /// If Memorystore can apply the policy to all clusters, then the operation
+      /// returns a SUCCESS status. If Memorystore can't apply the policy to all
+      /// clusters, then to ensure eventual consistency, Memorystore uses
+      /// reconciliation to apply the policy to the failed clusters.
+      ///
+      /// Completed longrunning.Operation will contain the new ACL policy object in
+      /// the response field.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.LongRunning.Operation UpdateAclPolicy(global::Google.Cloud.Redis.Cluster.V1.UpdateAclPolicyRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return UpdateAclPolicy(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Updates the ACL policy.
+      ///
+      /// The operation applies the updated ACL policy to all of the linked clusters.
+      /// If Memorystore can apply the policy to all clusters, then the operation
+      /// returns a SUCCESS status. If Memorystore can't apply the policy to all
+      /// clusters, then to ensure eventual consistency, Memorystore uses
+      /// reconciliation to apply the policy to the failed clusters.
+      ///
+      /// Completed longrunning.Operation will contain the new ACL policy object in
+      /// the response field.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.LongRunning.Operation UpdateAclPolicy(global::Google.Cloud.Redis.Cluster.V1.UpdateAclPolicyRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_UpdateAclPolicy, null, options, request);
+      }
+      /// <summary>
+      /// Updates the ACL policy.
+      ///
+      /// The operation applies the updated ACL policy to all of the linked clusters.
+      /// If Memorystore can apply the policy to all clusters, then the operation
+      /// returns a SUCCESS status. If Memorystore can't apply the policy to all
+      /// clusters, then to ensure eventual consistency, Memorystore uses
+      /// reconciliation to apply the policy to the failed clusters.
+      ///
+      /// Completed longrunning.Operation will contain the new ACL policy object in
+      /// the response field.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.LongRunning.Operation> UpdateAclPolicyAsync(global::Google.Cloud.Redis.Cluster.V1.UpdateAclPolicyRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return UpdateAclPolicyAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Updates the ACL policy.
+      ///
+      /// The operation applies the updated ACL policy to all of the linked clusters.
+      /// If Memorystore can apply the policy to all clusters, then the operation
+      /// returns a SUCCESS status. If Memorystore can't apply the policy to all
+      /// clusters, then to ensure eventual consistency, Memorystore uses
+      /// reconciliation to apply the policy to the failed clusters.
+      ///
+      /// Completed longrunning.Operation will contain the new ACL policy object in
+      /// the response field.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.LongRunning.Operation> UpdateAclPolicyAsync(global::Google.Cloud.Redis.Cluster.V1.UpdateAclPolicyRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_UpdateAclPolicy, null, options, request);
+      }
+      /// <summary>
       /// Deletes a specific Redis cluster. Cluster stops serving and data is
       /// deleted.
       /// </summary>
@@ -744,6 +1323,158 @@ namespace Google.Cloud.Redis.Cluster.V1 {
       public virtual grpc::AsyncUnaryCall<global::Google.LongRunning.Operation> DeleteClusterAsync(global::Google.Cloud.Redis.Cluster.V1.DeleteClusterRequest request, grpc::CallOptions options)
       {
         return CallInvoker.AsyncUnaryCall(__Method_DeleteCluster, null, options, request);
+      }
+      /// <summary>
+      /// Deletes a specific ACL policy. This action will delete the ACL policy and
+      /// all the rules associated with it. An ACL policy cannot be deleted if it is
+      /// attached to a cluster.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.LongRunning.Operation DeleteAclPolicy(global::Google.Cloud.Redis.Cluster.V1.DeleteAclPolicyRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return DeleteAclPolicy(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Deletes a specific ACL policy. This action will delete the ACL policy and
+      /// all the rules associated with it. An ACL policy cannot be deleted if it is
+      /// attached to a cluster.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.LongRunning.Operation DeleteAclPolicy(global::Google.Cloud.Redis.Cluster.V1.DeleteAclPolicyRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_DeleteAclPolicy, null, options, request);
+      }
+      /// <summary>
+      /// Deletes a specific ACL policy. This action will delete the ACL policy and
+      /// all the rules associated with it. An ACL policy cannot be deleted if it is
+      /// attached to a cluster.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.LongRunning.Operation> DeleteAclPolicyAsync(global::Google.Cloud.Redis.Cluster.V1.DeleteAclPolicyRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return DeleteAclPolicyAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Deletes a specific ACL policy. This action will delete the ACL policy and
+      /// all the rules associated with it. An ACL policy cannot be deleted if it is
+      /// attached to a cluster.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.LongRunning.Operation> DeleteAclPolicyAsync(global::Google.Cloud.Redis.Cluster.V1.DeleteAclPolicyRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_DeleteAclPolicy, null, options, request);
+      }
+      /// <summary>
+      /// Gets details of a specific ACL policy revision.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Redis.Cluster.V1.AclPolicyRevision GetAclPolicyRevision(global::Google.Cloud.Redis.Cluster.V1.GetAclPolicyRevisionRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetAclPolicyRevision(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Gets details of a specific ACL policy revision.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Redis.Cluster.V1.AclPolicyRevision GetAclPolicyRevision(global::Google.Cloud.Redis.Cluster.V1.GetAclPolicyRevisionRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_GetAclPolicyRevision, null, options, request);
+      }
+      /// <summary>
+      /// Gets details of a specific ACL policy revision.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Redis.Cluster.V1.AclPolicyRevision> GetAclPolicyRevisionAsync(global::Google.Cloud.Redis.Cluster.V1.GetAclPolicyRevisionRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetAclPolicyRevisionAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Gets details of a specific ACL policy revision.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Redis.Cluster.V1.AclPolicyRevision> GetAclPolicyRevisionAsync(global::Google.Cloud.Redis.Cluster.V1.GetAclPolicyRevisionRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_GetAclPolicyRevision, null, options, request);
+      }
+      /// <summary>
+      /// Lists all ACL policy revisions in a given ACL policy.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Redis.Cluster.V1.ListAclPolicyRevisionsResponse ListAclPolicyRevisions(global::Google.Cloud.Redis.Cluster.V1.ListAclPolicyRevisionsRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ListAclPolicyRevisions(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Lists all ACL policy revisions in a given ACL policy.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Redis.Cluster.V1.ListAclPolicyRevisionsResponse ListAclPolicyRevisions(global::Google.Cloud.Redis.Cluster.V1.ListAclPolicyRevisionsRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_ListAclPolicyRevisions, null, options, request);
+      }
+      /// <summary>
+      /// Lists all ACL policy revisions in a given ACL policy.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Redis.Cluster.V1.ListAclPolicyRevisionsResponse> ListAclPolicyRevisionsAsync(global::Google.Cloud.Redis.Cluster.V1.ListAclPolicyRevisionsRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ListAclPolicyRevisionsAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Lists all ACL policy revisions in a given ACL policy.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Redis.Cluster.V1.ListAclPolicyRevisionsResponse> ListAclPolicyRevisionsAsync(global::Google.Cloud.Redis.Cluster.V1.ListAclPolicyRevisionsRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_ListAclPolicyRevisions, null, options, request);
       }
       /// <summary>
       /// Creates a Redis cluster based on the specified properties.
@@ -820,6 +1551,62 @@ namespace Google.Cloud.Redis.Cluster.V1 {
       public virtual grpc::AsyncUnaryCall<global::Google.LongRunning.Operation> CreateClusterAsync(global::Google.Cloud.Redis.Cluster.V1.CreateClusterRequest request, grpc::CallOptions options)
       {
         return CallInvoker.AsyncUnaryCall(__Method_CreateCluster, null, options, request);
+      }
+      /// <summary>
+      /// Creates an ACL policy.
+      /// The creation is executed synchronously and the policy is available for use
+      /// immediately after the RPC returns.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Redis.Cluster.V1.AclPolicy CreateAclPolicy(global::Google.Cloud.Redis.Cluster.V1.CreateAclPolicyRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return CreateAclPolicy(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Creates an ACL policy.
+      /// The creation is executed synchronously and the policy is available for use
+      /// immediately after the RPC returns.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Redis.Cluster.V1.AclPolicy CreateAclPolicy(global::Google.Cloud.Redis.Cluster.V1.CreateAclPolicyRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_CreateAclPolicy, null, options, request);
+      }
+      /// <summary>
+      /// Creates an ACL policy.
+      /// The creation is executed synchronously and the policy is available for use
+      /// immediately after the RPC returns.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Redis.Cluster.V1.AclPolicy> CreateAclPolicyAsync(global::Google.Cloud.Redis.Cluster.V1.CreateAclPolicyRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return CreateAclPolicyAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Creates an ACL policy.
+      /// The creation is executed synchronously and the policy is available for use
+      /// immediately after the RPC returns.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Redis.Cluster.V1.AclPolicy> CreateAclPolicyAsync(global::Google.Cloud.Redis.Cluster.V1.CreateAclPolicyRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_CreateAclPolicy, null, options, request);
       }
       /// <summary>
       /// Gets the details of certificate authority information for Redis cluster.
@@ -1365,6 +2152,390 @@ namespace Google.Cloud.Redis.Cluster.V1 {
       {
         return CallInvoker.AsyncUnaryCall(__Method_BackupCluster, null, options, request);
       }
+      /// <summary>
+      /// Lists all the token auth users for a token based auth enabled cluster.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Redis.Cluster.V1.ListTokenAuthUsersResponse ListTokenAuthUsers(global::Google.Cloud.Redis.Cluster.V1.ListTokenAuthUsersRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ListTokenAuthUsers(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Lists all the token auth users for a token based auth enabled cluster.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Redis.Cluster.V1.ListTokenAuthUsersResponse ListTokenAuthUsers(global::Google.Cloud.Redis.Cluster.V1.ListTokenAuthUsersRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_ListTokenAuthUsers, null, options, request);
+      }
+      /// <summary>
+      /// Lists all the token auth users for a token based auth enabled cluster.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Redis.Cluster.V1.ListTokenAuthUsersResponse> ListTokenAuthUsersAsync(global::Google.Cloud.Redis.Cluster.V1.ListTokenAuthUsersRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ListTokenAuthUsersAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Lists all the token auth users for a token based auth enabled cluster.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Redis.Cluster.V1.ListTokenAuthUsersResponse> ListTokenAuthUsersAsync(global::Google.Cloud.Redis.Cluster.V1.ListTokenAuthUsersRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_ListTokenAuthUsers, null, options, request);
+      }
+      /// <summary>
+      /// Gets a specific token auth user for a basic auth enabled cluster.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Redis.Cluster.V1.TokenAuthUser GetTokenAuthUser(global::Google.Cloud.Redis.Cluster.V1.GetTokenAuthUserRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetTokenAuthUser(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Gets a specific token auth user for a basic auth enabled cluster.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Redis.Cluster.V1.TokenAuthUser GetTokenAuthUser(global::Google.Cloud.Redis.Cluster.V1.GetTokenAuthUserRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_GetTokenAuthUser, null, options, request);
+      }
+      /// <summary>
+      /// Gets a specific token auth user for a basic auth enabled cluster.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Redis.Cluster.V1.TokenAuthUser> GetTokenAuthUserAsync(global::Google.Cloud.Redis.Cluster.V1.GetTokenAuthUserRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetTokenAuthUserAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Gets a specific token auth user for a basic auth enabled cluster.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Redis.Cluster.V1.TokenAuthUser> GetTokenAuthUserAsync(global::Google.Cloud.Redis.Cluster.V1.GetTokenAuthUserRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_GetTokenAuthUser, null, options, request);
+      }
+      /// <summary>
+      /// Lists all the auth tokens for a specific token auth user.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Redis.Cluster.V1.ListAuthTokensResponse ListAuthTokens(global::Google.Cloud.Redis.Cluster.V1.ListAuthTokensRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ListAuthTokens(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Lists all the auth tokens for a specific token auth user.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Redis.Cluster.V1.ListAuthTokensResponse ListAuthTokens(global::Google.Cloud.Redis.Cluster.V1.ListAuthTokensRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_ListAuthTokens, null, options, request);
+      }
+      /// <summary>
+      /// Lists all the auth tokens for a specific token auth user.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Redis.Cluster.V1.ListAuthTokensResponse> ListAuthTokensAsync(global::Google.Cloud.Redis.Cluster.V1.ListAuthTokensRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return ListAuthTokensAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Lists all the auth tokens for a specific token auth user.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Redis.Cluster.V1.ListAuthTokensResponse> ListAuthTokensAsync(global::Google.Cloud.Redis.Cluster.V1.ListAuthTokensRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_ListAuthTokens, null, options, request);
+      }
+      /// <summary>
+      /// Gets a specific auth token for a specific token auth user.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Redis.Cluster.V1.AuthToken GetAuthToken(global::Google.Cloud.Redis.Cluster.V1.GetAuthTokenRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetAuthToken(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Gets a specific auth token for a specific token auth user.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.Cloud.Redis.Cluster.V1.AuthToken GetAuthToken(global::Google.Cloud.Redis.Cluster.V1.GetAuthTokenRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_GetAuthToken, null, options, request);
+      }
+      /// <summary>
+      /// Gets a specific auth token for a specific token auth user.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Redis.Cluster.V1.AuthToken> GetAuthTokenAsync(global::Google.Cloud.Redis.Cluster.V1.GetAuthTokenRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return GetAuthTokenAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Gets a specific auth token for a specific token auth user.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.Cloud.Redis.Cluster.V1.AuthToken> GetAuthTokenAsync(global::Google.Cloud.Redis.Cluster.V1.GetAuthTokenRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_GetAuthToken, null, options, request);
+      }
+      /// <summary>
+      /// Adds a token auth user for a token based auth enabled cluster.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.LongRunning.Operation AddTokenAuthUser(global::Google.Cloud.Redis.Cluster.V1.AddTokenAuthUserRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return AddTokenAuthUser(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Adds a token auth user for a token based auth enabled cluster.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.LongRunning.Operation AddTokenAuthUser(global::Google.Cloud.Redis.Cluster.V1.AddTokenAuthUserRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_AddTokenAuthUser, null, options, request);
+      }
+      /// <summary>
+      /// Adds a token auth user for a token based auth enabled cluster.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.LongRunning.Operation> AddTokenAuthUserAsync(global::Google.Cloud.Redis.Cluster.V1.AddTokenAuthUserRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return AddTokenAuthUserAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Adds a token auth user for a token based auth enabled cluster.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.LongRunning.Operation> AddTokenAuthUserAsync(global::Google.Cloud.Redis.Cluster.V1.AddTokenAuthUserRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_AddTokenAuthUser, null, options, request);
+      }
+      /// <summary>
+      /// Deletes a token auth user for a token based auth enabled cluster.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.LongRunning.Operation DeleteTokenAuthUser(global::Google.Cloud.Redis.Cluster.V1.DeleteTokenAuthUserRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return DeleteTokenAuthUser(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Deletes a token auth user for a token based auth enabled cluster.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.LongRunning.Operation DeleteTokenAuthUser(global::Google.Cloud.Redis.Cluster.V1.DeleteTokenAuthUserRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_DeleteTokenAuthUser, null, options, request);
+      }
+      /// <summary>
+      /// Deletes a token auth user for a token based auth enabled cluster.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.LongRunning.Operation> DeleteTokenAuthUserAsync(global::Google.Cloud.Redis.Cluster.V1.DeleteTokenAuthUserRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return DeleteTokenAuthUserAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Deletes a token auth user for a token based auth enabled cluster.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.LongRunning.Operation> DeleteTokenAuthUserAsync(global::Google.Cloud.Redis.Cluster.V1.DeleteTokenAuthUserRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_DeleteTokenAuthUser, null, options, request);
+      }
+      /// <summary>
+      /// Adds a auth token for a user of a token based auth enabled cluster.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.LongRunning.Operation AddAuthToken(global::Google.Cloud.Redis.Cluster.V1.AddAuthTokenRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return AddAuthToken(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Adds a auth token for a user of a token based auth enabled cluster.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.LongRunning.Operation AddAuthToken(global::Google.Cloud.Redis.Cluster.V1.AddAuthTokenRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_AddAuthToken, null, options, request);
+      }
+      /// <summary>
+      /// Adds a auth token for a user of a token based auth enabled cluster.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.LongRunning.Operation> AddAuthTokenAsync(global::Google.Cloud.Redis.Cluster.V1.AddAuthTokenRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return AddAuthTokenAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Adds a auth token for a user of a token based auth enabled cluster.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.LongRunning.Operation> AddAuthTokenAsync(global::Google.Cloud.Redis.Cluster.V1.AddAuthTokenRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_AddAuthToken, null, options, request);
+      }
+      /// <summary>
+      /// Removes a auth token for a user of a token based auth enabled instance.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.LongRunning.Operation DeleteAuthToken(global::Google.Cloud.Redis.Cluster.V1.DeleteAuthTokenRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return DeleteAuthToken(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Removes a auth token for a user of a token based auth enabled instance.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The response received from the server.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual global::Google.LongRunning.Operation DeleteAuthToken(global::Google.Cloud.Redis.Cluster.V1.DeleteAuthTokenRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.BlockingUnaryCall(__Method_DeleteAuthToken, null, options, request);
+      }
+      /// <summary>
+      /// Removes a auth token for a user of a token based auth enabled instance.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="headers">The initial metadata to send with the call. This parameter is optional.</param>
+      /// <param name="deadline">An optional deadline for the call. The call will be cancelled if deadline is hit.</param>
+      /// <param name="cancellationToken">An optional token for canceling the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.LongRunning.Operation> DeleteAuthTokenAsync(global::Google.Cloud.Redis.Cluster.V1.DeleteAuthTokenRequest request, grpc::Metadata headers = null, global::System.DateTime? deadline = null, global::System.Threading.CancellationToken cancellationToken = default(global::System.Threading.CancellationToken))
+      {
+        return DeleteAuthTokenAsync(request, new grpc::CallOptions(headers, deadline, cancellationToken));
+      }
+      /// <summary>
+      /// Removes a auth token for a user of a token based auth enabled instance.
+      /// </summary>
+      /// <param name="request">The request to send to the server.</param>
+      /// <param name="options">The options for the call.</param>
+      /// <returns>The call object.</returns>
+      [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
+      public virtual grpc::AsyncUnaryCall<global::Google.LongRunning.Operation> DeleteAuthTokenAsync(global::Google.Cloud.Redis.Cluster.V1.DeleteAuthTokenRequest request, grpc::CallOptions options)
+      {
+        return CallInvoker.AsyncUnaryCall(__Method_DeleteAuthToken, null, options, request);
+      }
       /// <summary>Creates a new instance of client from given <c>ClientBaseConfiguration</c>.</summary>
       [global::System.CodeDom.Compiler.GeneratedCode("grpc_csharp_plugin", null)]
       protected override CloudRedisClusterClient NewInstance(ClientBaseConfiguration configuration)
@@ -1380,10 +2551,17 @@ namespace Google.Cloud.Redis.Cluster.V1 {
     {
       return grpc::ServerServiceDefinition.CreateBuilder()
           .AddMethod(__Method_ListClusters, serviceImpl.ListClusters)
+          .AddMethod(__Method_ListAclPolicies, serviceImpl.ListAclPolicies)
           .AddMethod(__Method_GetCluster, serviceImpl.GetCluster)
+          .AddMethod(__Method_GetAclPolicy, serviceImpl.GetAclPolicy)
           .AddMethod(__Method_UpdateCluster, serviceImpl.UpdateCluster)
+          .AddMethod(__Method_UpdateAclPolicy, serviceImpl.UpdateAclPolicy)
           .AddMethod(__Method_DeleteCluster, serviceImpl.DeleteCluster)
+          .AddMethod(__Method_DeleteAclPolicy, serviceImpl.DeleteAclPolicy)
+          .AddMethod(__Method_GetAclPolicyRevision, serviceImpl.GetAclPolicyRevision)
+          .AddMethod(__Method_ListAclPolicyRevisions, serviceImpl.ListAclPolicyRevisions)
           .AddMethod(__Method_CreateCluster, serviceImpl.CreateCluster)
+          .AddMethod(__Method_CreateAclPolicy, serviceImpl.CreateAclPolicy)
           .AddMethod(__Method_GetClusterCertificateAuthority, serviceImpl.GetClusterCertificateAuthority)
           .AddMethod(__Method_GetSharedRegionalCertificateAuthority, serviceImpl.GetSharedRegionalCertificateAuthority)
           .AddMethod(__Method_RescheduleClusterMaintenance, serviceImpl.RescheduleClusterMaintenance)
@@ -1393,7 +2571,15 @@ namespace Google.Cloud.Redis.Cluster.V1 {
           .AddMethod(__Method_GetBackup, serviceImpl.GetBackup)
           .AddMethod(__Method_DeleteBackup, serviceImpl.DeleteBackup)
           .AddMethod(__Method_ExportBackup, serviceImpl.ExportBackup)
-          .AddMethod(__Method_BackupCluster, serviceImpl.BackupCluster).Build();
+          .AddMethod(__Method_BackupCluster, serviceImpl.BackupCluster)
+          .AddMethod(__Method_ListTokenAuthUsers, serviceImpl.ListTokenAuthUsers)
+          .AddMethod(__Method_GetTokenAuthUser, serviceImpl.GetTokenAuthUser)
+          .AddMethod(__Method_ListAuthTokens, serviceImpl.ListAuthTokens)
+          .AddMethod(__Method_GetAuthToken, serviceImpl.GetAuthToken)
+          .AddMethod(__Method_AddTokenAuthUser, serviceImpl.AddTokenAuthUser)
+          .AddMethod(__Method_DeleteTokenAuthUser, serviceImpl.DeleteTokenAuthUser)
+          .AddMethod(__Method_AddAuthToken, serviceImpl.AddAuthToken)
+          .AddMethod(__Method_DeleteAuthToken, serviceImpl.DeleteAuthToken).Build();
     }
 
     /// <summary>Register service method with a service binder with or without implementation. Useful when customizing the service binding logic.
@@ -1404,10 +2590,17 @@ namespace Google.Cloud.Redis.Cluster.V1 {
     public static void BindService(grpc::ServiceBinderBase serviceBinder, CloudRedisClusterBase serviceImpl)
     {
       serviceBinder.AddMethod(__Method_ListClusters, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.Redis.Cluster.V1.ListClustersRequest, global::Google.Cloud.Redis.Cluster.V1.ListClustersResponse>(serviceImpl.ListClusters));
+      serviceBinder.AddMethod(__Method_ListAclPolicies, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.Redis.Cluster.V1.ListAclPoliciesRequest, global::Google.Cloud.Redis.Cluster.V1.ListAclPoliciesResponse>(serviceImpl.ListAclPolicies));
       serviceBinder.AddMethod(__Method_GetCluster, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.Redis.Cluster.V1.GetClusterRequest, global::Google.Cloud.Redis.Cluster.V1.Cluster>(serviceImpl.GetCluster));
+      serviceBinder.AddMethod(__Method_GetAclPolicy, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.Redis.Cluster.V1.GetAclPolicyRequest, global::Google.Cloud.Redis.Cluster.V1.AclPolicy>(serviceImpl.GetAclPolicy));
       serviceBinder.AddMethod(__Method_UpdateCluster, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.Redis.Cluster.V1.UpdateClusterRequest, global::Google.LongRunning.Operation>(serviceImpl.UpdateCluster));
+      serviceBinder.AddMethod(__Method_UpdateAclPolicy, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.Redis.Cluster.V1.UpdateAclPolicyRequest, global::Google.LongRunning.Operation>(serviceImpl.UpdateAclPolicy));
       serviceBinder.AddMethod(__Method_DeleteCluster, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.Redis.Cluster.V1.DeleteClusterRequest, global::Google.LongRunning.Operation>(serviceImpl.DeleteCluster));
+      serviceBinder.AddMethod(__Method_DeleteAclPolicy, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.Redis.Cluster.V1.DeleteAclPolicyRequest, global::Google.LongRunning.Operation>(serviceImpl.DeleteAclPolicy));
+      serviceBinder.AddMethod(__Method_GetAclPolicyRevision, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.Redis.Cluster.V1.GetAclPolicyRevisionRequest, global::Google.Cloud.Redis.Cluster.V1.AclPolicyRevision>(serviceImpl.GetAclPolicyRevision));
+      serviceBinder.AddMethod(__Method_ListAclPolicyRevisions, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.Redis.Cluster.V1.ListAclPolicyRevisionsRequest, global::Google.Cloud.Redis.Cluster.V1.ListAclPolicyRevisionsResponse>(serviceImpl.ListAclPolicyRevisions));
       serviceBinder.AddMethod(__Method_CreateCluster, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.Redis.Cluster.V1.CreateClusterRequest, global::Google.LongRunning.Operation>(serviceImpl.CreateCluster));
+      serviceBinder.AddMethod(__Method_CreateAclPolicy, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.Redis.Cluster.V1.CreateAclPolicyRequest, global::Google.Cloud.Redis.Cluster.V1.AclPolicy>(serviceImpl.CreateAclPolicy));
       serviceBinder.AddMethod(__Method_GetClusterCertificateAuthority, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.Redis.Cluster.V1.GetClusterCertificateAuthorityRequest, global::Google.Cloud.Redis.Cluster.V1.CertificateAuthority>(serviceImpl.GetClusterCertificateAuthority));
       serviceBinder.AddMethod(__Method_GetSharedRegionalCertificateAuthority, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.Redis.Cluster.V1.GetSharedRegionalCertificateAuthorityRequest, global::Google.Cloud.Redis.Cluster.V1.SharedRegionalCertificateAuthority>(serviceImpl.GetSharedRegionalCertificateAuthority));
       serviceBinder.AddMethod(__Method_RescheduleClusterMaintenance, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.Redis.Cluster.V1.RescheduleClusterMaintenanceRequest, global::Google.LongRunning.Operation>(serviceImpl.RescheduleClusterMaintenance));
@@ -1418,6 +2611,14 @@ namespace Google.Cloud.Redis.Cluster.V1 {
       serviceBinder.AddMethod(__Method_DeleteBackup, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.Redis.Cluster.V1.DeleteBackupRequest, global::Google.LongRunning.Operation>(serviceImpl.DeleteBackup));
       serviceBinder.AddMethod(__Method_ExportBackup, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.Redis.Cluster.V1.ExportBackupRequest, global::Google.LongRunning.Operation>(serviceImpl.ExportBackup));
       serviceBinder.AddMethod(__Method_BackupCluster, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.Redis.Cluster.V1.BackupClusterRequest, global::Google.LongRunning.Operation>(serviceImpl.BackupCluster));
+      serviceBinder.AddMethod(__Method_ListTokenAuthUsers, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.Redis.Cluster.V1.ListTokenAuthUsersRequest, global::Google.Cloud.Redis.Cluster.V1.ListTokenAuthUsersResponse>(serviceImpl.ListTokenAuthUsers));
+      serviceBinder.AddMethod(__Method_GetTokenAuthUser, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.Redis.Cluster.V1.GetTokenAuthUserRequest, global::Google.Cloud.Redis.Cluster.V1.TokenAuthUser>(serviceImpl.GetTokenAuthUser));
+      serviceBinder.AddMethod(__Method_ListAuthTokens, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.Redis.Cluster.V1.ListAuthTokensRequest, global::Google.Cloud.Redis.Cluster.V1.ListAuthTokensResponse>(serviceImpl.ListAuthTokens));
+      serviceBinder.AddMethod(__Method_GetAuthToken, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.Redis.Cluster.V1.GetAuthTokenRequest, global::Google.Cloud.Redis.Cluster.V1.AuthToken>(serviceImpl.GetAuthToken));
+      serviceBinder.AddMethod(__Method_AddTokenAuthUser, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.Redis.Cluster.V1.AddTokenAuthUserRequest, global::Google.LongRunning.Operation>(serviceImpl.AddTokenAuthUser));
+      serviceBinder.AddMethod(__Method_DeleteTokenAuthUser, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.Redis.Cluster.V1.DeleteTokenAuthUserRequest, global::Google.LongRunning.Operation>(serviceImpl.DeleteTokenAuthUser));
+      serviceBinder.AddMethod(__Method_AddAuthToken, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.Redis.Cluster.V1.AddAuthTokenRequest, global::Google.LongRunning.Operation>(serviceImpl.AddAuthToken));
+      serviceBinder.AddMethod(__Method_DeleteAuthToken, serviceImpl == null ? null : new grpc::UnaryServerMethod<global::Google.Cloud.Redis.Cluster.V1.DeleteAuthTokenRequest, global::Google.LongRunning.Operation>(serviceImpl.DeleteAuthToken));
     }
 
   }
