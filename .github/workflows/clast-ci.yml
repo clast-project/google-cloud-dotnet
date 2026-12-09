@@ -107,3 +107,16 @@ jobs:
         shell: bash
         working-directory: google-cloud-dotnet
         run: dotnet build apis/Google.Cloud.BigQuery.Storage.V1/Google.Cloud.BigQuery.Storage.V1/Google.Cloud.BigQuery.Storage.V1.csproj -c Release
+
+      # Integration/conformance/performance projects need GCP credentials or the storage testbench, so CI can't
+      # run them, but it builds them so they can't silently stop compiling (they did once: the port removed the
+      # transitive Newtonsoft.Json they relied on).
+      - name: Build non-unit test projects (compile only)
+        shell: bash
+        working-directory: google-cloud-dotnet
+        run: |
+          set -e
+          dotnet build apis/Google.Cloud.Storage.V1/Google.Cloud.Storage.V1.IntegrationTests/Google.Cloud.Storage.V1.IntegrationTests.csproj -c Release
+          dotnet build apis/Google.Cloud.Storage.V1/Google.Cloud.Storage.V1.RetryConformanceTests/Google.Cloud.Storage.V1.RetryConformanceTests.csproj -c Release
+          dotnet build apis/Google.Cloud.BigQuery.V2/Google.Cloud.BigQuery.V2.IntegrationTests/Google.Cloud.BigQuery.V2.IntegrationTests.csproj -c Release
+          dotnet build apis/Google.Cloud.BigQuery.V2/Google.Cloud.BigQuery.V2.PerformanceTests/Google.Cloud.BigQuery.V2.PerformanceTests.csproj -c Release
